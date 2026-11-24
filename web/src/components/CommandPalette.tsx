@@ -3,10 +3,11 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { entityTable, loadChains, loadHubs, loadSearch, packs } from "../lib/data";
 import { fold, kindGlyph, kindVar, packColor } from "../lib/format";
 import { navigate } from "../lib/router";
+import { ABOUT_KEYWORDS, CREATOR } from "../lib/siteMeta";
 import { useUI } from "../lib/store";
 
 interface Item {
-  kind: "entity" | "hub" | "chain" | "locus";
+  kind: "entity" | "hub" | "chain" | "locus" | "page";
   key: string;
   label: string;
   meta: string;
@@ -18,6 +19,12 @@ interface Item {
 }
 
 let corpus: Promise<Item[]> | null = null;
+
+/** Site pages, searchable at once (no shard to wait for): one entry per keyword, collapsed to one result. */
+const PAGES: Item[] = ABOUT_KEYWORDS.map((k) => ({
+  kind: "page", key: fold(k), label: `About · ${CREATOR.name}`, meta: "the maker's colophon · #/about", color: "var(--gilt)",
+  glyph: "✦", glyphColor: "var(--gilt)", rank: 950, go: () => navigate({ view: "about" }),
+}));
 
 function buildCorpus(openLocus: (l: string) => void): Promise<Item[]> {
   return (async () => {
@@ -85,10 +92,9 @@ export function CommandPalette() {
       return [{ kind: "locus", key: t, label: t, meta: "open verse", color: "var(--gilt)", glyph: "¶",
         glyphColor: "var(--gilt)", rank: 1e9, go: () => openDrawer({ type: "locus", locus: t.toLowerCase() }) }];
     }
-    if (!items) return [];
     const f = fold(t);
     const best = new Map<string, Item & { score: number }>();
-    for (const it of items) {
+    for (const it of [...PAGES, ...(items ?? [])]) {
       const pos = it.key.indexOf(f);
       if (pos < 0) continue;
       const score = (pos === 0 ? 2000 : 0) + (it.key.length === f.length ? 3000 : 0) + Math.min(it.rank, 900) - it.key.length;
@@ -115,7 +121,7 @@ export function CommandPalette() {
             else if (e.key === "Enter" && results[sel]) choose(results[sel]);
           }} />
         <ul>
-          {!items && q ? <li className="empty">Loading search shards…</li> : null}
+          {!items && q && !results.length ? <li className="empty">Loading search shards…</li> : null}
           {items && q && !results.length ? <li className="empty">No match in the six Sacred Texts.</li> : null}
           {!q ? <li className="empty small">Try “Bhīṣma”, “dharma”, “Hanumān”, “Kaikeyī”, “ātman” or “mbh:6.24.47”.</li> : null}
           {results.map((r, i) => (

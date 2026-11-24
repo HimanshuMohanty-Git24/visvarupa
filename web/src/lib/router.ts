@@ -12,7 +12,9 @@ export type Route =
   | { view: "observatory"; slug?: string; focus?: string }
   | { view: "compare" }
   | { view: "chains"; slug?: string; chain?: string }
-  | { view: "renaissance" };
+  | { view: "renaissance" }
+  /** the maker's colophon (#/about) */
+  | { view: "about" };
 
 export function parse(hash: string): Route {
   const [path, query = ""] = hash.replace(/^#/, "").split("?");
@@ -43,6 +45,8 @@ export function parse(hash: string): Route {
       return { view: "chains", slug: seg[1], chain: seg[2] };
     case "renaissance":
       return { view: "renaissance" };
+    case "about":
+      return { view: "about" };
     default:
       return q.get("hub") ? { view: "map", hub: q.get("hub")! } : { view: "map" };
   }
@@ -73,6 +77,8 @@ export function href(r: Route): string {
       return `#/chains${r.slug ? `/${e(r.slug)}` : ""}${r.chain ? `/${e(r.chain)}` : ""}`;
     case "renaissance":
       return "#/renaissance";
+    case "about":
+      return "#/about";
     default:
       return r.view === "map" && r.hub ? `#/?hub=${e(r.hub)}` : "#/";
   }

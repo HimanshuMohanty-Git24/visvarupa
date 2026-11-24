@@ -4,6 +4,7 @@ import { Loading } from "./components/Bits";
 import { CommandPalette } from "./components/CommandPalette";
 import { Drawer } from "./components/Drawer";
 import { href, useRoute, type Route } from "./lib/router";
+import { CREATOR } from "./lib/siteMeta";
 import { UIProvider, useUI } from "./lib/store";
 
 const CosmicMap = lazy(() => import("./views/CosmicMap"));
@@ -13,14 +14,16 @@ const Comparator = lazy(() => import("./views/Comparator"));
 const Chains = lazy(() => import("./views/Chains"));
 const Renaissance = lazy(() => import("./views/Renaissance"));
 const Scholar = lazy(() => import("./views/Scholar"));
+const AboutPage = lazy(() => import("./pages/AboutPage"));
 
-// Four pillars. The Comparator (#/compare) and Karma Chains (#/chains/…) stay reachable by link; the chains
-// themselves now live inside the Mahābhārata / Rāmāyaṇa study workspace (tab "Karma Chains").
+// Four pillars and the colophon. The Comparator (#/compare) and Karma Chains (#/chains/…) stay reachable by link;
+// the chains themselves now live inside the Mahābhārata / Rāmāyaṇa study workspace (tab "Karma Chains").
 const NAV: { view: Route["view"]; label: string; route: Route; also?: Route["view"][] }[] = [
   { view: "map", label: "Viśvarūpa", route: { view: "map" } },
   { view: "observatory", label: "3D Cosmos", route: { view: "observatory" } },
   { view: "explore", label: "Sacred Texts", route: { view: "explore" }, also: ["chains", "compare"] },
   { view: "renaissance", label: "Open Renaissance", route: { view: "renaissance" } },
+  { view: "about", label: "About", route: { view: "about" } },
 ];
 
 function Shell() {
@@ -54,6 +57,7 @@ function Shell() {
           {route.view === "compare" && <Comparator />}
           {route.view === "chains" && <Chains route={route} />}
           {route.view === "renaissance" && <Renaissance />}
+          {route.view === "about" && <AboutPage />}
         </Suspense>
       </main>
       {fullBleed ? null : (
@@ -61,7 +65,11 @@ function Shell() {
           <Emblem size={18} />
           <span>Every edge cites a verse. BORI Critical Edition (Mahābhārata) · RSVP / IIT Kanpur (Rāmāyaṇa) · public-domain glosses by K.M. Ganguli & M.N. Dutt.</span>
           <span className="spacer" />
-          <span>Code MIT · Graph data CC BY 4.0</span>
+          <span className="footer-links">
+            <a href={href({ view: "about" })}>About</a>
+            <a href={CREATOR.website} target="_blank" rel="noopener noreferrer">{CREATOR.websiteLabel} ↗</a>
+            <span>Code MIT · Graph data CC BY 4.0</span>
+          </span>
         </footer>
       )}
       {scholarOpen ? <Suspense fallback={null}><Scholar /></Suspense> : null}

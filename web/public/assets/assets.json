@@ -6,6 +6,104 @@
   "q": null,
   "w": 64
  },
+ "about/pilgrimage-ghat-600.webp": {
+  "bytes": 53500,
+  "h": 600,
+  "ok": true,
+  "q": 84,
+  "w": 486
+ },
+ "about/pilgrimage-ghat.webp": {
+  "bytes": 156772,
+  "h": 1200,
+  "ok": true,
+  "q": 84,
+  "w": 973
+ },
+ "about/pilgrimage-hanuman-600.webp": {
+  "bytes": 63292,
+  "h": 600,
+  "ok": true,
+  "q": 84,
+  "w": 504
+ },
+ "about/pilgrimage-hanuman.webp": {
+  "bytes": 154884,
+  "h": 1200,
+  "ok": true,
+  "q": 80,
+  "w": 1008
+ },
+ "about/pilgrimage-nandi-600.webp": {
+  "bytes": 42856,
+  "h": 600,
+  "ok": true,
+  "q": 84,
+  "w": 337
+ },
+ "about/pilgrimage-nandi.webp": {
+  "bytes": 122106,
+  "h": 1200,
+  "ok": true,
+  "q": 84,
+  "w": 675
+ },
+ "about/pilgrimage-saffron-600.webp": {
+  "bytes": 41206,
+  "h": 600,
+  "ok": true,
+  "q": 84,
+  "w": 488
+ },
+ "about/pilgrimage-saffron.webp": {
+  "bytes": 97490,
+  "h": 1200,
+  "ok": true,
+  "q": 84,
+  "w": 975
+ },
+ "about/pilgrimage-shivalinga-600.webp": {
+  "bytes": 44144,
+  "h": 600,
+  "ok": true,
+  "q": 84,
+  "w": 338
+ },
+ "about/pilgrimage-shivalinga.webp": {
+  "bytes": 117668,
+  "h": 1200,
+  "ok": true,
+  "q": 84,
+  "w": 675
+ },
+ "about/pilgrimage-tilak-600.webp": {
+  "bytes": 39844,
+  "h": 450,
+  "ok": true,
+  "q": 84,
+  "w": 600
+ },
+ "about/pilgrimage-tilak.webp": {
+  "bytes": 106286,
+  "h": 901,
+  "ok": true,
+  "q": 84,
+  "w": 1200
+ },
+ "about/portrait-main-600.webp": {
+  "bytes": 40318,
+  "h": 592,
+  "ok": true,
+  "q": 84,
+  "w": 600
+ },
+ "about/portrait-main.webp": {
+  "bytes": 56328,
+  "h": 780,
+  "ok": true,
+  "q": 84,
+  "w": 790
+ },
  "arch-torana-frame-800.webp": {
   "bytes": 42318,
   "h": 450,

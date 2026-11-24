@@ -10,6 +10,8 @@ Originals are never modified. Deterministic: same inputs → byte-identical outp
                                      apple-touch-icon.png
 * hero / arch / banners            → assets/<name>.webp (≤ 1600 w) and <name>-800.webp (mobile srcset)
 * plates                           → assets/plate-*.webp (≤ 900 w)
+* images/about/* (personal photos) → assets/about/<name>.webp (≤ 1200 px, EXIF-orientation applied, metadata
+                                     dropped) and <name>-600.webp (gallery srcset) for the #/about colophon
 * assets/assets.json               → {path: {w, h, bytes, q}} so the web app can reserve space (no layout shift)
 
 Each file is encoded at quality 84 / method 6 and stepped down only if it would exceed its size budget.
@@ -22,7 +24,7 @@ import sys
 from pathlib import Path
 
 import numpy as np
-from PIL import Image, ImageFilter
+from PIL import Image, ImageFilter, ImageOps
 
 ROOT = Path(__file__).resolve().parents[2]
 SRC = ROOT / "web/public/images"
@@ -35,19 +37,30 @@ ICONS = [["curse", "boon", "vow", "conflict"], ["prophecy", "person", "place", "
 FIGURES = [["vyasa", "valmiki", "krishna", "rama"], ["bhishma", "draupadi", "hanuman", "abhinavagupta"]]
 WIDE = ["hero-visvarupa", "arch-torana-frame", "banner-comparator", "banner-karma-chains", "banner-renaissance"]
 PLATES = ["plate-mahabharata", "plate-ramayana", "plate-vedas", "plate-gita", "plate-upanishads", "plate-trika"]
+ABOUT = ["portrait-main", "pilgrimage-shivalinga", "pilgrimage-saffron", "pilgrimage-hanuman", "pilgrimage-ghat",
+         "pilgrimage-tilak", "pilgrimage-nandi"]
 
 KB = 1024
-BUDGET = {"icon": 15 * KB, "figure": 40 * KB, "plate": 120 * KB, "wide": 220 * KB, "emblem": 60 * KB}
+BUDGET = {"icon": 15 * KB, "figure": 40 * KB, "plate": 120 * KB, "wide": 220 * KB, "emblem": 60 * KB,
+          "photo": 180 * KB, "photo-600": 70 * KB}
 DARK = 56  # max-channel threshold separating engraving from the black ground (after a median filter)
 
 manifest: dict[str, dict] = {}
 
 
-def find(stem: str) -> Path:
-    for p in sorted(SRC.iterdir()):
+def find(stem: str, base: Path = SRC) -> Path:
+    for p in sorted(base.iterdir()):
         if p.suffix.lower() in EXTS and p.stem.lower() == stem.lower():
             return p
-    raise FileNotFoundError(f"{stem}.(png|jpg|jpeg|webp) not found in {SRC}")
+    raise FileNotFoundError(f"{stem}.(png|jpg|jpeg|webp) not found in {base}")
+
+
+def fit_box(img: Image.Image, maxd: int) -> Image.Image:
+    """Longest side ≤ maxd, aspect kept."""
+    if max(img.size) <= maxd:
+        return img
+    s = maxd / max(img.size)
+    return img.resize((round(img.width * s), round(img.height * s)), Image.LANCZOS)
 
 
 LADDER = [(84, 100), (84, 80), (84, 70), (80, 60), (76, 50), (72, 45), (68, 40), (64, 35), (60, 30), (56, 30), (52, 30)]
@@ -174,6 +187,15 @@ def main() -> int:
         im = Image.open(find(stem)).convert("RGB")
         save(fit_width(im, 900), f"{stem}.webp", BUDGET["plate"])
         save(fit_width(im, 480), f"{stem}-480.webp", BUDGET["plate"] // 3)
+
+    # 6. personal photos for the #/about colophon: orientation from EXIF first (portraits never lie sideways), then
+    #    ≤ 1200 px; WebP is written without EXIF, so camera/location metadata never ships
+    about = SRC / "about"
+    if about.exists():
+        for stem in ABOUT:
+            im = ImageOps.exif_transpose(Image.open(find(stem, about))).convert("RGB")
+            save(fit_box(im, 1200), f"about/{stem}.webp", BUDGET["photo"])
+            save(fit_box(im, 600), f"about/{stem}-600.webp", BUDGET["photo-600"])
 
     (OUT / "assets.json").write_text(json.dumps(manifest, indent=1, sort_keys=True) + "\n", encoding="utf-8")
     # typed width/height table for the web app (reserve space → zero layout shift); generated, do not edit
