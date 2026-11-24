@@ -79,7 +79,8 @@ button.ab-frame:focus-visible { outline: 2px solid var(--gilt); outline-offset: 
 .ab-card-n { font: 500 13px/1 var(--f-mono, ui-monospace); color: var(--gilt); letter-spacing: .08em; }
 .ab-card-name { margin: 0; font: 500 26px/1.1 var(--f-display); color: var(--text); }
 .ab-card-blurb { margin: 0; font-size: 14px; line-height: 1.5; color: var(--text-3); }
-.ab-card-link { justify-self: start; font: 500 13px/1.4 var(--f-sans); color: var(--gilt); border-bottom: 1px solid transparent; }
+.ab-card-link { justify-self: start; max-width: 100%; overflow-wrap: anywhere; font: 500 13px/1.4 var(--f-sans); color: var(--gilt);
+  border-bottom: 1px solid transparent; }
 a.ab-card-link:hover { border-bottom-color: var(--gilt); }
 .ab-card-link.muted { color: var(--text-4); }
 

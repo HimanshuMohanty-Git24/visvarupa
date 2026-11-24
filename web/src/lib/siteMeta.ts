@@ -27,7 +27,8 @@ export const LINEAGE: LineageProject[] = [
     blurb: "The Principal Upaniṣads and AI alignment: śreyas vs. preyas" },
   { name: "Trikakosh", url: "https://trikakosh.pages.dev/", host: "trikakosh.pages.dev",
     blurb: "Kashmir Śaivism: the 36 tattvas, Spanda and the Śiva Sūtras" },
-  { name: "KumoKG", blurb: "Companion open-source extraction and provenance-verification workbench" },
+  { name: "KumoKG", url: "https://himanshumohanty-git24.github.io/kumokg/", host: "himanshumohanty-git24.github.io/kumokg",
+    blurb: "Companion open-source extraction and provenance-verification workbench" },
   { name: "Viśvarūpa", blurb: "This unified, open-source platform bringing the Sacred Texts together", current: true },
 ];
 
