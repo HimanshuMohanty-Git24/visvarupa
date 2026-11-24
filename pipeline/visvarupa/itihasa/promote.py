@@ -37,7 +37,18 @@ MERGE_BY_LABEL = {"concept", "event", "curse", "boon", "vow", "conflict"}
 CONCEPT_SLUG = {"karma": "karman", "atma": "atman", "atmanconcept": "atman", "brahma-concept": "brahman",
                 "moksa": "moksha", "yajña": "yajna", "dharma-concept": "dharma"}
 # curated: the same event coined under two slugs by different batches (reviewed by a human; never fuzzy-matched)
-SLUG_SYNONYM = {("event", "transformation-of-shikhandin"): "shikhandin-becomes-a-man"}
+SLUG_SYNONYM = {
+    ("event", "transformation-of-shikhandin"): "shikhandin-becomes-a-man",
+    # Anuśāsana 13.154 recalls these under new slugs; they are the Udyoga duel (5.178ff) and the Ādi vow (1.94)
+    ("event", "bhishma-parashurama-duel"): "duel-of-bhishma-and-parashurama",
+    ("vow", "bhishma-celibacy"): "bhishma-vow-of-celibacy",
+    # Mahāprasthānika 17.2 and 17.3 coined the same dog twice
+    ("person", "yudhishthira-dog"): "dog-of-yudhishthira",
+    # Svargārohaṇa 18.3 names Dharma's three tests; the first two are the Dvaitavana test and the dog (17.3)
+    ("event", "dharma-first-test-of-yudhishthira"): "dharma-tests-yudhishthira-at-dvaitavana",
+    ("event", "dharma-second-test-of-yudhishthira"): "yudhishthira-refuses-to-abandon-the-dog",
+    ("conflict", "yudhishthira-heaven-vs-brothers"): "yudhishthira-heaven-without-his-brothers",
+}
 
 
 _PAREN = re.compile(r"^(?P<name>[^()]{2,}?)\s*\((?P<gloss>[^()]{3,})\)\s*$")

@@ -16,6 +16,9 @@ dependencies = [
   "numpy>=1.26",
 ]
 
+[project.urls]
+Repository = "https://github.com/HimanshuMohanty-Git24/visvarupa"  # compiled into index.json → the site's clone commands
+
 [project.scripts]
 visvarupa = "visvarupa.cli:app"
 

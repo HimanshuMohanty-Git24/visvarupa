@@ -179,6 +179,16 @@ def _epigraph(pack_dirs: list[Path]) -> dict | None:
             "en": en, "en_by": "K. M. Ganguli (tr.)" if en else None, "en_ref": en_ref}
 
 
+def _repo_url(root: Path) -> str | None:
+    """pyproject.toml [project.urls] Repository: the one place the clone URL is written down."""
+    import tomllib
+
+    p = root / "pyproject.toml"
+    if not p.exists():
+        return None
+    return tomllib.loads(p.read_text(encoding="utf-8")).get("project", {}).get("urls", {}).get("Repository")
+
+
 def _pack_of(ref: str, corpus_owner: dict[str, str]) -> str:
     if ref.startswith("canon:"):
         return "canon"
@@ -322,7 +332,7 @@ def compile_all(pack_dirs: list[Path], out: Path) -> dict:
     write_json(out / "comparator.json", comp, pretty=False)
     write_json(out / "index.json", {"packs": sorted(index, key=lambda x: x["slug"]), "bridges": bsum,
                                     "comparator": "comparator.json", "universe": "universe-3d.json",
-                                    "epigraph": _epigraph(pack_dirs)}, pretty=False)
+                                    "epigraph": _epigraph(pack_dirs), "repo": _repo_url(root)}, pretty=False)
     sizes["index_gz"] = gz_size((out / "index.json").read_bytes())
     sizes["comparator_gz"] = gz_size((out / "comparator.json").read_bytes())
     return {"out": out.as_posix(), "packs": len(index), "sizes": sizes, "over_budget": over}

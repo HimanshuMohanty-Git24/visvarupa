@@ -41,6 +41,8 @@ export interface SiteIndex {
   comparator: string;
   universe?: string; // "universe-3d.json" (lazy; 3D Observatory only)
   epigraph?: Epigraph | null;
+  /** pyproject [project.urls] Repository – the clone URL shown on Open Renaissance */
+  repo?: string | null;
 }
 
 /** fullgraph.json – EVERY entity of a pack with precomputed 2D positions (no layout in the browser).

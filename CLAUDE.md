@@ -90,7 +90,7 @@ uv run visvarupa fetch [source…]                # data/raw/<src>/ + FETCH.json
 uv run visvarupa stage [mbh vr]                 # DuckDB + spines (packs/mahabharata|ramayana/corpus/)
 uv run visvarupa align                          # bridges/align/*.tsv + spine sections (Gītā, Rāmopākhyāna)
 uv run visvarupa tag [mbh vr]                   # alias registry, mentions, speakers/frames, triggers, pack skeletons
-uv run visvarupa queue build|status|claim|complete <epic>   # extraction workqueues (§5); claim --priority causal
+uv run visvarupa queue build|status|claim|complete <epic>   # extraction workqueues (§5); claim --priority causal [--book N | --ids a,b]
 uv run visvarupa seed-topology [mahabharata ramayana]       # structural layer: seed nodes + ADDRESSED_TO/NARRATED_BY/CO_OCCURS_WITH
 uv run visvarupa promote [mahabharata ramayana]             # gated outputs → packs (extracted-*), shortcuts, karma_chains.json
 uv run visvarupa expand-itihasa [mahabharata ramayana]      # deterministic scale-up (0 LLM tokens): MENTIONS edges, names attested in Sanskrit + aligned PD English, concept lexicon, episodes → expanded-*

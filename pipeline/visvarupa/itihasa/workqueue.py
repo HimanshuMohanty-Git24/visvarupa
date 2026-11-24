@@ -295,10 +295,12 @@ def status(epic: str) -> dict:
 _PRIO = {"pilot": 0, "causal": 1, "normal": 2}
 
 
-def claim(epic: str, n: int, agent: str, priority: str = "pilot", ids: list[str] | None = None) -> dict:
+def claim(epic: str, n: int, agent: str, priority: str = "pilot", ids: list[str] | None = None,
+          book: int | None = None) -> dict:
     """pilot (default): pilot batches first, then the rest in order.
     causal: pilot → batches with curse/boon/vow cues → the rest.
-    ids: claim exactly these pending batches (targeted sprints, e.g. the chapters of one famous episode)."""
+    ids: claim exactly these pending batches (targeted sprints, e.g. the chapters of one famous episode).
+    book: only batches of this parvan / kāṇḍa (deepen one book; the Open Renaissance per-book prompts use it)."""
     p = qdir(epic) / "state.json"
     with _Lock(p):
         st = read_json(p)
@@ -322,7 +324,7 @@ def claim(epic: str, n: int, agent: str, priority: str = "pilot", ids: list[str]
         order = sorted(st["batches"].items(), key=key)
         got = []
         for bid, x in order:
-            if x["status"] == "pending":
+            if x["status"] == "pending" and (book is None or x.get("book") == book):
                 x.update(status="claimed", claimed_by=agent, claimed_at=_now())
                 got.append({"batch": bid, "file": x["file"], "out": x["out"], "est_tokens": x["est_tokens"]})
                 if len(got) >= n:

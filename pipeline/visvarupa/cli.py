@@ -319,11 +319,12 @@ def queue_claim(epic: str, n: int = 1, agent: str = "agent",
                 priority: Annotated[str, typer.Option(help="pilot | causal (pilot → curse/boon/vow → rest)")] = "pilot",
                 ids: Annotated[str | None, typer.Option(help="comma-separated batch ids to claim exactly "
                                                               "(targeted sprint); overrides --n/--priority")] = None,
+                book: Annotated[int | None, typer.Option(help="only this parvan / kāṇḍa (e.g. 7 = Droṇaparvan)")] = None,
                 ) -> None:
     """Atomically claim the next N pending batches – or exactly --ids – and print their file paths."""
     from .itihasa.workqueue import claim
 
-    emit(claim(epic, n, agent, priority, [x.strip() for x in ids.split(",") if x.strip()] if ids else None))
+    emit(claim(epic, n, agent, priority, [x.strip() for x in ids.split(",") if x.strip()] if ids else None, book))
 
 
 @queue_app.command("complete")

@@ -1,16 +1,16 @@
-// Open Renaissance – live extraction coverage of the two epics (parvan by parvan, kāṇḍa by kāṇḍa) paired with a
-// compact contribute panel: one tab per coding agent (Claude Code / Cursor / Codex), each a three-line command list
-// with copy buttons; the by-hand queue commands and the one-time setup fold away underneath. Below: the Sacred Text
-// packs (layer bars labelled from the index – Structural/Causal, Anukramaṇī, Doctrinal) and the texts still
-// ungraphed. Every number is read from coverage.json / index.json.
+// Open Renaissance – the three layers (two complete, the deep causal layer covering every book and open to deepen),
+// then the contributor studio: "Add a new scripture" (clone → pick a text + coding agent → one tailored prompt that
+// drives `visvarupa new-text`) and "Deepen an epic chapter" (the parvan/kāṇḍa ledger with a copyable claim-and-extract
+// prompt per book, beside the batch-claim card). Below: the Sacred Text packs. Every number is read from
+// coverage.json / index.json / bridges/hubs.json.
 import { useEffect, useMemo, useRef, useState, type KeyboardEvent, type ReactNode, type RefObject } from "react";
 import { Icon } from "../components/Asset";
 import { Loading, Pill, SectionHead } from "../components/Bits";
-import { loadCoverage, loadIndex } from "../lib/data";
+import { loadCoverage, loadHubs, loadIndex } from "../lib/data";
 import { fmt, layerLabel, layerVar, PACK_ORDER, packColor } from "../lib/format";
 import { Reveal } from "../lib/motion";
 import { href } from "../lib/router";
-import type { EpicCoverage, EpicCoverageBook, GlobalCoverage, SiteIndex } from "../lib/types";
+import type { EpicCoverage, EpicCoverageBook, GlobalCoverage, Hub, SiteIndex } from "../lib/types";
 import { EditorialBanner } from "./compare/Banner";
 import "./renaissance.css";
 
@@ -49,6 +49,7 @@ export default function Renaissance() {
   const [idx, setIdx] = useState<SiteIndex | null>(null);
   const [err, setErr] = useState<string | null>(null);
   const [epic, setEpic] = useState<EpicSlug>("mahabharata");
+  const [tab, setTab] = useState<StudioTab>("add");
   useEffect(() => {
     let live = true;
     loadCoverage().then((c) => live && setCov(c)).catch((e: unknown) => live && setErr(String(e)));
@@ -56,22 +57,10 @@ export default function Renaissance() {
     return () => { live = false; };
   }, []);
 
-  const totals = useMemo(() => {
-    if (!cov) return null;
-    const es = Object.values(cov.epics);
-    return {
-      done: es.reduce((s, e) => s + e.totals.done, 0),
-      batches: es.reduce((s, e) => s + e.totals.batches, 0),
-      causal: es.reduce((s, e) => s + e.totals.causal_edges, 0),
-      review: es.reduce((s, e) => s + e.totals.review_edges, 0),
-      imported: cov.packs.filter((p) => p.status !== "extracting").length,
-      packs: cov.packs.length,
-    };
-  }, [cov]);
-
-  const claimFor = (e: EpicSlug) => {
-    setEpic(e);
-    scrollToId("rn-claim");
+  const openStudio = (t: StudioTab, e?: EpicSlug) => {
+    setTab(t);
+    if (e) setEpic(e);
+    requestAnimationFrame(() => scrollToId("rn-studio"));
   };
 
   return (
@@ -84,52 +73,37 @@ export default function Renaissance() {
       >
         <p className="rn-banner-sub">The canon, graphed in the open: every edge a pull request, every hop a verse.</p>
         <div className="row rn-banner-cta">
-          <button className="btn gilt" onClick={() => scrollToId("rn-claim")}>Claim a batch</button>
-          <button className="btn" onClick={() => scrollToId("rn-oneprompt")}>Add a Sacred Text in one prompt</button>
+          <button className="btn gilt" onClick={() => openStudio("add")}>Add a new scripture</button>
+          <button className="btn" onClick={() => openStudio("deepen")}>Deepen an epic chapter</button>
         </div>
       </EditorialBanner>
 
-      <ThreeLayers idx={idx} cov={cov} onClaim={() => scrollToId("rn-claim")} onAdd={() => scrollToId("rn-oneprompt")} />
-
-      <header className="rn-hero">
-        <p className="lede rn-lede">
-          Viśvarūpa is open source and PR-first. Every edge on this site is compiled from files in the repository and
-          cites a verse; new ones arrive as pull requests. The two epics are being read adhyāya by adhyāya, sarga by
-          sarga, by contributors running their own coding agents. Any Claude Code, Cursor or Codex session can claim a
-          batch, extract verse-cited claims under the shared spec, gate them, and open a PR.
-        </p>
-        <aside className="rn-ledger plate bookplate" aria-label="Ledger">
-          <div className="eyebrow">Ledger · updated {fmtDate(cov?.updated ?? cov?.epics.mahabharata?.updated)}</div>
-          {totals ? (
-            <dl>
-              <div><dt>batches read</dt><dd><span className="num">{fmt(totals.done)}</span><span className="muted"> / {fmt(totals.batches)}</span></dd></div>
-              <div><dt>causal edges</dt><dd className="num" style={{ color: "var(--causal)" }}>{fmt(totals.causal)}</dd></div>
-              <div><dt>in review</dt><dd className="num" style={{ color: "var(--review)" }}>{fmt(totals.review)}</dd></div>
-              <div><dt>Sacred Texts imported</dt><dd><span className="num">{totals.imported}</span><span className="muted"> / {totals.packs}</span></dd></div>
-            </dl>
-          ) : <Loading h={150} />}
-        </aside>
-      </header>
+      <ThreeLayers idx={idx} cov={cov} onAdd={() => openStudio("add")} onDeepen={() => openStudio("deepen")} />
 
       {err ? <div className="empty">Could not load coverage.json ({err}).</div> : null}
 
-      <section className="rn-section" aria-labelledby="rn-track-h">
-        <SectionHead eyebrow="Extraction ledger · claim the next batch" title={<span id="rn-track-h">Two epics, batch by batch</span>}>
-          <span className="rn-legend small muted">
-            <span className="rn-lg done" /> batches done <span className="rn-lg causal" /> causal-priority batches done
-            <span className="rn-lg track" /> bar length ∝ batches
-          </span>
-        </SectionHead>
-        <div className="rn-track">
-          <div className="rn-epics">
-            {cov ? EPICS.map((e) => {
-              const ec = cov.epics[e.slug];
-              return ec ? <EpicPlate key={e.slug} epic={e} ec={ec} on={epic === e.slug} onClaim={() => claimFor(e.slug)} /> : null;
-            }) : !err ? <><Loading h={620} /><Loading h={320} /></> : null}
+      <section className="rn-section rn-studio" id="rn-studio" aria-labelledby="rn-studio-h">
+        <header className="rn-studio-hd">
+          <div className="stack" style={{ gap: 8 }}>
+            <span className="eyebrow">Contributor studio · open source, PR-first</span>
+            <h2 className="display-2" id="rn-studio-h">Add to the canon</h2>
           </div>
-          <div className="rn-claim-col" id="rn-claim">
-            <ClaimCard epic={epic} setEpic={setEpic} cov={cov} />
-          </div>
+          <StudioTabs tab={tab} setTab={setTab} />
+        </header>
+        <div role="tabpanel" id={`rn-studio-${tab}`} aria-labelledby={`rn-stab-${tab}`}>
+          {tab === "add" ? <AddScripture idx={idx} /> : (
+            <div className="rn-track">
+              <div className="rn-epics">
+                {cov ? EPICS.map((e) => {
+                  const ec = cov.epics[e.slug];
+                  return ec ? <EpicPlate key={e.slug} epic={e} ec={ec} on={epic === e.slug} onClaim={() => { setEpic(e.slug); scrollToId("rn-claim"); }} /> : null;
+                }) : !err ? <><Loading h={620} /><Loading h={320} /></> : null}
+              </div>
+              <div className="rn-claim-col" id="rn-claim">
+                <ClaimCard epic={epic} setEpic={setEpic} cov={cov} />
+              </div>
+            </div>
+          )}
         </div>
       </section>
 
@@ -143,36 +117,27 @@ export default function Renaissance() {
         </SectionHead>
         {cov ? <PacksTable cov={cov} idx={idx} /> : !err ? <Loading h={280} /> : null}
       </Reveal>
-
-      <Reveal as="section" className="rn-section" id="rn-ungraphed">
-        <SectionHead eyebrow="Not yet graphed" title="Propose a Sacred Text">
-          <span className="small muted" style={{ maxWidth: 440 }}>
-            Each Sacred Text is a self-contained pack: sources with licences, an ontology, a verse spine and edges that each
-            cite an address.
-          </span>
-        </SectionHead>
-        <OnePrompt />
-        {cov ? (
-          <div className="rn-ungraphed">
-            {cov.ungraphed.map((u) => <UngraphedCard key={u.name} u={u} />)}
-          </div>
-        ) : !err ? <Loading h={180} /> : null}
-      </Reveal>
     </div>
   );
 }
 
 // ── the three layers: what is complete, and where the open frontier is ─────────────────────────────────────────
-function ThreeLayers({ idx, cov, onClaim, onAdd }: { idx: SiteIndex | null; cov: GlobalCoverage | null; onClaim: () => void; onAdd: () => void }) {
+/** depth of deep reading in one book, relative to the best-read book of that epic (sqrt keeps thin books visible) */
+const depthOf = (b: EpicCoverageBook, best: number) => (b.done ? 0.38 + 0.62 * Math.sqrt(b.done / b.batches / best) : 0);
+
+function ThreeLayers({ idx, cov, onAdd, onDeepen }: { idx: SiteIndex | null; cov: GlobalCoverage | null; onAdd: () => void; onDeepen: () => void }) {
   if (!idx) return <section className="rn-layers" aria-busy="true"><Loading h={260} /></section>;
   const sum = (k: "spine_verses" | "entities" | "edges" | "karma_chains") => idx.packs.reduce((s, p) => s + (p.counts[k] ?? 0), 0);
   const texts = idx.packs.length;
   const arcs = EPICS.map((e) => {
     const books = cov?.epics[e.slug]?.books ?? [];
-    return { e, books, lit: books.filter((b) => b.done > 0).length };
+    const best = Math.max(1e-9, ...books.map((b) => b.done / Math.max(1, b.batches)));
+    return { e, books, best, lit: books.filter((b) => b.done > 0).length };
   });
+  const allLit = arcs.length > 0 && arcs.every((a) => a.books.length > 0 && a.lit === a.books.length);
   const done = cov ? Object.values(cov.epics).reduce((s, x) => s + x.totals.done, 0) : 0;
   const batches = cov ? Object.values(cov.epics).reduce((s, x) => s + x.totals.batches, 0) : 0;
+  const coverage = arcs.map(({ e, books, lit }) => (allLit ? `${books.length} ${e.unit.toLowerCase()}s` : `${lit} of ${books.length} ${e.unit.toLowerCase()}s`));
   return (
     <section className="rn-layers" aria-labelledby="rn-layers-h">
       <div className="eyebrow" id="rn-layers-h">The three layers of Viśvarūpa</div>
@@ -195,23 +160,30 @@ function ThreeLayers({ idx, cov, onClaim, onAdd }: { idx: SiteIndex | null; cov:
         </article>
         <article className="rn-layer frontier">
           <header><span className="rn-layer-n">3</span><span className="rn-layer-t">Deep causal reading &amp; new texts</span></header>
-          <div className="rn-layer-state frontier">Open community frontier</div>
-          <p className="rn-layer-big"><span className="num">{fmt(sum("karma_chains"))}</span> karma chains · <span className="num">{fmt(done)}</span> of {fmt(batches)} chapters read</p>
+          <div className="rn-layer-state frontier">{allLit ? <><span className="rn-ok" aria-hidden>✓</span> Every book covered · open to deepen</> : "Open community frontier"}</div>
+          <p className="rn-layer-big">
+            <span className="num">{fmt(sum("karma_chains"))}</span> karma chains · {allLit ? "all " : ""}{coverage.join(" & ")} covered
+          </p>
+          <p className="rn-layer-sub">
+            {allLit ? "Signature arcs of every book mapped verse by verse" : "Signature arcs mapped verse by verse"} · {fmt(done)} of {fmt(batches)} chapters
+            deep-read. Claim any remaining chapter to deepen the graph.
+          </p>
           <div className="rn-arcs">
-            {arcs.map(({ e, books, lit }) => (
+            {arcs.map(({ e, books, best, lit }) => (
               <div key={e.slug} className="rn-arc">
                 <span className="rn-arc-hd">{e.short} <span className="muted">· {lit} of {books.length} {e.unit.toLowerCase()}s</span></span>
-                <span className="rn-arc-row" role="img" aria-label={`${e.short}: curated causal arcs in ${lit} of ${books.length} ${e.unit.toLowerCase()}s`}>
+                <span className="rn-arc-row" role="img" aria-label={`${e.short}: causal arcs in ${lit} of ${books.length} ${e.unit.toLowerCase()}s; shade shows how much of each is read`}>
                   {books.map((b) => (
-                    <span key={b.n} className={`rn-arc-dot${b.done ? " on" : ""}`} title={`${b.name}: ${b.done} of ${b.batches} chapters read`} />
+                    <span key={b.n} className={`rn-arc-dot${b.done ? " on" : ""}`} style={b.done ? { opacity: depthOf(b, best) } : undefined}
+                      title={`${b.name}: ${b.done} of ${b.batches} chapters deep-read (${pctLabel(b.done, b.batches)})`} />
                   ))}
                 </span>
               </div>
             ))}
           </div>
           <div className="row rn-layer-cta">
-            <button className="btn gilt" onClick={onClaim}>Deepen a chapter</button>
-            <button className="btn" onClick={onAdd}>Add a new text in one prompt</button>
+            <button className="btn gilt" onClick={onAdd}>Add a new scripture</button>
+            <button className="btn" onClick={onDeepen}>Deepen a chapter</button>
           </div>
         </article>
       </div>
@@ -219,33 +191,160 @@ function ThreeLayers({ idx, cov, onClaim, onAdd }: { idx: SiteIndex | null; cov:
   );
 }
 
-const ONE_PROMPT = "Use skills/add-sacred-text/SKILL.md to add [Text Name] to Viśvarūpa, bridge it into the existing "
-  + "Sacred Texts, validate all gates, and verify it in the browser.";
+// ── contributor studio ──────────────────────────────────────────────────────────────────────────────────────────
+type StudioTab = "add" | "deepen";
+const STUDIO_TABS: { key: StudioTab; label: string }[] = [
+  { key: "add", label: "Add a new scripture" },
+  { key: "deepen", label: "Deepen an epic chapter" },
+];
 
-/** The one-prompt contributor engine: the skill drives `visvarupa new-text` (scaffold + ingest + hub tagging). */
-function OnePrompt() {
-  const ref = useRef<HTMLParagraphElement>(null);
+function StudioTabs({ tab, setTab }: { tab: StudioTab; setTab: (t: StudioTab) => void }) {
+  const refs = useRef<(HTMLButtonElement | null)[]>([]);
+  const onKey = (e: KeyboardEvent<HTMLDivElement>) => {
+    const i = STUDIO_TABS.findIndex((x) => x.key === tab);
+    const j = e.key === "ArrowRight" ? (i + 1) % STUDIO_TABS.length : e.key === "ArrowLeft" ? (i + STUDIO_TABS.length - 1) % STUDIO_TABS.length : -1;
+    if (j < 0) return;
+    e.preventDefault();
+    setTab(STUDIO_TABS[j].key);
+    refs.current[j]?.focus();
+  };
   return (
-    <article className="rn-oneprompt plate" id="rn-oneprompt" aria-labelledby="rn-oneprompt-h">
-      <div className="rn-oneprompt-txt">
-        <div className="eyebrow">Add a new Sacred Text · one prompt</div>
-        <h3 className="display-3" id="rn-oneprompt-h">Yoga Sūtras, Devī Māhātmya, Bhāgavata, Tirukkuṟaḷ…</h3>
-        <p className="small muted">
-          Clone the repository, open it in Claude Code, Cursor, Codex or OpenCode, and paste this prompt. The skill runs
-          <span className="mono"> visvarupa new-text</span>. It builds the verse spine from the source's own numbering, records the
-          licence and sha256, and tags the figures and ideas the text shares with the canon. Then
-          <span className="mono"> build-bridges</span> links it into the hubs, and every gate must pass.
-        </p>
-      </div>
-      <div className="rn-oneprompt-box">
-        <p className="rn-oneprompt-q mono" ref={ref}>{ONE_PROMPT}</p>
-        <div className="row">
-          <CopyButton text={ONE_PROMPT} label="Copy prompt" done="Copied" fallbackRef={ref} />
-          <a className="btn" href="https://github.com/HimanshuMohanty-Git24/visvarupa/blob/main/skills/add-sacred-text/SKILL.md"
-            target="_blank" rel="noopener noreferrer">Read the skill ↗</a>
-        </div>
-      </div>
-    </article>
+    <div className="rn-stabs" role="tablist" aria-label="Contribute" onKeyDown={onKey}>
+      {STUDIO_TABS.map((t, i) => (
+        <button key={t.key} ref={(el) => { refs.current[i] = el; }} role="tab" id={`rn-stab-${t.key}`} aria-controls={`rn-studio-${t.key}`}
+          aria-selected={tab === t.key} tabIndex={tab === t.key ? 0 : -1} className={`rn-stab${tab === t.key ? " on" : ""}`}
+          onClick={() => setTab(t.key)}>
+          {t.label}
+        </button>
+      ))}
+    </div>
+  );
+}
+
+interface Scripture { name: string; slug: string; id: string; tradition: string; hubs: string[]; why: string }
+/** Suggested texts and the shared hubs each would join (only hubs that exist are shown, with their live text count). */
+const SCRIPTURES: Scripture[] = [
+  { name: "Devī Māhātmya", slug: "devi-mahatmya", id: "devi", tradition: "shakta", why: "gives Śakti its second text",
+    hubs: ["canon:concept/shakti", "canon:concept/maya", "canon:person/vishnu", "canon:person/shiva", "canon:person/indra"] },
+  { name: "Patañjali's Yoga Sūtras", slug: "yoga-sutra", id: "yogas", tradition: "darshana", why: "joins the Gītā and Upaniṣads on yoga",
+    hubs: ["canon:concept/yoga", "canon:concept/purusha", "canon:concept/prakriti", "canon:concept/ishvara", "canon:concept/prana"] },
+  { name: "Bhāgavata Purāṇa", slug: "bhagavata", id: "bhag", tradition: "purana", why: "Kṛṣṇa and bhakti beyond the epic",
+    hubs: ["canon:person/krishna", "canon:concept/bhakti", "canon:person/vishnu", "canon:person/narada", "canon:person/vyasa"] },
+  { name: "Śiva Purāṇa", slug: "shiva-purana", id: "shivap", tradition: "purana", why: "Śiva across every text that names him",
+    hubs: ["canon:person/shiva", "canon:place/kailasa", "canon:place/ganga", "canon:concept/shakti", "canon:concept/tapas"] },
+  { name: "Kauṭilya's Arthaśāstra", slug: "arthashastra", id: "artha", tradition: "shastra", why: "polity beside the Śāntiparvan",
+    hubs: ["canon:concept/rajadharma", "canon:concept/artha", "canon:concept/dharma", "canon:concept/daiva"] },
+  { name: "Tirukkuṟaḷ", slug: "tirukkural", id: "kural", tradition: "tamil", why: "aṟam beside dharma, from the Tamil canon",
+    hubs: ["canon:concept/dharma", "canon:concept/artha", "canon:concept/kama", "canon:concept/satya", "canon:concept/ahimsa"] },
+  { name: "Sāraḷā Dāsa's Odia Mahābhārata", slug: "sarala-mahabharata", id: "sarala", tradition: "itihasa", why: "a regional retelling of the epic",
+    hubs: ["canon:person/krishna", "canon:person/vyasa", "canon:concept/dharma", "canon:person/shiva"] },
+  { name: "Caraka Saṃhitā", slug: "charaka", id: "caraka", tradition: "ayurveda", why: "prāṇa and the guṇas in medicine",
+    hubs: ["canon:concept/prana", "canon:concept/sattva", "canon:concept/rajas", "canon:concept/tamas", "canon:concept/manas"] },
+  { name: "Nāṭyaśāstra", slug: "natyashastra", id: "natya", tradition: "shastra", why: "rasa theory, which Abhinavagupta read",
+    hubs: ["canon:person/shiva", "canon:person/indra", "canon:concept/manas", "canon:concept/buddhi"] },
+  { name: "Harivaṃśa", slug: "harivamsha", id: "hari", tradition: "itihasa", why: "the Mahābhārata's appendix (khila)",
+    hubs: ["canon:person/krishna", "canon:person/vishnu", "canon:person/vyasa", "canon:place/ganga"] },
+];
+type ToolKey = "claude" | "cursor" | "codex" | "opencode";
+const TOOLS: { key: ToolKey; label: string; launch: string; read: string }[] = [
+  { key: "claude", label: "Claude Code", launch: "claude", read: "Read CLAUDE.md and skills/add-sacred-text/SKILL.md." },
+  { key: "cursor", label: "Cursor", launch: "cursor .", read: "@CLAUDE.md @skills/add-sacred-text/SKILL.md Read both files (Agent mode)." },
+  { key: "codex", label: "Codex", launch: "codex", read: "Read AGENTS.md (it points to CLAUDE.md) and skills/add-sacred-text/SKILL.md." },
+  { key: "opencode", label: "OpenCode", launch: "opencode", read: "Read AGENTS.md, CLAUDE.md and skills/add-sacred-text/SKILL.md." },
+];
+const asSlug = (s: string) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/['’]s\b/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 40) || "new-text";
+const asId = (slug: string) => (slug.replace(/[^a-z0-9]/g, "").replace(/^[^a-z]+/, "") || "text").slice(0, 10);
+
+function scripturePrompt(tool: (typeof TOOLS)[number], name: string, slug: string, id: string, hubs: number): string {
+  const roundHubs = hubs >= 10 ? `${Math.floor(hubs / 10) * 10}+` : String(hubs);
+  return [
+    tool.read,
+    `Scaffold a new Sacred Text pack for ${name} using \`uv run visvarupa new-text ${slug} --id ${id} --title "${name}" --from-text <source>\`,`,
+    "fetch authentic Sanskrit (or original-language) and Indian public-domain sources, recording each source's licence and never using Western translations,",
+    "build the verse spine and verified entities with strict verse provenance (quotes verbatim, never retyped),",
+    `run \`uv run visvarupa build-bridges\` to connect it into Viśvarūpa's ${roundHubs} shared cross-text hubs,`,
+    "pass `uv run visvarupa validate packs` and `uv run visvarupa validate bridges` with 0 errors,",
+    `compile the site (\`uv run visvarupa compile\`, then \`cd web && pnpm build && pnpm preview\`) so I can preview ${name} live in the 3D Cosmos and the 2D Explorer,`,
+    "and summarize the changes for a GitHub PR.",
+  ].join(" ");
+}
+
+function AddScripture({ idx }: { idx: SiteIndex | null }) {
+  const [pick, setPick] = useState<number>(0);
+  const [custom, setCustom] = useState("");
+  const [tool, setTool] = useState<ToolKey>("claude");
+  const [hubs, setHubs] = useState<Hub[] | null>(null);
+  const promptRef = useRef<HTMLParagraphElement>(null);
+  useEffect(() => { loadHubs().then(setHubs).catch(() => setHubs([])); }, []);
+  const hubPacks = useMemo(() => new Map((hubs ?? []).map((h) => [h.id, { label: h.label, n: new Set(h.members.map((m) => m.pack)).size }])), [hubs]);
+  const repo = (idx?.repo ?? "").replace(/\/$/, "");
+  const clone = repo ? `git clone ${repo}.git && cd visvarupa && uv sync` : "git clone <this repository> && cd visvarupa && uv sync";
+  const chosen = custom.trim() ? null : SCRIPTURES[pick];
+  const name = custom.trim() || chosen!.name;
+  const slug = chosen?.slug ?? asSlug(name);
+  const id = chosen?.id ?? asId(slug);
+  const t = TOOLS.find((x) => x.key === tool)!;
+  const prompt = scripturePrompt(t, name, slug, id, idx?.bridges.hubs_multi_pack ?? 0);
+  return (
+    <div className="rn-add">
+      <ol className="rn-steps">
+        <li className="rn-step">
+          <div className="rn-step-hd"><span className="rn-step-n">1</span><span className="rn-step-t">Clone once</span>
+            <span className="rn-assure">No API keys required: it runs inside your own Claude Code, Cursor, Codex or OpenCode session.</span></div>
+          <CodeLine cmd={clone} />
+        </li>
+        <li className="rn-step">
+          <div className="rn-step-hd"><span className="rn-step-n">2</span><span className="rn-step-t">Pick a scripture and your coding agent</span></div>
+          <div className="rn-scrips" role="radiogroup" aria-label="Scripture">
+            {SCRIPTURES.map((s, i) => {
+              const on = !custom.trim() && pick === i;
+              const joins = s.hubs.map((h) => [h, hubPacks.get(h)] as const).filter(([, v]) => v);
+              return (
+                <button key={s.slug} role="radio" aria-checked={on} className={`rn-scrip${on ? " on" : ""}`}
+                  onClick={() => { setPick(i); setCustom(""); }}>
+                  <span className="rn-scrip-name serif">{s.name}</span>
+                  <span className="rn-scrip-why">{s.why}</span>
+                  <span className="rn-scrip-hubs">
+                    {joins.slice(0, 4).map(([h, v]) => (
+                      <span key={h} className="rn-hubchip" title={`${v!.label}: shared by ${v!.n} Sacred ${v!.n === 1 ? "Text" : "Texts"} today`}>
+                        {v!.label}<b>{v!.n}</b>
+                      </span>
+                    ))}
+                  </span>
+                </button>
+              );
+            })}
+          </div>
+          <label className="rn-custom">
+            <span className="small muted">Or type any Hindu scripture you love</span>
+            <input type="text" value={custom} onChange={(e) => setCustom(e.target.value)} maxLength={80}
+              placeholder="Rāmacaritamānasa, Brahma Sūtras, Lalitā Sahasranāma, Tukārām's Abhaṅgas…" />
+          </label>
+          <div className="seg rn-tools" role="radiogroup" aria-label="Coding agent">
+            {TOOLS.map((x) => (
+              <button key={x.key} role="radio" aria-checked={tool === x.key} className={tool === x.key ? "on" : ""} onClick={() => setTool(x.key)}>{x.label}</button>
+            ))}
+          </div>
+        </li>
+        <li className="rn-step">
+          <div className="rn-step-hd"><span className="rn-step-n">3</span><span className="rn-step-t">Paste one prompt, then watch it build and bridge</span>
+            <span className="small muted">Open with <span className="mono">{t.launch}</span> at the repository root</span></div>
+          <div className="rn-prompt-box">
+            <p className="rn-prompt-txt mono" ref={promptRef} aria-live="polite">{prompt}</p>
+            <div className="row rn-prompt-act">
+              <CopyButton text={prompt} label="Copy prompt" done="Copied" fallbackRef={promptRef} gilt />
+              <span className="small muted">pack <span className="mono">packs/{slug}/</span> · id <span className="mono">{id}</span></span>
+            </div>
+          </div>
+        </li>
+      </ol>
+      <ul className="rn-auto" aria-label="What Viśvarūpa automates for you">
+        <li><b>Authentic verse spine</b><span>built from the source's own numbering; every claim must cite a verse and quote it verbatim</span></li>
+        <li><b>Auto-bridging</b><span>{idx ? fmt(idx.bridges.hubs_multi_pack) : "…"} shared hubs (Dharma, Ātman, Śiva, Śakti, Prāṇa…) link the new text in</span></li>
+        <li><b>Instantly explorable</b><span>a new galaxy in the 3D Cosmos, a shelf and reader in the 2D Explorer</span></li>
+        <li><b>One-command validation</b><span><span className="mono">visvarupa validate</span> checks provenance, licences and budgets before your PR</span></li>
+      </ul>
+    </div>
   );
 }
 
@@ -307,12 +406,13 @@ function EpicPlate({ epic, ec, on, onClaim }: { epic: (typeof EPICS)[number]; ec
               <th scope="col" className="rn-n">#</th>
               <th scope="col">{epic.unit}</th>
               <th scope="col" className="rn-barcol">Progress</th>
-              <th scope="col" className="rn-r">Causal edges</th>
+              <th scope="col" className="rn-r rn-hide-xs">Causal edges</th>
               <th scope="col" className="rn-r rn-hide-sm">Review</th>
+              <th scope="col" className="rn-r"><span className="sr-only">Prompt</span></th>
             </tr>
           </thead>
           <tbody>
-            {ec.books.map((b) => <BookRow key={b.n} b={b} max={max} />)}
+            {ec.books.map((b) => <BookRow key={b.n} b={b} max={max} epic={epic} />)}
           </tbody>
         </table>
       </div>
@@ -320,7 +420,20 @@ function EpicPlate({ epic, ec, on, onClaim }: { epic: (typeof EPICS)[number]; ec
   );
 }
 
-function BookRow({ b, max }: { b: EpicCoverageBook; max: number }) {
+/** One copyable brief per book: claim that book's next causal-priority chapters and extract them under the spec. */
+function deepenPrompt(epic: (typeof EPICS)[number], b: EpicCoverageBook): string {
+  return [
+    `Read CLAUDE.md and workqueue/EXTRACTION_SPEC.md.`,
+    `Claim 2 open ${epic.label} batches from ${b.name} (${epic.unit.toLowerCase()} ${b.n}):`,
+    `uv run visvarupa queue claim ${epic.slug} --n 2 --book ${b.n} --priority causal --agent <your-name>.`,
+    `For each batch, read only its file, write workqueue/${epic.slug}/out/<id>.json under the spec (verbatim quotes, verse loci),`,
+    `and gate it with uv run visvarupa queue complete ${epic.slug} <id>; fix anything marked needs-fix.`,
+    `Then run uv run visvarupa promote ${epic.slug}, uv run visvarupa expand-itihasa ${epic.slug}, uv run visvarupa build-bridges,`,
+    `uv run visvarupa validate packs bridges, and summarize the new karma chains for a GitHub PR. No external LLM APIs.`,
+  ].join(" ");
+}
+
+function BookRow({ b, max, epic }: { b: EpicCoverageBook; max: number; epic: (typeof EPICS)[number] }) {
   const w = (100 * b.batches) / max;
   const cw = (100 * b.causal_batches) / max;
   const title = `${b.name}: ${b.done} of ${b.batches} batches done (${pctLabel(b.done, b.batches)}); causal-priority ${b.causal_done} of ${b.causal_batches}`;
@@ -343,8 +456,11 @@ function BookRow({ b, max }: { b: EpicCoverageBook; max: number }) {
         </div>
         <span className="rn-frac mono">{b.done}/{b.batches}</span>
       </td>
-      <td className="rn-r num rn-ce">{b.causal_edges ? fmt(b.causal_edges) : <span className="muted">–</span>}</td>
+      <td className="rn-r num rn-ce rn-hide-xs">{b.causal_edges ? fmt(b.causal_edges) : <span className="muted">–</span>}</td>
       <td className="rn-r rn-hide-sm">{b.review_edges ? <Pill kind="review">{fmt(b.review_edges)}</Pill> : <span className="muted">–</span>}</td>
+      <td className="rn-r rn-rowcopy">
+        {b.done < b.batches ? <CopyButton text={deepenPrompt(epic, b)} label="Copy prompt" done="Copied" /> : <span className="muted small">read</span>}
+      </td>
     </tr>
   );
 }
@@ -415,29 +531,6 @@ function PacksTable({ cov, idx }: { cov: GlobalCoverage; idx: SiteIndex | null }
   );
 }
 
-// ── ungraphed Sacred Texts ──────────────────────────────────────────────────────────────────────────────────
-function UngraphedCard({ u }: { u: GlobalCoverage["ungraphed"][number] }) {
-  const stub = [
-    `Sacred Text pack proposal: ${u.name}`,
-    `Domain: ${u.domain}`,
-    `Corpus: ${u.corpus}`,
-    "Edition & licence (redistribute?): ",
-    "Thesis (one sentence): ",
-    "Verse address grammar (corpus:seg.seg…): ",
-    "First bridges to existing packs (shared hubs): ",
-  ].join("\n");
-  return (
-    <article className="rn-ug plate bookplate">
-      <span className="eyebrow">{u.domain}</span>
-      <h3 className="display-3">{u.name}</h3>
-      <p className="serif rn-ug-corpus">{u.corpus}</p>
-      <div className="rn-ug-ft">
-        <span className="small muted">Ungraphed</span>
-        <CopyButton text={stub} label="Copy proposal stub" done="Stub copied" />
-      </div>
-    </article>
-  );
-}
 
 // ── contribute: one tab per coding agent, three commands each ────────────────────────────────────────────────
 type AgentKey = "claude" | "cursor" | "codex";
@@ -609,7 +702,9 @@ function copyText(text: string): Promise<boolean> {
   return Promise.resolve(legacy());
 }
 
-function CopyButton({ text, label, done, fallbackRef }: { text: string; label: string; done: string; fallbackRef?: RefObject<HTMLElement | null> }) {
+function CopyButton({ text, label, done, fallbackRef, gilt = false }: {
+  text: string; label: string; done: string; fallbackRef?: RefObject<HTMLElement | null>; gilt?: boolean;
+}) {
   const [state, setState] = useState<"idle" | "ok" | "manual">("idle");
   useEffect(() => {
     if (state === "idle") return;
@@ -629,8 +724,8 @@ function CopyButton({ text, label, done, fallbackRef }: { text: string; label: s
     setState("manual");
   };
   return (
-    <button className={`btn rn-copy${state === "ok" ? " ok" : ""}`} onClick={copy} aria-live="polite">
-      {state === "ok" ? `✓ ${done}` : state === "manual" ? (fallbackRef ? "Press Ctrl+C" : "Clipboard blocked") : label}
+    <button className={`btn rn-copy${gilt ? " gilt" : ""}${state === "ok" ? " ok" : ""}`} onClick={copy} aria-live="polite">
+      {state === "ok" ? `${done} ✓` : state === "manual" ? (fallbackRef ? "Press Ctrl+C" : "Clipboard blocked") : label}
     </button>
   );
 }
