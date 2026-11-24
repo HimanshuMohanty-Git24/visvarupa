@@ -66,6 +66,9 @@ HUBS: list[tuple] = [
     ("person", "agni", "Agni", ["agni"], ["person"]),
     ("person", "vasishtha", "Vasiṣṭha", ["vasiṣṭha"], ["person"]),
     ("person", "vishvamitra", "Viśvāmitra", ["viśvāmitra"], ["person"]),
+    ("person", "vishnu", "Viṣṇu", ["viṣṇu"], ["person"]),
+    ("concept", "rita", "Ṛta", ["ṛta", "ṛta, dharma"], ["concept"]),  # the Vedic ṛta; Taittirīya's "ṛtaṃ ca"
+    ("place", "ganga", "Gaṅgā", ["gaṅgā"], ["place", "person"]),  # the river and the river-goddess (Bhīṣma's mother)
     ("place", "ayodhya", "Ayodhyā", ["ayodhyā"], ["place"]),
     ("place", "mithila", "Mithilā", ["mithilā"], ["place"]),
     ("place", "kurukshetra", "Kurukṣetra", ["kurukṣetra"], ["place"]),
@@ -75,7 +78,94 @@ HUBS: list[tuple] = [
     ("place", "kashi", "Kāśī", ["kāśī", "vārāṇasī"], ["place"]),
     ("place", "kailasa", "Kailāsa", ["kailāsa"], ["place"]),
 ]
-CROSS_KIND_PACKS = {"canon:person/shiva": {"trika"}, "canon:concept/purusha": {"veda"}}
+CROSS_KIND_PACKS = {"canon:person/shiva": {"trika", "upan"},  # Trika's Śiva-tattva; the Śvetāśvatara's Rudra
+                    "canon:concept/purusha": {"veda"}, "canon:place/ganga": {"mbh"}}
+
+# ---- doctrinal bridges: a Trika concept and the Upaniṣad / Gītā verse that states the same teaching ----------
+# (concept, locus, verbatim quote that must occur in that verse's committed Sanskrit, why). build-bridges checks
+# every quote against the passage (sa_norm) and refuses a link whose quote is not in its verse. Editorial →
+# status "review": the verse is certain, the doctrinal reading is a curator's.
+DOCTRINAL = [
+    ("trika:concept/pranasamachara", "bg:5.27", "prāṇāpānau samau kṛtvā",
+     ("“Making prāṇa and apāna equal”: the Gītā's practice is what Trika names prāṇa-samācāra, the evening-out "
+      "of the two breaths into the centre")),
+    ("trika:concept/pranasamachara", "bg:4.29", "apāne juhvati",
+     "Offering prāṇa into apāna and apāna into prāṇa: the breath-sacrifice behind prāṇa-samācāra"),
+    ("trika:concept/pranasamachara", "up:katha.2.2.3", "ūrdhvaṃ prāṇam unnayaty apānaṃ pratyag asyati",
+     ("Prāṇa led upward, apāna cast down, and the one seated in the middle: the Kaṭha's map of the central "
+      "channel that Trika's breath practice follows")),
+    ("trika:concept/prakasha", "up:katha.2.2.15", "tasya bhāsā sarvam idaṃ vibhāti",
+     "“By its light all this shines”: the self-luminous light that Trika calls prakāśa"),
+    ("trika:concept/prakasha", "bg:15.6", "na tad bhāsayate sūryo",
+     "The abode the sun does not illumine: light that needs no other light, Trika's prakāśa"),
+    ("trika:concept/hridaya", "bg:18.61", "hṛddeśe",
+     ("“The Lord dwells in the heart-region of all beings”: the heart as the seat of the Lord's consciousness, "
+      "Trika's hṛdaya")),
+    ("trika:concept/hridaya", "bg:15.15", "sarvasya cāhaṃ hṛdi",
+     "“I am seated in the heart of all”: the heart as consciousness itself, Trika's hṛdaya"),
+    ("trika:concept/spanda", "up:isha.5", "tad ejati tan naijati",
+     ("“It stirs; it stirs not”: the motionless that moves, the paradox Trika names spanda, consciousness's "
+      "subtle throb")),
+    ("trika:concept/maya-tattva", "up:shvetashvatara.4.10", "māyāṃ tu prakṛtiṃ vidyān",
+     ("“Know māyā as prakṛti, and its wielder as the Great Lord”: māyā as the power of Maheśvara, the root of "
+      "Trika's māyā-tattva")),
+    ("trika:concept/anugraha", "up:katha.1.2.23", "yam evaiṣa vṛṇute tena labhyaḥ",
+     "“It is gained by the one whom it chooses”: grace, Trika's anugraha"),
+]
+
+# ---- identity audit of the automatic person / place hubs (maintainer-curated; each entry says why) ----------
+# VERIFIED: the same figure in every member text, as the texts themselves present it → status "approved".
+HUB_VERIFIED = {
+    # the Gītā's own cast (BG 1) is the Mahābhārata's: the Gītā is Bhīṣmaparvan 23–40
+    **{f"canon:person/{s}": "the Gītā is spoken inside the Mahābhārata; BG 1 names the same warrior"
+       for s in ("abhimanyu", "arjuna", "bhima", "bhishma", "dhritarashtra", "drona", "drupada", "duryodhana",
+                 "karna", "sanjaya", "yudhishthira")},
+    "canon:person/ikshvaku": "BG 4.1 names Ikṣvāku, the solar king of the epic genealogies",
+    "canon:person/vivasvan": "BG 4.1 names Vivasvān, the Vedic sun-god, father of Manu",
+    "canon:person/surya": "Sūrya, the sun-god, hymned in the Veda and invoked in both epics",
+    "canon:person/vayu": "Vāyu, the wind-god of the Veda; Bhīma's divine father in the Mahābhārata",
+    "canon:person/aditi": "Aditi, mother of the Ādityas, in the Veda and both epics",
+    "canon:person/vishvakarman": "Viśvakarman, the All-maker of RV 10.81–82 and the gods' architect",
+    "canon:person/hiranyagarbha": "Hiraṇyagarbha, the golden germ of RV 10.121, named again in the epic",
+    "canon:person/yajnavalkya": "Yājñavalkya of the Śukla Yajurveda teaches Janaka in the Bṛhadāraṇyaka and in "
+                                "the Śāntiparvan",
+    "canon:person/shvetaketu": "Śvetaketu, son of Uddālaka, in the Chāndogya (6) and the Ādiparvan",
+    "canon:person/sanatkumara": "Sanatkumāra teaches Nārada in the Chāndogya (7) and appears in the epic",
+    "canon:person/nachiketa": "Naciketas, who met Yama: the Kaṭha's seeker and the Anuśāsana's Nāciketa",
+    "canon:person/virochana": "Virocana, Prahlāda's son, Indra's fellow pupil under Prajāpati (Chāndogya 8)",
+    "canon:person/pratardana": "Pratardana Daivodāsi, king of Kāśī (Kauṣītaki 3; the epic's son of Divodāsa)",
+    "canon:person/parashara": "Parāśara Śāktya, seer of RV 1.65–73; Vyāsa's father in the epic",
+    "canon:person/gritsamada": "Gṛtsamada, seer of the second maṇḍala; his story is told in the Anuśāsana",
+    "canon:person/pururavas": "Purūravas and Urvaśī: RV 10.95 and the epic genealogy",
+    "canon:person/trita": "Trita Āptya fallen into the well: RV 1.105 and the Śalyaparvan's Trita",
+    "canon:person/vishvavasu": "Viśvāvasu the gandharva (RV 10.85; the epics)",
+    "canon:person/sita": "Sītā, Rāma's queen, in the Rāmāyaṇa and the Mahābhārata's Rāmopākhyāna",
+}
+# SPLIT: a member of the same name that is a different figure is dropped from the hub (never silently merged).
+HUB_SPLIT = {
+    "canon:person/arjuna": {"ram:person/arjuna": "the Rāmāyaṇa's Arjuna is Kārtavīrya Arjuna (Uttara), not the Pāṇḍava"},
+    "canon:person/sita": {"veda:person/sita": "the Vedic Sītā is the Furrow, a goddess of the ploughed field"},
+}
+# HOMONYMS: epic-only hubs whose members are different figures of one name → "review", never "auto".
+HUB_HOMONYMS = {
+    "canon:person/sagara": "the Mahābhārata member is Sāgara, the Ocean; the Rāmāyaṇa's is King Sagara",
+    "canon:person/guha": "the Mahābhārata's Guha is usually Skanda; the Rāmāyaṇa's is the Niṣāda king",
+    "canon:person/ashvapati": "Aśvapati of Madra (Sāvitrī's father) vs Aśvapati of Kekaya (Kaikeyī's kin)",
+    "canon:person/sahadeva": "the Pāṇḍava Sahadeva vs a king of the Vaiśālī line (Bālakāṇḍa)",
+    "canon:person/janaka": "Janaka is a dynastic title of the Videha kings; the epics name several",
+    "canon:person/sushena": "several Suṣeṇas (Karṇa's son; the vānara physician)",
+    "canon:person/shaibya": "Śaibya names several descendants of Śibi",
+    "canon:person/subahu": "several kings named Subāhu vs the rākṣasa son of Tāṭakā",
+    "canon:person/sumda": "the asura Sunda (Sunda–Upasunda) vs Tāṭakā's husband Sunda",
+    "canon:person/nikumbha": "the asura Nikumbha vs Kumbhakarṇa's son Nikumbha",
+    "canon:person/mahodara": "several figures named Mahodara",
+    "canon:person/sharabha": "several figures named Śarabha",
+    "canon:person/rohini": "Rohiṇī, Balarāma's mother or the Moon's wife, vs the Rāmāyaṇa's Rohiṇī",
+    "canon:person/parva": "a name of uncertain identity in both epics",
+    "canon:person/pracheta": "Pracetas names a group and its descendant (Dakṣa's father; Vālmīki's patronymic)",
+    "canon:person/gamdharvi": "a generic name (a gandharva woman), not one figure",
+    "canon:place/vanaprastha": "a stage of life read as a place name, not one place",
+}
 TEXT_HUBS = [("text", "gitartha-sangraha", "Gītārthasaṅgraha",
               "Abhinavagupta's commentary on the Bhagavad Gītā (Kashmir recension) – the Trika reading of the Gītā")]
 TEXT_HUB_AUTHORS = {"canon:text/gitartha-sangraha": ["trika:person/abhinavagupta"]}
@@ -154,8 +244,9 @@ def build_bridges() -> dict:
             if not loc:
                 continue
             links.append({"s": nid, "p": "INSTANCE_OF" if kind == "concept" else "SAME_AS", "t": hid,
-                          "kind": "hub", "basis": "derived", "prov": [{"locus": loc}],
-                          "why": f"{n.label} ({pid}) ↔ shared {kind} {label}", "method": "label-key"})
+                          "kind": "hub", "basis": "derived", "status": "approved", "prov": [{"locus": loc}],
+                          "why": f"{n.label} ({pid}) ↔ shared {kind} {label} (curated hub: maintainer-reviewed "
+                                 "identity)", "method": "label-key"})
     # ---- automatic cross-text hubs: a concept / figure / place named in ≥ 2 Sacred Texts --------------------
     # Key = kind + spelling-neutral name (parenthetical gloss and "-tattva" stripped: "prāṇa (breath)" = "Prāṇa").
     # Curated hubs win; a name with two candidates inside one text is skipped (never silently merged). Concept
@@ -188,11 +279,21 @@ def build_bridges() -> dict:
         hid = f"canon:{kind}/{slugify(label)}"
         if hid in hubs:
             continue
+        split = HUB_SPLIT.get(hid, {})
+        per = {pid: v for pid, v in per.items() if v[0][0] not in split}
+        if len(per) < 2:
+            continue
         epics_only = set(per) == {"mbh", "ram"}
         origin = "auto-epics" if epics_only and kind != "concept" else "auto-cross-text"
         status = "auto" if kind == "concept" or epics_only else "review"
+        why = f"{label}: named in {len(per)} Sacred Texts" + ("" if status == "auto" else
+                                                              " (same name; identity not yet verified)")
+        if hid in HUB_VERIFIED:
+            status, why = "approved", f"{label}: identity verified across {len(per)} Sacred Texts ({HUB_VERIFIED[hid]})"
+        elif hid in HUB_HOMONYMS:
+            status, why = "review", f"{label}: same name, different figures? ({HUB_HOMONYMS[hid]})"
         hubs[hid] = {"id": hid, "kind": kind, "label": label, "keys": [label], "origin": origin,
-                     "packs": sorted(per)}
+                     "packs": sorted(per), **({"split": split} if split else {})}
         for pid in sorted(per):
             nid = per[pid][0][0]
             loc = _first_locus(packs[pid]["nodes"][nid])
@@ -200,9 +301,7 @@ def build_bridges() -> dict:
                 continue
             links.append({"s": nid, "p": "INSTANCE_OF" if kind == "concept" else "SAME_AS", "t": hid,
                           "kind": "hub", "basis": "derived", "status": status, "prov": [{"locus": loc}],
-                          "why": f"{label}: named in {len(per)} Sacred Texts" + (
-                              "" if status == "auto" else " (same name; identity not yet verified)"),
-                          "method": "label-key"})
+                          "why": why, "method": "label-key"})
             taken.add(nid)
         stats["auto_hubs"] += 1
         stats[f"auto_hubs:{origin}:{kind}"] += 1
@@ -256,6 +355,48 @@ def build_bridges() -> dict:
                 cstats["verified"] += 1
             else:
                 cstats["unresolved:" + (t.split(":")[0] if not why else s.split(":")[0])] += 1
+    # ---- 3b. parallels found in the Sanskrit itself (visvarupa find-parallels → bridges/textual/parallels.jsonl) --
+    # A detected pair that a curated link already states is recorded on that link as textual verification
+    # (props.verified); every other pair becomes a PARALLEL link of its own.
+    pstats = Counter()
+    det = repo_root() / "bridges/textual/parallels.jsonl"
+    if det.exists():
+        by_pair = {}
+        for lk in links:
+            if lk["kind"] == "textual" and is_locus(lk["s"]) and is_locus(lk["t"]) and not lk.get("s_to"):
+                by_pair[frozenset((lk["s"], lk["t"]))] = lk
+        for r in read_jsonl(det):
+            if not (_resolves(r["s"], packs) and _resolves(r["t"], packs)):
+                pstats["unresolved"] += 1
+                continue
+            ev = {"method": r["method"], "coverage": r["coverage"], "letters": r["letters"], "kind": r["kind"]}
+            hit = by_pair.get(frozenset((r["s"], r["t"])))
+            if hit:
+                hit.setdefault("props", {})["verified"] = ev
+                pstats["verified_curated"] += 1
+                continue
+            share = "the same verse" if r["kind"] == "identical" else "a shared verse-run"
+            links.append({"s": r["s"], "p": "PARALLEL", "t": r["t"], "kind": "textual", "basis": "text",
+                          "status": "auto", "prov": [{"locus": r["s"]}, {"locus": r["t"]}],
+                          "props": {"kind": r["kind"], "coverage": r["coverage"], "letters": r["letters"]},
+                          "why": f"Found in the Sanskrit of both texts: {share} ({r['letters']} matching letters, "
+                                 f"{round(100 * r['coverage'])}% of the shorter verse).",
+                          "method": r["method"]})
+            pstats[f"new:{r['kind']}"] += 1
+    # ---- 3c. doctrinal bridges: Trika concepts ↔ the verses that state the same teaching -----------------------
+    passages = _passage_text(("bhagavad-gita", "upanishads"))
+    refused = []
+    for cid, loc, probe, why in DOCTRINAL:
+        n = packs.get(cid.split(":")[0], {}).get("nodes", {}).get(cid)
+        quote = _verbatim(probe, passages.get(loc, ""))
+        if n is None or not quote or not _resolves(loc, packs):
+            refused.append(f"{cid} → {loc}")
+            continue
+        links.append({"s": cid, "p": "RELATED_TO", "t": loc, "kind": "textual", "basis": "editorial",
+                      "status": "review", "prov": [{"locus": loc, "quote": quote}] + (
+                          [{"locus": _first_locus(n)}] if _first_locus(n) else []),
+                      "props": {"kind": "doctrinal"}, "why": why, "method": "curated-doctrinal"})
+        pstats["doctrinal"] += 1
     # ---- 4. Kashmir Śaivism ↔ Gītā: Abhinavagupta's Gītārthasaṅgraha -----------------------------------
     for kind, slug, label, desc in TEXT_HUBS:
         hid = f"canon:{kind}/{slug}"
@@ -315,8 +456,51 @@ def build_bridges() -> dict:
     return {"hubs": len(hubs_out), "hubs_spanning_2plus_packs": len(multi), "auto_hubs": stats["auto_hubs"],
             "auto_hubs_by": {k.split(":", 1)[1]: v for k, v in sorted(stats.items()) if k.startswith("auto_hubs:")},
             "links": len(links), "by_kind_predicate": {f"{k}:{p}": n for (k, p), n in sorted(kinds.items())},
-            "upanishad_candidates": dict(cstats),
+            "upanishad_candidates": dict(cstats), "parallels": dict(pstats), "doctrinal_refused": refused,
+            "hub_status": dict(Counter(lk.get("status", "-") for lk in links if lk["kind"] == "hub")),
             "hub_packs": {h["id"]: h["packs"] for h in hubs_out if h["origin"] == "curated"}}
+
+
+def _passage_text(slugs: tuple[str, ...]) -> dict[str, str]:
+    """locus → committed Sanskrit (IAST) of the named packs' passages."""
+    out = {}
+    for slug in slugs:
+        for f in sorted((repo_root() / "packs" / slug / "corpus").glob("*/*.jsonl")):
+            for r in read_jsonl(f):
+                if r.get("sa"):
+                    out[r["locus"]] = r["sa"]
+    return out
+
+
+_NORM_KEEP = re.compile(r"[a-zāīūṛṝḷḹṃḥṅñṭḍṇśṣ]")
+
+
+def _verbatim(probe: str, text: str) -> str | None:
+    """The verse's own words for a probe, matched spacing- and sandhi-neutrally (translit.sa_norm), expanded to
+    whole words. The shipped quote is cut from the passage, never retyped; None when the probe is not there."""
+    from .translit import sa_norm
+    from .util import nfc
+
+    if not text:
+        return None
+    src = nfc(text)
+    pos, chars = [], []
+    for i, ch in enumerate(src):
+        c = ch.lower().replace("ṁ", "ṃ")
+        if _NORM_KEEP.fullmatch(c):
+            pos.append(i)
+            chars.append(c)
+    norm = sa_norm("".join(chars))  # same length: sa_norm only substitutes letters once non-letters are gone
+    key = sa_norm(probe)
+    at = norm.find(key) if len(norm) == len(chars) else -1
+    if at < 0 or not key:
+        return None
+    a, z = pos[at], pos[at + len(key) - 1] + 1
+    while a > 0 and not src[a - 1].isspace() and src[a - 1] not in "|।॥":
+        a -= 1
+    while z < len(src) and not src[z].isspace() and src[z] not in "|।॥":
+        z += 1
+    return src[a:z].strip(" ,;")
 
 
 def _resolves(ref: str, packs: dict) -> bool:

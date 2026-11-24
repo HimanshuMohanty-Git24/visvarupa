@@ -7,6 +7,7 @@
 // for the other packs – never a hard-coded split.
 import { lazy, Suspense, useLayoutEffect, useMemo, useRef, useState, type CSSProperties } from "react";
 import { Loading, LocusBadge, Pill } from "../../components/Bits";
+import { CrossText } from "../../components/CrossText";
 import {
   entityTable, loadBooks, loadEgo, loadHubs, loadManifest, packBySlug, packs, prettyId, readRoute, unitOf, type EntityTable,
 } from "../../lib/data";
@@ -200,6 +201,7 @@ function FocusBody({ pack, table, ego, books, manifest, id, hubs, hubsReady, all
             <a className="btn" href={href({ view: "explore", slug, sel: id })}>Find in pack graph</a>
           </div>
         </header>
+        <div className="ex-focus-xt"><CrossText entity={id} max={6} /></div>
 
         <div className="ex-controls" role="toolbar" aria-label="Focus graph controls">
           <div className="seg ex-mode" role="group" aria-label="View">

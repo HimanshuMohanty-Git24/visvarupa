@@ -85,9 +85,11 @@ export default function Renaissance() {
         <p className="rn-banner-sub">The canon, graphed in the open: every edge a pull request, every hop a verse.</p>
         <div className="row rn-banner-cta">
           <button className="btn gilt" onClick={() => scrollToId("rn-claim")}>Claim a batch</button>
-          <button className="btn" onClick={() => scrollToId("rn-ungraphed")}>Propose a Sacred Text</button>
+          <button className="btn" onClick={() => scrollToId("rn-oneprompt")}>Add a Sacred Text in one prompt</button>
         </div>
       </EditorialBanner>
+
+      <ThreeLayers idx={idx} cov={cov} onClaim={() => scrollToId("rn-claim")} onAdd={() => scrollToId("rn-oneprompt")} />
 
       <header className="rn-hero">
         <p className="lede rn-lede">
@@ -149,6 +151,7 @@ export default function Renaissance() {
             cite an address.
           </span>
         </SectionHead>
+        <OnePrompt />
         {cov ? (
           <div className="rn-ungraphed">
             {cov.ungraphed.map((u) => <UngraphedCard key={u.name} u={u} />)}
@@ -156,6 +159,93 @@ export default function Renaissance() {
         ) : !err ? <Loading h={180} /> : null}
       </Reveal>
     </div>
+  );
+}
+
+// ── the three layers: what is complete, and where the open frontier is ─────────────────────────────────────────
+function ThreeLayers({ idx, cov, onClaim, onAdd }: { idx: SiteIndex | null; cov: GlobalCoverage | null; onClaim: () => void; onAdd: () => void }) {
+  if (!idx) return <section className="rn-layers" aria-busy="true"><Loading h={260} /></section>;
+  const sum = (k: "spine_verses" | "entities" | "edges" | "karma_chains") => idx.packs.reduce((s, p) => s + (p.counts[k] ?? 0), 0);
+  const texts = idx.packs.length;
+  const arcs = EPICS.map((e) => {
+    const books = cov?.epics[e.slug]?.books ?? [];
+    return { e, books, lit: books.filter((b) => b.done > 0).length };
+  });
+  const done = cov ? Object.values(cov.epics).reduce((s, x) => s + x.totals.done, 0) : 0;
+  const batches = cov ? Object.values(cov.epics).reduce((s, x) => s + x.totals.batches, 0) : 0;
+  return (
+    <section className="rn-layers" aria-labelledby="rn-layers-h">
+      <div className="eyebrow" id="rn-layers-h">The three layers of Viśvarūpa</div>
+      <div className="rn-layer-grid">
+        <article className="rn-layer done">
+          <header><span className="rn-layer-n">1</span><span className="rn-layer-t">Canonical verse spine</span></header>
+          <div className="rn-layer-state"><span className="rn-ok" aria-hidden>✓</span> Complete</div>
+          <p className="rn-layer-big"><span className="num">{fmt(sum("spine_verses"))}</span> verses indexed</p>
+          <p className="rn-layer-sub">Every verse of {countWord(texts).toLowerCase()} Sacred Texts has a citable address, from the Ṛgveda to the
+            Uttarakāṇḍa. Every edge on this site stands on one of them.</p>
+        </article>
+        <article className="rn-layer done">
+          <header><span className="rn-layer-n">2</span><span className="rn-layer-t">Entities, mentions &amp; cross-text atlas</span></header>
+          <div className="rn-layer-state"><span className="rn-ok" aria-hidden>✓</span> Complete</div>
+          <p className="rn-layer-big"><span className="num">{fmt(sum("entities"))}</span> entities · <span className="num">{fmt(sum("edges"))}</span> cited connections</p>
+          <p className="rn-layer-sub">
+            {fmt(idx.bridges.hubs_multi_pack)} hubs shared across texts and {fmt(idx.bridges.textual_links)} verse-to-verse links,
+            built deterministically from the Sanskrit (0 LLM tokens) over every verse of every text.
+          </p>
+        </article>
+        <article className="rn-layer frontier">
+          <header><span className="rn-layer-n">3</span><span className="rn-layer-t">Deep causal reading &amp; new texts</span></header>
+          <div className="rn-layer-state frontier">Open community frontier</div>
+          <p className="rn-layer-big"><span className="num">{fmt(sum("karma_chains"))}</span> karma chains · <span className="num">{fmt(done)}</span> of {fmt(batches)} chapters read</p>
+          <div className="rn-arcs">
+            {arcs.map(({ e, books, lit }) => (
+              <div key={e.slug} className="rn-arc">
+                <span className="rn-arc-hd">{e.short} <span className="muted">· {lit} of {books.length} {e.unit.toLowerCase()}s</span></span>
+                <span className="rn-arc-row" role="img" aria-label={`${e.short}: curated causal arcs in ${lit} of ${books.length} ${e.unit.toLowerCase()}s`}>
+                  {books.map((b) => (
+                    <span key={b.n} className={`rn-arc-dot${b.done ? " on" : ""}`} title={`${b.name}: ${b.done} of ${b.batches} chapters read`} />
+                  ))}
+                </span>
+              </div>
+            ))}
+          </div>
+          <div className="row rn-layer-cta">
+            <button className="btn gilt" onClick={onClaim}>Deepen a chapter</button>
+            <button className="btn" onClick={onAdd}>Add a new text in one prompt</button>
+          </div>
+        </article>
+      </div>
+    </section>
+  );
+}
+
+const ONE_PROMPT = "Use skills/add-sacred-text/SKILL.md to add [Text Name] to Viśvarūpa, bridge it into the existing "
+  + "Sacred Texts, validate all gates, and verify it in the browser.";
+
+/** The one-prompt contributor engine: the skill drives `visvarupa new-text` (scaffold + ingest + hub tagging). */
+function OnePrompt() {
+  const ref = useRef<HTMLParagraphElement>(null);
+  return (
+    <article className="rn-oneprompt plate" id="rn-oneprompt" aria-labelledby="rn-oneprompt-h">
+      <div className="rn-oneprompt-txt">
+        <div className="eyebrow">Add a new Sacred Text · one prompt</div>
+        <h3 className="display-3" id="rn-oneprompt-h">Yoga Sūtras, Devī Māhātmya, Bhāgavata, Tirukkuṟaḷ…</h3>
+        <p className="small muted">
+          Clone the repository, open it in Claude Code, Cursor, Codex or OpenCode, and paste this prompt. The skill runs
+          <span className="mono"> visvarupa new-text</span>. It builds the verse spine from the source's own numbering, records the
+          licence and sha256, and tags the figures and ideas the text shares with the canon. Then
+          <span className="mono"> build-bridges</span> links it into the hubs, and every gate must pass.
+        </p>
+      </div>
+      <div className="rn-oneprompt-box">
+        <p className="rn-oneprompt-q mono" ref={ref}>{ONE_PROMPT}</p>
+        <div className="row">
+          <CopyButton text={ONE_PROMPT} label="Copy prompt" done="Copied" fallbackRef={ref} />
+          <a className="btn" href="https://github.com/HimanshuMohanty-Git24/visvarupa/blob/main/skills/add-sacred-text/SKILL.md"
+            target="_blank" rel="noopener noreferrer">Read the skill ↗</a>
+        </div>
+      </div>
+    </article>
   );
 }
 

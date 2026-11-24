@@ -527,7 +527,8 @@ def write_skeleton(epic: str, ents: list[dict], segs: list[dict], con) -> None:
                  "structure": "corpus/vr.structure.json", "sources": ["src:iitk-vram", "src:mnd-ram-en"]},
                 {"id": "vr-ce", "title": "Vālmīki Rāmāyaṇa (Baroda Critical Edition)", "edition": "Baroda CE via "
                  "Digital Corpus of Sanskrit", "levels": ["kanda", "sarga", "shloka"],
-                 "structure": "corpus/vr-ce.structure.json", "sources": ["src:dcs-ram"]},
+                 "structure": "corpus/vr-ce.structure.json", "passages": "corpus/vr-ce",
+                 "sources": ["src:dcs-ram", "src:mnd-ram-en"]},
             ],
             "sources": [
                 src("src:iitk-vram", "primary-text", "sa", "Vālmīki Rāmāyaṇa mūla – IIT Kanpur Heritage (RSVP ed.)",
@@ -537,8 +538,10 @@ def write_skeleton(epic: str, ents: list[dict], segs: list[dict], con) -> None:
                     "(vols 1–2) + Internet Archive OCR (vols 3–7)", "Public domain", True, "M.N. Dutt",
                     "https://archive.org/details/Valmiki_Ramayana_English_Prose_Translation_7_volumes_by_Manmatha_"
                     "Nath_Dutt_1891_to_1894"),
-                src("src:dcs-ram", "lexical", "sa", "Digital Corpus of Sanskrit – Rāmāyaṇa (Baroda CE), CoNLL-U",
-                    "CC BY 4.0", True, "O. Hellwig", "https://github.com/OliverHellwig/sanskrit"),
+                src("src:dcs-ram", "primary-text", "sa", "Digital Corpus of Sanskrit – Rāmāyaṇa (Baroda CE), CoNLL-U",
+                    "CC BY 4.0 (dcs/data/conllu/readme.md). Cite: Oliver Hellwig, Digital Corpus of Sanskrit (DCS), "
+                    "2010–2024. Devanāgarī derived by deterministic transliteration of the DCS IAST", True,
+                    "O. Hellwig", "https://github.com/OliverHellwig/sanskrit"),
             ],
             "ontology": "ontology.json", "licence": {"graph": "CC-BY-4.0", "text": "see sources[]"},
             "coverage": {"layers": ["L1 spine+segments (heuristic speakers)", "L2 alias registry (seed)"],

@@ -254,12 +254,25 @@ def align_ramopakhyana(con) -> dict:
     return {"found": True, "range": f"mbh:3.{c0}–3.{c1}", "chapters": c1 - c0 + 1}
 
 
+def align_ram_episodes(con) -> dict:
+    """Canonical Rāmāyaṇa episodes → `episode` sections on the vulgate spine (see itihasa/episodes.py)."""
+    from .episodes import locate_episodes
+
+    secs, report = locate_episodes(con)
+    spine_path = repo_root() / "packs/ramayana/corpus/vr.structure.json"
+    sp = read_json(spine_path)
+    key = lambda s: tuple(int(x) for x in s["from"].split(":")[1].split("."))
+    sp["sections"] = sorted([s for s in sp.get("sections", []) if s.get("kind") != "episode"] + secs, key=key)
+    write_json(spine_path, sp)
+    return report
+
+
 def run_align(which: list[str]) -> dict:
     con = connect()
     _schema(con)
     out = {}
     fns = {"mbh-kmg": align_mbh_kmg, "gita-bhishma": align_gita, "vr-ce": align_vr_ce, "mnd": align_mnd,
-           "ramopakhyana": align_ramopakhyana}
+           "ramopakhyana": align_ramopakhyana, "ram-episodes": align_ram_episodes}
     for w in which:
         try:
             out[w] = fns[w](con)

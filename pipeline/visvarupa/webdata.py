@@ -251,11 +251,15 @@ def compile_all(pack_dirs: list[Path], out: Path) -> dict:
         for lk in links:
             if lk["kind"] == "hub":
                 members[lk["t"]].append({"pack": _pack_of(lk["s"], corpus_owner), "id": lk["s"],
-                                         "locus": (lk.get("prov") or [{}])[0].get("locus")})
+                                         "locus": (lk.get("prov") or [{}])[0].get("locus"),
+                                         "status": lk.get("status", "auto"), "why": lk.get("why")})
             else:
                 a, b = sorted((_pack_of(lk["s"], corpus_owner), _pack_of(lk["t"], corpus_owner)))
                 rec = {k: lk[k] for k in ("s", "s_to", "p", "t", "t_to", "props", "why", "status", "cite")
                        if lk.get(k) is not None}
+                q = next((p.get("quote") for p in lk.get("prov", []) if p.get("quote")), None)
+                if q:  # doctrinal bridges carry the verse's own words (cut from the committed passage)
+                    rec["quote"] = q
                 textual[f"{a}~{b}"].append(rec)
                 pair_counts[f"{a}~{b}"][lk["p"]] += 1
         hubs_out = [{"id": h["id"], "label": h["label"], "kind": h["kind"], "origin": h["origin"],

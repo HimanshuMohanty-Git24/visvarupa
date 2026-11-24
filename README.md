@@ -62,7 +62,20 @@ uv run visvarupa promote mahabharata && uv run visvarupa expand-itihasa mahabhar
 uv run visvarupa build-bridges && uv run visvarupa validate packs bridges && uv run pytest -q
 ```
 
-**Add a brand-new Sacred Text:** `uv run visvarupa new-pack arthashastra --id artha --title "Kauṭilya's Arthaśāstra"` scaffolds a pack that validates from day one. Add sources, spine, entities and verse-cited edges, then open a PR. See **[CONTRIBUTING.md](CONTRIBUTING.md)** and the claimable **[Open Renaissance Bounty Board](docs/BOUNTY_BOARD.md)**.
+### Add any Hindu text in one prompt
+
+Open the repo in Claude Code, Cursor, Codex or OpenCode and type:
+
+> Use `skills/add-sacred-text/SKILL.md` to add **[Text Name]** to Viśvarūpa, bridge it into the existing Sacred Texts, validate all gates, and verify it in the browser.
+
+The [skill](skills/add-sacred-text/SKILL.md) drives one command that does the deterministic part (0 LLM tokens):
+
+```bash
+uv run visvarupa new-text yoga-sutra --id yogas --title "Patañjali's Yoga Sūtras" \
+  --from-text yogasutra.txt --levels pada,sutra --licence "<as the source states it>"
+```
+
+It scaffolds `packs/yoga-sutra/`, builds the verse spine from the source's own numbering (`॥ 1.2 ॥`, `// 1.2 //`, `.tsv`, `.jsonl`), records the source and its sha256, commits the Sanskrit only if `--redistribute` and the licence allow it, and tags every figure and idea the text shares with the canon. `build-bridges` then links the new text into the shared hubs (Viṣṇu, Dharma, Prāṇa, Gaṅgā …). Your agent then adds the text's own figures and teachings through the same gates. See **[CONTRIBUTING.md](CONTRIBUTING.md)** and the claimable **[Open Renaissance Bounty Board](docs/BOUNTY_BOARD.md)**.
 
 > The workqueues need the source texts locally. `uv run visvarupa fetch` downloads them into the git-ignored `data/raw/`, and `stage` / `align` / `tag` / `queue build` prepare the batches. See [`docs/DATA_ACQUISITION_PLAN.md`](docs/DATA_ACQUISITION_PLAN.md).
 

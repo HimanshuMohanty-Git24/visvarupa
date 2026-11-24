@@ -326,15 +326,20 @@ def _books_frames_gloss(pack: Pack, nodes: dict, all_edges: list, idx: dict) -> 
                         if end in nodes:
                             presence[(L.corpus, L.path[0])][end] += 1
     gloss_files: dict[str, dict] = {}
-    gloss_by_unit: dict[str, list] = defaultdict(list)
+    gloss_by_unit: dict[tuple[str, str], list] = defaultdict(list)  # (corpus, unit) → gloss section names
     gdir = pack.root / "gloss"
     if gdir.exists():
         for f in sorted(gdir.rglob("*.jsonl")):
             for r in read_jsonl(f):
                 name = f"{f.parent.name}-{r['ref']}"
                 gloss_files[name] = {k: v for k, v in r.items()}
+                # `ce` / `sarga` name units of the primary corpus; `aligned` reaches other corpora of the pack
+                # (Dutt's vulgate sections → the Baroda CE sargas they carry)
                 for u in r.get("ce", []) + ([r["sarga"]] if r.get("sarga") else []):
-                    gloss_by_unit[u].append(name)
+                    gloss_by_unit[(corpus, u)].append(name)
+                for c2, us in (r.get("aligned") or {}).items():
+                    for u in us:
+                        gloss_by_unit[(c2, u)].append(name)
     books = []
     # every corpus of the pack gets its shelf (Vedas: Ṛg · Atharva · Yajur; Rāmāyaṇa: vulgate + Baroda CE).
     # Primary-corpus books keep their plain number ("6"); secondary corpora are qualified ("av:1", "vr-ce:2").
@@ -357,8 +362,8 @@ def _books_frames_gloss(pack: Pack, nodes: dict, all_edges: list, idx: dict) -> 
             books.append({"n": n, "corpus": cid, "name": name, "chapters": len(units),
                           "verses": sum(len(u.verse_set()) for u in units), "top": top,
                           "units": [[u.path, len(u.verse_set()), u.name] for u in units],
-                          "gloss": {u.path: gloss_by_unit[u.path] for u in units if u.path in gloss_by_unit}
-                          if ci == 0 else {}})
+                          "gloss": {u.path: gloss_by_unit[(cid, u.path)] for u in units
+                                    if (cid, u.path) in gloss_by_unit}})
     frames: dict[str, list] = defaultdict(list)
     seg_speaker = {s.id: s.speaker for s in pack.segments}
     for s in pack.segments:

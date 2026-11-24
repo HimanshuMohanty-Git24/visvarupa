@@ -598,6 +598,18 @@ button.ex-card-main:hover .ex-card-label { color: var(--gilt-2); }
 /* the reading measure: 66ch at the reading size, centred in its column */
 .ex-text { grid-area: text; min-width: 0; width: 100%; max-width: 66ch; justify-self: center; font-size: 17px; }
 .ex-licence { max-width: 68ch; margin: 0 0 34px; padding: 2px 0 2px 14px; border-left: 2px solid var(--line-3); font: italic 400 14px/1.6 var(--f-serif); color: var(--text-3); }
+.ex-licence-after { margin-top: 44px; }
+.ex-focus-xt { max-width: 860px; margin: 0 0 22px; }
+.ex-focus-xt:empty { display: none; }
+/* the same sarga in the pack's other edition (vulgate ⇄ Baroda CE) */
+.ex-alsoin {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 22px;
+  margin: 0 0 34px; padding: 16px 20px; border: 1px solid var(--line-2); border-radius: 10px; background: var(--surface);
+}
+.ex-alsoin.sa { border-color: var(--gilt-line); background: color-mix(in srgb, var(--gilt) 6%, var(--surface)); }
+.ex-alsoin-txt { display: grid; gap: 6px; flex: 1 1 280px; min-width: 0; }
+.ex-alsoin-txt .serif { font-size: 15px; line-height: 1.55; color: var(--text-2); }
+.ex-alsoin-go { display: flex; flex-wrap: wrap; gap: 8px; }
 .ex-gloss { margin-bottom: 52px; }
 .ex-gloss-src { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; padding-bottom: 12px; margin-bottom: 24px; border-bottom: 1px solid var(--line-2); }
 .ex-prose { max-width: 68ch; font: 400 17px/1.75 var(--f-serif); color: var(--text); hyphens: auto; }

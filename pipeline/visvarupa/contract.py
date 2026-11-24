@@ -90,6 +90,7 @@ class Section(_Strict):
     from_: str = Field(alias="from")
     to: str
     note: str | None = None
+    slug: str | None = Field(default=None, pattern=r"^[a-z0-9][a-z0-9-]*$")  # story-node id when the name is English
 
 
 class Spine(_Strict):

@@ -142,31 +142,63 @@ def _strip_html(s: str) -> str:
     return nfc(s.strip())
 
 
+def kmg_section_key(name: str) -> tuple[str, int] | None:
+    """Brodbeck–Black section name → (Ganguli's printed section key, its leading number), or None when the
+    concordance row has no Ganguli section of its own (a "gap" or a bare "origN" placeholder).
+
+    '23' → ('23', 23) · '24orig26' → ('24', 24): Ganguli's printed number (the file's "Section XXIV"); 'origN' is
+    only the position in the uncorrected numbering · '140b' → ('140b', 140): a second section printed with the
+    same number · '34&35' → ('34-35', 34): one printed section covering two numbers.
+    """
+    if re.fullmatch(r"\d+", name):
+        return name, int(name)
+    if m := re.fullmatch(r"(\d+)orig\d+", name):
+        return m[1], int(m[1])
+    if m := re.fullmatch(r"(\d+)b", name):
+        return name, int(m[1])
+    if m := re.fullmatch(r"(\d+)&(\d+)", name):
+        return f"{m[1]}-{m[2]}", int(m[1])
+    return None
+
+
 def stage_ganguli(con) -> dict:
     root = raw_dir("mbh-align-copy")
     rows, conc = [], []
     tsv = root / "mappings/ce-ganguli/5-full.tsv"
-    by_file: dict[str, list] = {}
+    on_disk = {Path(p).name: Path(p) for p in glob.glob(str(root / "texts/ganguli-clean/m*/m*.htm"))}
+    # One gloss record per Ganguli file. A file can hold two printed sections (7.37 + 7.38, 11.12 + 11.13):
+    # its ref joins their keys ("7.37-38") and every concordance row of either section points at it.
+    # The URL column may carry a "NOPE/" prefix even when the clean file exists (2.25b, 12.365): trust the disk.
+    by_file: dict[tuple[int, str], dict] = {}
+    raw_rows = []
     with open(tsv, encoding="utf-8") as fh:
         for r in csv.DictReader(fh, delimiter="\t"):
-            fname = r["URL"].rsplit("/", 1)[-1] if r["URL"].startswith("http") else None
-            book = int(r["Book"])
+            book, sec = int(r["Book"]), r["Chapter_my_name"]
             try:
                 ranges = ast.literal_eval(r["Skt_List"])
             except Exception:
                 ranges = []
-            sec = r["Chapter_my_name"]
-            if fname:
-                by_file[f"{fname}"] = [book, sec, r["ISTA_name"], ranges]
-            for ch, vf, vt in ranges:
-                def _n(x):
-                    m = re.match(r"\d+", str(x)) if x else None
-                    return int(m[0]) if m else None
-                note = ";".join(x for x in ("gap" if "gap" in sec.lower() else "",
-                                            f"from={vf}" if vf and not str(vf).isdigit() else "",
-                                            f"to={vt}" if vt and not str(vt).isdigit() else "") if x) or None
-                conc.append(("brodbeck-black", "mbh-kmg", f"{book}.{sec}", "mbh", book, _n(ch), _n(vf), _n(vt),
-                             note))
+            fname = r["URL"].rsplit("/", 1)[-1]
+            key = kmg_section_key(sec)
+            if key and fname in on_disk:
+                f = by_file.setdefault((book, fname), {"keys": [], "titles": [], "lead": key[1]})
+                if key[0] not in f["keys"]:
+                    f["keys"].append(key[0])
+                if r["ISTA_name"] and r["ISTA_name"] not in f["titles"]:
+                    f["titles"].append(r["ISTA_name"])
+            raw_rows.append((book, sec, fname if key and fname in on_disk else None, ranges))
+    for f in by_file.values():
+        f["ref"] = "-".join(f["keys"]) if len(f["keys"]) > 1 else f["keys"][0]
+    for book, sec, fname, ranges in raw_rows:
+        gref = f"{book}.{by_file[(book, fname)]['ref']}" if fname else f"{book}.{sec}"
+        for ch, vf, vt in ranges:
+            def _n(x):
+                m = re.match(r"\d+", str(x)) if x else None
+                return int(m[0]) if m else None
+            note = ";".join(x for x in ("gap" if "gap" in sec.lower() else "",
+                                        f"from={vf}" if vf and not str(vf).isdigit() else "",
+                                        f"to={vt}" if vt and not str(vt).isdigit() else "") if x) or None
+            conc.append(("brodbeck-black", "mbh-kmg", gref, "mbh", book, _n(ch), _n(vf), _n(vt), note))
     # upaparvan names per Ganguli section (Ganguli-Dutt.tsv; carry forward within a book)
     upa: dict[tuple[int, int], str] = {}
     with open(root / "mappings/Ganguli-Dutt.tsv", encoding="utf-8") as fh:
@@ -182,23 +214,15 @@ def stage_ganguli(con) -> dict:
             g = (r.get("Ganguli") or "").strip() or (r.get("Chapter") or "").strip()
             if g.isdigit():
                 upa.setdefault((b, int(g)), cur.get(b, ""))
-    missing = []
-    for fp in sorted(glob.glob(str(root / "texts/ganguli-clean/m*/m*.htm"))):
-        name = Path(fp).name
-        meta = by_file.get(name)
-        if not meta:
-            continue
-        book, sec, title, ranges = meta
-        if not sec.isdigit():
-            continue
-        text = _strip_html(Path(fp).read_text(encoding="utf-8", errors="replace"))
+    for (book, name), f in sorted(by_file.items(), key=lambda kv: (kv[0][0], kv[1]["lead"], kv[1]["ref"])):
+        text = _strip_html(on_disk[name].read_text(encoding="utf-8", errors="replace"))
         text = re.sub(r"^(THE MAHABHARATA\s*)?([A-Z ]+PARVA\s*)?SECTION [IVXLCDM]+\s*", "", text)
-        rows.append(("mbh-kmg", f"{book}.{sec}", book, int(sec), title, upa.get((book, int(sec))), text,
+        title = f["titles"][0] if len(f["titles"]) < 2 else f"{f['titles'][0]} – {f['titles'][-1]}"
+        rows.append(("mbh-kmg", f"{book}.{f['ref']}", book, f["lead"], title, upa.get((book, f["lead"])), text,
                      "src:kmg-en", f"ganguli-clean/{name}", None))
     have = {r[1] for r in rows}
-    for f, (book, sec, title, ranges) in by_file.items():
-        if sec.isdigit() and f"{book}.{sec}" not in have:
-            missing.append(f"{book}.{sec}")
+    # concordance rows that still point at no staged section (true gaps; sections absent from the clean text)
+    missing = sorted({c[2] for c in conc if c[2] not in have})
     _replace(con, "gloss", rows, "gloss_corpus = 'mbh-kmg'")
     _replace(con, "concordance", conc, "src = 'brodbeck-black'")
     return {"sections": len(rows), "concordance_rows": len(conc), "missing_sections": missing[:50],

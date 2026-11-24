@@ -133,6 +133,31 @@ def new_pack_cmd(slug: Annotated[str, typer.Argument(help="folder slug, e.g. art
     emit(new_pack(slug, id, title, corpus, tradition, [x.strip() for x in levels.split(",") if x.strip()]))
 
 
+@app.command("new-text")
+def new_text_cmd(
+    slug: Annotated[str, typer.Argument(help="folder slug, e.g. yoga-sutra")],
+    title: Annotated[str, typer.Option(help="English title, e.g. \"Patañjali's Yoga Sūtras\"")],
+    id: Annotated[str | None, typer.Option(help="short pack id (default: from the slug)")] = None,
+    from_text: Annotated[str | None, typer.Option("--from-text", help="Sanskrit source: text with ‘॥ 1.1 ॥’ "
+                                                  "markers, .tsv (path<TAB>text) or .jsonl; a local file or URL")] = None,
+    corpus: Annotated[str | None, typer.Option(help="corpus id (default = pack id)")] = None,
+    levels: Annotated[str, typer.Option(help="comma-separated spine levels (default: from the verse numbering)")] = "",
+    tradition: str = "",
+    licence: Annotated[str, typer.Option(help="the source's licence, as its publisher states it")] = "",
+    redistribute: Annotated[bool, typer.Option(help="commit the passages (only if the licence allows)")] = False,
+    author: Annotated[str | None, typer.Option(help="editor / transcriber of the source")] = None,
+    source_title: Annotated[str | None, typer.Option(help="edition title for manifest.sources[]")] = None,
+    source_url: Annotated[str | None, typer.Option(help="canonical URL of the source")] = None,
+) -> None:
+    """Add a Sacred Text in one command: scaffold the pack, ingest its Sanskrit (spine + optional passages), and tag
+    the figures and ideas it shares with the canon so `build-bridges` links it in. Never writes outside packs/<slug>/
+    (and data/raw/<slug>/ for the local copy of the source)."""
+    from .newtext import new_text
+
+    emit(new_text(slug, title, id, corpus, [x.strip() for x in levels.split(",") if x.strip()] or None, tradition,
+                  from_text, licence, redistribute, author, source_title, source_url))
+
+
 @app.command()
 def schemas(out: Path = Path("schemas")) -> None:
     """Regenerate JSON Schemas from the pydantic contract (never hand-edit schemas/)."""
@@ -180,11 +205,13 @@ def stage(which: Annotated[list[str] | None, typer.Argument(help="mbh | vr (defa
 
 
 @app.command()
-def align(which: Annotated[list[str] | None, typer.Argument(help="mbh-kmg | gita-bhishma | vr-ce | mnd")] = None) -> None:
-    """Build alignment tables (CE↔Ganguli, Gītā↔Bhīṣma, vulgate↔Baroda CE, Dutt glosses)."""
+def align(which: Annotated[list[str] | None, typer.Argument(
+        help="mbh-kmg | gita-bhishma | vr-ce | mnd | ramopakhyana | ram-episodes")] = None) -> None:
+    """Build alignment tables (CE↔Ganguli, Gītā↔Bhīṣma, vulgate↔Baroda CE, Dutt glosses) and locate embedded
+    texts and canonical Rāmāyaṇa episodes on the spines."""
     from .itihasa.align import run_align
 
-    emit(run_align(which or ["mbh-kmg", "gita-bhishma", "vr-ce", "mnd", "ramopakhyana"]))
+    emit(run_align(which or ["mbh-kmg", "gita-bhishma", "vr-ce", "mnd", "ramopakhyana", "ram-episodes"]))
 
 
 @app.command()
@@ -228,6 +255,27 @@ def export_gloss_cmd() -> None:
     from .itihasa.gloss import export_gloss
 
     emit(export_gloss())
+
+
+@app.command("export-passages")
+def export_passages_cmd() -> None:
+    """Redistributable Sanskrit (every primary source `redistribute: true`, e.g. the Baroda CE Rāmāyaṇa from DCS,
+    CC BY 4.0) → packs/<slug>/corpus/<corpus>/*.jsonl. Licence-gated; BORI and RSVP texts never leave data/."""
+    from .itihasa.gloss import export_passages
+
+    emit(export_passages())
+
+
+@app.command("find-parallels")
+def find_parallels_cmd(
+    vedagraph: Annotated[Path, typer.Option(help="VedaGraph checkout (read-only) for the Veda saṃhitā text")] =
+    Path(r"D:\VedaGraph"),
+) -> None:
+    """Verse-to-verse parallels across Sacred Texts, found in the Sanskrit (0 LLM tokens) → bridges/textual/
+    parallels.jsonl (loci + coverage only). Needs the local corpora; build-bridges then reads the committed file."""
+    from .parallels import run
+
+    emit(run(vedagraph))
 
 
 @app.command("build-bridges")

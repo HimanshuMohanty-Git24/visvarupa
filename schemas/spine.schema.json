@@ -28,6 +28,19 @@
           "default": null,
           "title": "Note"
         },
+        "slug": {
+          "anyOf": [
+            {
+              "pattern": "^[a-z0-9][a-z0-9-]*$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Slug"
+        },
         "to": {
           "title": "To",
           "type": "string"

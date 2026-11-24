@@ -101,7 +101,15 @@ uv run visvarupa schemas                        # regenerate schemas/
 uv run python pipeline/scripts/process_assets.py   # web/public/images/* (source art, not shipped) → web/public/assets/**.webp
 cd web; pnpm dev | pnpm build | pnpm preview     # the Web Explorer (Vite + React; three.js lazy)
 uv run visvarupa new-pack <slug> --id <id> --title "<Title>"  # scaffold a new Sacred Text pack that validates from day one
+uv run visvarupa new-text <slug> --id <id> --title "<Title>" --from-text <file|url> [--licence … --redistribute]  # scaffold + ingest + hub-tag in one step
+uv run visvarupa export-gloss | export-passages # PD English glosses / licence-gated Sanskrit (Baroda CE Rāmāyaṇa) → packs/
+uv run visvarupa find-parallels                 # verse↔verse parallels found in the Sanskrit → bridges/textual/parallels.jsonl (loci only; needs local corpora)
+uv run visvarupa align ram-episodes             # canonical Rāmāyaṇa episodes located in the text → vr spine sections → story nodes
 ```
+
+**Adding a Sacred Text:** follow [`skills/add-sacred-text/SKILL.md`](skills/add-sacred-text/SKILL.md). One prompt is
+enough: *"Use `skills/add-sacred-text/SKILL.md` to add [Text Name] to Viśvarūpa, bridge it into the existing Sacred
+Texts, validate all gates, and verify it in the browser."*
 
 ## 5. Extraction protocol (in-agent, resumable, no API)
 

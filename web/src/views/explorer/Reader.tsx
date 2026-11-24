@@ -10,6 +10,7 @@
 // Multi-corpus packs (Vedas rv/av/yv, Rāmāyaṇa vr/vr-ce) resolve the corpus from the verse or from "av:1.1" reads.
 import { useEffect, useMemo, useRef, useState, type RefObject } from "react";
 import { EntityChip, Loading, LocusBadge, Pill } from "../../components/Bits";
+import { CrossText } from "../../components/CrossText";
 import {
   entityTable, loadBooks, loadChains, loadFrames, loadGloss, loadIndex, loadManifest, loadText, loadTextual, packBySlug,
   readRoute, sortKey, cmp, unitOf, type EntityTable,
@@ -213,6 +214,16 @@ function ReaderBody({ pack, books, table, manifest, index, read, locus }: {
   const edition = corpus === books.corpus || !multi ? EDITIONS[pack.id] : EDITIONS[pack.id] ? `The Sanskrit of the ${cTitle} is not reproduced here` : undefined;
   const glossList = gloss.data?.filter((g): g is GlossSection => !!g) ?? [];
   const eyebrow = [multi && cTitle !== bookLabel ? cTitle : null, bookLabel].filter(Boolean).join(" · ");
+  // Rāmāyaṇa: a vulgate sarga (cited, not reproduced) points to the Baroda CE sargas its English also translates –
+  // where the Sanskrit itself can be read (CE text, CC BY 4.0) – and a CE sarga points back to its vulgate sarga.
+  const seen = new Set<string>();
+  const alsoIn: [string, string][] = [];
+  for (const g of glossList) {
+    const pairs: [string, string][] = corpus === books.corpus
+      ? Object.entries(g.aligned ?? {}).flatMap(([c, us]) => us.map((u) => [c, u] as [string, string]))
+      : g.sarga && g.aligned?.[corpus] && books.corpus ? [[books.corpus, g.sarga]] : [];
+    for (const [c, u] of pairs) if (owns(c) && !seen.has(`${c}:${u}`)) { seen.add(`${c}:${u}`); alsoIn.push([c, u]); }
+  }
 
   return (
     <div className="page ex" style={pkStyle(slug)}>
@@ -268,12 +279,17 @@ function ReaderBody({ pack, books, table, manifest, index, read, locus }: {
               target={target} levels={levels} unitLvl={unitLvl} unitName={urow?.[2] ?? null} bookName={book?.name ?? null}
               count={urow?.[1] ?? null} passage={text.data?.[target]} textLoading={text.loading}
               frame={segs.find((s) => inSeg(target, s)) ?? null} gloss={glossList} glossLoading={gloss.loading}
-              chains={chains.data?.chains ?? []} pars={pars.byVerse.get(target)} index={index} hl={hl}
+              chains={chains.data?.chains ?? []} hl={hl}
               onClear={() => navigate(unitRoute(slug, books, corpus, unit), { replace: true })} />
           ) : null}
 
           {full ? (
-            <div className="ex-verses">
+            <>
+            {glossList.length ? (
+              <JumpPills items={[["ex-verses", "Sanskrit verses", "↑"], ["gloss-0", `${TRANSLATOR[glossList[0].src] ?? "English"} · English`, "↓"]]} />
+            ) : null}
+            {alsoIn.length ? <AlsoIn slug={slug} books={books} pack={pack} items={alsoIn} sanskrit={false} /> : null}
+            <div className="ex-verses" id="ex-verses">
               {verses.map(([l, v], i) => {
                 const prevSpeaker = i > 0 ? verses[i - 1][1].speaker : undefined;
                 const showSpeaker = v.speaker && v.speaker !== prevSpeaker;
@@ -300,6 +316,14 @@ function ReaderBody({ pack, books, table, manifest, index, read, locus }: {
                 );
               })}
             </div>
+            {glossList.length ? (
+              <p className="ex-licence ex-licence-after">
+                The English below is {TRANSLATOR[glossList[0].src] ?? "a public-domain translator"}’s public-domain translation of the
+                matching vulgate sarga, aligned by sarga through the verse concordance, not verse by verse.
+              </p>
+            ) : null}
+            {glossList.map((g, i) => <Gloss key={g.ref + g.src} g={g} id={`gloss-${i}`} sources={manifest.sources} via={corpus !== books.corpus} />)}
+            </>
           ) : (
             <>
               {edition || !pack.has_passages ? (
@@ -310,7 +334,8 @@ function ReaderBody({ pack, books, table, manifest, index, read, locus }: {
                   {glossList.length ? " The English below is a public-domain gloss aligned by section, not by verse." : null}
                 </p>
               ) : null}
-              {glossList.length && verses.length ? <JumpPills /> : null}
+              {alsoIn.length ? <AlsoIn slug={slug} books={books} pack={pack} items={alsoIn} sanskrit /> : null}
+              {glossList.length && verses.length ? <JumpPills items={[["gloss-0", "English chapter text", "↑"], ["ex-linked", "Cited verses", "↓"]]} /> : null}
               {gloss.loading ? <Loading h={360} label="Loading the public-domain gloss…" /> : null}
               {glossList.map((g, i) => <Gloss key={g.ref + g.src} g={g} id={`gloss-${i}`} sources={manifest.sources} />)}
               {text.loading ? <Loading h={120} /> : null}
@@ -422,11 +447,11 @@ const LEDGER: [string, string][] = [
 const LEDGER_P = new Map(LEDGER);
 
 function VerseFocus({ cardRef, pack, table, manifest, corpus, unit, target, levels, unitLvl, unitName, bookName, count,
-  passage, textLoading, frame, gloss, glossLoading, chains, pars, index, hl, onClear }: {
+  passage, textLoading, frame, gloss, glossLoading, chains, hl, onClear }: {
   cardRef: RefObject<HTMLElement | null>; pack: PackIndexEntry; table: EntityTable; manifest: ManifestX;
   corpus: string; unit: string; target: string; levels: string[]; unitLvl: string; unitName: string | null; bookName: string | null;
   count: number | null; passage?: Passage; textLoading: boolean; frame: Seg | null; gloss: GlossSection[]; glossLoading: boolean;
-  chains: Chain[]; pars?: Par[]; index: SiteIndex; hl: Highlight; onClear: () => void;
+  chains: Chain[]; hl: Highlight; onClear: () => void;
 }) {
   const slug = pack.slug;
   const last = target.split(".").pop() ?? "";
@@ -496,6 +521,8 @@ function VerseFocus({ cardRef, pack, table, manifest, corpus, unit, target, leve
         {n !== null && count && n <= count ? <span className="muted"> of {fmt(count)}</span> : null}
         <span className="muted"> · {unitWords}</span>
       </p>
+
+      <CrossText locus={target} title="Across the canon" />
 
       {frame || speaker ? (
         <div className="ex-vfocus-frame">
@@ -574,20 +601,6 @@ function VerseFocus({ cardRef, pack, table, manifest, corpus, unit, target, leve
           <span className="ex-links-p">first cited here</span>
           <span className="ex-vfocus-chips">
             {firstHere.map((r) => <EntityChip key={r[0]} slug={slug} id={r[0]} label={r[1]} kind={r[2]} />)}
-          </span>
-        </div>
-      ) : null}
-
-      {pars?.length ? (
-        <div className="ex-vfocus-g">
-          <span className="ex-pars-p">∥ across the canon</span>
-          <span className="ex-vfocus-chips">
-            {pars.map((x, i) => (
-              <span key={i} className="row" style={{ gap: 6 }} title={x.why ?? humanPred(x.p)}>
-                <span className="small muted">{x.kind ?? parLabel(x)}</span>
-                <LocusBadge locus={x.other} onClick={() => goLocus(index, x.other)} />
-              </span>
-            ))}
           </span>
         </div>
       ) : null}
@@ -688,7 +701,7 @@ function Links({ slug, links, table, hl }: { slug: string; links?: [string, numb
   );
 }
 
-function Gloss({ g, id, sources }: { g: GlossSection; id: string; sources?: SourceRef[] }) {
+function Gloss({ g, id, sources, via }: { g: GlossSection; id: string; sources?: SourceRef[]; via?: boolean }) {
   const paras = useMemo(() => paragraphs(g.text), [g.text]);
   // drop cap only on the first body paragraph, and only when it opens with a letter
   const first = paras.findIndex((p) => !/^\([^()]{1,90}\)$/.test(p));
@@ -700,7 +713,7 @@ function Gloss({ g, id, sources }: { g: GlossSection; id: string; sources?: Sour
         <span className="small">{SOURCES[g.src] ?? sourceTitle(sources, g.src)}</span>
         <span className="small muted">
           {[g.title, g.upaparvan ? `${g.upaparvan} upaparvan` : null, g.ce?.length ? `aligned to CE ${g.ce.join(", ")}` : null,
-            g.sarga ? `sarga ${g.sarga}` : null].filter(Boolean).join(" · ")}
+            g.sarga ? `${via ? "vulgate " : ""}sarga ${g.sarga}` : null].filter(Boolean).join(" · ")}
         </span>
         {g.quality === "ocr" ? <Pill kind="review">OCR · uncorrected</Pill> : g.quality ? <Pill>{g.quality}</Pill> : null}
       </div>
@@ -828,9 +841,9 @@ function VersePars({ list }: { list?: Par[] }) {
   );
 }
 
-/** Epic chapters show the public-domain English first and the cited verse rows after it: landing on a verse row
- *  (a "Read verse" jump) must never strand the reader – one click to the narrative, one click back. */
-function JumpPills() {
+/** Epic chapters show two bodies of text (English + cited verse rows; or, for the Baroda CE Rāmāyaṇa, Sanskrit +
+ *  English): landing in one must never strand the reader – one click to the other, one click back. */
+function JumpPills({ items }: { items: [id: string, label: string, arrow: string][] }) {
   const go = (id: string) => {
     const el = document.getElementById(id);
     if (!el) return;
@@ -839,8 +852,36 @@ function JumpPills() {
   };
   return (
     <nav className="ex-jump" aria-label="Jump within this chapter">
-      <button type="button" className="ex-jump-pill" onClick={() => go("gloss-0")}>English chapter text <span aria-hidden>↑</span></button>
-      <button type="button" className="ex-jump-pill" onClick={() => go("ex-linked")}>Cited verses <span aria-hidden>↓</span></button>
+      {items.map(([id, label, arrow]) => (
+        <button key={id} type="button" className="ex-jump-pill" onClick={() => go(id)}>{label} <span aria-hidden>{arrow}</span></button>
+      ))}
     </nav>
+  );
+}
+
+/** The same sarga in the pack's other edition: from a vulgate sarga (Sanskrit cited, not reproduced) to the Baroda CE
+ *  sarga(s) where the Sanskrit can be read; from a CE sarga back to the vulgate sarga with its narrative frames. */
+function AlsoIn({ slug, books, pack, items, sanskrit }: {
+  slug: string; books: Books; pack: PackIndexEntry; items: [string, string][]; sanskrit: boolean;
+}) {
+  const title = corpusTitle(pack, items[0][0]);
+  return (
+    <aside className={`ex-alsoin${sanskrit ? " sa" : ""}`}>
+      <div className="ex-alsoin-txt">
+        <span className="eyebrow">{sanskrit ? "Read the Sanskrit" : "Same sarga in the vulgate"}</span>
+        <span className="serif">
+          {sanskrit
+            ? <>This sarga’s verses survive in the <i>{title}</i>: Devanāgarī and IAST, with this English alongside.</>
+            : <>The <i>{title}</i> carries this sarga’s narrative frames, cited verses and karma-chain links.</>}
+        </span>
+      </div>
+      <div className="ex-alsoin-go">
+        {items.map(([c, u]) => (
+          <a key={`${c}:${u}`} className="btn gilt" href={href(unitRoute(slug, books, c, u))}>
+            <span className="mono">{c}:{u}</span> →
+          </a>
+        ))}
+      </div>
+    </aside>
   );
 }

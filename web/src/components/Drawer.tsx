@@ -9,6 +9,7 @@ import { readRoute } from "../lib/data";
 import { useUI, type DrawerState } from "../lib/store";
 import type { FrameRow, GlossSection, Hub, PackIndexEntry, Passage, ProvRecord } from "../lib/types";
 import { EntityChip, LocusBadge, Pill } from "./Bits";
+import { CrossText } from "./CrossText";
 
 export const drawerTitle = (d: DrawerState) =>
   d.type === "edge" ? "Edge provenance" : d.type === "node" ? "Entity" : d.type === "hub" ? "Shared hub" : "Verse";
@@ -120,14 +121,12 @@ function EdgePanel({ d }: { d: Extract<DrawerState, { type: "edge" }> }) {
 function NodePanel({ d, bare = false }: { d: Extract<DrawerState, { type: "node" }>; bare?: boolean }) {
   const [row, setRow] = useState<(string | number | null)[] | null>(null);
   const [hubs, setHubs] = useState<Hub[]>([]);
-  const [all, setAll] = useState<PackIndexEntry[]>([]);
   useEffect(() => {
     entityTable(d.slug).then((t) => {
       const i = t.byId.get(d.id);
       setRow(i === undefined ? null : t.rows[i]);
     });
     loadHubs().then((hs) => setHubs(hs.filter((h) => h.members.some((m) => m.id === d.id))));
-    packs().then(setAll);
   }, [d.slug, d.id]);
   if (!row) return <div className="skeleton" style={{ height: 120 }} />;
   const [, label, kind, cls, degree, , first] = row as [string, string, string, string | null, number, number, string | null];
@@ -136,21 +135,16 @@ function NodePanel({ d, bare = false }: { d: Extract<DrawerState, { type: "node"
       <div className="row"><span style={{ color: kindVar(kind), fontSize: 18 }}>{kindGlyph(kind)}</span>
         <span className="eyebrow">{kind}{cls ? ` · ${cls}` : ""}</span></div>
       <h3 className="display-2">{label}</h3>
+      <CrossText entity={d.id} />
       <dl className="kv"><dt>Identifier</dt><dd className="mono">{d.id}</dd><dt>Cited edges</dt><dd>{degree}</dd>
         {first ? <><dt>First cited</dt><dd><LocusBadge locus={first} /></dd></> : null}</dl>
       {hubs.length ? (
-        <div className="stack" style={{ gap: 10 }}>
-          <div className="eyebrow">Across the canon</div>
+        <div className="row">
           {hubs.map((h) => (
-            <div key={h.id} className="stack" style={{ gap: 8 }}>
-              <button className="btn gilt" style={{ alignSelf: "flex-start" }} onClick={() => navigate({ view: "map", hub: h.id })}>✺ {h.label}</button>
-              <div className="row">
-                {h.members.filter((m) => m.id !== d.id).map((m) => {
-                  const p = all.find((x) => x.id === m.pack);
-                  return p ? <EntityChip key={m.id} slug={p.slug} id={m.id} label={`${p.title.en}`} kind={kind} pack /> : null;
-                })}
-              </div>
-            </div>
+            <button key={h.id} className="btn" onClick={() => navigate({ view: "map", hub: h.id })}
+              title={`${h.label} across ${new Set(h.members.map((m) => m.pack)).size} Sacred Texts on the canon map`}>
+              ✺ {h.label} on the canon map
+            </button>
           ))}
         </div>
       ) : null}
@@ -178,7 +172,7 @@ function LocusPanel({ locus }: { locus: string }) {
       loadText(p.slug, corpus, unit).then((sh) => setPassage(sh[locus.replace(/[a-f]+$/, "")] ?? null)).catch(() => {});
       entityTable(p.slug).then((t) => setLab(() => (i: number) => t.label(i)));
       loadBooks(p.slug).then((b) => {
-        const book = b.books.find((x) => x.gloss[unit]);
+        const book = b.books.find((x) => (x.corpus ?? b.corpus) === corpus && x.gloss[unit]);
         const g = book?.gloss[unit]?.[0];
         if (g) loadGloss(p.slug, g).then(setGloss).catch(() => {});
       });
@@ -188,6 +182,7 @@ function LocusPanel({ locus }: { locus: string }) {
     <>
       <div className="row"><LocusBadge locus={locus} onClick={() => {}} />
         {pack ? <span className="row small muted"><span className="dot" style={{ background: packColor(pack.slug) }} />{pack.title.en}</span> : null}</div>
+      <CrossText locus={locus} />
       {passage?.dev ? <p className="deva" style={{ margin: 0 }}>{passage.dev}</p> : null}
       {passage?.sa ? <p className="iast" style={{ margin: 0, fontSize: 16 }}>{passage.sa}</p> : null}
       {passage?.en ? <p className="lede">{passage.en}</p> : null}
@@ -240,23 +235,27 @@ function HubPanel({ id }: { id: string }) {
   if (!hub) return <div className="skeleton" style={{ height: 120 }} />;
   return (
     <>
-      <div className="eyebrow">{hub.kind} hub · {hub.origin === "curated" ? "curated" : "shared by both epics"}</div>
+      <div className="eyebrow">{hub.kind} hub · {hub.origin === "curated" ? "curated" : hub.origin === "auto-epics" ? "shared by both epics" : "named in several Sacred Texts"}</div>
       <h3 className="display-2">{hub.label}</h3>
       <div className="stack">
         {hub.members.map((m) => {
           const p = all.find((x) => x.id === m.pack);
           if (!p) return null;
           return (
-            <div key={m.id} className="row" style={{ justifyContent: "space-between", borderBottom: "1px solid var(--line)", paddingBottom: 10 }}>
-              <span className="row"><span className="dot" style={{ background: packColor(p.slug) }} /><span className="serif">{p.title.en}</span></span>
-              <span className="row">
-                <EntityChip slug={p.slug} id={m.id} label={labels[m.id] ?? m.id} kind={hub.kind} />
-                {m.locus ? <LocusBadge locus={m.locus} /> : null}
-              </span>
+            <div key={m.id} className="stack" style={{ gap: 4, borderBottom: "1px solid var(--line)", paddingBottom: 10 }}>
+              <div className="row" style={{ justifyContent: "space-between" }}>
+                <span className="row"><span className="dot" style={{ background: packColor(p.slug) }} /><span className="serif">{p.title.en}</span>
+                  {m.status === "approved" ? <Pill kind="bridge">verified</Pill> : m.status === "review" ? <Pill kind="review">review</Pill> : null}</span>
+                <span className="row">
+                  <EntityChip slug={p.slug} id={m.id} label={labels[m.id] ?? m.id} kind={hub.kind} />
+                  {m.locus ? <LocusBadge locus={m.locus} /> : null}
+                </span>
+              </div>
             </div>
           );
         })}
       </div>
+      {hub.members[0]?.why ? <p className="small muted" style={{ margin: 0 }}>{hub.members[0].why}</p> : null}
     </>
   );
 }

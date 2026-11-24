@@ -257,8 +257,13 @@ def expand_epic(epic: str) -> dict:
     # ---- 1. registry mentions → MENTIONS --------------------------------------------------------------
     mentions: dict[tuple[str, str], str] = {}  # (locus, entity) → verbatim token
     method: dict[tuple[str, str], str] = {}
+    compound_named: set[tuple[str, str]] = set()  # (locus, person) named only as a compound member: cast fallback
     for loc, surf, ids, status in con.execute(
             "SELECT locus, surface, entity_ids, status FROM mentions WHERE corpus=?", [corpus]).fetchall():
+        if status == "compound":
+            cid = json.loads(ids)[0]
+            if cid in reg and ":person/" in cid:
+                compound_named.add((loc, cid))
         if status not in RESOLVED_STATUS:
             continue
         eid = json.loads(ids)[0]
@@ -464,7 +469,7 @@ def expand_epic(epic: str) -> dict:
         if f not in order or t not in order:
             continue
         name = re.sub(r"\s*\((?:upaparvan|embedded text)\)\s*$", "", sec["name"]).strip()
-        sid = f"{pack}:story/{slugify(name)}"
+        sid = f"{pack}:story/{sec.get('slug') or slugify(name)}"  # English episode names carry an explicit slug
         if sid in nodes or sid in discovered or not name:
             continue
         discovered[sid] = {"id": sid, "kind": "story", "label": name, "basis": "text",
@@ -479,17 +484,21 @@ def expand_epic(epic: str) -> dict:
         lo, hi = order[f], order[t]
         firsts: dict[str, str] = {}
         cnt: Counter = Counter()
-        for (loc, eid) in mentions:
-            i = order.get(loc)
-            if i is not None and lo <= i <= hi and person_kind.get(eid) == "person":
-                cnt[eid] += 1
-                if eid not in firsts or order[loc] < order[firsts[eid]]:
-                    firsts[eid] = loc
+        how = "named in the episode's verse span"
+        for pool in (mentions, compound_named):  # compound members only when nobody is named outright
+            for (loc, eid) in pool:
+                i = order.get(loc)
+                if i is not None and lo <= i <= hi and person_kind.get(eid) == "person":
+                    cnt[eid] += 1
+                    if eid not in firsts or order[loc] < order[firsts[eid]]:
+                        firsts[eid] = loc
+            if cnt:
+                break
+            how = "named in the episode's verse span (as a compound member)"
         for eid, k in sorted(cnt.items(), key=lambda kv: (-kv[1], kv[0]))[:STORY_CAST]:
             in_story.append({"s": eid, "p": "IN_STORY", "t": sid, "basis": "derived", "status": "auto",
                              "prov": [{"locus": firsts[eid], "by": "expand-itihasa"}],
-                             "props": {"layer": "structural", "mentions_in_span": k,
-                                       "method": "named in the episode's verse span"}})
+                             "props": {"layer": "structural", "mentions_in_span": k, "method": how}})
 
     # ---- 4. co-presence for discovered entities ------------------------------------------------------------
     all_kind = {**{k: v["kind"] for k, v in nodes.items()}, **{k: v["kind"] for k, v in discovered.items()}}

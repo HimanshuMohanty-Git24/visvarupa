@@ -174,6 +174,8 @@ export interface GlossSection {
   upaparvan?: string;
   ce?: string[];
   sarga?: string;
+  /** units of the pack's other corpora this section also translates (Dutt's vulgate sarga → Baroda CE sargas) */
+  aligned?: Record<string, string[]>;
   name_overlap?: number;
   quality?: string;
   text: string;
@@ -250,12 +252,16 @@ export interface HubMember {
   pack: string; // pack id
   id: string;
   locus: string | null;
+  /** approved = identity verified (curated hub or audited auto hub) · auto = same concept name · review = same
+   *  name, identity not yet verified */
+  status?: "approved" | "auto" | "review";
+  why?: string;
 }
 export interface Hub {
   id: string;
   label: string;
   kind: string;
-  origin: "curated" | "auto-epics";
+  origin: "curated" | "auto-epics" | "auto-cross-text";
   members: HubMember[];
 }
 export interface TextualLink {
@@ -265,6 +271,7 @@ export interface TextualLink {
   t: string;
   t_to?: string;
   props?: Record<string, unknown>;
+  quote?: string;
   why?: string;
   status?: string;
   cite?: string;

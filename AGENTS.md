@@ -4,6 +4,11 @@
 
 This file exists so that Cursor, Codex, OpenCode and other agents that look for `AGENTS.md` find the same workflow.
 
+**Adding a new Sacred Text?** Follow [`skills/add-sacred-text/SKILL.md`](skills/add-sacred-text/SKILL.md). One prompt:
+
+> Use `skills/add-sacred-text/SKILL.md` to add [Text Name] to Viśvarūpa, bridge it into the existing Sacred Texts,
+> validate all gates, and verify it in the browser.
+
 Quick start:
 
 ```powershell
