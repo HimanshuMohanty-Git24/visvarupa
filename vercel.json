@@ -1,5 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
   "installCommand": "echo 'deps installed by web/scripts/build.sh'",
   "buildCommand": "bash web/scripts/build.sh",
   "outputDirectory": "web/dist",

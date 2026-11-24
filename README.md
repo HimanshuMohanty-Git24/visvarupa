@@ -16,6 +16,8 @@ An open-source knowledge graph of six Sacred Texts. Every connection cites the S
 [![three.js](https://img.shields.io/badge/three.js-WebGL-000000?style=flat-square&logo=threedotjs&logoColor=white)](web/src/views/observatory)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-2f6b3a?style=flat-square)](CONTRIBUTING.md)
 
+**[Open the live site →](https://visvarupa.vercel.app)**
+
 [Features](#features) · [Quickstart](#quickstart) · [How it works](#how-it-works) · [Contributing](#contributing) · [Architecture docs](docs/ARCHITECTURE.md)
 
 <br />

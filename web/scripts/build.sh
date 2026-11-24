@@ -18,10 +18,12 @@ echo "› compiling packs + bridges → web/public/data"
 uv run --frozen visvarupa compile --out web/public/data
 
 cd web
-if ! command -v pnpm >/dev/null 2>&1; then
-  corepack enable >/dev/null 2>&1 || npm i -g pnpm
-fi
-echo "› building web/dist"
-pnpm install --frozen-lockfile
-pnpm build
+# Run the pnpm pinned in web/package.json "packageManager" (the lockfile needs it), not whatever pnpm the host
+# has preinstalled: corepack when it works, else npx.
+export COREPACK_ENABLE_DOWNLOAD_PROMPT=0
+PNPM_PIN="$(node -p "require('./package.json').packageManager")"
+if corepack pnpm --version >/dev/null 2>&1; then PNPM="corepack pnpm"; else PNPM="npx --yes ${PNPM_PIN}"; fi
+echo "› building web/dist with ${PNPM_PIN} ($(${PNPM} --version))"
+${PNPM} install --frozen-lockfile
+${PNPM} build
 echo "✓ web/dist ready"

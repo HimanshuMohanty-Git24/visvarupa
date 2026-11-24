@@ -1,0 +1,35 @@
+# What `vercel deploy` (CLI) must never upload. The CLI uploads the working folder, not the git tree, so this
+# mirrors .gitignore: the build (web/scripts/build.sh) needs only the committed packs/, bridges/ and pipeline/.
+
+# raw sources (incl. the © BORI electronic text) and staging: local only, never redistributed
+data/
+
+# extraction workqueues contain staged source text: local only
+workqueue/*/
+!workqueue/README.md
+!workqueue/EXTRACTION_SPEC.md
+!workqueue/claims.schema.json
+
+# compiled artefacts: rebuilt on Vercel by web/scripts/build.sh
+web/public/packs/
+web/public/data/
+web/dist/
+build/
+
+# source artwork and the original About photographs (only the optimised WebP in web/public/assets/ ships)
+web/public/images/
+
+# tooling, caches, secrets
+.git/
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.env
+.env.*
+.idea/
+.vscode/
+*.log

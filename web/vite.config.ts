@@ -13,6 +13,12 @@ const dropRawImages = (): Plugin => ({
   },
 });
 
+// Absolute site URL for the Open Graph / Twitter tags in index.html (%VITE_SITE_URL%): share cards need absolute image
+// URLs. On Vercel this is the project's production domain (a custom domain once one is attached).
+process.env.VITE_SITE_URL ??= process.env.VERCEL_PROJECT_PRODUCTION_URL
+  ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+  : "https://visvarupa.vercel.app";
+
 // Static SPA (hash routing) – deployable to Cloudflare Pages / Vercel / GitHub Pages with no server.
 // Data lives in public/data (built by `uv run visvarupa compile`) and is fetched lazily, shard by shard.
 // three.js is reachable only through dynamic import() from the 3D Observatory, so it lands in its own lazy chunk.

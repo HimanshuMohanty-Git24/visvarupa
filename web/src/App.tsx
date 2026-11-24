@@ -3,6 +3,7 @@ import { Emblem } from "./components/Asset";
 import { Loading } from "./components/Bits";
 import { CommandPalette } from "./components/CommandPalette";
 import { Drawer } from "./components/Drawer";
+import { SiteAnalytics } from "./lib/analytics";
 import { href, useRoute, type Route } from "./lib/router";
 import { CREATOR } from "./lib/siteMeta";
 import { UIProvider, useUI } from "./lib/store";
@@ -75,6 +76,7 @@ function Shell() {
       {scholarOpen ? <Suspense fallback={null}><Scholar /></Suspense> : null}
       <Drawer />
       <CommandPalette />
+      <SiteAnalytics route={route} />
     </>
   );
 }

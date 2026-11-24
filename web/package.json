@@ -3,6 +3,7 @@
   "private": true,
   "version": "0.1.0",
   "type": "module",
+  "packageManager": "pnpm@10.34.5",
   "description": "Viśvarūpa Web Explorer – static, lazy-loading reader for the federated Tradition Pack graph",
   "scripts": {
     "dev": "vite",
@@ -13,6 +14,7 @@
     "preview": "vite preview --port 4173"
   },
   "dependencies": {
+    "@vercel/analytics": "^2.0.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "three": "0.187.0"
