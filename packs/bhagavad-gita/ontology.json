@@ -1,0 +1,174 @@
+{
+  "extends": "core",
+  "kinds": {
+    "concept": {
+      "classes": [
+        "action",
+        "aesthetics",
+        "cosmology",
+        "devotion",
+        "dharma",
+        "ethics",
+        "grammar",
+        "knowledge",
+        "metaphysics",
+        "other",
+        "polity",
+        "practice",
+        "psychology",
+        "ritual",
+        "soteriology",
+        "yoga"
+      ]
+    },
+    "text": {
+      "classes": [
+        "chapter",
+        "scripture"
+      ],
+      "orphan_ok": true
+    }
+  },
+  "predicates": {
+    "ADDRESSES_DILEMMA": {
+      "domain": [
+        "verse"
+      ],
+      "group": "doctrine",
+      "range": [
+        "dilemma"
+      ]
+    },
+    "ANSWERS_QUESTION_IN": {
+      "domain": [
+        "verse"
+      ],
+      "group": "narrative",
+      "range": [
+        "verse"
+      ]
+    },
+    "ANTIDOTE_TO": {
+      "domain": [
+        "concept",
+        "emotion"
+      ],
+      "group": "doctrine",
+      "range": [
+        "emotion"
+      ]
+    },
+    "CAUSES_STATE": {
+      "domain": [
+        "emotion",
+        "concept"
+      ],
+      "group": "doctrine",
+      "range": [
+        "emotion",
+        "concept"
+      ]
+    },
+    "CULMINATES_IN": {
+      "domain": [
+        "verse"
+      ],
+      "group": "narrative",
+      "range": [
+        "verse"
+      ]
+    },
+    "CULTIVATES": {
+      "domain": [
+        "verse"
+      ],
+      "group": "doctrine",
+      "range": [
+        "emotion"
+      ]
+    },
+    "DEPICTS_STATE": {
+      "domain": [
+        "verse"
+      ],
+      "group": "doctrine",
+      "range": [
+        "emotion"
+      ]
+    },
+    "ECHOES_VERSE": {
+      "domain": [
+        "verse"
+      ],
+      "group": "narrative",
+      "range": [
+        "verse"
+      ]
+    },
+    "EVOKES_STATE": {
+      "domain": [
+        "dilemma"
+      ],
+      "group": "doctrine",
+      "range": [
+        "emotion"
+      ]
+    },
+    "EXPOUNDS": {
+      "domain": [
+        "text"
+      ],
+      "group": "doctrine",
+      "range": [
+        "concept"
+      ]
+    },
+    "HEALS": {
+      "domain": [
+        "verse"
+      ],
+      "group": "doctrine",
+      "range": [
+        "emotion"
+      ]
+    },
+    "MENTIONS_CHARACTER": {
+      "domain": [
+        "verse"
+      ],
+      "group": "lexical",
+      "range": [
+        "person"
+      ],
+      "style": "dashed"
+    },
+    "MENTIONS_STATE": {
+      "domain": [
+        "verse"
+      ],
+      "group": "lexical",
+      "range": [
+        "emotion"
+      ],
+      "style": "dashed"
+    },
+    "NARRATED": {
+      "domain": [
+        "person"
+      ],
+      "group": "structure",
+      "range": [
+        "verse"
+      ]
+    },
+    "RESOLVED_THROUGH": {
+      "domain": [
+        "dilemma"
+      ],
+      "group": "doctrine",
+      "range": [
+        "concept"
+      ]
+    }
+  }
+}

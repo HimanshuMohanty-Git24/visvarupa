@@ -1,0 +1,128 @@
+{
+  "extends": "core",
+  "kinds": {
+    "ascription": {
+      "notes": "AV Anukramaṇī deity DESCRIPTOR (e.g. āgneya 'belonging to Agni', mantroktadevatya). Never a deity and never unioned with devatā entities."
+    },
+    "concept": {
+      "classes": [
+        "action",
+        "aesthetics",
+        "animal",
+        "concept",
+        "cosmic-entity",
+        "cosmology",
+        "danastuti",
+        "devata-abstraction",
+        "dharma",
+        "ethics",
+        "grammar",
+        "metaphysics",
+        "natural-phenomenon",
+        "object",
+        "offering",
+        "other",
+        "philosophical-concept",
+        "place",
+        "plant",
+        "polity",
+        "psychology",
+        "quality",
+        "ritual",
+        "river",
+        "soteriology",
+        "state",
+        "substance",
+        "yoga"
+      ]
+    },
+    "group": {
+      "classes": [
+        "army",
+        "assembly",
+        "clan",
+        "class",
+        "devata-group",
+        "devata-pair",
+        "family",
+        "order",
+        "people"
+      ]
+    },
+    "meter": {
+      "notes": "Chandas named by a traditional index (RV Sarvānukramaṇī via WSC2023; AV Bṛhatsarvānukramaṇī as printed by Whitney). Labels are the indices' own strings; identical names are merged."
+    }
+  },
+  "predicates": {
+    "ABOUT_CONCEPT": {
+      "derived_ok": true,
+      "domain": [
+        "verse"
+      ],
+      "group": "lexical",
+      "notes": "One of ≤4 lexicon concepts the mantra names on Sanskrit evidence (alias match).",
+      "range": [
+        "concept"
+      ],
+      "style": "dashed"
+    },
+    "HAS_CHANDAS": {
+      "domain": [
+        "verse"
+      ],
+      "group": "structure",
+      "notes": "A traditional index states the mantra's metre.",
+      "range": [
+        "meter"
+      ]
+    },
+    "HAS_DEVATA": {
+      "domain": [
+        "verse"
+      ],
+      "group": "textual",
+      "notes": "The RV Sarvānukramaṇī ascribes the mantra to this devatā (addressee/subject).",
+      "range": [
+        "person",
+        "group",
+        "concept",
+        "object"
+      ]
+    },
+    "HAS_DEVATA_ASCRIPTION": {
+      "domain": [
+        "verse"
+      ],
+      "group": "textual",
+      "notes": "The AV index ascribes the hymn with a deity descriptor (hymn-wide).",
+      "range": [
+        "ascription"
+      ]
+    },
+    "HAS_RISHI": {
+      "domain": [
+        "verse"
+      ],
+      "group": "textual",
+      "notes": "A traditional index names this ṛṣi as the seer of the mantra.",
+      "range": [
+        "person"
+      ]
+    },
+    "MENTIONS_DEVATA": {
+      "derived_ok": true,
+      "domain": [
+        "verse"
+      ],
+      "group": "lexical",
+      "notes": "The mantra names this devatā in its own Sanskrit (VedaGraph theonym layer; referent DEITY_CERTAIN or DEITY_PROBABLE only). Not a dedication.",
+      "range": [
+        "person",
+        "group",
+        "concept",
+        "object"
+      ],
+      "style": "dashed"
+    }
+  }
+}

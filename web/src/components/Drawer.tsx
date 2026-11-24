@@ -1,0 +1,262 @@
+// Right-hand editorial provenance drawer: edges, entities, verses, hubs.
+import { useEffect, useState } from "react";
+import {
+  entityTable, frameAt, loadBooks, loadGloss, loadHubs, loadProv, loadText, packOfId, packOfLocus, packs, unitOf,
+} from "../lib/data";
+import { humanPred, kindGlyph, kindVar, layerOf, packColor } from "../lib/format";
+import { navigate } from "../lib/router";
+import { readRoute } from "../lib/data";
+import { useUI, type DrawerState } from "../lib/store";
+import type { FrameRow, GlossSection, Hub, PackIndexEntry, Passage, ProvRecord } from "../lib/types";
+import { EntityChip, LocusBadge, Pill } from "./Bits";
+
+export const drawerTitle = (d: DrawerState) =>
+  d.type === "edge" ? "Edge provenance" : d.type === "node" ? "Entity" : d.type === "hub" ? "Shared hub" : "Verse";
+
+/** The provenance panels themselves – shared by the slide-over Drawer and the docked StudyInspector. */
+export function DrawerBody({ d, bare = false }: { d: DrawerState; /** host supplies its own navigation actions */ bare?: boolean }) {
+  return (
+    <>
+      {d.type === "edge" && <EdgePanel d={d} />}
+      {d.type === "node" && <NodePanel d={d} bare={bare} />}
+      {d.type === "locus" && <LocusPanel locus={d.locus} />}
+      {d.type === "hub" && <HubPanel id={d.id} />}
+    </>
+  );
+}
+
+export function Drawer() {
+  const { drawer, closeDrawer } = useUI();
+  if (!drawer) return null;
+  return (
+    <>
+      <div className="drawer-scrim" onClick={closeDrawer} />
+      <aside className="drawer" role="dialog" aria-label="Provenance">
+        <div className="drawer-hd">
+          <span className="eyebrow">{drawerTitle(drawer)}</span>
+          <button className="btn icon" onClick={closeDrawer} aria-label="Close">✕</button>
+        </div>
+        <div className="drawer-bd">
+          <DrawerBody d={drawer} />
+        </div>
+      </aside>
+    </>
+  );
+}
+
+function useLabel(slug: string) {
+  const [lab, setLab] = useState<(x: string) => string>(() => (x: string) => x);
+  useEffect(() => {
+    entityTable(slug).then((t) => setLab(() => (x: string) => (x.includes("/") ? t.label(x) : x)));
+  }, [slug]);
+  return lab;
+}
+
+function FrameLine({ slug, locus }: { slug: string; locus: string }) {
+  const [f, setF] = useState<FrameRow | null | undefined>(undefined);
+  useEffect(() => {
+    frameAt(slug, locus).then(setF);
+  }, [slug, locus]);
+  if (!f) return null;
+  const [, , sp, raw, ad, depth, narr] = f;
+  return (
+    <div className="stack" style={{ gap: 6 }}>
+      <div className="eyebrow">Speaker frame</div>
+      <div className="frame-line">
+        <span className="serif">{sp ?? raw ?? "narration"}</span>
+        {ad ? <><span className="arrow">→</span><span className="serif">{ad}</span></> : null}
+        {narr ? <span className="muted small">· within {narr}'s narration (depth {depth})</span> : null}
+      </div>
+    </div>
+  );
+}
+
+function EdgePanel({ d }: { d: Extract<DrawerState, { type: "edge" }> }) {
+  const [rec, setRec] = useState<ProvRecord | null | undefined>(undefined);
+  const lab = useLabel(d.slug);
+  useEffect(() => {
+    setRec(undefined);
+    loadProv(d.slug, d.s, d.p, d.t).then(setRec);
+  }, [d.slug, d.s, d.p, d.t]);
+  const layer = rec?.layer ?? layerOf(d.p);
+  return (
+    <>
+      <div className="row">
+        <Pill kind={layer === "structural" ? "structural" : "causal"}>{layer}</Pill>
+        {rec?.status === "review" ? <Pill kind="review">review</Pill> : null}
+        {rec?.causal ? <Pill kind={rec.causal}>{rec.causal}</Pill> : null}
+        {rec?.basis ? <Pill>{rec.basis}</Pill> : null}
+        {rec?.conf != null ? <Pill>conf {rec.conf.toFixed(2)}</Pill> : null}
+      </div>
+      <h3 className="display-3">
+        <span>{lab(d.s)}</span> <span className="muted" style={{ fontStyle: "italic", fontWeight: 500 }}>{humanPred(d.p)}</span> <span>{lab(d.t)}</span>
+      </h3>
+      {rec?.why ? <p className="lede" style={{ fontSize: 15 }}>{rec.why}</p> : null}
+      {rec === undefined ? <div className="skeleton" style={{ height: 80 }} /> : null}
+      {rec === null ? <div className="empty">No provenance record found.</div> : null}
+      {rec?.prov.map((p, i) => (
+        <div key={i} className="stack" style={{ gap: 8 }}>
+          <div className="row">{p.locus ? <LocusBadge locus={p.locus} to={p.to} /> : null}
+            {p.by ? <span className="mono muted">{p.by.replace(/^agent:/, "")}{p.run ? ` · ${p.run}` : ""}</span> : null}</div>
+          {p.quote ? <blockquote className="quote">{p.quote}</blockquote> : null}
+          {p.cite ? <div className="small muted">{p.cite}</div> : null}
+        </div>
+      ))}
+      {rec?.prov[0]?.locus ? <FrameLine slug={d.slug} locus={rec.prov[0].locus} /> : null}
+      <div className="row" style={{ marginTop: 6 }}>
+        {[d.s, d.t].filter((x) => x.includes("/")).map((x) => (
+          <button key={x} className="btn" onClick={() => navigate({ view: "explore", slug: d.slug, focus: x })}>Focus {lab(x)}</button>
+        ))}
+        {rec?.prov[0]?.locus ? (
+          <button className="btn gilt" onClick={() => navigate(readRoute(d.slug, rec.prov[0].locus!))}>
+            Read chapter
+          </button>
+        ) : null}
+      </div>
+    </>
+  );
+}
+
+function NodePanel({ d, bare = false }: { d: Extract<DrawerState, { type: "node" }>; bare?: boolean }) {
+  const [row, setRow] = useState<(string | number | null)[] | null>(null);
+  const [hubs, setHubs] = useState<Hub[]>([]);
+  const [all, setAll] = useState<PackIndexEntry[]>([]);
+  useEffect(() => {
+    entityTable(d.slug).then((t) => {
+      const i = t.byId.get(d.id);
+      setRow(i === undefined ? null : t.rows[i]);
+    });
+    loadHubs().then((hs) => setHubs(hs.filter((h) => h.members.some((m) => m.id === d.id))));
+    packs().then(setAll);
+  }, [d.slug, d.id]);
+  if (!row) return <div className="skeleton" style={{ height: 120 }} />;
+  const [, label, kind, cls, degree, , first] = row as [string, string, string, string | null, number, number, string | null];
+  return (
+    <>
+      <div className="row"><span style={{ color: kindVar(kind), fontSize: 18 }}>{kindGlyph(kind)}</span>
+        <span className="eyebrow">{kind}{cls ? ` · ${cls}` : ""}</span></div>
+      <h3 className="display-2">{label}</h3>
+      <dl className="kv"><dt>Identifier</dt><dd className="mono">{d.id}</dd><dt>Cited edges</dt><dd>{degree}</dd>
+        {first ? <><dt>First cited</dt><dd><LocusBadge locus={first} /></dd></> : null}</dl>
+      {hubs.length ? (
+        <div className="stack" style={{ gap: 10 }}>
+          <div className="eyebrow">Across the canon</div>
+          {hubs.map((h) => (
+            <div key={h.id} className="stack" style={{ gap: 8 }}>
+              <button className="btn gilt" style={{ alignSelf: "flex-start" }} onClick={() => navigate({ view: "map", hub: h.id })}>✺ {h.label}</button>
+              <div className="row">
+                {h.members.filter((m) => m.id !== d.id).map((m) => {
+                  const p = all.find((x) => x.id === m.pack);
+                  return p ? <EntityChip key={m.id} slug={p.slug} id={m.id} label={`${p.title.en}`} kind={kind} pack /> : null;
+                })}
+              </div>
+            </div>
+          ))}
+        </div>
+      ) : null}
+      {bare ? null : <div className="row">
+        <button className="btn gilt" onClick={() => navigate({ view: "explore", slug: d.slug, focus: d.id })}>Open focus graph</button>
+        {first ? <button className="btn" onClick={() => navigate(readRoute(d.slug, first))}>Read first appearance</button> : null}
+      </div>}
+    </>
+  );
+}
+
+function LocusPanel({ locus }: { locus: string }) {
+  const [pack, setPack] = useState<PackIndexEntry | null>(null);
+  const [passage, setPassage] = useState<Passage | null>(null);
+  const [gloss, setGloss] = useState<GlossSection | null>(null);
+  const [lab, setLab] = useState<(i: number) => string>(() => (i: number) => String(i));
+  useEffect(() => {
+    setPassage(null);
+    setGloss(null);
+    packOfLocus(locus).then(async (p) => {
+      setPack(p);
+      if (!p) return;
+      const unit = unitOf(locus);
+      const corpus = locus.split(":")[0];
+      loadText(p.slug, corpus, unit).then((sh) => setPassage(sh[locus.replace(/[a-f]+$/, "")] ?? null)).catch(() => {});
+      entityTable(p.slug).then((t) => setLab(() => (i: number) => t.label(i)));
+      loadBooks(p.slug).then((b) => {
+        const book = b.books.find((x) => x.gloss[unit]);
+        const g = book?.gloss[unit]?.[0];
+        if (g) loadGloss(p.slug, g).then(setGloss).catch(() => {});
+      });
+    });
+  }, [locus]);
+  return (
+    <>
+      <div className="row"><LocusBadge locus={locus} onClick={() => {}} />
+        {pack ? <span className="row small muted"><span className="dot" style={{ background: packColor(pack.slug) }} />{pack.title.en}</span> : null}</div>
+      {passage?.dev ? <p className="deva" style={{ margin: 0 }}>{passage.dev}</p> : null}
+      {passage?.sa ? <p className="iast" style={{ margin: 0, fontSize: 16 }}>{passage.sa}</p> : null}
+      {passage?.en ? <p className="lede">{passage.en}</p> : null}
+      {!passage && pack && !pack.has_passages ? (
+        <p className="small muted">The Sanskrit of this edition is cited by address and short quotation only (source licence). Quotes appear on each edge; the public-domain English gloss is below.</p>
+      ) : null}
+      {pack ? <FrameLine slug={pack.slug} locus={locus} /> : null}
+      {passage?.links?.length && pack ? (
+        <div className="stack" style={{ gap: 8 }}>
+          <div className="eyebrow">Linked in the graph</div>
+          <div className="row">{passage.links.slice(0, 24).map(([p, i, rv], k) => (
+            <span key={k} className="row" style={{ gap: 4 }}>
+              <span className="small muted">{humanPred(p)}</span>
+              <EntityChip slug={pack.slug} id={String(i)} label={lab(i)} kind="concept" onClick={() =>
+                entityTable(pack.slug).then((t) => navigate({ view: "explore", slug: pack.slug, focus: t.rows[i][0] }))} />
+              {rv ? <Pill kind="review">review</Pill> : null}
+            </span>
+          ))}</div>
+        </div>
+      ) : null}
+      {gloss ? (
+        <div className="stack" style={{ gap: 8 }}>
+          <div className="eyebrow">Public-domain English · {gloss.src === "src:kmg-en" ? "K.M. Ganguli" : "M.N. Dutt"} · {gloss.title}</div>
+          <p className="serif" style={{ margin: 0, color: "var(--text-2)", fontSize: 14.5, lineHeight: 1.65, whiteSpace: "pre-line" }}>
+            {gloss.text.slice(0, 1400)}{gloss.text.length > 1400 ? " …" : ""}
+          </p>
+          {gloss.quality === "ocr" ? <span className="small muted">OCR text – uncorrected.</span> : null}
+        </div>
+      ) : null}
+      {pack ? <button className="btn gilt" style={{ alignSelf: "flex-start" }} onClick={() => navigate({ view: "explore", slug: pack.slug, read: unitOf(locus), locus })}>Open in reader</button> : null}
+    </>
+  );
+}
+
+function HubPanel({ id }: { id: string }) {
+  const [hub, setHub] = useState<Hub | null>(null);
+  const [all, setAll] = useState<PackIndexEntry[]>([]);
+  const [labels, setLabels] = useState<Record<string, string>>({});
+  useEffect(() => {
+    loadHubs().then((hs) => setHub(hs.find((h) => h.id === id) ?? null));
+    packs().then(setAll);
+  }, [id]);
+  useEffect(() => {
+    if (!hub) return;
+    Promise.all(hub.members.map(async (m) => {
+      const p = await packOfId(m.id);
+      return p ? [m.id, (await entityTable(p.slug)).label(m.id)] as const : [m.id, m.id] as const;
+    })).then((xs) => setLabels(Object.fromEntries(xs)));
+  }, [hub]);
+  if (!hub) return <div className="skeleton" style={{ height: 120 }} />;
+  return (
+    <>
+      <div className="eyebrow">{hub.kind} hub · {hub.origin === "curated" ? "curated" : "shared by both epics"}</div>
+      <h3 className="display-2">{hub.label}</h3>
+      <div className="stack">
+        {hub.members.map((m) => {
+          const p = all.find((x) => x.id === m.pack);
+          if (!p) return null;
+          return (
+            <div key={m.id} className="row" style={{ justifyContent: "space-between", borderBottom: "1px solid var(--line)", paddingBottom: 10 }}>
+              <span className="row"><span className="dot" style={{ background: packColor(p.slug) }} /><span className="serif">{p.title.en}</span></span>
+              <span className="row">
+                <EntityChip slug={p.slug} id={m.id} label={labels[m.id] ?? m.id} kind={hub.kind} />
+                {m.locus ? <LocusBadge locus={m.locus} /> : null}
+              </span>
+            </div>
+          );
+        })}
+      </div>
+    </>
+  );
+}

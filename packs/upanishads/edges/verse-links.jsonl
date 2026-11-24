@@ -1,0 +1,686 @@
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:aitareya.1.1.1"}],"s":"up:aitareya.1.1.1","status":"auto","t":"upan:story/chreation"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:aitareya.1.1.1"}],"s":"up:aitareya.1.1.1","status":"auto","t":"upan:concept/srshti","why":"In the beginning this was the Self alone; nothing else blinked."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:aitareya.1.1.2"}],"s":"up:aitareya.1.1.2","status":"auto","t":"upan:story/chreation"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:aitareya.1.1.3"}],"s":"up:aitareya.1.1.3","status":"auto","t":"upan:story/chreation"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:aitareya.1.1.4"}],"s":"up:aitareya.1.1.4","status":"auto","t":"upan:story/chreation"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:aitareya.1.2.1"}],"s":"up:aitareya.1.2.1","status":"auto","t":"upan:story/chreation"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:aitareya.1.2.2"}],"s":"up:aitareya.1.2.2","status":"auto","t":"upan:story/chreation"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:aitareya.1.2.3"}],"s":"up:aitareya.1.2.3","status":"auto","t":"upan:story/chreation"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:aitareya.1.2.4"}],"s":"up:aitareya.1.2.4","status":"auto","t":"upan:story/chreation"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:aitareya.1.2.5"}],"s":"up:aitareya.1.2.5","status":"auto","t":"upan:story/chreation"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:aitareya.1.3.12"}],"s":"up:aitareya.1.3.12","status":"auto","t":"upan:story/chreation"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:aitareya.1.3.13"}],"s":"up:aitareya.1.3.13","status":"auto","t":"upan:story/chreation"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:aitareya.3.1.3"}],"s":"up:aitareya.3.1.3","status":"auto","t":"upan:concept/mahavakya","why":"Consciousness is Brahman (Ṛgveda)."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.1.1.1"}],"s":"up:brihadaranyaka.1.1.1","status":"auto","t":"upan:concept/yajna","why":"The dawn is the head of the sacrificial horse."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.1.2.1"}],"s":"up:brihadaranyaka.1.2.1","status":"auto","t":"upan:concept/mrtyu","why":"In the beginning nothing was here; all this was covered by death."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.1.3.1"}],"s":"up:brihadaranyaka.1.3.1","status":"auto","t":"upan:story/breath-outlasts"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.1.3.10"}],"s":"up:brihadaranyaka.1.3.10","status":"auto","t":"upan:story/breath-outlasts"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.1.3.11"}],"s":"up:brihadaranyaka.1.3.11","status":"auto","t":"upan:story/breath-outlasts"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.1.3.12"}],"s":"up:brihadaranyaka.1.3.12","status":"auto","t":"upan:story/breath-outlasts"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.1.3.13"}],"s":"up:brihadaranyaka.1.3.13","status":"auto","t":"upan:story/breath-outlasts"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.1.3.14"}],"s":"up:brihadaranyaka.1.3.14","status":"auto","t":"upan:story/breath-outlasts"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.1.3.15"}],"s":"up:brihadaranyaka.1.3.15","status":"auto","t":"upan:story/breath-outlasts"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.1.3.16"}],"s":"up:brihadaranyaka.1.3.16","status":"auto","t":"upan:story/breath-outlasts"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.1.3.17"}],"s":"up:brihadaranyaka.1.3.17","status":"auto","t":"upan:story/breath-outlasts"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.1.3.18"}],"s":"up:brihadaranyaka.1.3.18","status":"auto","t":"upan:story/breath-outlasts"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.1.3.2"}],"s":"up:brihadaranyaka.1.3.2","status":"auto","t":"upan:story/breath-outlasts"}
+{"basis":"editorial","p":"DIAGNOSES","props":{"reviewed":false,"role":"remedies"},"prov":[{"locus":"up:brihadaranyaka.1.3.28"}],"s":"up:brihadaranyaka.1.3.28","status":"auto","t":"upan:dilemma/fear-of-death","why":"'Lead me from death to immortality.'"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.1.3.28"}],"s":"up:brihadaranyaka.1.3.28","status":"auto","t":"upan:concept/amrta","why":"From death lead me to immortality."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.1.3.3"}],"s":"up:brihadaranyaka.1.3.3","status":"auto","t":"upan:story/breath-outlasts"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.1.3.4"}],"s":"up:brihadaranyaka.1.3.4","status":"auto","t":"upan:story/breath-outlasts"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.1.3.5"}],"s":"up:brihadaranyaka.1.3.5","status":"auto","t":"upan:story/breath-outlasts"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.1.3.6"}],"s":"up:brihadaranyaka.1.3.6","status":"auto","t":"upan:story/breath-outlasts"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.1.3.7"}],"s":"up:brihadaranyaka.1.3.7","status":"auto","t":"upan:story/breath-outlasts"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.1.3.8"}],"s":"up:brihadaranyaka.1.3.8","status":"auto","t":"upan:story/breath-outlasts"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.1.3.9"}],"s":"up:brihadaranyaka.1.3.9","status":"auto","t":"upan:story/breath-outlasts"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.1.4.1"}],"s":"up:brihadaranyaka.1.4.1","status":"auto","t":"upan:concept/atman","why":"In the beginning this was the Self alone, in the shape of a person; looking round, it saw nothing but itself."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.1.4.1"}],"s":"up:brihadaranyaka.1.4.1","status":"auto","t":"upan:concept/srshti","why":"In the beginning this was the Self alone, in the form of a person."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.1.4.10"}],"s":"up:brihadaranyaka.1.4.10","status":"auto","t":"upan:concept/mahavakya","why":"I am Brahman (Yajurveda)."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.1.4.14"}],"s":"up:brihadaranyaka.1.4.14","status":"auto","t":"upan:concept/rta-dharma","why":"There is nothing higher than dharma; through dharma the weak rules the strong."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.1.4.2"}],"s":"up:brihadaranyaka.1.4.2","status":"auto","t":"upan:concept/abhaya","why":"He was afraid; then he thought: since there is nothing but me, of what am I afraid?"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.1.4.3"}],"s":"up:brihadaranyaka.1.4.3","status":"auto","t":"upan:concept/srshti","why":"The Self, alone, found no delight; it wished for a second, and split itself in two."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.1.4.7"}],"s":"up:brihadaranyaka.1.4.7","status":"auto","t":"upan:concept/srshti","why":"Then this was undifferentiated; it became differentiated by name and form."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.1.5.3"}],"s":"up:brihadaranyaka.1.5.3","status":"auto","t":"upan:concept/manas","why":"It is with the mind that one sees and with the mind that one hears: desire, resolve, doubt, faith, all this is mind."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.2.1.1"}],"s":"up:brihadaranyaka.2.1.1","status":"auto","t":"upan:story/ajatashatru"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.2.1.10"}],"s":"up:brihadaranyaka.2.1.10","status":"auto","t":"upan:story/ajatashatru"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.2.1.11"}],"s":"up:brihadaranyaka.2.1.11","status":"auto","t":"upan:story/ajatashatru"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.2.1.12"}],"s":"up:brihadaranyaka.2.1.12","status":"auto","t":"upan:story/ajatashatru"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.2.1.13"}],"s":"up:brihadaranyaka.2.1.13","status":"auto","t":"upan:story/ajatashatru"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.2.1.14"}],"s":"up:brihadaranyaka.2.1.14","status":"auto","t":"upan:story/ajatashatru"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.2.1.15"}],"s":"up:brihadaranyaka.2.1.15","status":"auto","t":"upan:story/ajatashatru"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.2.1.16"}],"s":"up:brihadaranyaka.2.1.16","status":"auto","t":"upan:story/ajatashatru"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.2.1.17"}],"s":"up:brihadaranyaka.2.1.17","status":"auto","t":"upan:story/ajatashatru"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.2.1.18"}],"s":"up:brihadaranyaka.2.1.18","status":"auto","t":"upan:story/ajatashatru"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.2.1.19"}],"s":"up:brihadaranyaka.2.1.19","status":"auto","t":"upan:story/ajatashatru"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.2.1.2"}],"s":"up:brihadaranyaka.2.1.2","status":"auto","t":"upan:story/ajatashatru"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.2.1.20"}],"s":"up:brihadaranyaka.2.1.20","status":"auto","t":"upan:story/ajatashatru"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.2.1.3"}],"s":"up:brihadaranyaka.2.1.3","status":"auto","t":"upan:story/ajatashatru"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.2.1.4"}],"s":"up:brihadaranyaka.2.1.4","status":"auto","t":"upan:story/ajatashatru"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.2.1.5"}],"s":"up:brihadaranyaka.2.1.5","status":"auto","t":"upan:story/ajatashatru"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.2.1.6"}],"s":"up:brihadaranyaka.2.1.6","status":"auto","t":"upan:story/ajatashatru"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.2.1.7"}],"s":"up:brihadaranyaka.2.1.7","status":"auto","t":"upan:story/ajatashatru"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.2.1.8"}],"s":"up:brihadaranyaka.2.1.8","status":"auto","t":"upan:story/ajatashatru"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.2.1.9"}],"s":"up:brihadaranyaka.2.1.9","status":"auto","t":"upan:story/ajatashatru"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.2.3.1"}],"s":"up:brihadaranyaka.2.3.1","status":"auto","t":"upan:concept/brahman","why":"There are two forms of Brahman: the formed and the formless, the mortal and the immortal."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.2.3.6"}],"s":"up:brihadaranyaka.2.3.6","status":"auto","t":"upan:concept/neti-neti","why":"Now the teaching: not this, not this; for there is nothing higher than this 'not'."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.2.3.6"}],"s":"up:brihadaranyaka.2.3.6","status":"auto","t":"upan:concept/satya","why":"Its secret name is ‘the truth of truth’: the life-breaths are truth, and it is their truth."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.2.4.1"}],"s":"up:brihadaranyaka.2.4.1","status":"auto","t":"upan:story/maitreyi"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.2.4.14"}],"s":"up:brihadaranyaka.2.4.14","status":"auto","t":"upan:concept/sakshin","why":"Where there is a seeming duality one sees another; where all has become the Self, by what could one know the knower?"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.2.4.2"}],"s":"up:brihadaranyaka.2.4.2","status":"auto","t":"upan:story/maitreyi"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.2.4.2"}],"s":"up:brihadaranyaka.2.4.2","status":"auto","t":"upan:concept/amrta","why":"There is no hope of immortality through wealth, Yājñavalkya tells Maitreyī."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.2.4.3"}],"s":"up:brihadaranyaka.2.4.3","status":"auto","t":"upan:story/maitreyi"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.2.4.4"}],"s":"up:brihadaranyaka.2.4.4","status":"auto","t":"upan:story/maitreyi"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.2.4.5"}],"s":"up:brihadaranyaka.2.4.5","status":"auto","t":"upan:story/maitreyi"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.2.4.5"}],"s":"up:brihadaranyaka.2.4.5","status":"auto","t":"upan:concept/atman","why":"Not for the husband’s sake is a husband dear, but for the sake of the Self: Yājñavalkya to Maitreyī."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.2.5.1"}],"s":"up:brihadaranyaka.2.5.1","status":"auto","t":"upan:concept/vidya-upasana","why":"This earth is the honey of all beings, and all beings are its honey."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.2.5.18"}],"s":"up:brihadaranyaka.2.5.18","status":"auto","t":"upan:concept/purusha","why":"He made bodies with two feet and four; the Person entered them all, and dwells in every body."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.2.5.19"}],"s":"up:brihadaranyaka.2.5.19","status":"auto","t":"upan:concept/maya","why":"Indra by his powers goes about in many forms."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.2.6.1"}],"s":"up:brihadaranyaka.2.6.1","status":"auto","t":"upan:concept/parampara","why":"Now the line of teachers: Pautimāṣya from Gaupavana…"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.2.6.2"}],"s":"up:brihadaranyaka.2.6.2","status":"auto","t":"upan:concept/parampara","why":"The line continues: Āgniveśya from Śāṇḍilya and Ānabhimlāta…"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.3.1.1"}],"s":"up:brihadaranyaka.3.1.1","status":"auto","t":"upan:story/janaka-chourt"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.3.2.1"}],"s":"up:brihadaranyaka.3.2.1","status":"auto","t":"upan:story/janaka-chourt"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.3.2.13"}],"s":"up:brihadaranyaka.3.2.13","status":"auto","t":"upan:concept/karma","why":"What remains of a person after death? Yājñavalkya and Ārtabhāga speak of action: one becomes good by good action."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.3.3.1"}],"s":"up:brihadaranyaka.3.3.1","status":"auto","t":"upan:story/janaka-chourt"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.3.4.1"}],"s":"up:brihadaranyaka.3.4.1","status":"auto","t":"upan:story/janaka-chourt"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.3.5.1"}],"s":"up:brihadaranyaka.3.5.1","status":"auto","t":"upan:story/janaka-chourt"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.3.5.1"}],"s":"up:brihadaranyaka.3.5.1","status":"auto","t":"upan:concept/tyaga","why":"Knowing this Self, they rise above the desire for sons, wealth and worlds."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.3.5.1"}],"s":"up:brihadaranyaka.3.5.1","status":"auto","t":"upan:concept/vairagya","why":"Knowing this Self, the wise rise above the desire for sons, for wealth and for worlds, and live as mendicants."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.3.6.1"}],"s":"up:brihadaranyaka.3.6.1","status":"auto","t":"upan:story/gargi"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.3.7.1"}],"s":"up:brihadaranyaka.3.7.1","status":"auto","t":"upan:story/janaka-chourt"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.3.7.23"}],"s":"up:brihadaranyaka.3.7.23","status":"auto","t":"upan:concept/antaryamin","why":"He is the unseen seer, the unheard hearer: your Self, the inner controller, immortal."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.3.7.23"}],"s":"up:brihadaranyaka.3.7.23","status":"auto","t":"upan:concept/sakshin","why":"The unseen seer, the unheard hearer, the unthought thinker: the inner controller."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.3.7.3"}],"s":"up:brihadaranyaka.3.7.3","status":"auto","t":"upan:concept/antaryamin","why":"He who dwells in the earth, whom the earth does not know, who rules it from within."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.3.8.1"}],"s":"up:brihadaranyaka.3.8.1","status":"auto","t":"upan:story/gargi"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.3.8.10"}],"s":"up:brihadaranyaka.3.8.10","status":"auto","t":"upan:story/gargi"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.3.8.11"}],"s":"up:brihadaranyaka.3.8.11","status":"auto","t":"upan:story/gargi"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.3.8.12"}],"s":"up:brihadaranyaka.3.8.12","status":"auto","t":"upan:story/gargi"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.3.8.2"}],"s":"up:brihadaranyaka.3.8.2","status":"auto","t":"upan:story/gargi"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.3.8.3"}],"s":"up:brihadaranyaka.3.8.3","status":"auto","t":"upan:story/gargi"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.3.8.4"}],"s":"up:brihadaranyaka.3.8.4","status":"auto","t":"upan:story/gargi"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.3.8.5"}],"s":"up:brihadaranyaka.3.8.5","status":"auto","t":"upan:story/gargi"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.3.8.6"}],"s":"up:brihadaranyaka.3.8.6","status":"auto","t":"upan:story/gargi"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.3.8.7"}],"s":"up:brihadaranyaka.3.8.7","status":"auto","t":"upan:story/gargi"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.3.8.8"}],"s":"up:brihadaranyaka.3.8.8","status":"auto","t":"upan:story/gargi"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.3.8.8"}],"s":"up:brihadaranyaka.3.8.8","status":"auto","t":"upan:concept/akshara","why":"That, Gārgī, the knowers of Brahman call the Imperishable."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.3.8.9"}],"s":"up:brihadaranyaka.3.8.9","status":"auto","t":"upan:story/gargi"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.3.8.9"}],"s":"up:brihadaranyaka.3.8.9","status":"auto","t":"upan:concept/akshara","why":"Under the command of this Imperishable, sun and moon are held apart."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.3.9.1"}],"s":"up:brihadaranyaka.3.9.1","status":"auto","t":"upan:story/janaka-chourt"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.3.9.18"}],"s":"up:brihadaranyaka.3.9.18","status":"auto","t":"upan:story/janaka-chourt"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.3.9.26"}],"s":"up:brihadaranyaka.3.9.26","status":"auto","t":"upan:story/janaka-chourt"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.3.9.26"}],"s":"up:brihadaranyaka.3.9.26","status":"auto","t":"upan:concept/neti-neti","why":"That Self is not this, not this: ungraspable, for it is not grasped."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.4.1.1"}],"s":"up:brihadaranyaka.4.1.1","status":"auto","t":"upan:story/janaka"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.4.2.4"}],"s":"up:brihadaranyaka.4.2.4","status":"auto","t":"upan:concept/abhaya","why":"You have reached fearlessness, Janaka."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.4.3.1"}],"s":"up:brihadaranyaka.4.3.1","status":"auto","t":"upan:story/janaka"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.4.3.19"}],"s":"up:brihadaranyaka.4.3.19","status":"auto","t":"upan:concept/avastha","why":"As a falcon, tired of flying, folds its wings and comes to rest, so the person hastens to deep sleep."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.4.3.2"}],"s":"up:brihadaranyaka.4.3.2","status":"auto","t":"upan:story/janaka"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.4.3.23"}],"s":"up:brihadaranyaka.4.3.23","status":"auto","t":"upan:concept/sakshin","why":"There is no break in the seeing of the seer, for it is imperishable."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.4.3.3"}],"s":"up:brihadaranyaka.4.3.3","status":"auto","t":"upan:story/janaka"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.4.3.33"}],"s":"up:brihadaranyaka.4.3.33","status":"auto","t":"upan:concept/ananda","why":"The scale of bliss, from the most fortunate of human beings up to the bliss of Brahman."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.4.3.4"}],"s":"up:brihadaranyaka.4.3.4","status":"auto","t":"upan:story/janaka"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.4.3.5"}],"s":"up:brihadaranyaka.4.3.5","status":"auto","t":"upan:story/janaka"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.4.3.6"}],"s":"up:brihadaranyaka.4.3.6","status":"auto","t":"upan:story/janaka"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.4.3.7"}],"s":"up:brihadaranyaka.4.3.7","status":"auto","t":"upan:story/janaka"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.4.3.9"}],"s":"up:brihadaranyaka.4.3.9","status":"auto","t":"upan:concept/avastha","why":"This person has two places, this world and the next; dream is the third, where the two meet."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.4.4.10"}],"s":"up:brihadaranyaka.4.4.10","status":"auto","t":"upan:concept/avidya","why":"Into blind darkness enter those who worship ignorance; into a greater darkness those who delight in knowledge alone."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.4.4.12"}],"s":"up:brihadaranyaka.4.4.12","status":"auto","t":"upan:concept/kama","why":"If a person knows the Self as ‘I am this’, wishing for what, for whose sake, would he suffer along with the body?"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.4.4.19"}],"s":"up:brihadaranyaka.4.4.19","status":"auto","t":"upan:concept/ekatva","why":"There is no plurality here at all."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.4.4.22"}],"s":"up:brihadaranyaka.4.4.22","status":"auto","t":"upan:concept/atman","why":"This great unborn Self, made of consciousness, lies in the space within the heart, ruler of all."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.4.4.22"}],"s":"up:brihadaranyaka.4.4.22","status":"auto","t":"upan:concept/neti-neti","why":"That Self is not this, not this."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.4.4.22"}],"s":"up:brihadaranyaka.4.4.22","status":"auto","t":"upan:concept/tyaga","why":"Seeking this world alone, the wandering monks renounce."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.4.4.23"}],"s":"up:brihadaranyaka.4.4.23","status":"auto","t":"upan:concept/karma","why":"The eternal greatness of the knower of Brahman neither grows nor shrinks by action."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.4.4.3"}],"s":"up:brihadaranyaka.4.4.3","status":"auto","t":"upan:concept/punarjanma","why":"As a caterpillar reaches the tip of a blade of grass and draws itself to the next, so the self moves on."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.4.4.4"}],"s":"up:brihadaranyaka.4.4.4","status":"auto","t":"upan:concept/punarjanma","why":"As a goldsmith works gold into a newer, finer form, the self makes for itself a newer, finer form."}
+{"basis":"editorial","p":"DIAGNOSES","props":{"reviewed":false,"role":"names"},"prov":[{"locus":"up:brihadaranyaka.4.4.5"}],"s":"up:brihadaranyaka.4.4.5","status":"auto","t":"upan:dilemma/anger-revenge","why":"As one's desire, so one's will; as one's will, so one's deed."}
+{"basis":"editorial","p":"DIAGNOSES","props":{"reviewed":false,"role":"names"},"prov":[{"locus":"up:brihadaranyaka.4.4.5"}],"s":"up:brihadaranyaka.4.4.5","status":"auto","t":"upan:dilemma/family-pressure","why":"As one's desire, so one's will; as one's will, so one's deed."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.4.4.5"}],"s":"up:brihadaranyaka.4.4.5","status":"auto","t":"upan:concept/kama","why":"A person is made of desire; desire becomes will, will becomes deed, deed becomes destiny."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.4.4.5"}],"s":"up:brihadaranyaka.4.4.5","status":"auto","t":"upan:concept/karma","why":"As one acts, so one becomes; one attains what one does."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.4.4.6"}],"s":"up:brihadaranyaka.4.4.6","status":"auto","t":"upan:concept/kama","why":"Attached, one goes with one’s deed to where the mind is set; the one without desire, being Brahman, goes to Brahman."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.4.4.7"}],"s":"up:brihadaranyaka.4.4.7","status":"auto","t":"upan:concept/moksha","why":"When all the desires lodged in the heart are let go, the mortal becomes immortal and attains Brahman here."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.4.6.1"}],"s":"up:brihadaranyaka.4.6.1","status":"auto","t":"upan:concept/parampara","why":"Now the line of teachers, for the Yājñavalkya books."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.5.1.1"}],"s":"up:brihadaranyaka.5.1.1","status":"auto","t":"upan:concept/brahman","why":"That is full, this is full; from the full the full comes forth. Brahman is space."}
+{"basis":"editorial","p":"DIAGNOSES","props":{"reviewed":false,"role":"remedies"},"prov":[{"locus":"up:brihadaranyaka.5.2.1"}],"s":"up:brihadaranyaka.5.2.1","status":"auto","t":"upan:dilemma/anger-revenge","why":"Da: restrain yourselves."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.5.2.1"}],"s":"up:brihadaranyaka.5.2.1","status":"auto","t":"upan:story/da-da-da"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.5.2.1"}],"s":"up:brihadaranyaka.5.2.1","status":"auto","t":"upan:concept/da","why":"To the gods, Da means 'restrain yourselves'."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.5.2.2"}],"s":"up:brihadaranyaka.5.2.2","status":"auto","t":"upan:story/da-da-da"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.5.2.2"}],"s":"up:brihadaranyaka.5.2.2","status":"auto","t":"upan:concept/da","why":"To humans, Da means 'give'."}
+{"basis":"editorial","p":"DIAGNOSES","props":{"reviewed":false,"role":"remedies"},"prov":[{"locus":"up:brihadaranyaka.5.2.3"}],"s":"up:brihadaranyaka.5.2.3","status":"auto","t":"upan:dilemma/anger-revenge","why":"Da: be compassionate."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.5.2.3"}],"s":"up:brihadaranyaka.5.2.3","status":"auto","t":"upan:story/da-da-da"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.5.2.3"}],"s":"up:brihadaranyaka.5.2.3","status":"auto","t":"upan:concept/da","why":"To the demons, Da means 'be compassionate'; the thunder repeats it."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.6.2.1"}],"s":"up:brihadaranyaka.6.2.1","status":"auto","t":"upan:story/five-fires"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.6.2.10"}],"s":"up:brihadaranyaka.6.2.10","status":"auto","t":"upan:story/five-fires"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.6.2.11"}],"s":"up:brihadaranyaka.6.2.11","status":"auto","t":"upan:story/five-fires"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.6.2.12"}],"s":"up:brihadaranyaka.6.2.12","status":"auto","t":"upan:story/five-fires"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.6.2.13"}],"s":"up:brihadaranyaka.6.2.13","status":"auto","t":"upan:story/five-fires"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.6.2.14"}],"s":"up:brihadaranyaka.6.2.14","status":"auto","t":"upan:story/five-fires"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.6.2.15"}],"s":"up:brihadaranyaka.6.2.15","status":"auto","t":"upan:story/five-fires"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.6.2.15"}],"s":"up:brihadaranyaka.6.2.15","status":"auto","t":"upan:concept/two-paths","why":"The same path of the flame, in the Bṛhadāraṇyaka’s telling of the five fires."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.6.2.16"}],"s":"up:brihadaranyaka.6.2.16","status":"auto","t":"upan:story/five-fires"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.6.2.2"}],"s":"up:brihadaranyaka.6.2.2","status":"auto","t":"upan:story/five-fires"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.6.2.3"}],"s":"up:brihadaranyaka.6.2.3","status":"auto","t":"upan:story/five-fires"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.6.2.4"}],"s":"up:brihadaranyaka.6.2.4","status":"auto","t":"upan:story/five-fires"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.6.2.5"}],"s":"up:brihadaranyaka.6.2.5","status":"auto","t":"upan:story/five-fires"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.6.2.6"}],"s":"up:brihadaranyaka.6.2.6","status":"auto","t":"upan:story/five-fires"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.6.2.7"}],"s":"up:brihadaranyaka.6.2.7","status":"auto","t":"upan:story/five-fires"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.6.2.8"}],"s":"up:brihadaranyaka.6.2.8","status":"auto","t":"upan:story/five-fires"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:brihadaranyaka.6.2.9"}],"s":"up:brihadaranyaka.6.2.9","status":"auto","t":"upan:story/five-fires"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.6.3.10"}],"s":"up:brihadaranyaka.6.3.10","status":"auto","t":"upan:concept/parampara","why":"Cūla taught it to his student: the rite and its meaning passed on."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.6.3.5"}],"s":"up:brihadaranyaka.6.3.5","status":"auto","t":"upan:concept/yajna","why":"The mantra of the churning rite, offered for greatness."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.6.3.7"}],"s":"up:brihadaranyaka.6.3.7","status":"auto","t":"upan:concept/parampara","why":"Uddālaka Āruṇi taught it to his student Yājñavalkya."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:brihadaranyaka.6.4.13"}],"s":"up:brihadaranyaka.6.4.13","status":"auto","t":"upan:concept/grhastha","why":"The rites of married life and of conceiving a child."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:chandogya.1.1.1"}],"s":"up:chandogya.1.1.1","status":"auto","t":"upan:concept/om","why":"Meditate on OM, the Udgītha."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.1.10.1"}],"s":"up:chandogya.1.10.1","status":"auto","t":"upan:story/ushasti"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.1.10.10"}],"s":"up:chandogya.1.10.10","status":"auto","t":"upan:story/ushasti"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.1.10.11"}],"s":"up:chandogya.1.10.11","status":"auto","t":"upan:story/ushasti"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.1.10.2"}],"s":"up:chandogya.1.10.2","status":"auto","t":"upan:story/ushasti"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.1.10.3"}],"s":"up:chandogya.1.10.3","status":"auto","t":"upan:story/ushasti"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.1.10.4"}],"s":"up:chandogya.1.10.4","status":"auto","t":"upan:story/ushasti"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.1.10.5"}],"s":"up:chandogya.1.10.5","status":"auto","t":"upan:story/ushasti"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.1.10.6"}],"s":"up:chandogya.1.10.6","status":"auto","t":"upan:story/ushasti"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.1.10.7"}],"s":"up:chandogya.1.10.7","status":"auto","t":"upan:story/ushasti"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.1.10.8"}],"s":"up:chandogya.1.10.8","status":"auto","t":"upan:story/ushasti"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.1.10.9"}],"s":"up:chandogya.1.10.9","status":"auto","t":"upan:story/ushasti"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:chandogya.1.11.5"}],"s":"up:chandogya.1.11.5","status":"auto","t":"upan:concept/prana","why":"All beings enter into prāṇa and rise out of it."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.1.12.1"}],"s":"up:chandogya.1.12.1","status":"auto","t":"upan:story/dogs-udgitha"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.1.12.2"}],"s":"up:chandogya.1.12.2","status":"auto","t":"upan:story/dogs-udgitha"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.1.12.3"}],"s":"up:chandogya.1.12.3","status":"auto","t":"upan:story/dogs-udgitha"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.1.12.4"}],"s":"up:chandogya.1.12.4","status":"auto","t":"upan:story/dogs-udgitha"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.1.12.5"}],"s":"up:chandogya.1.12.5","status":"auto","t":"upan:story/dogs-udgitha"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.1.8.1"}],"s":"up:chandogya.1.8.1","status":"auto","t":"upan:story/udgitha-sages"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.1.8.2"}],"s":"up:chandogya.1.8.2","status":"auto","t":"upan:story/udgitha-sages"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.1.8.3"}],"s":"up:chandogya.1.8.3","status":"auto","t":"upan:story/udgitha-sages"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.1.8.4"}],"s":"up:chandogya.1.8.4","status":"auto","t":"upan:story/udgitha-sages"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.1.8.5"}],"s":"up:chandogya.1.8.5","status":"auto","t":"upan:story/udgitha-sages"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.1.8.6"}],"s":"up:chandogya.1.8.6","status":"auto","t":"upan:story/udgitha-sages"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.1.8.7"}],"s":"up:chandogya.1.8.7","status":"auto","t":"upan:story/udgitha-sages"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.1.8.8"}],"s":"up:chandogya.1.8.8","status":"auto","t":"upan:story/udgitha-sages"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.1.9.1"}],"s":"up:chandogya.1.9.1","status":"auto","t":"upan:story/udgitha-sages"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.1.9.2"}],"s":"up:chandogya.1.9.2","status":"auto","t":"upan:story/udgitha-sages"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:chandogya.2.23.1"}],"s":"up:chandogya.2.23.1","status":"auto","t":"upan:concept/tapas","why":"There are three branches of dharma: sacrifice, study and giving; austerity is the second; the student is the third."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:chandogya.2.23.3"}],"s":"up:chandogya.2.23.3","status":"auto","t":"upan:concept/om","why":"As leaves are held together by a stalk, all speech is held together by OM; OM is all this."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:chandogya.3.12.6"}],"s":"up:chandogya.3.12.6","status":"auto","t":"upan:concept/purusha","why":"Such is its greatness, and the Person is greater still: one quarter of it is all beings, three quarters the immortal in heaven."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:chandogya.3.13.7"}],"s":"up:chandogya.3.13.7","status":"auto","t":"upan:concept/guha","why":"The light that shines beyond heaven is the very light within the person."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.3.14.1"}],"s":"up:chandogya.3.14.1","status":"auto","t":"upan:story/shandilya"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:chandogya.3.14.1"}],"s":"up:chandogya.3.14.1","status":"auto","t":"upan:concept/brahman","why":"All this is Brahman; from it all arises, in it all rests, into it all dissolves."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:chandogya.3.14.1"}],"s":"up:chandogya.3.14.1","status":"auto","t":"upan:concept/vidya-upasana","why":"All this is Brahman: let one meditate on it in calm."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.3.14.2"}],"s":"up:chandogya.3.14.2","status":"auto","t":"upan:story/shandilya"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.3.14.3"}],"s":"up:chandogya.3.14.3","status":"auto","t":"upan:story/shandilya"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:chandogya.3.14.3"}],"s":"up:chandogya.3.14.3","status":"auto","t":"upan:concept/guha","why":"This Self of mine within the heart is smaller than a grain of rice, greater than the earth, greater than all these worlds."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.3.14.4"}],"s":"up:chandogya.3.14.4","status":"auto","t":"upan:story/shandilya"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:chandogya.3.16.1"}],"s":"up:chandogya.3.16.1","status":"auto","t":"upan:concept/yajna","why":"A person, truly, is a sacrifice."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:chandogya.3.17.1"}],"s":"up:chandogya.3.17.1","status":"auto","t":"upan:concept/yajna","why":"Hunger, thirst and not enjoying: these are a person's initiation."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:chandogya.3.17.2"}],"s":"up:chandogya.3.17.2","status":"auto","t":"upan:concept/yajna","why":"Eating, drinking and enjoying are its preparatory rites."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:chandogya.3.17.5"}],"s":"up:chandogya.3.17.5","status":"auto","t":"upan:concept/yajna","why":"Death is the final bath of this sacrifice."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.4.1.1"}],"s":"up:chandogya.4.1.1","status":"auto","t":"upan:story/raikva"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.4.1.2"}],"s":"up:chandogya.4.1.2","status":"auto","t":"upan:story/raikva"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.4.1.3"}],"s":"up:chandogya.4.1.3","status":"auto","t":"upan:story/raikva"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.4.1.4"}],"s":"up:chandogya.4.1.4","status":"auto","t":"upan:story/raikva"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.4.1.5"}],"s":"up:chandogya.4.1.5","status":"auto","t":"upan:story/raikva"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.4.1.6"}],"s":"up:chandogya.4.1.6","status":"auto","t":"upan:story/raikva"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.4.1.7"}],"s":"up:chandogya.4.1.7","status":"auto","t":"upan:story/raikva"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.4.1.8"}],"s":"up:chandogya.4.1.8","status":"auto","t":"upan:story/raikva"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.4.10.1"}],"s":"up:chandogya.4.10.1","status":"auto","t":"upan:story/upakosala"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.4.10.2"}],"s":"up:chandogya.4.10.2","status":"auto","t":"upan:story/upakosala"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.4.10.3"}],"s":"up:chandogya.4.10.3","status":"auto","t":"upan:story/upakosala"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.4.10.4"}],"s":"up:chandogya.4.10.4","status":"auto","t":"upan:story/upakosala"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.4.10.5"}],"s":"up:chandogya.4.10.5","status":"auto","t":"upan:story/upakosala"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:chandogya.4.10.5"}],"s":"up:chandogya.4.10.5","status":"auto","t":"upan:concept/brahman","why":"Life is Brahman, joy is Brahman, space is Brahman: the fires teach Upakosala."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.4.14.1"}],"s":"up:chandogya.4.14.1","status":"auto","t":"upan:story/upakosala"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.4.14.2"}],"s":"up:chandogya.4.14.2","status":"auto","t":"upan:story/upakosala"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.4.14.3"}],"s":"up:chandogya.4.14.3","status":"auto","t":"upan:story/upakosala"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.4.2.1"}],"s":"up:chandogya.4.2.1","status":"auto","t":"upan:story/raikva"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.4.2.2"}],"s":"up:chandogya.4.2.2","status":"auto","t":"upan:story/raikva"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.4.2.3"}],"s":"up:chandogya.4.2.3","status":"auto","t":"upan:story/raikva"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.4.2.4"}],"s":"up:chandogya.4.2.4","status":"auto","t":"upan:story/raikva"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.4.2.5"}],"s":"up:chandogya.4.2.5","status":"auto","t":"upan:story/raikva"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.4.4.1"}],"s":"up:chandogya.4.4.1","status":"auto","t":"upan:story/satyakama"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.4.4.2"}],"s":"up:chandogya.4.4.2","status":"auto","t":"upan:story/satyakama"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.4.4.3"}],"s":"up:chandogya.4.4.3","status":"auto","t":"upan:story/satyakama"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.4.4.4"}],"s":"up:chandogya.4.4.4","status":"auto","t":"upan:story/satyakama"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.4.4.5"}],"s":"up:chandogya.4.4.5","status":"auto","t":"upan:story/satyakama"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:chandogya.4.4.5"}],"s":"up:chandogya.4.4.5","status":"auto","t":"upan:concept/satya","why":"Gautama accepts Satyakāma because he did not swerve from the truth about himself."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:chandogya.4.9.3"}],"s":"up:chandogya.4.9.3","status":"auto","t":"upan:concept/acharya","why":"Knowledge learnt from a teacher alone reaches its best."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:chandogya.5.1.1"}],"s":"up:chandogya.5.1.1","status":"auto","t":"upan:concept/prana","why":"Breath is the eldest and the best of the powers."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.5.10.1"}],"s":"up:chandogya.5.10.1","status":"auto","t":"upan:story/five-fires"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:chandogya.5.10.1"}],"s":"up:chandogya.5.10.1","status":"auto","t":"upan:concept/two-paths","why":"Those who know this go to the flame, to the day, to the bright fortnight…"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.5.10.2"}],"s":"up:chandogya.5.10.2","status":"auto","t":"upan:story/five-fires"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.5.10.3"}],"s":"up:chandogya.5.10.3","status":"auto","t":"upan:story/five-fires"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:chandogya.5.10.3"}],"s":"up:chandogya.5.10.3","status":"auto","t":"upan:concept/two-paths","why":"Those who give and sacrifice go to the smoke, to the night, to the moon."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.5.10.4"}],"s":"up:chandogya.5.10.4","status":"auto","t":"upan:story/five-fires"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.5.10.5"}],"s":"up:chandogya.5.10.5","status":"auto","t":"upan:story/five-fires"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.5.10.6"}],"s":"up:chandogya.5.10.6","status":"auto","t":"upan:story/five-fires"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.5.10.7"}],"s":"up:chandogya.5.10.7","status":"auto","t":"upan:story/five-fires"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:chandogya.5.10.7"}],"s":"up:chandogya.5.10.7","status":"auto","t":"upan:concept/punarjanma","why":"Those whose conduct here was pleasant enter a pleasant womb."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.5.10.8"}],"s":"up:chandogya.5.10.8","status":"auto","t":"upan:story/five-fires"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.5.11.1"}],"s":"up:chandogya.5.11.1","status":"auto","t":"upan:story/vaishvanara"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.5.11.2"}],"s":"up:chandogya.5.11.2","status":"auto","t":"upan:story/vaishvanara"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.5.11.3"}],"s":"up:chandogya.5.11.3","status":"auto","t":"upan:story/vaishvanara"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.5.11.4"}],"s":"up:chandogya.5.11.4","status":"auto","t":"upan:story/vaishvanara"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.5.11.5"}],"s":"up:chandogya.5.11.5","status":"auto","t":"upan:story/vaishvanara"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.5.11.6"}],"s":"up:chandogya.5.11.6","status":"auto","t":"upan:story/vaishvanara"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.5.11.7"}],"s":"up:chandogya.5.11.7","status":"auto","t":"upan:story/vaishvanara"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.5.18.1"}],"s":"up:chandogya.5.18.1","status":"auto","t":"upan:story/vaishvanara"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.5.18.2"}],"s":"up:chandogya.5.18.2","status":"auto","t":"upan:story/vaishvanara"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.5.3.1"}],"s":"up:chandogya.5.3.1","status":"auto","t":"upan:story/five-fires"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.5.3.2"}],"s":"up:chandogya.5.3.2","status":"auto","t":"upan:story/five-fires"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.5.3.3"}],"s":"up:chandogya.5.3.3","status":"auto","t":"upan:story/five-fires"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.5.3.4"}],"s":"up:chandogya.5.3.4","status":"auto","t":"upan:story/five-fires"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.5.3.5"}],"s":"up:chandogya.5.3.5","status":"auto","t":"upan:story/five-fires"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.5.3.6"}],"s":"up:chandogya.5.3.6","status":"auto","t":"upan:story/five-fires"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.5.3.7"}],"s":"up:chandogya.5.3.7","status":"auto","t":"upan:story/five-fires"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.5.4.1"}],"s":"up:chandogya.5.4.1","status":"auto","t":"upan:story/five-fires"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.5.4.2"}],"s":"up:chandogya.5.4.2","status":"auto","t":"upan:story/five-fires"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.5.5.1"}],"s":"up:chandogya.5.5.1","status":"auto","t":"upan:story/five-fires"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.5.5.2"}],"s":"up:chandogya.5.5.2","status":"auto","t":"upan:story/five-fires"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.5.6.1"}],"s":"up:chandogya.5.6.1","status":"auto","t":"upan:story/five-fires"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.5.6.2"}],"s":"up:chandogya.5.6.2","status":"auto","t":"upan:story/five-fires"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.5.7.1"}],"s":"up:chandogya.5.7.1","status":"auto","t":"upan:story/five-fires"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.5.7.2"}],"s":"up:chandogya.5.7.2","status":"auto","t":"upan:story/five-fires"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.5.8.1"}],"s":"up:chandogya.5.8.1","status":"auto","t":"upan:story/five-fires"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.5.8.2"}],"s":"up:chandogya.5.8.2","status":"auto","t":"upan:story/five-fires"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.5.9.1"}],"s":"up:chandogya.5.9.1","status":"auto","t":"upan:story/five-fires"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.5.9.2"}],"s":"up:chandogya.5.9.2","status":"auto","t":"upan:story/five-fires"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.1.1"}],"s":"up:chandogya.6.1.1","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"editorial","p":"DIAGNOSES","props":{"reviewed":false,"role":"names"},"prov":[{"locus":"up:chandogya.6.1.2"}],"s":"up:chandogya.6.1.2","status":"auto","t":"upan:dilemma/ego-inflation","why":"Śvetaketu came home conceited, thinking himself learned. His father's first question humbled him."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.1.2"}],"s":"up:chandogya.6.1.2","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:chandogya.6.1.2"}],"s":"up:chandogya.6.1.2","status":"auto","t":"upan:concept/abhimana","why":"Śvetaketu returns from study conceited, thinking himself learned, and stiff."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.1.3"}],"s":"up:chandogya.6.1.3","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.1.4"}],"s":"up:chandogya.6.1.4","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:chandogya.6.1.4"}],"s":"up:chandogya.6.1.4","status":"auto","t":"upan:concept/ekatva","why":"By one lump of clay all that is made of clay is known: the change is only a name; the clay alone is real."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.1.5"}],"s":"up:chandogya.6.1.5","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.1.6"}],"s":"up:chandogya.6.1.6","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.1.7"}],"s":"up:chandogya.6.1.7","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.10.1"}],"s":"up:chandogya.6.10.1","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.10.2"}],"s":"up:chandogya.6.10.2","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.10.3"}],"s":"up:chandogya.6.10.3","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.11.1"}],"s":"up:chandogya.6.11.1","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.11.2"}],"s":"up:chandogya.6.11.2","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.11.3"}],"s":"up:chandogya.6.11.3","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.12.1"}],"s":"up:chandogya.6.12.1","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.12.2"}],"s":"up:chandogya.6.12.2","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.12.3"}],"s":"up:chandogya.6.12.3","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.13.1"}],"s":"up:chandogya.6.13.1","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.13.2"}],"s":"up:chandogya.6.13.2","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.13.3"}],"s":"up:chandogya.6.13.3","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.14.1"}],"s":"up:chandogya.6.14.1","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.14.2"}],"s":"up:chandogya.6.14.2","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:chandogya.6.14.2"}],"s":"up:chandogya.6.14.2","status":"auto","t":"upan:concept/acharya","why":"As a man blindfolded is set on the road to Gandhāra, one who has a teacher comes to know."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.14.3"}],"s":"up:chandogya.6.14.3","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.15.1"}],"s":"up:chandogya.6.15.1","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.15.2"}],"s":"up:chandogya.6.15.2","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.15.3"}],"s":"up:chandogya.6.15.3","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.16.1"}],"s":"up:chandogya.6.16.1","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.16.2"}],"s":"up:chandogya.6.16.2","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.16.3"}],"s":"up:chandogya.6.16.3","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.2.1"}],"s":"up:chandogya.6.2.1","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:chandogya.6.2.1"}],"s":"up:chandogya.6.2.1","status":"auto","t":"upan:concept/sat","why":"In the beginning, my dear, this was Being alone, one only, without a second."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.2.2"}],"s":"up:chandogya.6.2.2","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.2.3"}],"s":"up:chandogya.6.2.3","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:chandogya.6.2.3"}],"s":"up:chandogya.6.2.3","status":"auto","t":"upan:concept/sat","why":"It thought: may I be many, may I grow forth."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.3.1"}],"s":"up:chandogya.6.3.1","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.3.2"}],"s":"up:chandogya.6.3.2","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.3.3"}],"s":"up:chandogya.6.3.3","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.3.4"}],"s":"up:chandogya.6.3.4","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.4.1"}],"s":"up:chandogya.6.4.1","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.4.2"}],"s":"up:chandogya.6.4.2","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.4.3"}],"s":"up:chandogya.6.4.3","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.4.4"}],"s":"up:chandogya.6.4.4","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.4.5"}],"s":"up:chandogya.6.4.5","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.4.6"}],"s":"up:chandogya.6.4.6","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.4.7"}],"s":"up:chandogya.6.4.7","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.5.1"}],"s":"up:chandogya.6.5.1","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:chandogya.6.5.1"}],"s":"up:chandogya.6.5.1","status":"auto","t":"upan:concept/anna","why":"Food eaten becomes threefold: the coarsest waste, the middle flesh, the finest mind."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.5.2"}],"s":"up:chandogya.6.5.2","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.5.3"}],"s":"up:chandogya.6.5.3","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.5.4"}],"s":"up:chandogya.6.5.4","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:chandogya.6.5.4"}],"s":"up:chandogya.6.5.4","status":"auto","t":"upan:concept/manas","why":"The mind, my dear, is made of food; breath of water; speech of fire."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.6.1"}],"s":"up:chandogya.6.6.1","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.6.2"}],"s":"up:chandogya.6.6.2","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.6.3"}],"s":"up:chandogya.6.6.3","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.6.4"}],"s":"up:chandogya.6.6.4","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.6.5"}],"s":"up:chandogya.6.6.5","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.7.1"}],"s":"up:chandogya.6.7.1","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.7.2"}],"s":"up:chandogya.6.7.2","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.7.3"}],"s":"up:chandogya.6.7.3","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.7.4"}],"s":"up:chandogya.6.7.4","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.7.5"}],"s":"up:chandogya.6.7.5","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.7.6"}],"s":"up:chandogya.6.7.6","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.8.1"}],"s":"up:chandogya.6.8.1","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.8.2"}],"s":"up:chandogya.6.8.2","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.8.3"}],"s":"up:chandogya.6.8.3","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.8.4"}],"s":"up:chandogya.6.8.4","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.8.5"}],"s":"up:chandogya.6.8.5","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.8.6"}],"s":"up:chandogya.6.8.6","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.8.7"}],"s":"up:chandogya.6.8.7","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:chandogya.6.8.7"}],"s":"up:chandogya.6.8.7","status":"auto","t":"upan:concept/mahavakya","why":"That thou art (Sāmaveda)."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.9.1"}],"s":"up:chandogya.6.9.1","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.9.2"}],"s":"up:chandogya.6.9.2","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.9.3"}],"s":"up:chandogya.6.9.3","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.6.9.4"}],"s":"up:chandogya.6.9.4","status":"auto","t":"upan:story/shvetaketu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.7.1.1"}],"s":"up:chandogya.7.1.1","status":"auto","t":"upan:story/narada"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.7.1.2"}],"s":"up:chandogya.7.1.2","status":"auto","t":"upan:story/narada"}
+{"basis":"editorial","p":"DIAGNOSES","props":{"reviewed":false,"role":"names"},"prov":[{"locus":"up:chandogya.7.1.3"}],"s":"up:chandogya.7.1.3","status":"auto","t":"upan:dilemma/information-without-wisdom","why":"Nārada: 'I know only the texts, not the Self; and I am in sorrow.'"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.7.1.3"}],"s":"up:chandogya.7.1.3","status":"auto","t":"upan:story/narada"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:chandogya.7.1.3"}],"s":"up:chandogya.7.1.3","status":"auto","t":"upan:concept/apara-vidya","why":"Nārada has mastered every science, yet says: 'I know only the texts, not the Self.'"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:chandogya.7.1.3"}],"s":"up:chandogya.7.1.3","status":"auto","t":"upan:concept/vidya","why":"I know the mantras but not the Self, says Nārada; I have heard that the knower of the Self crosses over sorrow."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.7.1.4"}],"s":"up:chandogya.7.1.4","status":"auto","t":"upan:story/narada"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.7.1.5"}],"s":"up:chandogya.7.1.5","status":"auto","t":"upan:story/narada"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:chandogya.7.15.1"}],"s":"up:chandogya.7.15.1","status":"auto","t":"upan:concept/prana","why":"Breath is greater than hope: everything is fixed in it, as spokes in the hub of a wheel."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.7.16.1"}],"s":"up:chandogya.7.16.1","status":"auto","t":"upan:story/narada"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.7.17.1"}],"s":"up:chandogya.7.17.1","status":"auto","t":"upan:story/narada"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.7.18.1"}],"s":"up:chandogya.7.18.1","status":"auto","t":"upan:story/narada"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.7.19.1"}],"s":"up:chandogya.7.19.1","status":"auto","t":"upan:story/narada"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:chandogya.7.19.1"}],"s":"up:chandogya.7.19.1","status":"auto","t":"upan:concept/shraddha","why":"When one has faith, one reflects."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:chandogya.7.2.1"}],"s":"up:chandogya.7.2.1","status":"auto","t":"upan:concept/vach","why":"Speech is greater than name."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.7.20.1"}],"s":"up:chandogya.7.20.1","status":"auto","t":"upan:story/narada"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.7.21.1"}],"s":"up:chandogya.7.21.1","status":"auto","t":"upan:story/narada"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.7.22.1"}],"s":"up:chandogya.7.22.1","status":"auto","t":"upan:story/narada"}
+{"basis":"editorial","p":"DIAGNOSES","props":{"reviewed":false,"role":"remedies"},"prov":[{"locus":"up:chandogya.7.23.1"}],"s":"up:chandogya.7.23.1","status":"auto","t":"upan:dilemma/attention-chapture","why":"There is no joy in the small; the boundless is joy."}
+{"basis":"editorial","p":"DIAGNOSES","props":{"reviewed":false,"role":"remedies"},"prov":[{"locus":"up:chandogya.7.23.1"}],"s":"up:chandogya.7.23.1","status":"auto","t":"upan:dilemma/chomparison-anxiety","why":"Joy is in the boundless; there is no joy in the small."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.7.23.1"}],"s":"up:chandogya.7.23.1","status":"auto","t":"upan:story/narada"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:chandogya.7.23.1"}],"s":"up:chandogya.7.23.1","status":"auto","t":"upan:concept/bhuman","why":"'The boundless is joy; there is no joy in the small.'"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.7.24.1"}],"s":"up:chandogya.7.24.1","status":"auto","t":"upan:story/narada"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:chandogya.7.24.1"}],"s":"up:chandogya.7.24.1","status":"auto","t":"upan:concept/bhuman","why":"Where one sees nothing else, hears nothing else: that is the boundless."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:chandogya.7.25.2"}],"s":"up:chandogya.7.25.2","status":"auto","t":"upan:concept/atman","why":"The Self is below, above, behind, before: the Self is all this."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:chandogya.7.26.2"}],"s":"up:chandogya.7.26.2","status":"auto","t":"upan:concept/bhuman","why":"The one who sees this sees no death, no sickness, no sorrow; seeing, he sees all and attains all."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:chandogya.8.1.1"}],"s":"up:chandogya.8.1.1","status":"auto","t":"upan:concept/guha","why":"In this city of Brahman is a small lotus-dwelling, and within it a small space: what is inside it is to be sought."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:chandogya.8.1.1"}],"s":"up:chandogya.8.1.1","status":"auto","t":"upan:concept/vidya-upasana","why":"In this city of Brahman is a small lotus, a small space within."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.8.10.1"}],"s":"up:chandogya.8.10.1","status":"auto","t":"upan:story/indra-virochana"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.8.10.2"}],"s":"up:chandogya.8.10.2","status":"auto","t":"upan:story/indra-virochana"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.8.10.3"}],"s":"up:chandogya.8.10.3","status":"auto","t":"upan:story/indra-virochana"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.8.10.4"}],"s":"up:chandogya.8.10.4","status":"auto","t":"upan:story/indra-virochana"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.8.11.1"}],"s":"up:chandogya.8.11.1","status":"auto","t":"upan:story/indra-virochana"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:chandogya.8.11.1"}],"s":"up:chandogya.8.11.1","status":"auto","t":"upan:concept/abhaya","why":"That is the immortal, the fearless; that is Brahman."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:chandogya.8.11.1"}],"s":"up:chandogya.8.11.1","status":"auto","t":"upan:concept/avastha","why":"Asleep, whole and serene, knowing no dream: that is the Self, said Prajāpati."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.8.11.2"}],"s":"up:chandogya.8.11.2","status":"auto","t":"upan:story/indra-virochana"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.8.11.3"}],"s":"up:chandogya.8.11.3","status":"auto","t":"upan:story/indra-virochana"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.8.12.1"}],"s":"up:chandogya.8.12.1","status":"auto","t":"upan:story/indra-virochana"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:chandogya.8.12.1"}],"s":"up:chandogya.8.12.1","status":"auto","t":"upan:concept/atman","why":"This body is mortal, held by death; it is the seat of the immortal, bodiless Self."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.8.12.2"}],"s":"up:chandogya.8.12.2","status":"auto","t":"upan:story/indra-virochana"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.8.12.3"}],"s":"up:chandogya.8.12.3","status":"auto","t":"upan:story/indra-virochana"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.8.12.4"}],"s":"up:chandogya.8.12.4","status":"auto","t":"upan:story/indra-virochana"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.8.12.5"}],"s":"up:chandogya.8.12.5","status":"auto","t":"upan:story/indra-virochana"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.8.12.6"}],"s":"up:chandogya.8.12.6","status":"auto","t":"upan:story/indra-virochana"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:chandogya.8.15.1"}],"s":"up:chandogya.8.15.1","status":"auto","t":"upan:concept/grhastha","why":"Living as a householder, studying, raising children in virtue."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:chandogya.8.15.1"}],"s":"up:chandogya.8.15.1","status":"auto","t":"upan:concept/svadhyaya","why":"Having learnt the Veda in the teacher’s house, the householder keeps up his own study in a clean place."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:chandogya.8.3.3"}],"s":"up:chandogya.8.3.3","status":"auto","t":"upan:concept/guha","why":"This Self is in the heart: hṛdi ayam, ‘in the heart is this’, hence hṛdayam."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:chandogya.8.6.4"}],"s":"up:chandogya.8.6.4","status":"auto","t":"upan:concept/mrtyu","why":"Around the dying man they ask: do you know me? do you know me?"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.8.7.1"}],"s":"up:chandogya.8.7.1","status":"auto","t":"upan:story/indra-virochana"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:chandogya.8.7.1"}],"s":"up:chandogya.8.7.1","status":"auto","t":"upan:concept/atman","why":"The Self free from evil, age, death and sorrow, whose desire and resolve are true: that is to be sought."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.8.7.2"}],"s":"up:chandogya.8.7.2","status":"auto","t":"upan:story/indra-virochana"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.8.7.3"}],"s":"up:chandogya.8.7.3","status":"auto","t":"upan:story/indra-virochana"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.8.7.4"}],"s":"up:chandogya.8.7.4","status":"auto","t":"upan:story/indra-virochana"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.8.8.1"}],"s":"up:chandogya.8.8.1","status":"auto","t":"upan:story/indra-virochana"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.8.8.2"}],"s":"up:chandogya.8.8.2","status":"auto","t":"upan:story/indra-virochana"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.8.8.3"}],"s":"up:chandogya.8.8.3","status":"auto","t":"upan:story/indra-virochana"}
+{"basis":"editorial","p":"DIAGNOSES","props":{"reviewed":false,"role":"names"},"prov":[{"locus":"up:chandogya.8.8.4"}],"s":"up:chandogya.8.8.4","status":"auto","t":"upan:dilemma/validation-seeking","why":"Virocana left Prajāpati 'satisfied in his heart', carrying a wrong teaching. Satisfaction was not understanding."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.8.8.4"}],"s":"up:chandogya.8.8.4","status":"auto","t":"upan:story/indra-virochana"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.8.8.5"}],"s":"up:chandogya.8.8.5","status":"auto","t":"upan:story/indra-virochana"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.8.9.1"}],"s":"up:chandogya.8.9.1","status":"auto","t":"upan:story/indra-virochana"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.8.9.2"}],"s":"up:chandogya.8.9.2","status":"auto","t":"upan:story/indra-virochana"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:chandogya.8.9.3"}],"s":"up:chandogya.8.9.3","status":"auto","t":"upan:story/indra-virochana"}
+{"basis":"editorial","p":"DIAGNOSES","props":{"reviewed":false,"role":"remedies"},"prov":[{"locus":"up:isha.1"}],"s":"up:isha.1","status":"auto","t":"upan:dilemma/windfall-risk","why":"Enjoy by letting go; do not covet."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:isha.1"}],"s":"up:isha.1","status":"auto","t":"upan:concept/ishvara","why":"All this, whatever moves in this moving world, is pervaded by the Lord."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:isha.1"}],"s":"up:isha.1","status":"auto","t":"upan:concept/tyaga","why":"Enjoy by renunciation; do not covet anyone's wealth."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:isha.11"}],"s":"up:isha.11","status":"auto","t":"upan:concept/vidya","why":"Crossing death by the one, one attains immortality by the other."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:isha.12"}],"s":"up:isha.12","status":"auto","t":"upan:concept/sambhuti","why":"Into blind darkness enter those who worship the unmanifest."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:isha.13"}],"s":"up:isha.13","status":"auto","t":"upan:concept/sambhuti","why":"One thing, they say, comes from the manifest; another from the unmanifest."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:isha.14"}],"s":"up:isha.14","status":"auto","t":"upan:concept/sambhuti","why":"Who knows both together crosses death and attains immortality."}
+{"basis":"editorial","p":"DIAGNOSES","props":{"reviewed":false,"role":"names"},"prov":[{"locus":"up:isha.15"}],"s":"up:isha.15","status":"auto","t":"upan:dilemma/validation-seeking","why":"A golden lid can cover the face of truth."}
+{"basis":"text","p":"PARALLEL","props":{"kind":"parallel"},"prov":[{"locus":"up:brihadaranyaka.5.15.1"},{"locus":"up:isha.15"}],"s":"up:isha.15","status":"auto","t":"up:brihadaranyaka.5.15.1","why":"The golden lid over the face of truth: the Īśā's closing verses also close the Bṛhadāraṇyaka's fifth chapter."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:isha.15"}],"s":"up:isha.15","status":"auto","t":"upan:concept/satya","why":"The face of truth is hidden by a golden vessel; the seeker asks for it to be uncovered."}
+{"basis":"editorial","p":"DIAGNOSES","props":{"reviewed":false,"role":"remedies"},"prov":[{"locus":"up:isha.2"}],"s":"up:isha.2","status":"auto","t":"upan:dilemma/overwork-rest","why":"Doing one's work here, one should wish to live a hundred years: a long horizon, not a sprint."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:isha.2"}],"s":"up:isha.2","status":"auto","t":"upan:concept/karma","why":"Doing one's work here, one may wish to live a hundred years; action does not cling."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:isha.6"}],"s":"up:isha.6","status":"auto","t":"upan:concept/atman","why":"One who sees all beings in the Self, and the Self in all, does not recoil from anyone."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:isha.6"}],"s":"up:isha.6","status":"auto","t":"upan:concept/ekatva","why":"Who sees all beings in the Self and the Self in all beings."}
+{"basis":"editorial","p":"DIAGNOSES","props":{"reviewed":false,"role":"remedies"},"prov":[{"locus":"up:isha.7"}],"s":"up:isha.7","status":"auto","t":"upan:dilemma/chomparison-anxiety","why":"For one who sees all beings as the Self, what delusion, what sorrow?"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:isha.7"}],"s":"up:isha.7","status":"auto","t":"upan:concept/ekatva","why":"For one who sees oneness, what delusion, what sorrow?"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:isha.9"}],"s":"up:isha.9","status":"auto","t":"upan:concept/avidya","why":"Those who worship ignorance enter blinding darkness."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:katha.1.1.1"}],"s":"up:katha.1.1.1","status":"auto","t":"upan:story/nachiketas"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:katha.1.1.2"}],"s":"up:katha.1.1.2","status":"auto","t":"upan:story/nachiketas"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:katha.1.1.2"}],"s":"up:katha.1.1.2","status":"auto","t":"upan:concept/shraddha","why":"Though a boy, faith entered Naciketas as the gifts were led away."}
+{"basis":"editorial","p":"DIAGNOSES","props":{"reviewed":false,"role":"names"},"prov":[{"locus":"up:katha.1.1.20"}],"s":"up:katha.1.1.20","status":"auto","t":"upan:dilemma/fear-of-death","why":"Naciketas asks the question every mourner asks: when a person dies, does something remain?"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:katha.1.1.20"}],"s":"up:katha.1.1.20","status":"auto","t":"upan:story/nachiketas"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:katha.1.1.20"}],"s":"up:katha.1.1.20","status":"auto","t":"upan:concept/mrtyu","why":"When a man dies, some say he is, some say he is not: teach me this."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:katha.1.1.23"}],"s":"up:katha.1.1.23","status":"auto","t":"upan:story/nachiketas"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:katha.1.1.23"}],"s":"up:katha.1.1.23","status":"auto","t":"upan:concept/preyas","why":"Yama offers long life, sons and wealth to turn Naciketas from his question."}
+{"basis":"editorial","p":"DIAGNOSES","props":{"reviewed":false,"role":"names"},"prov":[{"locus":"up:katha.1.1.26"}],"s":"up:katha.1.1.26","status":"auto","t":"upan:dilemma/attention-chapture","why":"These pleasures last till tomorrow and wear out the vigour of the senses."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:katha.1.1.26"}],"s":"up:katha.1.1.26","status":"auto","t":"upan:story/nachiketas"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:katha.1.1.26"}],"s":"up:katha.1.1.26","status":"auto","t":"upan:concept/preyas","why":"Naciketas: these pleasures last till tomorrow and wear out the vigour of the senses."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:katha.1.1.26"}],"s":"up:katha.1.1.26","status":"auto","t":"upan:concept/vairagya","why":"These last only till tomorrow; they wear out the vigour of the senses."}
+{"basis":"editorial","p":"DIAGNOSES","props":{"reviewed":false,"role":"remedies"},"prov":[{"locus":"up:katha.1.1.27"}],"s":"up:katha.1.1.27","status":"auto","t":"upan:dilemma/fabrichated-authority","why":"What the Kaṭha actually says about wealth: 'A person is not to be satisfied with wealth.'"}
+{"basis":"editorial","p":"DIAGNOSES","props":{"reviewed":false,"role":"remedies"},"prov":[{"locus":"up:katha.1.1.27"}],"s":"up:katha.1.1.27","status":"auto","t":"upan:dilemma/windfall-risk","why":"A person is not to be satisfied with wealth."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:katha.1.1.27"}],"s":"up:katha.1.1.27","status":"auto","t":"upan:story/nachiketas"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:katha.1.1.27"}],"s":"up:katha.1.1.27","status":"auto","t":"upan:concept/vairagya","why":"A person is not to be satisfied with wealth."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:katha.1.1.6"}],"s":"up:katha.1.1.6","status":"auto","t":"upan:concept/punarjanma","why":"A mortal ripens like corn and like corn is born again."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:katha.1.2.1"}],"s":"up:katha.1.2.1","status":"auto","t":"upan:story/nachiketas"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:katha.1.2.1"}],"s":"up:katha.1.2.1","status":"auto","t":"upan:concept/preyas","why":"The pleasant is the second of the two roads."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:katha.1.2.1"}],"s":"up:katha.1.2.1","status":"auto","t":"upan:concept/shreyas","why":"Names the good and the pleasant as two different ends that bind a person differently."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:katha.1.2.15"}],"s":"up:katha.1.2.15","status":"auto","t":"upan:concept/om","why":"The word all the Vedas proclaim is OM."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:katha.1.2.16"}],"s":"up:katha.1.2.16","status":"auto","t":"upan:concept/akshara","why":"This syllable is Brahman, this syllable is the highest."}
+{"basis":"editorial","p":"DIAGNOSES","props":{"reviewed":false,"role":"remedies"},"prov":[{"locus":"up:katha.1.2.18"}],"s":"up:katha.1.2.18","status":"auto","t":"upan:dilemma/fear-of-death","why":"The knowing Self is not born and does not die."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:katha.1.2.18"}],"s":"up:katha.1.2.18","status":"auto","t":"upan:concept/atman","why":"The knowing Self is not born and does not die."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:katha.1.2.18"}],"s":"up:katha.1.2.18","status":"auto","t":"upan:concept/mrtyu","why":"The knowing Self is not born and does not die."}
+{"basis":"editorial","p":"DIAGNOSES","props":{"reviewed":false,"role":"remedies"},"prov":[{"locus":"up:katha.1.2.19"}],"s":"up:katha.1.2.19","status":"auto","t":"upan:dilemma/fear-of-death","why":"If the slayer thinks he slays, or the slain thinks he is slain, neither understands."}
+{"basis":"editorial","p":"DIAGNOSES","props":{"reviewed":false,"role":"names"},"prov":[{"locus":"up:katha.1.2.2"}],"s":"up:katha.1.2.2","status":"auto","t":"upan:dilemma/chomparison-anxiety","why":"The pleasant and the good: the relief of a verdict, or the harder good of seeing clearly."}
+{"basis":"editorial","p":"DIAGNOSES","props":{"reviewed":false,"role":"names"},"prov":[{"locus":"up:katha.1.2.2"}],"s":"up:katha.1.2.2","status":"auto","t":"upan:dilemma/family-pressure","why":"The good and the pleasant both approach a person; the wise one examines both and chooses."}
+{"basis":"editorial","p":"DIAGNOSES","props":{"reviewed":false,"role":"remedies"},"prov":[{"locus":"up:katha.1.2.2"}],"s":"up:katha.1.2.2","status":"auto","t":"upan:dilemma/validation-seeking","why":"The steady one examines both sides and chooses the good over the pleasant."}
+{"basis":"editorial","p":"DIAGNOSES","props":{"reviewed":false,"role":"names"},"prov":[{"locus":"up:katha.1.2.2"}],"s":"up:katha.1.2.2","status":"auto","t":"upan:dilemma/windfall-risk","why":"The dull choose the pleasant 'for the sake of getting and keeping' (yoga-kṣema)."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:katha.1.2.2"}],"s":"up:katha.1.2.2","status":"auto","t":"upan:story/nachiketas"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:katha.1.2.2"}],"s":"up:katha.1.2.2","status":"auto","t":"upan:concept/preyas","why":"The dull choose the pleasant for the sake of getting and keeping."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:katha.1.2.2"}],"s":"up:katha.1.2.2","status":"auto","t":"upan:concept/shreyas","why":"The steady one examines both and chooses the good over the pleasant."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:katha.1.2.2","quote":"samparītya vivinakti"}],"s":"up:katha.1.2.2","status":"auto","t":"upan:concept/viveka","why":"'Examining both, the steady one separates them' (samparītya vivinakti)."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:katha.1.2.20"}],"s":"up:katha.1.2.20","status":"auto","t":"upan:concept/guha","why":"Smaller than the small, greater than the great, the Self is set in the cave of this creature."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:katha.1.2.20"}],"s":"up:katha.1.2.20","status":"auto","t":"upan:concept/prasada","why":"Free of desire and grief, one sees the Self's greatness by the grace of the Creator."}
+{"basis":"editorial","p":"DIAGNOSES","props":{"reviewed":false,"role":"names"},"prov":[{"locus":"up:katha.1.2.23"}],"s":"up:katha.1.2.23","status":"auto","t":"upan:dilemma/information-without-wisdom","why":"Not by discourse, not by intellect, not by much learning is the Self attained."}
+{"basis":"text","p":"PARALLEL","props":{"kind":"identical"},"prov":[{"locus":"up:katha.1.2.23"},{"locus":"up:mundaka.3.2.3"}],"s":"up:katha.1.2.23","status":"auto","t":"up:mundaka.3.2.3","why":"'This Self is not attained by discourse, nor by intellect, nor by much learning.'"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:katha.1.2.23"}],"s":"up:katha.1.2.23","status":"auto","t":"upan:concept/apara-vidya","why":"The Self is not attained by discourse, intellect or much learning."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:katha.1.2.23"}],"s":"up:katha.1.2.23","status":"auto","t":"upan:concept/prasada","why":"It is attained by the one whom it chooses."}
+{"basis":"editorial","p":"DIAGNOSES","props":{"reviewed":false,"role":"remedies"},"prov":[{"locus":"up:katha.1.2.3"}],"s":"up:katha.1.2.3","status":"auto","t":"upan:dilemma/fabrichated-authority","why":"Naciketas refused 'the chain of wealth in which many people sink'."}
+{"basis":"editorial","p":"DIAGNOSES","props":{"reviewed":false,"role":"remedies"},"prov":[{"locus":"up:katha.1.2.3"}],"s":"up:katha.1.2.3","status":"auto","t":"upan:dilemma/windfall-risk","why":"Naciketas refused the chain of wealth in which many sink."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:katha.1.2.3"}],"s":"up:katha.1.2.3","status":"auto","t":"upan:story/nachiketas"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:katha.1.2.3"}],"s":"up:katha.1.2.3","status":"auto","t":"upan:concept/shreyas","why":"Yama praises Naciketas for refusing every pleasant offer."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:katha.1.2.4"}],"s":"up:katha.1.2.4","status":"auto","t":"upan:concept/avidya","why":"Ignorance is the opposite road to knowledge."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:katha.1.2.4"}],"s":"up:katha.1.2.4","status":"auto","t":"upan:concept/vidya","why":"Knowledge and ignorance lead far apart; Naciketas desires knowledge."}
+{"basis":"editorial","p":"DIAGNOSES","props":{"reviewed":false,"role":"names"},"prov":[{"locus":"up:katha.1.2.5"}],"s":"up:katha.1.2.5","status":"auto","t":"upan:dilemma/validation-seeking","why":"Thinking themselves wise, they wander like the blind led by the blind."}
+{"basis":"text","p":"PARALLEL","props":{"kind":"identical"},"prov":[{"locus":"up:katha.1.2.5"},{"locus":"up:mundaka.1.2.8"}],"s":"up:katha.1.2.5","status":"auto","t":"up:mundaka.1.2.8","why":"The 'blind leading the blind' verse appears almost word for word in both Upanishads."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:katha.1.2.5"}],"s":"up:katha.1.2.5","status":"auto","t":"upan:concept/avidya","why":"Living in ignorance yet thinking themselves wise, they wander like the blind led by the blind."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:katha.1.2.8"}],"s":"up:katha.1.2.8","status":"auto","t":"upan:concept/acharya","why":"Taught by an inferior person, it is not well understood."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:katha.1.3.11"}],"s":"up:katha.1.3.11","status":"auto","t":"upan:concept/purusha","why":"Beyond the Person there is nothing: that is the end, the highest goal."}
+{"basis":"editorial","p":"DIAGNOSES","props":{"reviewed":false,"role":"remedies"},"prov":[{"locus":"up:katha.1.3.3"}],"s":"up:katha.1.3.3","status":"auto","t":"upan:dilemma/family-pressure","why":"The intellect is the charioteer: the reins are one's own."}
+{"basis":"editorial","p":"DIAGNOSES","props":{"reviewed":false,"role":"names"},"prov":[{"locus":"up:katha.1.3.3"}],"s":"up:katha.1.3.3","status":"auto","t":"upan:dilemma/outsourching-judgment","why":"You are the rider of the chariot; the intellect is your charioteer. The reins are not handed to someone outside."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:katha.1.3.3"}],"s":"up:katha.1.3.3","status":"auto","t":"upan:concept/buddhi-sarathi","why":"Know the self as the rider, the body as the chariot, the intellect as the charioteer, the mind as the reins."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:katha.1.3.3"}],"s":"up:katha.1.3.3","status":"auto","t":"upan:concept/manas","why":"Know the mind to be the reins."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:katha.1.3.4"}],"s":"up:katha.1.3.4","status":"auto","t":"upan:concept/indriya","why":"The senses are the horses; their objects are the roads they run on."}
+{"basis":"editorial","p":"DIAGNOSES","props":{"reviewed":false,"role":"names"},"prov":[{"locus":"up:katha.1.3.5"}],"s":"up:katha.1.3.5","status":"auto","t":"upan:dilemma/outsourching-judgment","why":"Without discernment, the senses run like vicious horses."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:katha.1.3.5"}],"s":"up:katha.1.3.5","status":"auto","t":"upan:concept/indriya","why":"Without discernment, the senses are like vicious horses."}
+{"basis":"editorial","p":"DIAGNOSES","props":{"reviewed":false,"role":"remedies"},"prov":[{"locus":"up:katha.1.3.6"}],"s":"up:katha.1.3.6","status":"auto","t":"upan:dilemma/anger-revenge","why":"With discernment the mind is held steady and the senses obey."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:katha.1.3.6"}],"s":"up:katha.1.3.6","status":"auto","t":"upan:concept/viveka","why":"With discernment the mind is held steady and the senses obey, like good horses."}
+{"basis":"editorial","p":"DIAGNOSES","props":{"reviewed":false,"role":"remedies"},"prov":[{"locus":"up:katha.1.3.9"}],"s":"up:katha.1.3.9","status":"auto","t":"upan:dilemma/outsourching-judgment","why":"With discernment as charioteer and the mind as reins, one reaches the end of the road."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:katha.1.3.9"}],"s":"up:katha.1.3.9","status":"auto","t":"upan:concept/buddhi-sarathi","why":"One whose charioteer is discernment and who holds the reins of the mind reaches the end of the road."}
+{"basis":"editorial","p":"DIAGNOSES","props":{"reviewed":false,"role":"names"},"prov":[{"locus":"up:katha.2.1.1"}],"s":"up:katha.2.1.1","status":"auto","t":"upan:dilemma/attention-chapture","why":"The senses were made outward-turning; so one looks outward and not within."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:katha.2.1.1"}],"s":"up:katha.2.1.1","status":"auto","t":"upan:concept/indriya","why":"The senses were made outward-turning, so one looks outward, not within."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:katha.2.1.1"}],"s":"up:katha.2.1.1","status":"auto","t":"upan:concept/pratyak","why":"A rare steady person, desiring immortality, turned the eye inward and saw the inner self."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:katha.2.1.10"}],"s":"up:katha.2.1.10","status":"auto","t":"upan:concept/ekatva","why":"From death to death goes the one who sees as though there were many here."}
+{"basis":"editorial","p":"DIAGNOSES","props":{"reviewed":false,"role":"names"},"prov":[{"locus":"up:katha.2.1.2"}],"s":"up:katha.2.1.2","status":"auto","t":"upan:dilemma/attention-chapture","why":"The childish run after outward desires into the wide net of death."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:katha.2.1.2"}],"s":"up:katha.2.1.2","status":"auto","t":"upan:concept/kama","why":"The childish run after outward desires."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:katha.2.1.2"}],"s":"up:katha.2.1.2","status":"auto","t":"upan:concept/pratyak","why":"The childish follow outward desires into the wide net of death."}
+{"basis":"text","p":"PARALLEL","props":{"kind":"identical"},"prov":[{"locus":"up:katha.2.2.15"},{"locus":"up:mundaka.2.2.10"}],"s":"up:katha.2.2.15","status":"auto","t":"up:mundaka.2.2.10","why":"'There the sun does not shine, nor the moon and stars.'"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:katha.2.2.7"}],"s":"up:katha.2.2.7","status":"auto","t":"upan:concept/karma","why":"Some enter a womb, some a plant, according to their deeds and knowledge."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:katha.2.3.10"}],"s":"up:katha.2.3.10","status":"auto","t":"upan:concept/yoga","why":"When the five senses and the mind stand still and the intellect does not stir: the highest state."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:katha.2.3.11"}],"s":"up:katha.2.3.11","status":"auto","t":"upan:concept/yoga","why":"This firm holding of the senses they call yoga."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:katha.2.3.14"}],"s":"up:katha.2.3.14","status":"auto","t":"upan:concept/amrta","why":"Then the mortal becomes immortal and attains Brahman here."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:katha.2.3.14"}],"s":"up:katha.2.3.14","status":"auto","t":"upan:concept/kama","why":"When all desires lodged in the heart fall away, the mortal becomes immortal."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:katha.2.3.14"}],"s":"up:katha.2.3.14","status":"auto","t":"upan:concept/moksha","why":"When every desire in the heart is let go, the mortal becomes immortal."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:katha.2.3.15"}],"s":"up:katha.2.3.15","status":"auto","t":"upan:concept/moksha","why":"When the knots of the heart are cut here, the mortal becomes immortal."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:kaushitaki.1.1"}],"s":"up:kaushitaki.1.1","status":"auto","t":"upan:story/chitra"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:kaushitaki.1.2"}],"s":"up:kaushitaki.1.2","status":"auto","t":"upan:story/chitra"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:kaushitaki.1.3"}],"s":"up:kaushitaki.1.3","status":"auto","t":"upan:story/chitra"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:kaushitaki.1.4"}],"s":"up:kaushitaki.1.4","status":"auto","t":"upan:story/chitra"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:kaushitaki.1.5"}],"s":"up:kaushitaki.1.5","status":"auto","t":"upan:story/chitra"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:kaushitaki.1.6"}],"s":"up:kaushitaki.1.6","status":"auto","t":"upan:story/chitra"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:kaushitaki.2.1"}],"s":"up:kaushitaki.2.1","status":"auto","t":"upan:concept/prana","why":"‘Prāṇa is Brahman,’ said Kauṣītaki."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:kaushitaki.3.1"}],"s":"up:kaushitaki.3.1","status":"auto","t":"upan:story/pratardana"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:kaushitaki.3.2"}],"s":"up:kaushitaki.3.2","status":"auto","t":"upan:story/pratardana"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:kaushitaki.3.3"}],"s":"up:kaushitaki.3.3","status":"auto","t":"upan:story/pratardana"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:kaushitaki.3.4"}],"s":"up:kaushitaki.3.4","status":"auto","t":"upan:story/pratardana"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:kaushitaki.3.5"}],"s":"up:kaushitaki.3.5","status":"auto","t":"upan:story/pratardana"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:kaushitaki.3.6"}],"s":"up:kaushitaki.3.6","status":"auto","t":"upan:story/pratardana"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:kaushitaki.3.7"}],"s":"up:kaushitaki.3.7","status":"auto","t":"upan:story/pratardana"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:kaushitaki.3.8"}],"s":"up:kaushitaki.3.8","status":"auto","t":"upan:story/pratardana"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:kena.1.1"}],"s":"up:kena.1.1","status":"auto","t":"upan:concept/manas","why":"By whom willed and directed does the mind light on its objects?"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:kena.1.2"}],"s":"up:kena.1.2","status":"auto","t":"upan:concept/amrta","why":"Turning away from this world, the wise become immortal."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:kena.1.4"}],"s":"up:kena.1.4","status":"auto","t":"upan:concept/brahman","why":"What speech cannot express but by which speech is expressed: know that to be Brahman."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:kena.1.4"}],"s":"up:kena.1.4","status":"auto","t":"upan:concept/vach","why":"That which is not spoken by speech, but by which speech is spoken."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:kena.1.5"}],"s":"up:kena.1.5","status":"auto","t":"upan:concept/manas","why":"That which one cannot think with the mind, but by which the mind is thought: know that as Brahman."}
+{"basis":"editorial","p":"DIAGNOSES","props":{"reviewed":false,"role":"names"},"prov":[{"locus":"up:kena.2.1"}],"s":"up:kena.2.1","status":"auto","t":"upan:dilemma/ego-inflation","why":"'If you think you know it well, you surely know very little.'"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:kena.2.1"}],"s":"up:kena.2.1","status":"auto","t":"upan:concept/abhimana","why":"Thinking 'I know it well' is the mark of knowing little."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:kena.2.1"}],"s":"up:kena.2.1","status":"auto","t":"upan:concept/avijnata","why":"'If you think you know it well, you surely know very little.'"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:kena.2.2"}],"s":"up:kena.2.2","status":"auto","t":"upan:concept/avijnata","why":"'I do not think I know it well, nor that I do not know it.'"}
+{"basis":"editorial","p":"DIAGNOSES","props":{"reviewed":false,"role":"remedies"},"prov":[{"locus":"up:kena.2.3"}],"s":"up:kena.2.3","status":"auto","t":"upan:dilemma/information-without-wisdom","why":"It is understood by those who do not claim to understand it."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:kena.2.3"}],"s":"up:kena.2.3","status":"auto","t":"upan:concept/avijnata","why":"'It is not understood by those who understand; it is understood by those who do not.'"}
+{"basis":"editorial","p":"DIAGNOSES","props":{"reviewed":false,"role":"names"},"prov":[{"locus":"up:kena.3.1"}],"s":"up:kena.3.1","status":"auto","t":"upan:dilemma/ego-inflation","why":"The gods took the victory for their own."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:kena.3.1"}],"s":"up:kena.3.1","status":"auto","t":"upan:story/yaksha"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:kena.3.1"}],"s":"up:kena.3.1","status":"auto","t":"upan:concept/abhimana","why":"The gods thought, 'This victory is ours, this glory is ours.'"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:kena.3.10"}],"s":"up:kena.3.10","status":"auto","t":"upan:story/yaksha"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:kena.3.11"}],"s":"up:kena.3.11","status":"auto","t":"upan:story/yaksha"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:kena.3.12"}],"s":"up:kena.3.12","status":"auto","t":"upan:story/yaksha"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:kena.3.2"}],"s":"up:kena.3.2","status":"auto","t":"upan:story/yaksha"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:kena.3.3"}],"s":"up:kena.3.3","status":"auto","t":"upan:story/yaksha"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:kena.3.4"}],"s":"up:kena.3.4","status":"auto","t":"upan:story/yaksha"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:kena.3.5"}],"s":"up:kena.3.5","status":"auto","t":"upan:story/yaksha"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:kena.3.6"}],"s":"up:kena.3.6","status":"auto","t":"upan:story/yaksha"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:kena.3.7"}],"s":"up:kena.3.7","status":"auto","t":"upan:story/yaksha"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:kena.3.8"}],"s":"up:kena.3.8","status":"auto","t":"upan:story/yaksha"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:kena.3.9"}],"s":"up:kena.3.9","status":"auto","t":"upan:story/yaksha"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:kena.4.1"}],"s":"up:kena.4.1","status":"auto","t":"upan:story/yaksha"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:kena.4.2"}],"s":"up:kena.4.2","status":"auto","t":"upan:story/yaksha"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:kena.4.3"}],"s":"up:kena.4.3","status":"auto","t":"upan:story/yaksha"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:kena.4.4"}],"s":"up:kena.4.4","status":"auto","t":"upan:story/yaksha"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:kena.4.5"}],"s":"up:kena.4.5","status":"auto","t":"upan:story/yaksha"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:kena.4.6"}],"s":"up:kena.4.6","status":"auto","t":"upan:story/yaksha"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:kena.4.7"}],"s":"up:kena.4.7","status":"auto","t":"upan:story/yaksha"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:kena.4.8"}],"s":"up:kena.4.8","status":"auto","t":"upan:story/yaksha"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:kena.4.9"}],"s":"up:kena.4.9","status":"auto","t":"upan:story/yaksha"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:maitri.1.1"}],"s":"up:maitri.1.1","status":"auto","t":"upan:story/brihadratha"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:maitri.1.2"}],"s":"up:maitri.1.2","status":"auto","t":"upan:story/brihadratha"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:maitri.1.3"}],"s":"up:maitri.1.3","status":"auto","t":"upan:story/brihadratha"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:maitri.1.4"}],"s":"up:maitri.1.4","status":"auto","t":"upan:story/brihadratha"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:maitri.1.5"}],"s":"up:maitri.1.5","status":"auto","t":"upan:story/brihadratha"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:maitri.1.6"}],"s":"up:maitri.1.6","status":"auto","t":"upan:story/brihadratha"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:maitri.1.7"}],"s":"up:maitri.1.7","status":"auto","t":"upan:story/brihadratha"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:maitri.2.1"}],"s":"up:maitri.2.1","status":"auto","t":"upan:story/brihadratha"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:maitri.2.2"}],"s":"up:maitri.2.2","status":"auto","t":"upan:story/brihadratha"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:mandukya.1"}],"s":"up:mandukya.1","status":"auto","t":"upan:concept/om","why":"OM is all this: past, present, future and what lies beyond."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:mandukya.12"}],"s":"up:mandukya.12","status":"auto","t":"upan:concept/turiya","why":"The partless OM is the Fourth."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:mandukya.2"}],"s":"up:mandukya.2","status":"auto","t":"upan:concept/atman","why":"This Self is Brahman; it has four quarters."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:mandukya.2"}],"s":"up:mandukya.2","status":"auto","t":"upan:concept/brahman","why":"'All this is Brahman. This Self is Brahman.'"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:mandukya.2"}],"s":"up:mandukya.2","status":"auto","t":"upan:concept/mahavakya","why":"This Self is Brahman (Atharvaveda)."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:mandukya.3"}],"s":"up:mandukya.3","status":"auto","t":"upan:concept/avastha","why":"The first quarter: the waking state, knowing outward."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:mandukya.4"}],"s":"up:mandukya.4","status":"auto","t":"upan:concept/avastha","why":"The second quarter: the dream state, knowing inward."}
+{"basis":"editorial","p":"DIAGNOSES","props":{"reviewed":false,"role":"names"},"prov":[{"locus":"up:mandukya.5"}],"s":"up:mandukya.5","status":"auto","t":"upan:dilemma/overwork-rest","why":"Deep, dreamless sleep is counted among the self's states, 'full of bliss'."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:mandukya.5"}],"s":"up:mandukya.5","status":"auto","t":"upan:concept/avastha","why":"The third quarter: deep sleep, where one desires nothing and sees no dream."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:mandukya.7"}],"s":"up:mandukya.7","status":"auto","t":"upan:concept/turiya","why":"The Fourth is neither inward- nor outward-knowing; it is the Self, to be known."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:mundaka.1.1.3"}],"s":"up:mundaka.1.1.3","status":"auto","t":"upan:story/shaunaka"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:mundaka.1.1.4"}],"s":"up:mundaka.1.1.4","status":"auto","t":"upan:story/shaunaka"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:mundaka.1.1.4"}],"s":"up:mundaka.1.1.4","status":"auto","t":"upan:concept/para-vidya","why":"Two kinds of knowledge are to be known, the higher and the lower."}
+{"basis":"editorial","p":"DIAGNOSES","props":{"reviewed":false,"role":"names"},"prov":[{"locus":"up:mundaka.1.1.5"}],"s":"up:mundaka.1.1.5","status":"auto","t":"upan:dilemma/information-without-wisdom","why":"Even the Vedas are counted as the lower knowledge."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:mundaka.1.1.5"}],"s":"up:mundaka.1.1.5","status":"auto","t":"upan:story/shaunaka"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:mundaka.1.1.5"}],"s":"up:mundaka.1.1.5","status":"auto","t":"upan:concept/akshara","why":"The higher knowledge is that by which the Imperishable is known."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:mundaka.1.1.5"}],"s":"up:mundaka.1.1.5","status":"auto","t":"upan:concept/apara-vidya","why":"The four Vedas and the six auxiliary sciences are counted as the lower knowledge."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:mundaka.1.1.5"}],"s":"up:mundaka.1.1.5","status":"auto","t":"upan:concept/para-vidya","why":"The higher is that by which the imperishable is attained."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:mundaka.1.1.6"}],"s":"up:mundaka.1.1.6","status":"auto","t":"upan:story/shaunaka"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:mundaka.1.1.7"}],"s":"up:mundaka.1.1.7","status":"auto","t":"upan:concept/srshti","why":"As a spider spins out and draws in its thread, so the universe arises from the Imperishable."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:mundaka.1.2.11"}],"s":"up:mundaka.1.2.11","status":"auto","t":"upan:concept/shraddha","why":"Those who live in the forest with austerity and faith go by the sun's door."}
+{"basis":"editorial","p":"DIAGNOSES","props":{"reviewed":false,"role":"remedies"},"prov":[{"locus":"up:mundaka.1.2.12"}],"s":"up:mundaka.1.2.12","status":"auto","t":"upan:dilemma/ego-inflation","why":"Examine the worlds won by works before committing yourself to them."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:mundaka.1.2.12"}],"s":"up:mundaka.1.2.12","status":"auto","t":"upan:concept/acharya","why":"Approach, fuel in hand, a teacher learned in the Veda and established in Brahman."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:mundaka.1.2.12"}],"s":"up:mundaka.1.2.12","status":"auto","t":"upan:concept/vairagya","why":"Seeing the worlds won by works, let the seeker grow weary of them."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:mundaka.1.2.12"}],"s":"up:mundaka.1.2.12","status":"auto","t":"upan:concept/viveka","why":"Having examined the worlds won by works, the seeker turns away from them."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:mundaka.1.2.7"}],"s":"up:mundaka.1.2.7","status":"auto","t":"upan:concept/yajna","why":"These boats of sacrifice are unsafe."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:mundaka.1.2.8"}],"s":"up:mundaka.1.2.8","status":"auto","t":"upan:concept/avidya","why":"The same verse, repeated in the Muṇḍaka."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:mundaka.2.1.10"}],"s":"up:mundaka.2.1.10","status":"auto","t":"upan:concept/guha","why":"Who knows it set in the cave cuts the knot of ignorance here."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:mundaka.2.1.10"}],"s":"up:mundaka.2.1.10","status":"auto","t":"upan:concept/purusha","why":"The Person is all this: work, austerity, Brahman, the highest immortal."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:mundaka.2.2.4"}],"s":"up:mundaka.2.2.4","status":"auto","t":"upan:concept/om","why":"OM is the bow, the self the arrow, Brahman the target."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:mundaka.3.1.1"}],"s":"up:mundaka.3.1.1","status":"auto","t":"upan:concept/bhoktr","why":"One bird eats the sweet fruit."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:mundaka.3.1.1"}],"s":"up:mundaka.3.1.1","status":"auto","t":"upan:concept/sakshin","why":"The other bird, not eating, looks on."}
+{"basis":"editorial","p":"DIAGNOSES","props":{"reviewed":false,"role":"names"},"prov":[{"locus":"up:mundaka.3.1.2"}],"s":"up:mundaka.3.1.2","status":"auto","t":"upan:dilemma/chomparison-anxiety","why":"On the same tree the self, deluded and powerless, grieves; when it sees the other, the Lord, it is freed from sorrow."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:mundaka.3.1.2"}],"s":"up:mundaka.3.1.2","status":"auto","t":"upan:concept/bhoktr","why":"Sunk on the same tree, the person grieves, deluded by helplessness."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:mundaka.3.1.2"}],"s":"up:mundaka.3.1.2","status":"auto","t":"upan:concept/sakshin","why":"When the grieving bird sees the other, the Lord, its sorrow ends."}
+{"basis":"editorial","p":"DIAGNOSES","props":{"reviewed":false,"role":"remedies"},"prov":[{"locus":"up:mundaka.3.1.6"}],"s":"up:mundaka.3.1.6","status":"auto","t":"upan:dilemma/fabrichated-authority","why":"Truth alone triumphs, not untruth."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:mundaka.3.1.6"}],"s":"up:mundaka.3.1.6","status":"auto","t":"upan:concept/anrta","why":"Untruth does not triumph."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:mundaka.3.1.6"}],"s":"up:mundaka.3.1.6","status":"auto","t":"upan:concept/satya","why":"Truth alone triumphs, not untruth; by truth the path to the divine is laid."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:mundaka.3.2.6"}],"s":"up:mundaka.3.2.6","status":"auto","t":"upan:concept/tyaga","why":"The seekers, purified by renunciation and yoga, reach the worlds of Brahman."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:mundaka.3.2.8"}],"s":"up:mundaka.3.2.8","status":"auto","t":"upan:concept/moksha","why":"As rivers lose name and form in the sea, the wise one, freed, reaches the Person."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:prashna.1.1"}],"s":"up:prashna.1.1","status":"auto","t":"upan:story/pippalada"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:prashna.1.10"}],"s":"up:prashna.1.10","status":"auto","t":"upan:concept/two-paths","why":"By the northern path, seeking the Self, they win the sun and do not return."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:prashna.1.11"}],"s":"up:prashna.1.11","status":"auto","t":"upan:story/pippalada"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:prashna.1.2"}],"s":"up:prashna.1.2","status":"auto","t":"upan:story/pippalada"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:prashna.1.3"}],"s":"up:prashna.1.3","status":"auto","t":"upan:story/pippalada"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:prashna.2.1"}],"s":"up:prashna.2.1","status":"auto","t":"upan:story/pippalada"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:prashna.3.1"}],"s":"up:prashna.3.1","status":"auto","t":"upan:story/pippalada"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:prashna.3.1"}],"s":"up:prashna.3.1","status":"auto","t":"upan:concept/prana","why":"Kausalya asks where prāṇa comes from and how it enters the body."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:prashna.4.1"}],"s":"up:prashna.4.1","status":"auto","t":"upan:story/pippalada"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:prashna.5.1"}],"s":"up:prashna.5.1","status":"auto","t":"upan:story/pippalada"}
+{"basis":"editorial","p":"DIAGNOSES","props":{"reviewed":false,"role":"names"},"prov":[{"locus":"up:prashna.6.1"}],"s":"up:prashna.6.1","status":"auto","t":"upan:dilemma/fabrichated-authority","why":"Sukeśa would rather say 'I do not know' than speak untruth, which withers a person to the root."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:prashna.6.1"}],"s":"up:prashna.6.1","status":"auto","t":"upan:story/pippalada"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:prashna.6.1"}],"s":"up:prashna.6.1","status":"auto","t":"upan:story/sukesha"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:prashna.6.1"}],"s":"up:prashna.6.1","status":"auto","t":"upan:concept/anrta","why":"Sukeśa would rather say 'I do not know' than speak untruth, which withers a person to the root."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:prashna.6.2"}],"s":"up:prashna.6.2","status":"auto","t":"upan:story/pippalada"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:prashna.6.3"}],"s":"up:prashna.6.3","status":"auto","t":"upan:story/pippalada"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:prashna.6.4"}],"s":"up:prashna.6.4","status":"auto","t":"upan:story/pippalada"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:prashna.6.5"}],"s":"up:prashna.6.5","status":"auto","t":"upan:story/pippalada"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:shvetashvatara.1.8"}],"s":"up:shvetashvatara.1.8","status":"auto","t":"upan:concept/moksha","why":"Knowing God, one is freed from all fetters."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:shvetashvatara.2.8"}],"s":"up:shvetashvatara.2.8","status":"auto","t":"upan:concept/yoga","why":"Holding the body steady, upper part erect, let the wise one cross the fearful streams."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:shvetashvatara.3.2"}],"s":"up:shvetashvatara.3.2","status":"auto","t":"upan:concept/rudra","why":"Rudra is one; they do not admit a second."}
+{"basis":"text","p":"PARALLEL","props":{"kind":"parallel"},"prov":[{"locus":"up:katha.1.2.20"},{"locus":"up:shvetashvatara.3.20"}],"s":"up:shvetashvatara.3.20","status":"auto","t":"up:katha.1.2.20","why":"‘Smaller than the small, greater than the great.’"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:shvetashvatara.3.4"}],"s":"up:shvetashvatara.3.4","status":"auto","t":"upan:concept/hiranyagarbha","why":"He who saw Hiraṇyagarbha born: may he endow us with clear understanding."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:shvetashvatara.3.5"}],"s":"up:shvetashvatara.3.5","status":"auto","t":"upan:concept/rudra","why":"Your form, Rudra, which is auspicious, not terrible."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:shvetashvatara.3.8"}],"s":"up:shvetashvatara.3.8","status":"auto","t":"upan:concept/purusha","why":"I know that great Person, sun-coloured, beyond darkness."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:shvetashvatara.4.10"}],"s":"up:shvetashvatara.4.10","status":"auto","t":"upan:concept/maya","why":"Know nature as māyā, and the great Lord as the wielder of māyā."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:shvetashvatara.4.11"}],"s":"up:shvetashvatara.4.11","status":"auto","t":"upan:concept/ishvara","why":"He who rules over every womb, in whom all this comes together and dissolves."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:shvetashvatara.4.12"}],"s":"up:shvetashvatara.4.12","status":"auto","t":"upan:concept/hiranyagarbha","why":"He who saw Hiraṇyagarbha being born."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:shvetashvatara.4.21"}],"s":"up:shvetashvatara.4.21","status":"auto","t":"upan:concept/rudra","why":"Rudra, with your gracious face protect me always."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:shvetashvatara.4.3"}],"s":"up:shvetashvatara.4.3","status":"auto","t":"upan:concept/ishvara","why":"You are woman, you are man, the youth and the maiden, the old man tottering with a staff."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:shvetashvatara.4.4"}],"s":"up:shvetashvatara.4.4","status":"auto","t":"upan:concept/ishvara","why":"You are the dark-blue bird, the green parrot with red eyes, the thundercloud, the seasons and the seas."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:shvetashvatara.4.5"}],"s":"up:shvetashvatara.4.5","status":"auto","t":"upan:concept/guna","why":"The one unborn, red, white and black, who brings forth many creatures like herself."}
+{"basis":"text","p":"PARALLEL","props":{"kind":"identical"},"prov":[{"locus":"up:mundaka.3.1.1"},{"locus":"up:shvetashvatara.4.6"}],"s":"up:shvetashvatara.4.6","status":"auto","t":"up:mundaka.3.1.1","why":"The two birds on one tree, in both the Śvetāśvatara and the Muṇḍaka."}
+{"basis":"text","p":"PARALLEL","props":{"kind":"identical"},"prov":[{"locus":"up:mundaka.3.1.2"},{"locus":"up:shvetashvatara.4.7"}],"s":"up:shvetashvatara.4.7","status":"auto","t":"up:mundaka.3.1.2","why":"The bird that grieves until it sees the other, the Lord."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:shvetashvatara.5.10"}],"s":"up:shvetashvatara.5.10","status":"auto","t":"upan:concept/ishvara","why":"It is neither woman nor man nor neuter: it takes whatever body it enters."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:shvetashvatara.5.7"}],"s":"up:shvetashvatara.5.7","status":"auto","t":"upan:concept/guna","why":"Bound to the qualities, the doer enjoys the fruit of what he does."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:shvetashvatara.6.11"}],"s":"up:shvetashvatara.6.11","status":"auto","t":"upan:concept/ishvara","why":"The one God, hidden in all beings, all-pervading, the inner Self of all."}
+{"basis":"text","p":"PARALLEL","props":{"kind":"identical"},"prov":[{"locus":"up:katha.2.2.15"},{"locus":"up:shvetashvatara.6.14"}],"s":"up:shvetashvatara.6.14","status":"auto","t":"up:katha.2.2.15","why":"‘There the sun does not shine, nor moon nor stars.’"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:shvetashvatara.6.21"}],"s":"up:shvetashvatara.6.21","status":"auto","t":"upan:concept/prasada","why":"By the power of austerity and the grace of God, the sage Śvetāśvatara knew Brahman."}
+{"basis":"editorial","p":"DIAGNOSES","props":{"reviewed":false,"role":"remedies"},"prov":[{"locus":"up:taittiriya.1.11"}],"s":"up:taittiriya.1.11","status":"auto","t":"upan:dilemma/family-pressure","why":"Treat mother and father as gods; and follow only the blameless deeds, not the others."}
+{"basis":"editorial","p":"DIAGNOSES","props":{"reviewed":false,"role":"remedies"},"prov":[{"locus":"up:taittiriya.1.11"}],"s":"up:taittiriya.1.11","status":"auto","t":"upan:dilemma/outsourching-judgment","why":"Even the teacher says: follow our good conduct, not the rest. Judgment stays with the student."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:taittiriya.1.11"}],"s":"up:taittiriya.1.11","status":"auto","t":"upan:concept/grhastha","why":"Do not cut the line of offspring."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:taittiriya.1.11"}],"s":"up:taittiriya.1.11","status":"auto","t":"upan:concept/rta-dharma","why":"Speak the truth; practise dharma."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:taittiriya.1.11"}],"s":"up:taittiriya.1.11","status":"auto","t":"upan:concept/satya","why":"The teacher's parting instruction begins: speak the truth."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:taittiriya.1.11"}],"s":"up:taittiriya.1.11","status":"auto","t":"upan:concept/shraddha","why":"Give with faith; do not give without faith."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:taittiriya.1.11"}],"s":"up:taittiriya.1.11","status":"auto","t":"upan:concept/svadhyaya","why":"'Do not neglect your own study.'"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:taittiriya.1.9"}],"s":"up:taittiriya.1.9","status":"auto","t":"upan:concept/rta-dharma","why":"Order, with study and teaching; truth, with study and teaching."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:taittiriya.1.9"}],"s":"up:taittiriya.1.9","status":"auto","t":"upan:concept/svadhyaya","why":"Every virtue is listed together with 'study and teaching'."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:taittiriya.2.1"}],"s":"up:taittiriya.2.1","status":"auto","t":"upan:concept/brahman","why":"'Brahman is truth, knowledge, infinite.'"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:taittiriya.2.1"}],"s":"up:taittiriya.2.1","status":"auto","t":"upan:concept/guha","why":"Who knows Brahman as hidden in the cave, in the highest space."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:taittiriya.2.1"}],"s":"up:taittiriya.2.1","status":"auto","t":"upan:concept/panchakosha","why":"The person made of the essence of food."}
+{"basis":"editorial","p":"DIAGNOSES","props":{"reviewed":false,"role":"names"},"prov":[{"locus":"up:taittiriya.2.2"}],"s":"up:taittiriya.2.2","status":"auto","t":"upan:dilemma/overwork-rest","why":"From food are beings born and by food they live: the body is the first sheath of the self."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:taittiriya.2.2"}],"s":"up:taittiriya.2.2","status":"auto","t":"upan:concept/panchakosha","why":"Within it, the self made of breath."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:taittiriya.2.3"}],"s":"up:taittiriya.2.3","status":"auto","t":"upan:concept/panchakosha","why":"Within that, the self made of mind."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:taittiriya.2.4"}],"s":"up:taittiriya.2.4","status":"auto","t":"upan:concept/panchakosha","why":"Within that, the self made of understanding."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:taittiriya.2.4"}],"s":"up:taittiriya.2.4","status":"auto","t":"upan:concept/vach","why":"From which words turn back with the mind, not reaching it."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:taittiriya.2.5"}],"s":"up:taittiriya.2.5","status":"auto","t":"upan:concept/panchakosha","why":"Within that, the self made of bliss."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:taittiriya.2.6"}],"s":"up:taittiriya.2.6","status":"auto","t":"upan:concept/srshti","why":"He desired: may I be many."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:taittiriya.2.7"}],"s":"up:taittiriya.2.7","status":"auto","t":"upan:concept/sat","why":"In the beginning this was non-being; from it being was born."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:taittiriya.2.8"}],"s":"up:taittiriya.2.8","status":"auto","t":"upan:concept/ananda","why":"The measure of bliss: a hundred human joys are one joy of the gandharvas…"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:taittiriya.2.9"}],"s":"up:taittiriya.2.9","status":"auto","t":"upan:concept/abhaya","why":"Knowing the bliss of Brahman, one fears nothing."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:taittiriya.2.9"}],"s":"up:taittiriya.2.9","status":"auto","t":"upan:concept/ananda","why":"One who knows the bliss of Brahman fears nothing."}
+{"basis":"editorial","p":"DIAGNOSES","props":{"reviewed":false,"role":"remedies"},"prov":[{"locus":"up:taittiriya.3.1"}],"s":"up:taittiriya.3.1","status":"auto","t":"upan:dilemma/outsourching-judgment","why":"Varuṇa does not decide for Bhṛgu; he gives clues and sends him to inquire."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:taittiriya.3.1"}],"s":"up:taittiriya.3.1","status":"auto","t":"upan:story/bhrigu"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:taittiriya.3.1"}],"s":"up:taittiriya.3.1","status":"auto","t":"upan:concept/tapas","why":"Bhṛgu asks his father to teach him Brahman; he is given clues and told to seek, and he undertakes tapas."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:taittiriya.3.10"}],"s":"up:taittiriya.3.10","status":"auto","t":"upan:concept/anna","why":"I am food, I am food, I am food; I am the eater of food."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:taittiriya.3.2"}],"s":"up:taittiriya.3.2","status":"auto","t":"upan:story/bhrigu"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:taittiriya.3.2"}],"s":"up:taittiriya.3.2","status":"auto","t":"upan:concept/anna","why":"Bhṛgu knew food as Brahman."}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:taittiriya.3.2"}],"s":"up:taittiriya.3.2","status":"auto","t":"upan:concept/tapas","why":"Bhṛgu reaches a first answer, returns, and is told again: seek to know Brahman by tapas."}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:taittiriya.3.3"}],"s":"up:taittiriya.3.3","status":"auto","t":"upan:story/bhrigu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:taittiriya.3.4"}],"s":"up:taittiriya.3.4","status":"auto","t":"upan:story/bhrigu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:taittiriya.3.5"}],"s":"up:taittiriya.3.5","status":"auto","t":"upan:story/bhrigu"}
+{"basis":"text","p":"IN_STORY","prov":[{"locus":"up:taittiriya.3.6"}],"s":"up:taittiriya.3.6","status":"auto","t":"upan:story/bhrigu"}
+{"basis":"editorial","p":"TEACHES","props":{"reviewed":false},"prov":[{"locus":"up:taittiriya.3.6"}],"s":"up:taittiriya.3.6","status":"auto","t":"upan:concept/ananda","why":"Bhṛgu knew bliss as Brahman."}

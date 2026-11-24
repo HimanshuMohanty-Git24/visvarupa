@@ -1,0 +1,2549 @@
+{
+  "contract": "visvarupa.aliases/1",
+  "entities": [
+    {
+      "aliases": [],
+      "class": "dharma",
+      "id": "ram:concept/dharma",
+      "kind": "concept",
+      "label": "Dharma"
+    },
+    {
+      "aliases": [],
+      "class": "dharma",
+      "id": "ram:concept/rajadharma",
+      "kind": "concept",
+      "label": "Rājadharma"
+    },
+    {
+      "aliases": [],
+      "class": "ethics",
+      "id": "ram:concept/satya",
+      "kind": "concept",
+      "label": "Satya"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Kinsukas",
+          "lang": "en",
+          "t": "gloss-name"
+        }
+      ],
+      "id": "ram:group/kimshukas",
+      "kind": "group",
+      "label": "Kiṃśukas",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "किंशुक"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Pushkara",
+          "lang": "en",
+          "t": "gloss-name"
+        }
+      ],
+      "id": "ram:group/pushkaras",
+      "kind": "group",
+      "label": "Puṣkaras",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "पुष्कर"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Rākṣasāḥ",
+          "t": "epithet"
+        },
+        {
+          "a": "Yātudhānāḥ",
+          "t": "epithet"
+        },
+        {
+          "a": "Niśācarāḥ",
+          "t": "epithet"
+        }
+      ],
+      "class": "people",
+      "id": "ram:group/rakshasas",
+      "kind": "group",
+      "label": "Rākṣasas"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Vānarāḥ",
+          "t": "epithet"
+        },
+        {
+          "a": "Plavaṅgamāḥ",
+          "t": "epithet"
+        },
+        {
+          "a": "Kapayaḥ",
+          "t": "epithet"
+        }
+      ],
+      "class": "people",
+      "id": "ram:group/vanaras",
+      "kind": "group",
+      "label": "Vānaras"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Ikṣvāku",
+          "ambiguous": true,
+          "t": "epithet"
+        },
+        {
+          "a": "Aikṣvāka",
+          "ambiguous": true,
+          "t": "epithet"
+        }
+      ],
+      "class": "vamsha",
+      "id": "ram:lineage/ikshvaku",
+      "kind": "lineage",
+      "label": "Ikṣvākuvaṃśa"
+    },
+    {
+      "aliases": [],
+      "class": "vamsha",
+      "id": "ram:lineage/raghu-lineage",
+      "kind": "lineage",
+      "label": "Raghuvaṃśa"
+    },
+    {
+      "aliases": [],
+      "id": "ram:object/agneya",
+      "kind": "object",
+      "label": "Āgneya",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "आग्नेय"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Aindra",
+          "lang": "en",
+          "t": "gloss-name"
+        }
+      ],
+      "id": "ram:object/aimdra",
+      "kind": "object",
+      "label": "Aiṃdra",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "ऐंद्र"
+    },
+    {
+      "aliases": [],
+      "id": "ram:object/aishika",
+      "kind": "object",
+      "label": "Aiṣīka",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "ऐषीक"
+    },
+    {
+      "aliases": [],
+      "class": "jewel",
+      "id": "ram:object/anguliyaka",
+      "kind": "object",
+      "label": "Aṅgulīyaka"
+    },
+    {
+      "aliases": [],
+      "class": "astra",
+      "id": "ram:object/brahmastra",
+      "kind": "object",
+      "label": "Brahmāstra"
+    },
+    {
+      "aliases": [],
+      "class": "jewel",
+      "id": "ram:object/chudamani",
+      "kind": "object",
+      "label": "Cūḍāmaṇi"
+    },
+    {
+      "aliases": [],
+      "id": "ram:object/mali",
+      "kind": "object",
+      "label": "Mālī",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "माली"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Puṣpakavimāna",
+          "t": "epithet"
+        }
+      ],
+      "class": "vessel",
+      "id": "ram:object/pushpaka",
+      "kind": "object",
+      "label": "Puṣpaka"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Haradhanus",
+          "t": "epithet"
+        },
+        {
+          "a": "Pināka",
+          "ambiguous": true,
+          "t": "epithet"
+        }
+      ],
+      "class": "bow",
+      "id": "ram:object/shiva-bow",
+      "kind": "object",
+      "label": "Śaiva Dhanus"
+    },
+    {
+      "aliases": [],
+      "class": "human",
+      "id": "ram:person/aditi",
+      "kind": "person",
+      "label": "Aditī",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "अदिती"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Kumbhayoni",
+          "t": "epithet"
+        }
+      ],
+      "class": "rishi",
+      "id": "ram:person/agastya",
+      "kind": "person",
+      "label": "Agastya"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Pāvaka",
+          "ambiguous": true,
+          "note": "common-word",
+          "t": "epithet"
+        },
+        {
+          "a": "Hutāśana",
+          "ambiguous": true,
+          "note": "common-word",
+          "t": "epithet"
+        },
+        {
+          "a": "Vahni",
+          "ambiguous": true,
+          "note": "common-word",
+          "t": "epithet"
+        },
+        {
+          "a": "Agni",
+          "ambiguous": true,
+          "note": "common-word",
+          "t": "epithet"
+        }
+      ],
+      "class": "deva",
+      "id": "ram:person/agni",
+      "kind": "person",
+      "label": "Agni"
+    },
+    {
+      "aliases": [],
+      "class": "human",
+      "id": "ram:person/agnivarna",
+      "kind": "person",
+      "label": "Agnivarṇa",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "अग्निवर्ण"
+    },
+    {
+      "aliases": [],
+      "class": "human",
+      "id": "ram:person/ahalya",
+      "kind": "person",
+      "label": "Ahalyā"
+    },
+    {
+      "aliases": [],
+      "class": "human",
+      "id": "ram:person/aja",
+      "kind": "person",
+      "label": "Aja"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Akṣakumāra",
+          "t": "epithet"
+        }
+      ],
+      "class": "rakshasa",
+      "id": "ram:person/aksha",
+      "kind": "person",
+      "label": "Akṣa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Amvarisha",
+          "lang": "en",
+          "t": "gloss-name"
+        }
+      ],
+      "class": "human",
+      "id": "ram:person/ambarisha",
+      "kind": "person",
+      "label": "Aṃbarīṣa",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "अंबरीष"
+    },
+    {
+      "aliases": [],
+      "class": "human",
+      "id": "ram:person/anaranya",
+      "kind": "person",
+      "label": "Anaraṇya",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "अनरण्य"
+    },
+    {
+      "aliases": [],
+      "class": "rishi",
+      "id": "ram:person/anasuya",
+      "kind": "person",
+      "label": "Anasūyā"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Vāliputra",
+          "t": "epithet"
+        },
+        {
+          "a": "Vālisuta",
+          "t": "epithet"
+        },
+        {
+          "a": "Aṅgada",
+          "ambiguous": true,
+          "note": "common-word",
+          "t": "epithet"
+        }
+      ],
+      "class": "vanara",
+      "id": "ram:person/angada",
+      "kind": "person",
+      "label": "Aṅgada"
+    },
+    {
+      "aliases": [],
+      "class": "vanara",
+      "id": "ram:person/anjana",
+      "kind": "person",
+      "label": "Añjanā"
+    },
+    {
+      "aliases": [],
+      "class": "human",
+      "id": "ram:person/arjuna",
+      "kind": "person",
+      "label": "Arjuna",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "अर्जुन"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Asamanja",
+          "lang": "en",
+          "t": "gloss-name"
+        }
+      ],
+      "class": "human",
+      "id": "ram:person/asamamja",
+      "kind": "person",
+      "label": "Asamaṃja",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "असमंज"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Kekayarāja",
+          "t": "epithet"
+        }
+      ],
+      "class": "human",
+      "id": "ram:person/ashvapati",
+      "kind": "person",
+      "label": "Aśvapati"
+    },
+    {
+      "aliases": [],
+      "class": "rakshasa",
+      "id": "ram:person/atikaya",
+      "kind": "person",
+      "label": "Atikāya"
+    },
+    {
+      "aliases": [],
+      "class": "rishi",
+      "id": "ram:person/atri",
+      "kind": "person",
+      "label": "Atri"
+    },
+    {
+      "aliases": [],
+      "class": "human",
+      "id": "ram:person/bhagiratha",
+      "kind": "person",
+      "label": "Bhagīratha"
+    },
+    {
+      "aliases": [],
+      "class": "rishi",
+      "id": "ram:person/bharadvaja",
+      "kind": "person",
+      "label": "Bharadvāja"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Kaikeyīsuta",
+          "t": "epithet"
+        },
+        {
+          "a": "Kaikeyīputra",
+          "t": "epithet"
+        },
+        {
+          "a": "Rāghava",
+          "ambiguous": true,
+          "t": "epithet",
+          "w": 0.05
+        },
+        {
+          "a": "Kaikeya",
+          "ambiguous": true,
+          "t": "epithet"
+        }
+      ],
+      "class": "human",
+      "id": "ram:person/bharata",
+      "kind": "person",
+      "label": "Bharata"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Pitāmaha",
+          "ambiguous": true,
+          "t": "epithet"
+        },
+        {
+          "a": "Prajāpati",
+          "ambiguous": true,
+          "t": "epithet"
+        },
+        {
+          "a": "Svayambhū",
+          "t": "epithet"
+        },
+        {
+          "a": "Caturmukha",
+          "t": "epithet"
+        }
+      ],
+      "class": "deva",
+      "id": "ram:person/brahma",
+      "kind": "person",
+      "label": "Brahmā"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Vrihadratha",
+          "lang": "en",
+          "t": "gloss-name"
+        }
+      ],
+      "class": "human",
+      "id": "ram:person/brihadratha",
+      "kind": "person",
+      "label": "Bṛhadratha",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "बृहद्रथ"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Vrihaspati",
+          "lang": "en",
+          "t": "gloss-name"
+        }
+      ],
+      "class": "human",
+      "id": "ram:person/brihaspati",
+      "kind": "person",
+      "label": "Bṛhaspati",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "बृहस्पति"
+    },
+    {
+      "aliases": [],
+      "class": "vanara",
+      "id": "ram:person/dadhimukha",
+      "kind": "person",
+      "label": "Dadhimukha",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "दधिमुख"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Aja-putra",
+          "t": "epithet",
+          "tradition": "later"
+        },
+        {
+          "a": "Rāghava",
+          "ambiguous": true,
+          "t": "epithet"
+        },
+        {
+          "a": "Aikṣvāka",
+          "ambiguous": true,
+          "t": "epithet"
+        },
+        {
+          "a": "Kosalendra",
+          "ambiguous": true,
+          "t": "epithet"
+        }
+      ],
+      "class": "human",
+      "id": "ram:person/dasharatha",
+      "kind": "person",
+      "label": "Daśaratha"
+    },
+    {
+      "aliases": [],
+      "class": "human",
+      "id": "ram:person/dilipa",
+      "kind": "person",
+      "label": "Dilīpa",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "दिलीप"
+    },
+    {
+      "aliases": [],
+      "class": "human",
+      "id": "ram:person/diti",
+      "kind": "person",
+      "label": "Diti",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "दिति"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Dunduvi",
+          "lang": "en",
+          "t": "gloss-name"
+        }
+      ],
+      "class": "human",
+      "id": "ram:person/dumdubhi",
+      "kind": "person",
+      "label": "Duṃdubhi",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "दुंदुभि"
+    },
+    {
+      "aliases": [],
+      "class": "rakshasa",
+      "id": "ram:person/dushana",
+      "kind": "person",
+      "label": "Dūṣaṇa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Dwivida",
+          "lang": "en",
+          "t": "gloss-name"
+        }
+      ],
+      "class": "human",
+      "id": "ram:person/dvivida",
+      "kind": "person",
+      "label": "Dvivida",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "द्विविद"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Gandharbas",
+          "lang": "en",
+          "t": "gloss-name"
+        }
+      ],
+      "class": "rakshasa",
+      "id": "ram:person/gamdharva",
+      "kind": "person",
+      "label": "Gaṃdharva",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "गंधर्व"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Gandharbi",
+          "lang": "en",
+          "t": "gloss-name"
+        }
+      ],
+      "class": "deva",
+      "id": "ram:person/gamdharvi",
+      "kind": "person",
+      "label": "Gaṃdharvī",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "गंधर्वी"
+    },
+    {
+      "aliases": [],
+      "class": "human",
+      "id": "ram:person/gargya",
+      "kind": "person",
+      "label": "Gārgya",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "गार्ग्य"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Vainateya",
+          "t": "epithet"
+        },
+        {
+          "a": "Suparṇa",
+          "t": "epithet"
+        }
+      ],
+      "class": "garuda",
+      "id": "ram:person/garuda",
+      "kind": "person",
+      "label": "Garuḍa"
+    },
+    {
+      "aliases": [],
+      "class": "rishi",
+      "id": "ram:person/gautama",
+      "kind": "person",
+      "label": "Gautama"
+    },
+    {
+      "aliases": [],
+      "class": "human",
+      "id": "ram:person/gavaya",
+      "kind": "person",
+      "label": "Gavaya",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "गवय"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Golava",
+          "lang": "en",
+          "t": "gloss-name"
+        }
+      ],
+      "class": "human",
+      "id": "ram:person/golabha",
+      "kind": "person",
+      "label": "Golabha",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "गोलभ"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Niṣādarāja",
+          "t": "epithet"
+        },
+        {
+          "a": "Naiṣāda",
+          "ambiguous": true,
+          "t": "epithet"
+        }
+      ],
+      "class": "human",
+      "id": "ram:person/guha",
+      "kind": "person",
+      "label": "Guha"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Hanumān",
+          "t": "epithet"
+        },
+        {
+          "a": "Māruti",
+          "ambiguous": true,
+          "t": "epithet"
+        },
+        {
+          "a": "Āñjaneya",
+          "t": "epithet"
+        },
+        {
+          "a": "Vāyuputra",
+          "ambiguous": true,
+          "t": "epithet"
+        },
+        {
+          "a": "Pavanātmaja",
+          "t": "epithet"
+        },
+        {
+          "a": "Anilātmaja",
+          "t": "epithet"
+        },
+        {
+          "a": "Vāyusuta",
+          "t": "epithet"
+        },
+        {
+          "a": "Mārutātmaja",
+          "t": "epithet"
+        }
+      ],
+      "class": "vanara",
+      "id": "ram:person/hanumat",
+      "kind": "person",
+      "label": "Hanūmat"
+    },
+    {
+      "aliases": [],
+      "class": "human",
+      "id": "ram:person/heti",
+      "kind": "person",
+      "label": "Hetī",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "हेती"
+    },
+    {
+      "aliases": [],
+      "class": "human",
+      "id": "ram:person/ikshvaku-king",
+      "kind": "person",
+      "label": "Ikṣvāku"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Śakra",
+          "t": "epithet"
+        },
+        {
+          "a": "Vāsava",
+          "t": "epithet"
+        },
+        {
+          "a": "Maghavan",
+          "t": "epithet"
+        },
+        {
+          "a": "Purandara",
+          "t": "epithet"
+        },
+        {
+          "a": "Devarāja",
+          "ambiguous": true,
+          "t": "epithet"
+        },
+        {
+          "a": "Sahasrākṣa",
+          "t": "epithet"
+        },
+        {
+          "a": "Pākaśāsana",
+          "t": "epithet"
+        },
+        {
+          "a": "Śacīpati",
+          "t": "epithet"
+        }
+      ],
+      "class": "deva",
+      "id": "ram:person/indra",
+      "kind": "person",
+      "label": "Indra"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Meghanāda",
+          "t": "epithet"
+        },
+        {
+          "a": "Rāvaṇi",
+          "t": "epithet"
+        },
+        {
+          "a": "Śakrajit",
+          "t": "epithet"
+        }
+      ],
+      "class": "rakshasa",
+      "id": "ram:person/indrajit",
+      "kind": "person",
+      "label": "Indrajit"
+    },
+    {
+      "aliases": [],
+      "class": "human",
+      "id": "ram:person/jamadagni",
+      "kind": "person",
+      "label": "Jāmadagni",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "जामदग्नि"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Jāmbavān",
+          "t": "epithet"
+        },
+        {
+          "a": "Ṛkṣarāja",
+          "t": "epithet"
+        }
+      ],
+      "class": "riksha",
+      "id": "ram:person/jambavat",
+      "kind": "person",
+      "label": "Jāmbavat"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Videharāja",
+          "t": "epithet"
+        },
+        {
+          "a": "Maithila",
+          "ambiguous": true,
+          "t": "epithet"
+        },
+        {
+          "a": "Vaideha",
+          "ambiguous": true,
+          "t": "epithet"
+        }
+      ],
+      "class": "human",
+      "id": "ram:person/janaka",
+      "kind": "person",
+      "label": "Janaka"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Jaṭāyu",
+          "t": "epithet"
+        },
+        {
+          "a": "Gṛdhrarāja",
+          "ambiguous": true,
+          "t": "epithet"
+        }
+      ],
+      "class": "bird",
+      "id": "ram:person/jatayus",
+      "kind": "person",
+      "label": "Jaṭāyus"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Danu",
+          "ambiguous": true,
+          "t": "epithet"
+        }
+      ],
+      "class": "rakshasa",
+      "id": "ram:person/kabandha",
+      "kind": "person",
+      "label": "Kabandha"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Kekayī",
+          "t": "epithet"
+        },
+        {
+          "a": "Kaikeya",
+          "ambiguous": true,
+          "t": "epithet"
+        }
+      ],
+      "class": "human",
+      "id": "ram:person/kaikeyi",
+      "kind": "person",
+      "label": "Kaikeyī"
+    },
+    {
+      "aliases": [],
+      "class": "rakshasa",
+      "id": "ram:person/kalanemi",
+      "kind": "person",
+      "label": "Kālanemi"
+    },
+    {
+      "aliases": [],
+      "class": "human",
+      "id": "ram:person/kapila",
+      "kind": "person",
+      "label": "Kapila",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "कपिल"
+    },
+    {
+      "aliases": [],
+      "class": "human",
+      "id": "ram:person/kardama",
+      "kind": "person",
+      "label": "Kardama",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "कर्दम"
+    },
+    {
+      "aliases": [],
+      "class": "human",
+      "id": "ram:person/kausalya",
+      "kind": "person",
+      "label": "Kausalyā"
+    },
+    {
+      "aliases": [],
+      "class": "human",
+      "id": "ram:person/kekaya",
+      "kind": "person",
+      "label": "Kekaya",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "केकय"
+    },
+    {
+      "aliases": [],
+      "class": "vanara",
+      "id": "ram:person/kesarin",
+      "kind": "person",
+      "label": "Kesarin"
+    },
+    {
+      "aliases": [],
+      "class": "rakshasa",
+      "id": "ram:person/khara",
+      "kind": "person",
+      "label": "Khara"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Kinnari",
+          "lang": "en",
+          "t": "gloss-name"
+        }
+      ],
+      "class": "human",
+      "id": "ram:person/kinnari",
+      "kind": "person",
+      "label": "Kinnarī",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "किन्नरी"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Kirtiratha",
+          "lang": "en",
+          "t": "gloss-name"
+        }
+      ],
+      "class": "human",
+      "id": "ram:person/kirtirata",
+      "kind": "person",
+      "label": "Kīrtirāta",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "कीर्तिरात"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Vaiśravaṇa",
+          "t": "epithet"
+        },
+        {
+          "a": "Dhanada",
+          "t": "epithet"
+        }
+      ],
+      "class": "deva",
+      "id": "ram:person/kubera",
+      "kind": "person",
+      "label": "Kubera"
+    },
+    {
+      "aliases": [],
+      "class": "rakshasa",
+      "id": "ram:person/kumbhakarna",
+      "kind": "person",
+      "label": "Kumbhakarṇa"
+    },
+    {
+      "aliases": [],
+      "class": "human",
+      "id": "ram:person/kumuda",
+      "kind": "person",
+      "label": "Kumuda",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "कुमुद"
+    },
+    {
+      "aliases": [],
+      "class": "human",
+      "id": "ram:person/kusha",
+      "kind": "person",
+      "label": "Kuśa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Saumitri",
+          "ambiguous": true,
+          "t": "epithet",
+          "w": 0.95
+        },
+        {
+          "a": "Rāghava",
+          "ambiguous": true,
+          "t": "epithet",
+          "w": 0.15
+        },
+        {
+          "a": "Kākutstha",
+          "ambiguous": true,
+          "t": "epithet",
+          "w": 0.25
+        },
+        {
+          "a": "Sumitrānandana",
+          "ambiguous": true,
+          "t": "epithet"
+        }
+      ],
+      "class": "human",
+      "id": "ram:person/lakshmana",
+      "kind": "person",
+      "label": "Lakṣmaṇa"
+    },
+    {
+      "aliases": [],
+      "class": "human",
+      "id": "ram:person/lava",
+      "kind": "person",
+      "label": "Lava"
+    },
+    {
+      "aliases": [],
+      "class": "human",
+      "id": "ram:person/maharshi",
+      "kind": "person",
+      "label": "Maharṣi",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "महर्षि"
+    },
+    {
+      "aliases": [],
+      "class": "human",
+      "id": "ram:person/mahidhraka",
+      "kind": "person",
+      "label": "Mahīdhraka",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "महीध्रक"
+    },
+    {
+      "aliases": [],
+      "class": "human",
+      "id": "ram:person/mahodara",
+      "kind": "person",
+      "label": "Mahodara",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "महोदर"
+    },
+    {
+      "aliases": [],
+      "class": "human",
+      "id": "ram:person/mahodaya",
+      "kind": "person",
+      "label": "Mahodaya",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "महोदय"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Mainda",
+          "lang": "en",
+          "t": "gloss-name"
+        }
+      ],
+      "class": "vanara",
+      "id": "ram:person/maimda",
+      "kind": "person",
+      "label": "Maiṃda",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "मैंद"
+    },
+    {
+      "aliases": [],
+      "class": "rakshasa",
+      "id": "ram:person/malyavat",
+      "kind": "person",
+      "label": "Mālyavat"
+    },
+    {
+      "aliases": [],
+      "class": "human",
+      "id": "ram:person/mandavi",
+      "kind": "person",
+      "label": "Māṇḍavī"
+    },
+    {
+      "aliases": [],
+      "class": "rakshasa",
+      "id": "ram:person/mandodari",
+      "kind": "person",
+      "label": "Mandodarī"
+    },
+    {
+      "aliases": [],
+      "class": "human",
+      "id": "ram:person/manibhadra",
+      "kind": "person",
+      "label": "Māṇibhadra",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "माणिभद्र"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Kubjā",
+          "t": "epithet"
+        }
+      ],
+      "class": "human",
+      "id": "ram:person/manthara",
+      "kind": "person",
+      "label": "Mantharā"
+    },
+    {
+      "aliases": [],
+      "class": "rakshasa",
+      "id": "ram:person/maricha",
+      "kind": "person",
+      "label": "Mārīca"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Marichi",
+          "lang": "en",
+          "t": "gloss-name"
+        }
+      ],
+      "class": "human",
+      "id": "ram:person/marichi",
+      "kind": "person",
+      "label": "Marīci",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "मरीचि"
+    },
+    {
+      "aliases": [],
+      "class": "human",
+      "id": "ram:person/maru",
+      "kind": "person",
+      "label": "Maru",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "मरु"
+    },
+    {
+      "aliases": [],
+      "class": "human",
+      "id": "ram:person/mrigi",
+      "kind": "person",
+      "label": "Mṛgī",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "मृगी"
+    },
+    {
+      "aliases": [],
+      "class": "human",
+      "id": "ram:person/nahusha",
+      "kind": "person",
+      "label": "Nahuṣa",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "नहुष"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Nairita",
+          "lang": "en",
+          "t": "gloss-name"
+        }
+      ],
+      "class": "human",
+      "id": "ram:person/nairrita",
+      "kind": "person",
+      "label": "Nairṛta",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "नैरृत"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Nala",
+          "ambiguous": true,
+          "note": "common-word",
+          "t": "epithet"
+        }
+      ],
+      "class": "vanara",
+      "id": "ram:person/nala-vanara",
+      "kind": "person",
+      "label": "Nala"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Devarṣi",
+          "ambiguous": true,
+          "t": "epithet"
+        }
+      ],
+      "class": "rishi",
+      "id": "ram:person/narada",
+      "kind": "person",
+      "label": "Nārada"
+    },
+    {
+      "aliases": [],
+      "class": "human",
+      "id": "ram:person/nikumbha",
+      "kind": "person",
+      "label": "Nikuṃbha",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "निकुंभ"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Nīla",
+          "ambiguous": true,
+          "note": "common-word",
+          "t": "epithet"
+        }
+      ],
+      "class": "vanara",
+      "id": "ram:person/nila",
+      "kind": "person",
+      "label": "Nīla"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Jāmadagnya",
+          "t": "epithet"
+        },
+        {
+          "a": "Bhārgava",
+          "ambiguous": true,
+          "t": "epithet"
+        },
+        {
+          "a": "Rāma",
+          "ambiguous": true,
+          "t": "epithet",
+          "w": 0.05
+        }
+      ],
+      "class": "human",
+      "id": "ram:person/parashurama",
+      "kind": "person",
+      "label": "Paraśurāma"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Parvas",
+          "lang": "en",
+          "t": "gloss-name"
+        }
+      ],
+      "class": "human",
+      "id": "ram:person/parva",
+      "kind": "person",
+      "label": "Parvā",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "पर्वा"
+    },
+    {
+      "aliases": [],
+      "class": "human",
+      "id": "ram:person/pracheta",
+      "kind": "person",
+      "label": "Praceta",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "प्रचेत"
+    },
+    {
+      "aliases": [],
+      "class": "human",
+      "id": "ram:person/praghasa",
+      "kind": "person",
+      "label": "Praghasā",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "प्रघसा"
+    },
+    {
+      "aliases": [],
+      "class": "rakshasa",
+      "id": "ram:person/prahasta",
+      "kind": "person",
+      "label": "Prahasta"
+    },
+    {
+      "aliases": [],
+      "class": "human",
+      "id": "ram:person/pramathi",
+      "kind": "person",
+      "label": "Pramāthī",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "प्रमाथी"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Pratindhaka",
+          "lang": "en",
+          "t": "gloss-name"
+        }
+      ],
+      "class": "human",
+      "id": "ram:person/pratimdhaka",
+      "kind": "person",
+      "label": "Pratiṃdhaka",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "प्रतिंधक"
+    },
+    {
+      "aliases": [],
+      "class": "human",
+      "id": "ram:person/raghu",
+      "kind": "person",
+      "label": "Raghu"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Rāghava",
+          "ambiguous": true,
+          "t": "epithet",
+          "w": 0.8
+        },
+        {
+          "a": "Dāśarathi",
+          "t": "epithet"
+        },
+        {
+          "a": "Kākutstha",
+          "ambiguous": true,
+          "t": "epithet",
+          "w": 0.75
+        },
+        {
+          "a": "Raghunandana",
+          "ambiguous": true,
+          "t": "epithet"
+        },
+        {
+          "a": "Raghuvara",
+          "t": "epithet"
+        },
+        {
+          "a": "Raghupati",
+          "t": "epithet"
+        },
+        {
+          "a": "Kausalyānandana",
+          "t": "epithet"
+        },
+        {
+          "a": "Kausalyāsuta",
+          "t": "epithet"
+        }
+      ],
+      "class": "human",
+      "id": "ram:person/rama",
+      "kind": "person",
+      "label": "Rāma"
+    },
+    {
+      "aliases": [],
+      "class": "human",
+      "id": "ram:person/rambha",
+      "kind": "person",
+      "label": "Raṃbha",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "रंभ"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Daśagrīva",
+          "t": "epithet"
+        },
+        {
+          "a": "Daśānana",
+          "t": "epithet"
+        },
+        {
+          "a": "Daśakaṇṭha",
+          "t": "epithet"
+        },
+        {
+          "a": "Daśāsya",
+          "t": "epithet"
+        },
+        {
+          "a": "Laṅkeśvara",
+          "ambiguous": true,
+          "t": "epithet"
+        },
+        {
+          "a": "Rākṣasendra",
+          "ambiguous": true,
+          "t": "epithet",
+          "w": 0.8
+        },
+        {
+          "a": "Paulastya",
+          "ambiguous": true,
+          "t": "epithet"
+        },
+        {
+          "a": "Rākṣasādhipa",
+          "ambiguous": true,
+          "t": "epithet"
+        },
+        {
+          "a": "Rākṣaseśvara",
+          "ambiguous": true,
+          "t": "epithet"
+        }
+      ],
+      "class": "rakshasa",
+      "id": "ram:person/ravana",
+      "kind": "person",
+      "label": "Rāvaṇa"
+    },
+    {
+      "aliases": [],
+      "class": "human",
+      "id": "ram:person/richika",
+      "kind": "person",
+      "label": "Ṛcīka",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "ऋचीक"
+    },
+    {
+      "aliases": [],
+      "class": "rishi",
+      "id": "ram:person/rishyashringa",
+      "kind": "person",
+      "label": "Ṛśyaśṛṅga"
+    },
+    {
+      "aliases": [],
+      "class": "human",
+      "id": "ram:person/rohini",
+      "kind": "person",
+      "label": "Rohiṇī",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "रोहिणी"
+    },
+    {
+      "aliases": [],
+      "class": "human",
+      "id": "ram:person/sagara",
+      "kind": "person",
+      "label": "Sagara"
+    },
+    {
+      "aliases": [],
+      "class": "human",
+      "id": "ram:person/sahadeva",
+      "kind": "person",
+      "label": "Sahadeva",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "सहदेव"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Gṛdhrarāja",
+          "ambiguous": true,
+          "t": "epithet"
+        }
+      ],
+      "class": "bird",
+      "id": "ram:person/sampati",
+      "kind": "person",
+      "label": "Sampāti"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Sāgara",
+          "ambiguous": true,
+          "t": "epithet"
+        },
+        {
+          "a": "Varuṇālaya",
+          "t": "epithet"
+        }
+      ],
+      "class": "deva",
+      "id": "ram:person/samudra",
+      "kind": "person",
+      "label": "Samudra"
+    },
+    {
+      "aliases": [],
+      "class": "rakshasa",
+      "id": "ram:person/sarama",
+      "kind": "person",
+      "label": "Saramā"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Saraswati",
+          "lang": "en",
+          "t": "gloss-name"
+        }
+      ],
+      "class": "deva",
+      "id": "ram:person/sarasvati",
+      "kind": "person",
+      "label": "Sarasvatī",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "सरस्वती"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Śramaṇī",
+          "t": "epithet"
+        }
+      ],
+      "class": "human",
+      "id": "ram:person/shabari",
+      "kind": "person",
+      "label": "Śabarī"
+    },
+    {
+      "aliases": [],
+      "class": "human",
+      "id": "ram:person/shachi",
+      "kind": "person",
+      "label": "Śacī",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "शची"
+    },
+    {
+      "aliases": [],
+      "class": "human",
+      "id": "ram:person/shambuka",
+      "kind": "person",
+      "label": "Śambūka"
+    },
+    {
+      "aliases": [],
+      "class": "human",
+      "id": "ram:person/shanta",
+      "kind": "person",
+      "label": "Śāntā"
+    },
+    {
+      "aliases": [],
+      "class": "vanara",
+      "id": "ram:person/sharabha",
+      "kind": "person",
+      "label": "Śarabha",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "शरभ"
+    },
+    {
+      "aliases": [],
+      "class": "rishi",
+      "id": "ram:person/sharabhanga",
+      "kind": "person",
+      "label": "Śarabhaṅga"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Saumitri",
+          "ambiguous": true,
+          "t": "epithet",
+          "w": 0.05
+        },
+        {
+          "a": "Sumitrānandana",
+          "ambiguous": true,
+          "t": "epithet"
+        }
+      ],
+      "class": "human",
+      "id": "ram:person/shatrughna",
+      "kind": "person",
+      "label": "Śatrughna"
+    },
+    {
+      "aliases": [],
+      "class": "human",
+      "id": "ram:person/shighraga",
+      "kind": "person",
+      "label": "Śīghraga",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "शीघ्रग"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Maheśvara",
+          "t": "epithet"
+        },
+        {
+          "a": "Mahādeva",
+          "t": "epithet"
+        },
+        {
+          "a": "Rudra",
+          "t": "epithet"
+        },
+        {
+          "a": "Śaṃkara",
+          "t": "epithet"
+        },
+        {
+          "a": "Hara",
+          "ambiguous": true,
+          "note": "common-word",
+          "t": "epithet"
+        },
+        {
+          "a": "Tryambaka",
+          "t": "epithet"
+        },
+        {
+          "a": "Paśupati",
+          "t": "epithet"
+        },
+        {
+          "a": "Śiva",
+          "ambiguous": true,
+          "note": "common-word",
+          "t": "epithet"
+        }
+      ],
+      "class": "deva",
+      "id": "ram:person/shiva",
+      "kind": "person",
+      "label": "Śiva"
+    },
+    {
+      "aliases": [],
+      "class": "human",
+      "id": "ram:person/shrutakirti",
+      "kind": "person",
+      "label": "Śrutakīrti"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Sunasepha",
+          "lang": "en",
+          "t": "gloss-name"
+        }
+      ],
+      "class": "human",
+      "id": "ram:person/shunashshepha",
+      "kind": "person",
+      "label": "Śunaśśepha",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "शुनश्शेफ"
+    },
+    {
+      "aliases": [],
+      "class": "rakshasa",
+      "id": "ram:person/shurpanakha",
+      "kind": "person",
+      "label": "Śūrpaṇakhā"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Vaidehī",
+          "t": "epithet"
+        },
+        {
+          "a": "Jānakī",
+          "t": "epithet"
+        },
+        {
+          "a": "Maithilī",
+          "t": "epithet"
+        },
+        {
+          "a": "Janakātmajā",
+          "t": "epithet"
+        },
+        {
+          "a": "Videhajā",
+          "t": "epithet"
+        },
+        {
+          "a": "Bhūmijā",
+          "t": "epithet",
+          "tradition": "later"
+        }
+      ],
+      "class": "human",
+      "id": "ram:person/sita",
+      "kind": "person",
+      "label": "Sītā"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Skanda",
+          "lang": "en",
+          "t": "gloss-name"
+        }
+      ],
+      "class": "deva",
+      "id": "ram:person/skamda",
+      "kind": "person",
+      "label": "Skaṃda",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "स्कंद"
+    },
+    {
+      "aliases": [],
+      "class": "rakshasa",
+      "id": "ram:person/subahu",
+      "kind": "person",
+      "label": "Subāhu"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Vānarendra",
+          "ambiguous": true,
+          "t": "epithet",
+          "w": 0.6
+        },
+        {
+          "a": "Harīśvara",
+          "ambiguous": true,
+          "t": "epithet"
+        },
+        {
+          "a": "Kapirāja",
+          "ambiguous": true,
+          "t": "epithet"
+        },
+        {
+          "a": "Plavagādhipa",
+          "ambiguous": true,
+          "t": "epithet"
+        },
+        {
+          "a": "Sūryaputra",
+          "t": "epithet",
+          "tradition": "later"
+        }
+      ],
+      "class": "vanara",
+      "id": "ram:person/sugriva",
+      "kind": "person",
+      "label": "Sugrīva"
+    },
+    {
+      "aliases": [],
+      "class": "rakshasa",
+      "id": "ram:person/sumalin",
+      "kind": "person",
+      "label": "Sumālin"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Sūta",
+          "ambiguous": true,
+          "t": "epithet"
+        }
+      ],
+      "class": "human",
+      "id": "ram:person/sumantra",
+      "kind": "person",
+      "label": "Sumantra"
+    },
+    {
+      "aliases": [],
+      "class": "human",
+      "id": "ram:person/sumati",
+      "kind": "person",
+      "label": "Sumati",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "सुमति"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Sunda",
+          "lang": "en",
+          "t": "gloss-name"
+        }
+      ],
+      "class": "human",
+      "id": "ram:person/sumda",
+      "kind": "person",
+      "label": "Suṃda",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "सुंद"
+    },
+    {
+      "aliases": [],
+      "class": "human",
+      "id": "ram:person/sumitra",
+      "kind": "person",
+      "label": "Sumitrā"
+    },
+    {
+      "aliases": [],
+      "class": "human",
+      "id": "ram:person/surasa",
+      "kind": "person",
+      "label": "Surasā",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "सुरसा"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Āditya",
+          "ambiguous": true,
+          "t": "epithet"
+        },
+        {
+          "a": "Bhāskara",
+          "ambiguous": true,
+          "note": "common-word",
+          "t": "epithet"
+        },
+        {
+          "a": "Ravi",
+          "ambiguous": true,
+          "note": "common-word",
+          "t": "epithet"
+        },
+        {
+          "a": "Sūrya",
+          "ambiguous": true,
+          "note": "common-word",
+          "t": "epithet"
+        }
+      ],
+      "class": "deva",
+      "id": "ram:person/surya",
+      "kind": "person",
+      "label": "Sūrya"
+    },
+    {
+      "aliases": [],
+      "class": "vanara",
+      "id": "ram:person/sushena",
+      "kind": "person",
+      "label": "Suṣeṇa"
+    },
+    {
+      "aliases": [],
+      "class": "rishi",
+      "id": "ram:person/sutikshna",
+      "kind": "person",
+      "label": "Sutīkṣṇa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Tārā",
+          "ambiguous": true,
+          "note": "common-word",
+          "t": "epithet"
+        }
+      ],
+      "class": "vanara",
+      "id": "ram:person/tara",
+      "kind": "person",
+      "label": "Tārā"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Tāḍakā",
+          "t": "epithet"
+        }
+      ],
+      "class": "rakshasa",
+      "id": "ram:person/tataka",
+      "kind": "person",
+      "label": "Tāṭakā"
+    },
+    {
+      "aliases": [],
+      "class": "rakshasa",
+      "id": "ram:person/trijata",
+      "kind": "person",
+      "label": "Trijaṭā"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Trisanku",
+          "lang": "en",
+          "t": "gloss-name"
+        }
+      ],
+      "class": "human",
+      "id": "ram:person/trishamku",
+      "kind": "person",
+      "label": "Triśaṃku",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "त्रिशंकु"
+    },
+    {
+      "aliases": [],
+      "class": "rakshasa",
+      "id": "ram:person/trishiras",
+      "kind": "person",
+      "label": "Triśiras"
+    },
+    {
+      "aliases": [],
+      "class": "human",
+      "id": "ram:person/urmila",
+      "kind": "person",
+      "label": "Ūrmilā"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Vaivaswata",
+          "lang": "en",
+          "t": "gloss-name"
+        }
+      ],
+      "class": "human",
+      "id": "ram:person/vaivasvata",
+      "kind": "person",
+      "label": "Vaivasvata",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "वैवस्वत"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Vajradanshtra",
+          "lang": "en",
+          "t": "gloss-name"
+        }
+      ],
+      "class": "human",
+      "id": "ram:person/vajradamshtra",
+      "kind": "person",
+      "label": "Vajradaṃṣṭra",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "वज्रदंष्ट्र"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Vāli",
+          "t": "epithet"
+        },
+        {
+          "a": "Vālī",
+          "t": "epithet"
+        },
+        {
+          "a": "Vānarendra",
+          "ambiguous": true,
+          "t": "epithet"
+        },
+        {
+          "a": "Harīśvara",
+          "ambiguous": true,
+          "t": "epithet"
+        }
+      ],
+      "class": "vanara",
+      "id": "ram:person/valin",
+      "kind": "person",
+      "label": "Vālin"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Prācetasa",
+          "t": "epithet"
+        }
+      ],
+      "class": "rishi",
+      "id": "ram:person/valmiki",
+      "kind": "person",
+      "label": "Vālmīki"
+    },
+    {
+      "aliases": [],
+      "class": "deva",
+      "id": "ram:person/varuna",
+      "kind": "person",
+      "label": "Varuṇa"
+    },
+    {
+      "aliases": [],
+      "class": "rishi",
+      "id": "ram:person/vasishtha",
+      "kind": "person",
+      "label": "Vasiṣṭha"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Pavana",
+          "ambiguous": true,
+          "note": "common-word",
+          "t": "epithet"
+        },
+        {
+          "a": "Māruta",
+          "ambiguous": true,
+          "note": "common-word",
+          "t": "epithet"
+        },
+        {
+          "a": "Anila",
+          "ambiguous": true,
+          "note": "common-word",
+          "t": "epithet"
+        },
+        {
+          "a": "Vāyu",
+          "ambiguous": true,
+          "note": "common-word",
+          "t": "epithet"
+        }
+      ],
+      "class": "deva",
+      "id": "ram:person/vayu",
+      "kind": "person",
+      "label": "Vāyu"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Paulastya",
+          "ambiguous": true,
+          "t": "epithet"
+        },
+        {
+          "a": "Rākṣasendra",
+          "ambiguous": true,
+          "t": "epithet"
+        }
+      ],
+      "class": "rakshasa",
+      "id": "ram:person/vibhishana",
+      "kind": "person",
+      "label": "Vibhīṣaṇa"
+    },
+    {
+      "aliases": [],
+      "class": "human",
+      "id": "ram:person/vinata",
+      "kind": "person",
+      "label": "Vinatā",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "विनता"
+    },
+    {
+      "aliases": [],
+      "class": "human",
+      "id": "ram:person/vipra",
+      "kind": "person",
+      "label": "Vipra",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "विप्र"
+    },
+    {
+      "aliases": [],
+      "class": "rakshasa",
+      "id": "ram:person/viradha",
+      "kind": "person",
+      "label": "Virādha"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Nārāyaṇa",
+          "t": "epithet"
+        },
+        {
+          "a": "Hari",
+          "ambiguous": true,
+          "note": "common-word",
+          "t": "epithet"
+        },
+        {
+          "a": "Upendra",
+          "t": "epithet"
+        }
+      ],
+      "class": "deva",
+      "id": "ram:person/vishnu",
+      "kind": "person",
+      "label": "Viṣṇu"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Viśravā",
+          "t": "epithet"
+        }
+      ],
+      "class": "rakshasa",
+      "id": "ram:person/vishravas",
+      "kind": "person",
+      "label": "Viśravas"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Kauśika",
+          "ambiguous": true,
+          "t": "epithet"
+        },
+        {
+          "a": "Gādhija",
+          "t": "epithet"
+        },
+        {
+          "a": "Gādhinandana",
+          "t": "epithet"
+        }
+      ],
+      "class": "rishi",
+      "id": "ram:person/vishvamitra",
+      "kind": "person",
+      "label": "Viśvāmitra"
+    },
+    {
+      "aliases": [],
+      "class": "human",
+      "id": "ram:person/vritra",
+      "kind": "person",
+      "label": "Vṛtra",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "वृत्र"
+    },
+    {
+      "aliases": [],
+      "class": "rakshasa",
+      "id": "ram:person/yama",
+      "kind": "person",
+      "label": "Yama",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "यम"
+    },
+    {
+      "aliases": [],
+      "class": "human",
+      "id": "ram:person/yudhajit",
+      "kind": "person",
+      "label": "Yudhājit"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Aśokavana",
+          "t": "epithet"
+        }
+      ],
+      "class": "forest",
+      "id": "ram:place/ashokavanika",
+      "kind": "place",
+      "label": "Aśokavanikā"
+    },
+    {
+      "aliases": [],
+      "class": "city",
+      "id": "ram:place/ayodhya",
+      "kind": "place",
+      "label": "Ayodhyā"
+    },
+    {
+      "aliases": [],
+      "class": "forest",
+      "id": "ram:place/chaitraratha",
+      "kind": "place",
+      "label": "Caitraratha",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "चैत्ररथ"
+    },
+    {
+      "aliases": [],
+      "class": "mountain",
+      "id": "ram:place/chitrakuta",
+      "kind": "place",
+      "label": "Citrakūṭa"
+    },
+    {
+      "aliases": [],
+      "class": "forest",
+      "id": "ram:place/chyavana",
+      "kind": "place",
+      "label": "Cyavana",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "च्यवन"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Daṇḍakāraṇya",
+          "t": "epithet"
+        }
+      ],
+      "class": "forest",
+      "id": "ram:place/dandaka",
+      "kind": "place",
+      "label": "Daṇḍaka"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Bhāgīrathī",
+          "t": "epithet"
+        },
+        {
+          "a": "Jāhnavī",
+          "t": "epithet"
+        }
+      ],
+      "class": "river",
+      "id": "ram:place/ganga",
+      "kind": "place",
+      "label": "Gaṅgā"
+    },
+    {
+      "aliases": [],
+      "class": "river",
+      "id": "ram:place/godavari",
+      "kind": "place",
+      "label": "Godāvarī"
+    },
+    {
+      "aliases": [],
+      "class": "river",
+      "id": "ram:place/gomati",
+      "kind": "place",
+      "label": "Gomatī",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "गोमती"
+    },
+    {
+      "aliases": [],
+      "class": "mountain",
+      "id": "ram:place/himavan",
+      "kind": "place",
+      "label": "Himavān",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "हिमवान्"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Jamvudwipa",
+          "lang": "en",
+          "t": "gloss-name"
+        }
+      ],
+      "class": "island",
+      "id": "ram:place/jambudvipa",
+      "kind": "place",
+      "label": "Jaṃbūdvīpa",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "जंबूद्वीप"
+    },
+    {
+      "aliases": [],
+      "class": "region",
+      "id": "ram:place/janasthana",
+      "kind": "place",
+      "label": "Janasthāna"
+    },
+    {
+      "aliases": [],
+      "class": "mountain",
+      "id": "ram:place/kailasa",
+      "kind": "place",
+      "label": "Kailāsa"
+    },
+    {
+      "aliases": [],
+      "class": "city",
+      "id": "ram:place/kishkindha",
+      "kind": "place",
+      "label": "Kiṣkindhā"
+    },
+    {
+      "aliases": [],
+      "class": "kingdom",
+      "id": "ram:place/kosala",
+      "kind": "place",
+      "label": "Kosala"
+    },
+    {
+      "aliases": [],
+      "class": "ocean",
+      "id": "ram:place/kshiroda",
+      "kind": "place",
+      "label": "Kṣīroda",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "क्षीरोद"
+    },
+    {
+      "aliases": [],
+      "class": "city",
+      "id": "ram:place/lanka",
+      "kind": "place",
+      "label": "Laṅkā"
+    },
+    {
+      "aliases": [],
+      "class": "forest",
+      "id": "ram:place/madhuvana",
+      "kind": "place",
+      "label": "Madhuvana",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "मधुवन"
+    },
+    {
+      "aliases": [],
+      "class": "mountain",
+      "id": "ram:place/mahendra",
+      "kind": "place",
+      "label": "Mahendra"
+    },
+    {
+      "aliases": [],
+      "class": "mountain",
+      "id": "ram:place/malaya",
+      "kind": "place",
+      "label": "Malaya"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Mandakini",
+          "lang": "en",
+          "t": "gloss-name"
+        }
+      ],
+      "id": "ram:place/mamdakini",
+      "kind": "place",
+      "label": "Maṃdākinī",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "मंदाकिनी"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Mandara",
+          "lang": "en",
+          "t": "gloss-name"
+        }
+      ],
+      "class": "mountain",
+      "id": "ram:place/mamdara",
+      "kind": "place",
+      "label": "Maṃdara",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "मंदर"
+    },
+    {
+      "aliases": [],
+      "class": "city",
+      "id": "ram:place/mithila",
+      "kind": "place",
+      "label": "Mithilā"
+    },
+    {
+      "aliases": [],
+      "class": "city",
+      "id": "ram:place/nandigrama",
+      "kind": "place",
+      "label": "Nandigrāma"
+    },
+    {
+      "aliases": [],
+      "class": "lake",
+      "id": "ram:place/pampa",
+      "kind": "place",
+      "label": "Pampā"
+    },
+    {
+      "aliases": [],
+      "class": "ashrama",
+      "id": "ram:place/panchavati",
+      "kind": "place",
+      "label": "Pañcavaṭī"
+    },
+    {
+      "aliases": [],
+      "class": "forest",
+      "id": "ram:place/prasravana",
+      "kind": "place",
+      "label": "Prasravaṇa",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "प्रस्रवण"
+    },
+    {
+      "aliases": [],
+      "class": "tirtha",
+      "id": "ram:place/prayaga",
+      "kind": "place",
+      "label": "Prayāga"
+    },
+    {
+      "aliases": [],
+      "class": "mountain",
+      "id": "ram:place/rishyamuka",
+      "kind": "place",
+      "label": "Ṛśyamūka"
+    },
+    {
+      "aliases": [],
+      "class": "mountain",
+      "id": "ram:place/sahya",
+      "kind": "place",
+      "label": "Sahya",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "सह्य"
+    },
+    {
+      "aliases": [],
+      "class": "river",
+      "id": "ram:place/sarayu",
+      "kind": "place",
+      "label": "Sarayū"
+    },
+    {
+      "aliases": [],
+      "id": "ram:place/saumanasa",
+      "kind": "place",
+      "label": "Saumanasa",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "सौमनस"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Nalasetu",
+          "t": "epithet"
+        }
+      ],
+      "class": "ocean",
+      "id": "ram:place/setu",
+      "kind": "place",
+      "label": "Setu"
+    },
+    {
+      "aliases": [],
+      "class": "city",
+      "id": "ram:place/shringaverapura",
+      "kind": "place",
+      "label": "Śṛṅgaverapura"
+    },
+    {
+      "aliases": [],
+      "class": "city",
+      "id": "ram:place/tripura",
+      "kind": "place",
+      "label": "Tripura",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "त्रिपुर"
+    },
+    {
+      "aliases": [],
+      "class": "city",
+      "id": "ram:place/vanaprastha",
+      "kind": "place",
+      "label": "Vānaprastha",
+      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
+      "sa": "वानप्रस्थ"
+    },
+    {
+      "aliases": [],
+      "class": "kingdom",
+      "id": "ram:place/videha",
+      "kind": "place",
+      "label": "Videha"
+    },
+    {
+      "aliases": [],
+      "class": "river",
+      "id": "ram:place/yamuna",
+      "kind": "place",
+      "label": "Yamunā"
+    }
+  ]
+}

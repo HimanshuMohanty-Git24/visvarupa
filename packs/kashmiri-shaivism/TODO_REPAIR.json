@@ -1,0 +1,1037 @@
+{
+  "count": 80,
+  "items": [
+    {
+      "id": "trika:concept/niyati-tattva",
+      "kind": "label-devanagari-mismatch",
+      "label": "Niyati Tattva",
+      "note": "typo in label or Devanāgarī; verify",
+      "sa": "नियत्तितत्त्व",
+      "sa_iast": "niyattitattva",
+      "src_id": "TATTVA.11"
+    },
+    {
+      "id": "trika:concept/sparsha-tanmatra",
+      "kind": "label-devanagari-mismatch",
+      "label": "Sparśa Tanmātra",
+      "note": "typo in label or Devanāgarī; verify",
+      "sa": "स्पर्गतन्मात्र",
+      "sa_iast": "spargatanmātra",
+      "src_id": "TATTVA.28"
+    },
+    {
+      "id": "trika:concept/alakhya",
+      "kind": "label-devanagari-mismatch",
+      "label": "Alākhya",
+      "note": "typo in label or Devanāgarī; verify",
+      "sa": "अनाख्य",
+      "sa_iast": "anākhya",
+      "src_id": "CONCEPT.ALAKHYA"
+    },
+    {
+      "kind": "editorial-claim-needs-verse",
+      "label": "Guru of Kallaṭa",
+      "note": "No verse locus in the source; G5 forbids storing it. Needs a verse/colophon locus, or an ontology decision allowing bibliographic `cite` provenance for lineage/authorship.",
+      "p": "GURU_OF",
+      "s": "trika:person/vasugupta",
+      "src_id": "EDGE.0001",
+      "t": "trika:person/bhatta-kallata"
+    },
+    {
+      "kind": "editorial-claim-needs-verse",
+      "label": "Guru of Utpaladeva",
+      "note": "No verse locus in the source; G5 forbids storing it. Needs a verse/colophon locus, or an ontology decision allowing bibliographic `cite` provenance for lineage/authorship.",
+      "p": "GURU_OF",
+      "s": "trika:person/somananda",
+      "src_id": "EDGE.0002",
+      "t": "trika:person/utpaladeva"
+    },
+    {
+      "kind": "editorial-claim-needs-verse",
+      "label": "Guru of Lakṣmaṇagupta",
+      "note": "No verse locus in the source; G5 forbids storing it. Needs a verse/colophon locus, or an ontology decision allowing bibliographic `cite` provenance for lineage/authorship.",
+      "p": "GURU_OF",
+      "s": "trika:person/utpaladeva",
+      "src_id": "EDGE.0003",
+      "t": "trika:person/lakshmanagupta"
+    },
+    {
+      "kind": "editorial-claim-needs-verse",
+      "label": "Guru of Abhinavagupta",
+      "note": "No verse locus in the source; G5 forbids storing it. Needs a verse/colophon locus, or an ontology decision allowing bibliographic `cite` provenance for lineage/authorship.",
+      "p": "GURU_OF",
+      "s": "trika:person/lakshmanagupta",
+      "src_id": "EDGE.0004",
+      "t": "trika:person/abhinavagupta"
+    },
+    {
+      "kind": "editorial-claim-needs-verse",
+      "label": "Guru of Kṣemarāja",
+      "note": "No verse locus in the source; G5 forbids storing it. Needs a verse/colophon locus, or an ontology decision allowing bibliographic `cite` provenance for lineage/authorship.",
+      "p": "GURU_OF",
+      "s": "trika:person/abhinavagupta",
+      "src_id": "EDGE.0005",
+      "t": "trika:person/kshemaraja"
+    },
+    {
+      "kind": "editorial-claim-needs-verse",
+      "label": "Revealed Śiva Sūtras",
+      "note": "No verse locus in the source; G5 forbids storing it. Needs a verse/colophon locus, or an ontology decision allowing bibliographic `cite` provenance for lineage/authorship.",
+      "p": "AUTHORED",
+      "s": "trika:person/vasugupta",
+      "src_id": "EDGE.0006",
+      "t": "trika:text/shiva-sutras"
+    },
+    {
+      "kind": "editorial-claim-needs-verse",
+      "label": "Composed Spandavṛtti",
+      "note": "No verse locus in the source; G5 forbids storing it. Needs a verse/colophon locus, or an ontology decision allowing bibliographic `cite` provenance for lineage/authorship.",
+      "p": "COMMENTS_ON",
+      "s": "trika:person/bhatta-kallata",
+      "src_id": "EDGE.0008",
+      "t": "trika:text/spanda-karikas"
+    },
+    {
+      "kind": "editorial-claim-needs-verse",
+      "label": "Composed Pratyabhijñāhṛdayam",
+      "note": "No verse locus in the source; G5 forbids storing it. Needs a verse/colophon locus, or an ontology decision allowing bibliographic `cite` provenance for lineage/authorship.",
+      "p": "AUTHORED",
+      "s": "trika:person/kshemaraja",
+      "src_id": "EDGE.0010",
+      "t": "trika:text/pratyabhijnahridayam"
+    },
+    {
+      "kind": "editorial-claim-needs-verse",
+      "label": "Composed Śivasūtravimarśinī",
+      "note": "No verse locus in the source; G5 forbids storing it. Needs a verse/colophon locus, or an ontology decision allowing bibliographic `cite` provenance for lineage/authorship.",
+      "p": "COMMENTS_ON",
+      "s": "trika:person/kshemaraja",
+      "src_id": "EDGE.0011",
+      "t": "trika:text/shiva-sutras"
+    },
+    {
+      "kind": "editorial-claim-needs-verse",
+      "label": "Composed Spandanirṇaya",
+      "note": "No verse locus in the source; G5 forbids storing it. Needs a verse/colophon locus, or an ontology decision allowing bibliographic `cite` provenance for lineage/authorship.",
+      "p": "COMMENTS_ON",
+      "s": "trika:person/kshemaraja",
+      "src_id": "EDGE.0012",
+      "t": "trika:text/spanda-karikas"
+    },
+    {
+      "kind": "editorial-claim-needs-verse",
+      "label": "Commented on Tantrāloka",
+      "note": "No verse locus in the source; G5 forbids storing it. Needs a verse/colophon locus, or an ontology decision allowing bibliographic `cite` provenance for lineage/authorship.",
+      "p": "COMMENTS_ON",
+      "s": "trika:person/jayaratha",
+      "src_id": "EDGE.0013",
+      "t": "trika:person/abhinavagupta"
+    },
+    {
+      "kind": "editorial-claim-needs-verse",
+      "label": "Transcends all Malas",
+      "note": "no verse is curated for both nodes; needs a verse that states the link",
+      "p": "DISSOLVES_MALA",
+      "s": "trika:concept/anupaya",
+      "src_id": "EDGE.0017",
+      "t": "trika:concept/anava-mala"
+    },
+    {
+      "kind": "dangling-reference",
+      "note": "['MASTER.PRADYUMNABHATTA'] not defined in lineage.json",
+      "p": "GURU_OF",
+      "s": "trika:person/bhatta-kallata",
+      "src": "lineage.json MASTER.KALLATA",
+      "t": "MASTER.PRADYUMNABHATTA"
+    },
+    {
+      "kind": "dangling-reference",
+      "note": "['MASTER.SAMBHUNATHA'] not defined in lineage.json",
+      "p": "GURU_OF",
+      "s": "MASTER.SAMBHUNATHA",
+      "src": "lineage.json MASTER.ABHINAVAGUPTA",
+      "t": "trika:person/abhinavagupta"
+    },
+    {
+      "id": "trika:person/bhatta-kallata",
+      "kind": "node-not-materialised",
+      "label": "Bhaṭṭa Kallaṭa",
+      "note": "no edge with verse provenance; kept in alias_registry.json only (G3 forbids orphans)",
+      "src_ids": [
+        "MASTER.KALLATA"
+      ]
+    },
+    {
+      "id": "trika:person/somananda",
+      "kind": "node-not-materialised",
+      "label": "Somānanda",
+      "note": "no edge with verse provenance; kept in alias_registry.json only (G3 forbids orphans)",
+      "src_ids": [
+        "MASTER.SOMANANDA"
+      ]
+    },
+    {
+      "id": "trika:person/utpaladeva",
+      "kind": "node-not-materialised",
+      "label": "Utpaladeva",
+      "note": "no edge with verse provenance; kept in alias_registry.json only (G3 forbids orphans)",
+      "src_ids": [
+        "MASTER.UTPALADEVA"
+      ]
+    },
+    {
+      "id": "trika:person/lakshmanagupta",
+      "kind": "node-not-materialised",
+      "label": "Lakṣmaṇagupta",
+      "note": "no edge with verse provenance; kept in alias_registry.json only (G3 forbids orphans)",
+      "src_ids": [
+        "MASTER.LAKSMANAGUPTA"
+      ]
+    },
+    {
+      "id": "trika:person/kshemaraja",
+      "kind": "node-not-materialised",
+      "label": "Kṣemarāja",
+      "note": "no edge with verse provenance; kept in alias_registry.json only (G3 forbids orphans)",
+      "src_ids": [
+        "MASTER.KSEMARAJA"
+      ]
+    },
+    {
+      "id": "trika:person/jayaratha",
+      "kind": "node-not-materialised",
+      "label": "Jayaratha",
+      "note": "no edge with verse provenance; kept in alias_registry.json only (G3 forbids orphans)",
+      "src_ids": [
+        "MASTER.JAYARATHA"
+      ]
+    },
+    {
+      "count": 11,
+      "kind": "verification-status-downgraded",
+      "of": 20,
+      "text": "PH"
+    },
+    {
+      "count": 77,
+      "kind": "padaccheda-missing",
+      "loci": [
+        "ks:ss.1.1",
+        "ks:ss.1.2",
+        "ks:ss.1.3",
+        "ks:ss.1.4",
+        "ks:ss.1.5",
+        "ks:ss.1.6",
+        "ks:ss.1.7",
+        "ks:ss.1.8",
+        "ks:ss.1.9",
+        "ks:ss.1.10",
+        "ks:ss.1.11",
+        "ks:ss.1.12",
+        "ks:ss.1.13",
+        "ks:ss.1.14",
+        "ks:ss.1.15",
+        "ks:ss.1.16",
+        "ks:ss.1.17",
+        "ks:ss.1.18",
+        "ks:ss.1.19",
+        "ks:ss.1.20",
+        "ks:ss.1.21",
+        "ks:ss.1.22",
+        "ks:ss.2.1",
+        "ks:ss.2.2",
+        "ks:ss.2.3",
+        "ks:ss.2.4",
+        "ks:ss.2.5",
+        "ks:ss.2.6",
+        "ks:ss.2.7",
+        "ks:ss.2.8",
+        "ks:ss.2.9",
+        "ks:ss.2.10",
+        "ks:ss.3.1",
+        "ks:ss.3.2",
+        "ks:ss.3.3",
+        "ks:ss.3.4",
+        "ks:ss.3.5",
+        "ks:ss.3.6",
+        "ks:ss.3.7",
+        "ks:ss.3.8",
+        "ks:ss.3.9",
+        "ks:ss.3.10",
+        "ks:ss.3.11",
+        "ks:ss.3.12",
+        "ks:ss.3.13",
+        "ks:ss.3.14",
+        "ks:ss.3.15",
+        "ks:ss.3.16",
+        "ks:ss.3.17",
+        "ks:ss.3.18",
+        "ks:ss.3.19",
+        "ks:ss.3.20",
+        "ks:ss.3.21",
+        "ks:ss.3.22",
+        "ks:ss.3.23",
+        "ks:ss.3.24",
+        "ks:ss.3.25",
+        "ks:ss.3.26",
+        "ks:ss.3.27",
+        "ks:ss.3.28",
+        "ks:ss.3.29",
+        "ks:ss.3.30",
+        "ks:ss.3.31",
+        "ks:ss.3.32",
+        "ks:ss.3.33",
+        "ks:ss.3.34",
+        "ks:ss.3.35",
+        "ks:ss.3.36",
+        "ks:ss.3.37",
+        "ks:ss.3.38",
+        "ks:ss.3.39",
+        "ks:ss.3.40",
+        "ks:ss.3.41",
+        "ks:ss.3.42",
+        "ks:ss.3.43",
+        "ks:ss.3.44",
+        "ks:ss.3.45"
+      ],
+      "note": "word-split is one placeholder entry per verse (real only for PH)",
+      "text": "SS"
+    },
+    {
+      "count": 77,
+      "kind": "verification-status-downgraded",
+      "of": 77,
+      "text": "SS"
+    },
+    {
+      "count": 53,
+      "kind": "padaccheda-missing",
+      "loci": [
+        "ks:sk.1.1",
+        "ks:sk.1.2",
+        "ks:sk.1.3",
+        "ks:sk.1.4",
+        "ks:sk.1.5",
+        "ks:sk.1.6",
+        "ks:sk.1.7",
+        "ks:sk.1.8",
+        "ks:sk.1.9",
+        "ks:sk.1.10",
+        "ks:sk.1.11",
+        "ks:sk.1.12",
+        "ks:sk.1.13",
+        "ks:sk.1.14",
+        "ks:sk.1.15",
+        "ks:sk.1.16",
+        "ks:sk.1.17",
+        "ks:sk.1.18",
+        "ks:sk.1.19",
+        "ks:sk.1.20",
+        "ks:sk.1.21",
+        "ks:sk.1.22",
+        "ks:sk.1.23",
+        "ks:sk.1.24",
+        "ks:sk.1.25",
+        "ks:sk.2.1",
+        "ks:sk.2.2",
+        "ks:sk.2.3",
+        "ks:sk.2.4",
+        "ks:sk.2.5",
+        "ks:sk.2.6",
+        "ks:sk.2.7",
+        "ks:sk.3.1",
+        "ks:sk.3.2",
+        "ks:sk.3.3",
+        "ks:sk.3.4",
+        "ks:sk.3.5",
+        "ks:sk.3.6",
+        "ks:sk.3.7",
+        "ks:sk.3.8",
+        "ks:sk.3.9",
+        "ks:sk.3.10",
+        "ks:sk.3.11",
+        "ks:sk.3.12",
+        "ks:sk.3.13",
+        "ks:sk.3.14",
+        "ks:sk.3.15",
+        "ks:sk.3.16",
+        "ks:sk.3.17",
+        "ks:sk.3.18",
+        "ks:sk.3.19",
+        "ks:sk.4.1",
+        "ks:sk.4.2"
+      ],
+      "note": "word-split is one placeholder entry per verse (real only for PH)",
+      "text": "SK"
+    },
+    {
+      "count": 52,
+      "kind": "iast-template",
+      "note": "IAST was a placeholder; regenerated with translit.dev_to_iast (needs proofreading: word division, sandhi)",
+      "text": "SK"
+    },
+    {
+      "count": 52,
+      "kind": "studyGloss-template",
+      "note": "templated studyGloss; set to null",
+      "text": "SK"
+    },
+    {
+      "count": 52,
+      "kind": "practicalContext-template",
+      "note": "templated practicalContext; set to null",
+      "text": "SK"
+    },
+    {
+      "count": 53,
+      "kind": "verification-status-downgraded",
+      "of": 53,
+      "text": "SK"
+    },
+    {
+      "count": 162,
+      "kind": "padaccheda-missing",
+      "loci": [
+        "ks:vbt.1",
+        "ks:vbt.2",
+        "ks:vbt.3",
+        "ks:vbt.4",
+        "ks:vbt.5",
+        "ks:vbt.6",
+        "ks:vbt.7",
+        "ks:vbt.8",
+        "ks:vbt.9",
+        "ks:vbt.10",
+        "ks:vbt.11",
+        "ks:vbt.12",
+        "ks:vbt.13",
+        "ks:vbt.14",
+        "ks:vbt.15",
+        "ks:vbt.16",
+        "ks:vbt.17",
+        "ks:vbt.18",
+        "ks:vbt.19",
+        "ks:vbt.20",
+        "ks:vbt.21",
+        "ks:vbt.22",
+        "ks:vbt.23",
+        "ks:vbt.24",
+        "ks:vbt.25",
+        "ks:vbt.26",
+        "ks:vbt.27",
+        "ks:vbt.28",
+        "ks:vbt.29",
+        "ks:vbt.30",
+        "ks:vbt.31",
+        "ks:vbt.32",
+        "ks:vbt.33",
+        "ks:vbt.34",
+        "ks:vbt.35",
+        "ks:vbt.36",
+        "ks:vbt.37",
+        "ks:vbt.38",
+        "ks:vbt.39",
+        "ks:vbt.40",
+        "ks:vbt.41",
+        "ks:vbt.42",
+        "ks:vbt.43",
+        "ks:vbt.44",
+        "ks:vbt.45",
+        "ks:vbt.46",
+        "ks:vbt.47",
+        "ks:vbt.48",
+        "ks:vbt.49",
+        "ks:vbt.50",
+        "ks:vbt.51",
+        "ks:vbt.52",
+        "ks:vbt.53",
+        "ks:vbt.54",
+        "ks:vbt.55",
+        "ks:vbt.56",
+        "ks:vbt.57",
+        "ks:vbt.58",
+        "ks:vbt.59",
+        "ks:vbt.60",
+        "ks:vbt.61",
+        "ks:vbt.62",
+        "ks:vbt.63",
+        "ks:vbt.64",
+        "ks:vbt.65",
+        "ks:vbt.66",
+        "ks:vbt.67",
+        "ks:vbt.68",
+        "ks:vbt.69",
+        "ks:vbt.70",
+        "ks:vbt.71",
+        "ks:vbt.72",
+        "ks:vbt.73",
+        "ks:vbt.74",
+        "ks:vbt.75",
+        "ks:vbt.76",
+        "ks:vbt.77",
+        "ks:vbt.78",
+        "ks:vbt.79",
+        "ks:vbt.80",
+        "ks:vbt.81",
+        "ks:vbt.82",
+        "ks:vbt.83",
+        "ks:vbt.84",
+        "ks:vbt.85",
+        "ks:vbt.86",
+        "ks:vbt.87",
+        "ks:vbt.88",
+        "ks:vbt.89",
+        "ks:vbt.90",
+        "ks:vbt.91",
+        "ks:vbt.92",
+        "ks:vbt.93",
+        "ks:vbt.94",
+        "ks:vbt.95",
+        "ks:vbt.96",
+        "ks:vbt.97",
+        "ks:vbt.98",
+        "ks:vbt.99",
+        "ks:vbt.100",
+        "ks:vbt.101",
+        "ks:vbt.102",
+        "ks:vbt.103",
+        "ks:vbt.104",
+        "ks:vbt.105",
+        "ks:vbt.106",
+        "ks:vbt.107",
+        "ks:vbt.108",
+        "ks:vbt.109",
+        "ks:vbt.110",
+        "ks:vbt.111",
+        "ks:vbt.112",
+        "ks:vbt.113",
+        "ks:vbt.114",
+        "ks:vbt.115",
+        "ks:vbt.116",
+        "ks:vbt.117",
+        "ks:vbt.118",
+        "ks:vbt.119",
+        "ks:vbt.120",
+        "ks:vbt.121",
+        "ks:vbt.122",
+        "ks:vbt.123",
+        "ks:vbt.124",
+        "ks:vbt.125",
+        "ks:vbt.126",
+        "ks:vbt.127",
+        "ks:vbt.128",
+        "ks:vbt.129",
+        "ks:vbt.130",
+        "ks:vbt.131",
+        "ks:vbt.132",
+        "ks:vbt.133",
+        "ks:vbt.134",
+        "ks:vbt.135",
+        "ks:vbt.136",
+        "ks:vbt.137",
+        "ks:vbt.138",
+        "ks:vbt.139",
+        "ks:vbt.140",
+        "ks:vbt.141",
+        "ks:vbt.142",
+        "ks:vbt.143",
+        "ks:vbt.144",
+        "ks:vbt.145",
+        "ks:vbt.146",
+        "ks:vbt.147",
+        "ks:vbt.148",
+        "ks:vbt.149",
+        "ks:vbt.150",
+        "ks:vbt.151",
+        "ks:vbt.152",
+        "ks:vbt.153",
+        "ks:vbt.154",
+        "ks:vbt.155",
+        "ks:vbt.156",
+        "ks:vbt.157",
+        "ks:vbt.158",
+        "ks:vbt.159",
+        "ks:vbt.160",
+        "ks:vbt.161",
+        "ks:vbt.162"
+      ],
+      "note": "word-split is one placeholder entry per verse (real only for PH)",
+      "text": "VBT"
+    },
+    {
+      "kind": "speaker-marker-inside-verse",
+      "loci": [
+        "ks:vbt.1",
+        "ks:vbt.7",
+        "ks:vbt.22",
+        "ks:vbt.24",
+        "ks:vbt.142",
+        "ks:vbt.144",
+        "ks:vbt.161"
+      ],
+      "note": "'… uvāca' speaker tag is part of the verse text; split into a segment/speaker field",
+      "text": "VBT"
+    },
+    {
+      "count": 162,
+      "kind": "iast-template",
+      "note": "IAST was a placeholder; regenerated with translit.dev_to_iast (needs proofreading: word division, sandhi)",
+      "text": "VBT"
+    },
+    {
+      "count": 155,
+      "kind": "studyGloss-template",
+      "note": "templated studyGloss; set to null",
+      "text": "VBT"
+    },
+    {
+      "count": 155,
+      "kind": "practicalContext-template",
+      "note": "templated practicalContext; set to null",
+      "text": "VBT"
+    },
+    {
+      "count": 162,
+      "kind": "verification-status-downgraded",
+      "of": 162,
+      "text": "VBT"
+    },
+    {
+      "count": 10,
+      "kind": "padaccheda-missing",
+      "loci": [
+        "ks:bs.1",
+        "ks:bs.2",
+        "ks:bs.3",
+        "ks:bs.4",
+        "ks:bs.5",
+        "ks:bs.6",
+        "ks:bs.7",
+        "ks:bs.8",
+        "ks:bs.9",
+        "ks:bs.10"
+      ],
+      "note": "word-split is one placeholder entry per verse (real only for PH)",
+      "text": "BS"
+    },
+    {
+      "count": 20,
+      "items": [
+        "ks:bs.1:व्याप्तचराचरभावविशेषं",
+        "ks:bs.1:भैरवनाथमनाथशरण्यं",
+        "ks:bs.2:त्वन्मयमेतदशेषमिदानीं",
+        "ks:bs.2:त्वं",
+        "ks:bs.3:स्वात्मनि",
+        "ks:bs.3:सत्स्वपि",
+        "ks:bs.4:शङ्करसेवनचिन्तनधीरो",
+        "ks:bs.4:भीतिहरं",
+        "ks:bs.5:मृत्युयमान्तककर्मपिशाचैर्नाथ",
+        "ks:bs.5:त्वत्परमामृतवृष्टिसुपूर्णे",
+        "ks:bs.6:भावपरामृतनिर्भरपूर्णे",
+        "ks:bs.6:यत्किञ्चिद्भवतु",
+        "ks:bs.7:यत्किञ्चिद्भवतु",
+        "ks:bs.7:नाथ",
+        "ks:bs.8:तावकशास्त्रपरामृतचिन्ता",
+        "ks:bs.8:येन",
+        "ks:bs.9:त्वां",
+        "ks:bs.9:येन",
+        "ks:bs.10:समाप्तमिदं",
+        "ks:bs.10:येन"
+      ],
+      "kind": "padaccheda-wordiast-is-devanagari",
+      "note": "padaccheda.wordIast holds Devanāgarī, not IAST",
+      "text": "BS"
+    },
+    {
+      "count": 10,
+      "kind": "verification-status-downgraded",
+      "of": 10,
+      "text": "BS"
+    },
+    {
+      "count": 15,
+      "items": [
+        {
+          "locus": "ks:bs.1",
+          "partial_ratio": 83
+        },
+        {
+          "locus": "ks:bs.3",
+          "partial_ratio": 81
+        },
+        {
+          "locus": "ks:bs.4",
+          "partial_ratio": 66
+        },
+        {
+          "locus": "ks:bs.5",
+          "partial_ratio": 64
+        },
+        {
+          "locus": "ks:bs.6",
+          "partial_ratio": 61
+        },
+        {
+          "locus": "ks:bs.7",
+          "partial_ratio": 62
+        },
+        {
+          "locus": "ks:bs.8",
+          "partial_ratio": 68
+        },
+        {
+          "locus": "ks:bs.9",
+          "partial_ratio": 66
+        },
+        {
+          "locus": "ks:bs.10",
+          "partial_ratio": 71
+        },
+        {
+          "locus": "ks:ph.7",
+          "partial_ratio": 74
+        },
+        {
+          "locus": "ks:ph.14",
+          "partial_ratio": 66
+        },
+        {
+          "locus": "ks:ph.18",
+          "partial_ratio": 89
+        },
+        {
+          "locus": "ks:ph.19",
+          "partial_ratio": 76
+        },
+        {
+          "locus": "ks:ph.20",
+          "partial_ratio": 81
+        },
+        {
+          "locus": "ks:ss.3.1",
+          "partial_ratio": 73
+        }
+      ],
+      "kind": "devanagari-differs-from-raw",
+      "note": "Trikakosh's build script hand-typed this Devanāgarī; it is not a substring of the pinned raw source. Re-extract from the raw file (never retype)."
+    },
+    {
+      "count": 10,
+      "items": [
+        {
+          "locus": "ks:bs.2",
+          "partial_ratio": 93
+        },
+        {
+          "locus": "ks:ph.2",
+          "partial_ratio": 94
+        },
+        {
+          "locus": "ks:ph.3",
+          "partial_ratio": 97
+        },
+        {
+          "locus": "ks:ph.5",
+          "partial_ratio": 90
+        },
+        {
+          "locus": "ks:ph.9",
+          "partial_ratio": 97
+        },
+        {
+          "locus": "ks:ph.13",
+          "partial_ratio": 96
+        },
+        {
+          "locus": "ks:ph.15",
+          "partial_ratio": 92
+        },
+        {
+          "locus": "ks:ss.1.10",
+          "partial_ratio": 95
+        },
+        {
+          "locus": "ks:ss.2.5",
+          "partial_ratio": 93
+        },
+        {
+          "locus": "ks:ss.3.44",
+          "partial_ratio": 96
+        }
+      ],
+      "kind": "devanagari-variant-from-raw",
+      "note": "Trikakosh's build script hand-typed this Devanāgarī; it is not a substring of the pinned raw source. Re-extract from the raw file (never retype)."
+    },
+    {
+      "kind": "segmentation",
+      "locus": "ks:vbt.24",
+      "note": "VBT.24 merges the tail of the Devī's question (end of 23), 'śrībhairava uvāca' and verse 24"
+    },
+    {
+      "kind": "segmentation",
+      "locus": "ks:vbt.155",
+      "note": "the raw source numbers two verses '155'; Trikakosh merged them into one VBT.155"
+    },
+    {
+      "kind": "missing-verse",
+      "locus": "ks:vbt.163 (not in spine)",
+      "note": "raw source has a verse numbered 163; Trikakosh dropped it. Not invented here: add after re-segmenting the raw text"
+    },
+    {
+      "count": 112,
+      "kind": "dharana-contemplativeFocalPoint",
+      "note": "templated field; dropped",
+      "of": 112
+    },
+    {
+      "count": 81,
+      "kind": "dharana-doorway-default",
+      "note": "templated field; dropped",
+      "of": 112
+    },
+    {
+      "count": 112,
+      "kind": "dharana-formula-N+23",
+      "note": "Dhāraṇā N ↔ VBT.(N+23) by formula; GROUNDED_IN/USES_UPAYA stored as review",
+      "of": 112
+    },
+    {
+      "count": 105,
+      "kind": "dharana-instructionsSummary",
+      "note": "templated field; dropped",
+      "of": 112
+    },
+    {
+      "count": 112,
+      "kind": "dharana-rationale",
+      "note": "all 'why it works' rationales are identical; dropped (GROUNDED_IN to the proof verse stored as review)",
+      "of": 112
+    },
+    {
+      "count": 20,
+      "field": "BS.relatedVerses",
+      "kind": "template-array-edges",
+      "note": "inline-array entries filled by a build-script default; their edges are conf 0.3 / status review unless another curated source (edges.json is not one) states the same link"
+    },
+    {
+      "count": 20,
+      "field": "BS.usesUpayas",
+      "kind": "template-array-edges",
+      "note": "inline-array entries filled by a build-script default; their edges are conf 0.3 / status review unless another curated source (edges.json is not one) states the same link"
+    },
+    {
+      "count": 52,
+      "field": "SK.explainsConcepts",
+      "kind": "template-array-edges",
+      "note": "inline-array entries filled by a build-script default; their edges are conf 0.3 / status review unless another curated source (edges.json is not one) states the same link"
+    },
+    {
+      "count": 106,
+      "field": "SK.mappedTattvas",
+      "kind": "template-array-edges",
+      "note": "inline-array entries filled by a build-script default; their edges are conf 0.3 / status review unless another curated source (edges.json is not one) states the same link"
+    },
+    {
+      "count": 106,
+      "field": "SK.relatedVerses",
+      "kind": "template-array-edges",
+      "note": "inline-array entries filled by a build-script default; their edges are conf 0.3 / status review unless another curated source (edges.json is not one) states the same link"
+    },
+    {
+      "count": 52,
+      "field": "SK.usesUpayas",
+      "kind": "template-array-edges",
+      "note": "inline-array entries filled by a build-script default; their edges are conf 0.3 / status review unless another curated source (edges.json is not one) states the same link"
+    },
+    {
+      "count": 77,
+      "field": "SS.relatedVerses",
+      "kind": "template-array-edges",
+      "note": "inline-array entries filled by a build-script default; their edges are conf 0.3 / status review unless another curated source (edges.json is not one) states the same link"
+    },
+    {
+      "count": 155,
+      "field": "VBT.explainsConcepts",
+      "kind": "template-array-edges",
+      "note": "inline-array entries filled by a build-script default; their edges are conf 0.3 / status review unless another curated source (edges.json is not one) states the same link"
+    },
+    {
+      "count": 155,
+      "field": "VBT.mappedTattvas",
+      "kind": "template-array-edges",
+      "note": "inline-array entries filled by a build-script default; their edges are conf 0.3 / status review unless another curated source (edges.json is not one) states the same link"
+    },
+    {
+      "count": 324,
+      "field": "VBT.relatedVerses",
+      "kind": "template-array-edges",
+      "note": "inline-array entries filled by a build-script default; their edges are conf 0.3 / status review unless another curated source (edges.json is not one) states the same link"
+    },
+    {
+      "count": 155,
+      "field": "VBT.usesUpayas",
+      "kind": "template-array-edges",
+      "note": "inline-array entries filled by a build-script default; their edges are conf 0.3 / status review unless another curated source (edges.json is not one) states the same link"
+    },
+    {
+      "kind": "free-text-work-needs-text-node",
+      "mentioned_by": [
+        "MASTER.UTPALADEVA"
+      ],
+      "note": "work named only in free text (coreWorks/canonicalAnchor/edge label); make it a text node when a corpus or bibliographic cite exists",
+      "work": "Ajadapramātṛsiddhi"
+    },
+    {
+      "kind": "free-text-work-needs-text-node",
+      "mentioned_by": [
+        "MASTER.ABHINAVAGUPTA"
+      ],
+      "note": "work named only in free text (coreWorks/canonicalAnchor/edge label); make it a text node when a corpus or bibliographic cite exists",
+      "work": "Bodhapñcadaśikā"
+    },
+    {
+      "kind": "free-text-work-needs-text-node",
+      "mentioned_by": [
+        "MASTER.KSEMARAJA"
+      ],
+      "note": "work named only in free text (coreWorks/canonicalAnchor/edge label); make it a text node when a corpus or bibliographic cite exists",
+      "work": "Netratantroddyota"
+    },
+    {
+      "kind": "free-text-work-needs-text-node",
+      "mentioned_by": [
+        "MASTER.ABHINAVAGUPTA"
+      ],
+      "note": "work named only in free text (coreWorks/canonicalAnchor/edge label); make it a text node when a corpus or bibliographic cite exists",
+      "work": "Parātrīśikāvivaraṇa"
+    },
+    {
+      "kind": "free-text-work-needs-text-node",
+      "mentioned_by": [
+        "EDGE.0012",
+        "MASTER.KSEMARAJA"
+      ],
+      "note": "work named only in free text (coreWorks/canonicalAnchor/edge label); make it a text node when a corpus or bibliographic cite exists",
+      "work": "Spandanirṇaya"
+    },
+    {
+      "kind": "free-text-work-needs-text-node",
+      "mentioned_by": [
+        "MASTER.KSEMARAJA"
+      ],
+      "note": "work named only in free text (coreWorks/canonicalAnchor/edge label); make it a text node when a corpus or bibliographic cite exists",
+      "work": "Spandasandoha"
+    },
+    {
+      "kind": "free-text-work-needs-text-node",
+      "mentioned_by": [
+        "EDGE.0008",
+        "MASTER.KALLATA"
+      ],
+      "note": "work named only in free text (coreWorks/canonicalAnchor/edge label); make it a text node when a corpus or bibliographic cite exists",
+      "work": "Spandavṛtti"
+    },
+    {
+      "kind": "free-text-work-needs-text-node",
+      "mentioned_by": [
+        "MASTER.KSEMARAJA"
+      ],
+      "note": "work named only in free text (coreWorks/canonicalAnchor/edge label); make it a text node when a corpus or bibliographic cite exists",
+      "work": "Svacchandatantroddyota"
+    },
+    {
+      "kind": "free-text-work-needs-text-node",
+      "mentioned_by": [
+        "MASTER.ABHINAVAGUPTA"
+      ],
+      "note": "work named only in free text (coreWorks/canonicalAnchor/edge label); make it a text node when a corpus or bibliographic cite exists",
+      "work": "Tantrasāra"
+    },
+    {
+      "kind": "free-text-work-needs-text-node",
+      "mentioned_by": [
+        "EDGE.0013",
+        "MASTER.ABHINAVAGUPTA",
+        "UPAYA.ANUPAYA.canonicalAnchor"
+      ],
+      "note": "work named only in free text (coreWorks/canonicalAnchor/edge label); make it a text node when a corpus or bibliographic cite exists",
+      "work": "Tantrāloka"
+    },
+    {
+      "kind": "free-text-work-needs-text-node",
+      "mentioned_by": [
+        "MASTER.JAYARATHA"
+      ],
+      "note": "work named only in free text (coreWorks/canonicalAnchor/edge label); make it a text node when a corpus or bibliographic cite exists",
+      "work": "Tantrālokaviveka"
+    },
+    {
+      "kind": "free-text-work-needs-text-node",
+      "mentioned_by": [
+        "MASTER.KALLATA"
+      ],
+      "note": "work named only in free text (coreWorks/canonicalAnchor/edge label); make it a text node when a corpus or bibliographic cite exists",
+      "work": "Tattvavicāra"
+    },
+    {
+      "kind": "free-text-work-needs-text-node",
+      "mentioned_by": [
+        "MASTER.UTPALADEVA"
+      ],
+      "note": "work named only in free text (coreWorks/canonicalAnchor/edge label); make it a text node when a corpus or bibliographic cite exists",
+      "work": "Īśvarapratyabhijñākārikā"
+    },
+    {
+      "kind": "free-text-work-needs-text-node",
+      "mentioned_by": [
+        "MASTER.ABHINAVAGUPTA"
+      ],
+      "note": "work named only in free text (coreWorks/canonicalAnchor/edge label); make it a text node when a corpus or bibliographic cite exists",
+      "work": "Īśvarapratyabhijñāvimarśinī"
+    },
+    {
+      "kind": "free-text-work-needs-text-node",
+      "mentioned_by": [
+        "MASTER.UTPALADEVA"
+      ],
+      "note": "work named only in free text (coreWorks/canonicalAnchor/edge label); make it a text node when a corpus or bibliographic cite exists",
+      "work": "Īśvarapratyabhijñāvṛtti"
+    },
+    {
+      "kind": "free-text-work-needs-text-node",
+      "mentioned_by": [
+        "MASTER.SOMANANDA"
+      ],
+      "note": "work named only in free text (coreWorks/canonicalAnchor/edge label); make it a text node when a corpus or bibliographic cite exists",
+      "work": "Śivadṛṣṭi"
+    },
+    {
+      "kind": "free-text-work-needs-text-node",
+      "mentioned_by": [
+        "MASTER.UTPALADEVA"
+      ],
+      "note": "work named only in free text (coreWorks/canonicalAnchor/edge label); make it a text node when a corpus or bibliographic cite exists",
+      "work": "Śivastotrāvalī"
+    },
+    {
+      "kind": "free-text-work-needs-text-node",
+      "mentioned_by": [
+        "EDGE.0011",
+        "MASTER.KSEMARAJA"
+      ],
+      "note": "work named only in free text (coreWorks/canonicalAnchor/edge label); make it a text node when a corpus or bibliographic cite exists",
+      "work": "Śivasūtravimarśinī"
+    },
+    {
+      "kind": "passages-withheld",
+      "note": "primary-text sources are not redistributable (GRETIL 'reference purposes only' / no licence); Devanāgarī, regenerated IAST and study glosses are not committed (G10). Clear the licence or switch to a redistributable edition to ship them.",
+      "sources": [
+        "src:etext-ph",
+        "src:etext-ss",
+        "src:etext-sk",
+        "src:etext-vbt",
+        "src:etext-bs"
+      ]
+    }
+  ]
+}

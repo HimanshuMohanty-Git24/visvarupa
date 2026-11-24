@@ -1,0 +1,223 @@
+{
+  "contract": "visvarupa.pack/1",
+  "corpora": [
+    {
+      "edition": "GRETIL / sanskrit raw_etexts e-texts as segmented by Trikakosh (sha256-pinned)",
+      "id": "ks",
+      "levels": [
+        "text",
+        "section",
+        "verse"
+      ],
+      "passages": null,
+      "sources": [
+        "src:etext-ph",
+        "src:etext-ss",
+        "src:etext-sk",
+        "src:etext-vbt",
+        "src:etext-bs",
+        "src:trikakosh"
+      ],
+      "structure": "corpus/ks.structure.json",
+      "title": "Trika core texts (PH, SS, SK, VBT, BS)"
+    }
+  ],
+  "coverage": {
+    "devanagari": {
+      "BS": {
+        "differs": 9,
+        "variant": 1
+      },
+      "PH": {
+        "differs": 5,
+        "exact": 9,
+        "variant": 6
+      },
+      "SK": {
+        "exact": 53
+      },
+      "SS": {
+        "differs": 1,
+        "exact": 73,
+        "variant": 3
+      },
+      "VBT": {
+        "exact": 162
+      }
+    },
+    "dharanas": {
+      "contemplativeFocalPoint": 112,
+      "count": 112,
+      "doorway-default": 81,
+      "formula-N+23": 112,
+      "instructionsSummary": 105,
+      "rationale": 112
+    },
+    "edges": {
+      "by_predicate": {
+        "AUTHORED": 2,
+        "DISSOLVES_MALA": 3,
+        "EXPLAINS_CONCEPT": 609,
+        "GROUNDED_IN": 224,
+        "MAPS_TO_TATTVA": 456,
+        "RELATED_TO": 566,
+        "USES_UPAYA": 452
+      },
+      "review": 1547,
+      "total": 2312
+    },
+    "glosses_templated_dropped": {
+      "SK": 52,
+      "VBT": 155
+    },
+    "iast_regenerated_from_devanagari": {
+      "SK": 52,
+      "VBT": 162
+    },
+    "merged_concepts": {
+      "trika:concept/anava-mala": [
+        "CONCEPT.ANAVA_MALA"
+      ],
+      "trika:concept/anavopaya": [
+        "CONCEPT.ANAVOPAYA"
+      ],
+      "trika:concept/anupaya": [
+        "CONCEPT.ANUPAYA"
+      ],
+      "trika:concept/karma-mala": [
+        "CONCEPT.KARMA_MALA"
+      ],
+      "trika:concept/mayiya-mala": [
+        "CONCEPT.MAYIYA_MALA"
+      ],
+      "trika:concept/shaktopaya": [
+        "CONCEPT.SAKTOPAYA"
+      ],
+      "trika:concept/shambhavopaya": [
+        "CONCEPT.SAMBHAVOPAYA"
+      ]
+    },
+    "not_materialised": "8 masters and their lineage/authorship edges (no verse provenance); Tantrāloka and other works named only in free text",
+    "padaccheda": "real only for PH; placeholder for SS/SK/VBT/BS (dropped)",
+    "passages": "withheld (primary sources redistribute:false)",
+    "practical_context_templated_dropped": {
+      "SK": 52,
+      "VBT": 155
+    },
+    "template_array_entries": {
+      "BS.relatedVerses": 20,
+      "BS.usesUpayas": 20,
+      "SK.explainsConcepts": 52,
+      "SK.mappedTattvas": 106,
+      "SK.relatedVerses": 106,
+      "SK.usesUpayas": 52,
+      "SS.relatedVerses": 77,
+      "VBT.explainsConcepts": 155,
+      "VBT.mappedTattvas": 155,
+      "VBT.relatedVerses": 324,
+      "VBT.usesUpayas": 155
+    },
+    "translations": "none; studyGloss is the owner's original English (ships with passages only)",
+    "verses": {
+      "BS": 10,
+      "PH": 20,
+      "SK": 53,
+      "SS": 77,
+      "VBT": 162,
+      "note": "VBT.163 exists in the raw source but not in Trikakosh: not invented",
+      "total": 322
+    }
+  },
+  "id": "trika",
+  "licence": {
+    "graph": "CC-BY-4.0",
+    "text": "not redistributed (GRETIL 'reference purposes only' / unknown); loci only"
+  },
+  "maintainers": [],
+  "ontology": "ontology.json",
+  "slug": "kashmiri-shaivism",
+  "sources": [
+    {
+      "id": "src:etext-ph",
+      "lang": "sa",
+      "licence": "GRETIL header: 'for reference purposes only; copyright and terms of usage as for source file'",
+      "notes": "Encoded by: Dott. Marino Faliero; Date: July 1998",
+      "redistribute": false,
+      "role": "primary-text",
+      "sha256": "2a38d57c41154867f39181b11f0bf69b5dd24106368dd6b399b52095a6b4987e",
+      "title": "Pratyabhijñāhṛdayam: Sanskrit e-text (GRETIL DSO Sanskrit Archive)",
+      "url": "https://raw.githubusercontent.com/sanskrit/raw_etexts/master/mixed/gretil_devanAgarI/1_sanskr/6_sastra/3_phil/saiva/ksemaraja_pratyabhijnahrdaya.md"
+    },
+    {
+      "id": "src:etext-ss",
+      "lang": "sa",
+      "licence": "unknown (no licence statement in the file; sanskrit/raw_etexts collection)",
+      "notes": null,
+      "redistribute": false,
+      "role": "primary-text",
+      "sha256": "3724e0625e6cc3cf28c15e6c98c375fc52878fc93b0bce89619f075994715b31",
+      "title": "Śiva Sūtras: Sanskrit e-text (Kashmir Shaiva Āgama Archive)",
+      "url": "https://raw.githubusercontent.com/sanskrit/raw_etexts/master/AgamAH/shaivam/shiva_sutra.md"
+    },
+    {
+      "id": "src:etext-sk",
+      "lang": "sa",
+      "licence": "GRETIL header: 'for reference purposes only; copyright and terms of usage as for source file'",
+      "notes": "With the commentary by Ksemaraja; Based on the edition by M. K. Shastri; Srinagar: Kashmir Pratap Steam Press, 1925; Input by Oliver Hellwig",
+      "redistribute": false,
+      "role": "primary-text",
+      "sha256": "b13db8c22abcd07865e9d6ed9e2e1ee208478e2fe01d0732bf2ccdf1c34b23b9",
+      "title": "Spanda Kārikās: Sanskrit e-text (GRETIL M.K. Shastri 1925 Edition)",
+      "url": "https://raw.githubusercontent.com/sanskrit/raw_etexts/master/mixed/gretil_devanAgarI/1_sanskr/6_sastra/3_phil/saiva/vasugupta_or_kallata_bhatta_spandakrika.md"
+    },
+    {
+      "id": "src:etext-vbt",
+      "lang": "sa",
+      "licence": "unknown (no licence statement in the file; sanskrit/raw_etexts collection)",
+      "notes": null,
+      "redistribute": false,
+      "role": "primary-text",
+      "sha256": "9bfff9311323f674efd3541fb0d4ba232c7c44bee1c0901f1ae73c936229ccc7",
+      "title": "Vijñāna Bhairava Tantra: Sanskrit e-text (Kashmir Shaiva Āgama Archive)",
+      "url": "https://raw.githubusercontent.com/sanskrit/raw_etexts/master/AgamAH/shaivam/vigyana_bhairava.md"
+    },
+    {
+      "id": "src:etext-bs",
+      "lang": "sa",
+      "licence": "GRETIL header: 'for reference purposes only; copyright and terms of usage as for source file'",
+      "notes": "Encoded by: Dott. Marino Faliero; Date: July 1998",
+      "redistribute": false,
+      "role": "primary-text",
+      "sha256": "2c35678292a7da932cae9dc1e7605c5ec593379d2ab6605ee6ea144d0171f992",
+      "title": "Bhairava Stava: Sanskrit e-text (GRETIL DSO Sanskrit Archive)",
+      "url": "https://raw.githubusercontent.com/sanskrit/raw_etexts/master/mixed/gretil_devanAgarI/1_sanskr/6_sastra/3_phil/saiva/abhinavagupta_bhairavastava.md"
+    },
+    {
+      "commit": "700cd9fc332ff5c89aca26f2fc11ffdec1380c98",
+      "id": "src:trikakosh",
+      "lang": "en",
+      "licence": "MIT (relicensed by owner for Viśvarūpa)",
+      "notes": "sha256 is of src/data/graph/edges.json; texts/*.json and ontology/*.json are read too",
+      "redistribute": true,
+      "role": "adapter-source",
+      "sha256": "c1dc33865b02503fceb5da2d432fb95dac0f3f21112d248b14c23824b6994838",
+      "title": "Trikakosh (KashmiriSaivismKG): curated ontology, verse mappings, dhāraṇās, study glosses",
+      "url": "local:D:/KashmiriSaivismKG"
+    }
+  ],
+  "thesis": "Consciousness is free and can recognise itself: five Trika texts, read in Trika's own order, link philosophy, verbatim Sanskrit and Bhairava contemplation.",
+  "title": {
+    "en": "Kashmir Śaivism (Trika)",
+    "iast": "trika",
+    "sa": "त्रिक"
+  },
+  "tradition": "kashmir-shaivism",
+  "ui": {
+    "accent": "#8F242B",
+    "default_view": "focus",
+    "featured": [
+      "trika:concept/spanda"
+    ]
+  },
+  "version": "0.1.0"
+}

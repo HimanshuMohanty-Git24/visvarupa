@@ -1,0 +1,54 @@
+{
+  "contract": "visvarupa.ontology/1",
+  "id": "bridges",
+  "predicates": {
+    "AUTHOR_OF": {
+      "from": "pack person",
+      "notes": "the person composed the shared text (text hubs have authors, not instances)",
+      "to": "hub text"
+    },
+    "CITES": {
+      "from": "locus",
+      "to": "locus"
+    },
+    "COMMENTS_ON": {
+      "from": "hub text",
+      "to": "locus range"
+    },
+    "CONTAINS_TEXT": {
+      "from": "locus range",
+      "to": "locus range"
+    },
+    "DERIVED_FROM": {
+      "from": "locus",
+      "to": "locus"
+    },
+    "INSTANCE_OF": {
+      "from": "pack concept",
+      "notes": "pack concept is an instance of the shared idea",
+      "to": "hub"
+    },
+    "PARALLEL": {
+      "from": "locus",
+      "notes": "props.kind identical|variant|parallel|echo",
+      "to": "locus"
+    },
+    "QUOTES": {
+      "from": "locus",
+      "to": "locus"
+    },
+    "RELATED_TO": {
+      "from": "any",
+      "to": "any"
+    },
+    "RETELLS": {
+      "from": "locus range",
+      "to": "locus range"
+    },
+    "SAME_AS": {
+      "from": "pack entity",
+      "notes": "pack person/place is the shared figure/place",
+      "to": "hub"
+    }
+  }
+}

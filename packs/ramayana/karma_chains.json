@@ -1,0 +1,1102 @@
+{
+  "chains": [
+    {
+      "books": [
+        "2"
+      ],
+      "explicit_ratio": 0.75,
+      "id": "chain-001",
+      "length": 4,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "ram:boon/dasharatha-kaikeyi",
+          "locus": "vr:2.9.16",
+          "p": "EARNED_BY",
+          "quote": "patiste rakṣitastvayā",
+          "status": "auto",
+          "to": "ram:event/devasura-war-against-shambara"
+        },
+        {
+          "causal": "explicit",
+          "from": "ram:boon/dasharatha-kaikeyi",
+          "locus": "vr:2.11.20",
+          "p": "INVOKED_IN",
+          "quote": "tau tu dattau varau deva nikṣepau mṛgayāmyaham",
+          "status": "auto",
+          "to": "ram:event/kaikeyi-demands-boons"
+        },
+        {
+          "causal": "explicit",
+          "from": "ram:vow/dasharatha-oath-to-please-kaikeyi",
+          "locus": "vr:2.11.3",
+          "p": "TRIGGERED_BY",
+          "quote": "pratijñāṃ pratijānīṣva yadi tvaṃ kartumicchasi",
+          "status": "auto",
+          "to": "ram:event/kaikeyi-demands-boons"
+        },
+        {
+          "causal": "implied",
+          "from": "ram:vow/dasharatha-oath-to-please-kaikeyi",
+          "locus": "vr:2.11.22",
+          "p": "CAUSES",
+          "quote": "pracaskanda vināśāya pāśaṃ mṛga ivātmanaḥ",
+          "status": "review",
+          "to": "ram:event/death-of-dasharatha"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "ram:event/devasura-war-against-shambara",
+          "kind": "event",
+          "label": "War of gods and asuras against Śambara",
+          "locus": "vr:2.9.11"
+        },
+        {
+          "cast": [
+            {
+              "id": "ram:person/kaikeyi",
+              "label": "Kaikeyī",
+              "role": "GRANTED_TO"
+            },
+            {
+              "id": "ram:person/dasharatha",
+              "label": "Daśaratha",
+              "role": "GRANTED_BY"
+            },
+            {
+              "id": "ram:person/dasharatha",
+              "label": "Daśaratha",
+              "role": "CONSTRAINS"
+            },
+            {
+              "id": "ram:person/rama",
+              "label": "Rāma",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "ram:boon/dasharatha-kaikeyi",
+          "kind": "boon",
+          "label": "Kaikeyī's boon (dattavarā)",
+          "locus": "vr:1.1.21"
+        },
+        {
+          "cast": [],
+          "id": "ram:event/kaikeyi-demands-boons",
+          "kind": "event",
+          "label": "Kaikeyī demands her two boons",
+          "locus": "vr:2.11.17"
+        },
+        {
+          "cast": [
+            {
+              "id": "ram:person/dasharatha",
+              "label": "Daśaratha",
+              "role": "VOW_OF"
+            },
+            {
+              "id": "ram:person/dasharatha",
+              "label": "Daśaratha",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "ram:vow/dasharatha-oath-to-please-kaikeyi",
+          "kind": "vow",
+          "label": "Daśaratha's oath to fulfil Kaikeyī's wish",
+          "locus": "vr:2.10.32"
+        },
+        {
+          "cast": [],
+          "id": "ram:event/death-of-dasharatha",
+          "kind": "event",
+          "label": "Death of Daśaratha",
+          "locus": "vr:1.1.32"
+        }
+      ],
+      "title": "War of gods and asuras against Śambara → Kaikeyī's boon (dattavarā) → Kaikeyī demands her two boons → Daśaratha's oath to fulfil Kaikeyī's wish → Death of Daśaratha"
+    },
+    {
+      "books": [
+        "2"
+      ],
+      "explicit_ratio": 1.0,
+      "id": "chain-002",
+      "length": 3,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "ram:boon/dasharatha-kaikeyi",
+          "locus": "vr:2.9.16",
+          "p": "EARNED_BY",
+          "quote": "patiste rakṣitastvayā",
+          "status": "auto",
+          "to": "ram:event/devasura-war-against-shambara"
+        },
+        {
+          "causal": "explicit",
+          "from": "ram:boon/dasharatha-kaikeyi",
+          "locus": "vr:2.11.20",
+          "p": "INVOKED_IN",
+          "quote": "tau tu dattau varau deva nikṣepau mṛgayāmyaham",
+          "status": "auto",
+          "to": "ram:event/kaikeyi-demands-boons"
+        },
+        {
+          "causal": "explicit",
+          "from": "ram:conflict/dasharatha-boons-vs-rama",
+          "locus": "vr:2.12.1",
+          "p": "TRIGGERED_BY",
+          "quote": "tataśśṛtvā mahārājaḥ kaikeyyā dāruṇaṃ vacaḥ",
+          "status": "auto",
+          "to": "ram:event/kaikeyi-demands-boons"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "ram:event/devasura-war-against-shambara",
+          "kind": "event",
+          "label": "War of gods and asuras against Śambara",
+          "locus": "vr:2.9.11"
+        },
+        {
+          "cast": [
+            {
+              "id": "ram:person/kaikeyi",
+              "label": "Kaikeyī",
+              "role": "GRANTED_TO"
+            },
+            {
+              "id": "ram:person/dasharatha",
+              "label": "Daśaratha",
+              "role": "GRANTED_BY"
+            },
+            {
+              "id": "ram:person/dasharatha",
+              "label": "Daśaratha",
+              "role": "CONSTRAINS"
+            },
+            {
+              "id": "ram:person/rama",
+              "label": "Rāma",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "ram:boon/dasharatha-kaikeyi",
+          "kind": "boon",
+          "label": "Kaikeyī's boon (dattavarā)",
+          "locus": "vr:1.1.21"
+        },
+        {
+          "cast": [],
+          "id": "ram:event/kaikeyi-demands-boons",
+          "kind": "event",
+          "label": "Kaikeyī demands her two boons",
+          "locus": "vr:2.11.17"
+        },
+        {
+          "cast": [
+            {
+              "id": "ram:person/dasharatha",
+              "label": "Daśaratha",
+              "role": "FACES"
+            }
+          ],
+          "id": "ram:conflict/dasharatha-boons-vs-rama",
+          "kind": "conflict",
+          "label": "Daśaratha's dilemma: his pledged boons versus his son Rāma",
+          "locus": "vr:2.12.1"
+        }
+      ],
+      "title": "War of gods and asuras against Śambara → Kaikeyī's boon (dattavarā) → Kaikeyī demands her two boons → Daśaratha's dilemma: his pledged boons versus his son Rāma"
+    },
+    {
+      "books": [
+        "1",
+        "2"
+      ],
+      "explicit_ratio": 1.0,
+      "id": "chain-003",
+      "length": 3,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "ram:boon/dasharatha-kaikeyi",
+          "locus": "vr:2.9.16",
+          "p": "EARNED_BY",
+          "quote": "patiste rakṣitastvayā",
+          "status": "auto",
+          "to": "ram:event/devasura-war-against-shambara"
+        },
+        {
+          "causal": "explicit",
+          "from": "ram:boon/dasharatha-kaikeyi",
+          "locus": "vr:1.1.23",
+          "p": "CAUSES",
+          "quote": "sa satyavacanādrājā dharmapāśena saṃyata:",
+          "status": "auto",
+          "to": "ram:event/rama-exile"
+        },
+        {
+          "causal": "explicit",
+          "from": "ram:event/rama-exile",
+          "locus": "vr:1.1.32",
+          "p": "CAUSES",
+          "quote": "citrakūṭaṃ gate rāme putraśokāturastathā",
+          "status": "auto",
+          "to": "ram:event/death-of-dasharatha"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "ram:event/devasura-war-against-shambara",
+          "kind": "event",
+          "label": "War of gods and asuras against Śambara",
+          "locus": "vr:2.9.11"
+        },
+        {
+          "cast": [
+            {
+              "id": "ram:person/kaikeyi",
+              "label": "Kaikeyī",
+              "role": "GRANTED_TO"
+            },
+            {
+              "id": "ram:person/dasharatha",
+              "label": "Daśaratha",
+              "role": "GRANTED_BY"
+            },
+            {
+              "id": "ram:person/dasharatha",
+              "label": "Daśaratha",
+              "role": "CONSTRAINS"
+            },
+            {
+              "id": "ram:person/rama",
+              "label": "Rāma",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "ram:boon/dasharatha-kaikeyi",
+          "kind": "boon",
+          "label": "Kaikeyī's boon (dattavarā)",
+          "locus": "vr:1.1.21"
+        },
+        {
+          "cast": [],
+          "id": "ram:event/rama-exile",
+          "kind": "event",
+          "label": "vivāsana of Rāma",
+          "locus": "vr:1.1.22"
+        },
+        {
+          "cast": [],
+          "id": "ram:event/death-of-dasharatha",
+          "kind": "event",
+          "label": "Death of Daśaratha",
+          "locus": "vr:1.1.32"
+        }
+      ],
+      "title": "War of gods and asuras against Śambara → Kaikeyī's boon (dattavarā) → vivāsana of Rāma → Death of Daśaratha"
+    },
+    {
+      "books": [
+        "1",
+        "2"
+      ],
+      "explicit_ratio": 0.67,
+      "id": "chain-004",
+      "length": 3,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "ram:boon/dasharatha-kaikeyi",
+          "locus": "vr:2.9.16",
+          "p": "EARNED_BY",
+          "quote": "patiste rakṣitastvayā",
+          "status": "auto",
+          "to": "ram:event/devasura-war-against-shambara"
+        },
+        {
+          "causal": "explicit",
+          "from": "ram:boon/dasharatha-kaikeyi",
+          "locus": "vr:1.1.21",
+          "p": "PREVENTS",
+          "quote": "tasyābhiṣekasambhārāndṛṣṭvā bhāryā'tha kaikayī",
+          "status": "auto",
+          "to": "ram:event/rama-coronation"
+        },
+        {
+          "causal": "implied",
+          "from": "ram:event/rama-coronation",
+          "locus": "vr:1.1.21",
+          "p": "MOTIVATES",
+          "quote": "tasyābhiṣekasambhārāndṛṣṭvā bhāryā'tha kaikayī",
+          "status": "review",
+          "to": "ram:event/kaikeyi-claims-boons"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "ram:event/devasura-war-against-shambara",
+          "kind": "event",
+          "label": "War of gods and asuras against Śambara",
+          "locus": "vr:2.9.11"
+        },
+        {
+          "cast": [
+            {
+              "id": "ram:person/kaikeyi",
+              "label": "Kaikeyī",
+              "role": "GRANTED_TO"
+            },
+            {
+              "id": "ram:person/dasharatha",
+              "label": "Daśaratha",
+              "role": "GRANTED_BY"
+            },
+            {
+              "id": "ram:person/dasharatha",
+              "label": "Daśaratha",
+              "role": "CONSTRAINS"
+            },
+            {
+              "id": "ram:person/rama",
+              "label": "Rāma",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "ram:boon/dasharatha-kaikeyi",
+          "kind": "boon",
+          "label": "Kaikeyī's boon (dattavarā)",
+          "locus": "vr:1.1.21"
+        },
+        {
+          "cast": [],
+          "id": "ram:event/rama-coronation",
+          "kind": "event",
+          "label": "Rāma's consecration as yuvarāja (planned)",
+          "locus": "vr:1.1.20"
+        },
+        {
+          "cast": [],
+          "id": "ram:event/kaikeyi-claims-boons",
+          "kind": "event",
+          "label": "Kaikeyī claims her boon",
+          "locus": "vr:1.1.21"
+        }
+      ],
+      "title": "War of gods and asuras against Śambara → Kaikeyī's boon (dattavarā) → Rāma's consecration as yuvarāja (planned) → Kaikeyī claims her boon"
+    },
+    {
+      "books": [
+        "1"
+      ],
+      "explicit_ratio": 0.33,
+      "id": "chain-005",
+      "length": 3,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "ram:vow/rama-slay-rakshasas",
+          "locus": "vr:1.1.43",
+          "p": "TRIGGERED_BY",
+          "quote": "ṛṣayo'bhyāgamansarve vadhāyāsurarakṣasām",
+          "status": "auto",
+          "to": "ram:event/dandaka-rishis-appeal"
+        },
+        {
+          "causal": "implied",
+          "from": "ram:vow/rama-slay-rakshasas",
+          "locus": "vr:1.1.48",
+          "p": "KEPT_IN",
+          "quote": "nijaghāna vane rāmasteṣāṃ caiva padānugān",
+          "status": "review",
+          "to": "ram:event/janasthana-battle"
+        },
+        {
+          "causal": "implied",
+          "from": "ram:event/janasthana-battle",
+          "locus": "vr:1.1.49",
+          "p": "MOTIVATES",
+          "quote": "tato jñātivadhaṃ śrutvā rāvaṇaḥ krodhamūrchitaḥ",
+          "status": "review",
+          "to": "ram:event/sita-abduction"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "ram:event/dandaka-rishis-appeal",
+          "kind": "event",
+          "label": "Appeal of the Daṇḍaka ṛṣis",
+          "locus": "vr:1.1.43"
+        },
+        {
+          "cast": [
+            {
+              "id": "ram:person/rama",
+              "label": "Rāma",
+              "role": "VOW_OF"
+            }
+          ],
+          "id": "ram:vow/rama-slay-rakshasas",
+          "kind": "vow",
+          "label": "Rāma's pratijñā to slay the rākṣasas",
+          "locus": "vr:1.1.43"
+        },
+        {
+          "cast": [],
+          "id": "ram:event/janasthana-battle",
+          "kind": "event",
+          "label": "Slaughter of the Janasthāna rākṣasas",
+          "locus": "vr:1.1.46"
+        },
+        {
+          "cast": [],
+          "id": "ram:event/sita-abduction",
+          "kind": "event",
+          "label": "Abduction of Sītā",
+          "locus": "vr:1.1.49"
+        }
+      ],
+      "title": "Appeal of the Daṇḍaka ṛṣis → Rāma's pratijñā to slay the rākṣasas → Slaughter of the Janasthāna rākṣasas → Abduction of Sītā"
+    },
+    {
+      "books": [
+        "1",
+        "2"
+      ],
+      "explicit_ratio": 0.33,
+      "id": "chain-006",
+      "length": 3,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "ram:vow/kaikeyi-death-unless-rama-exiled",
+          "locus": "vr:2.9.57",
+          "p": "TRIGGERED_BY",
+          "quote": "kubjāvākyavaśaṃ gatā",
+          "status": "auto",
+          "to": "ram:event/manthara-incites-kaikeyi"
+        },
+        {
+          "causal": "implied",
+          "from": "ram:vow/kaikeyi-death-unless-rama-exiled",
+          "locus": "vr:2.12.47",
+          "p": "PREVENTS",
+          "quote": "paśyataste mariṣyāmi rāmo yadyabhiṣicyate",
+          "status": "review",
+          "to": "ram:event/rama-coronation"
+        },
+        {
+          "causal": "implied",
+          "from": "ram:event/rama-coronation",
+          "locus": "vr:1.1.21",
+          "p": "MOTIVATES",
+          "quote": "tasyābhiṣekasambhārāndṛṣṭvā bhāryā'tha kaikayī",
+          "status": "review",
+          "to": "ram:event/kaikeyi-claims-boons"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "ram:event/manthara-incites-kaikeyi",
+          "kind": "event",
+          "label": "Mantharā incites Kaikeyī",
+          "locus": "vr:2.9.4"
+        },
+        {
+          "cast": [
+            {
+              "id": "ram:person/kaikeyi",
+              "label": "Kaikeyī",
+              "role": "VOW_OF"
+            },
+            {
+              "id": "ram:person/dasharatha",
+              "label": "Daśaratha",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "ram:vow/kaikeyi-death-unless-rama-exiled",
+          "kind": "vow",
+          "label": "Kaikeyī's resolve to die unless Rāma is exiled",
+          "locus": "vr:2.9.57"
+        },
+        {
+          "cast": [],
+          "id": "ram:event/rama-coronation",
+          "kind": "event",
+          "label": "Rāma's consecration as yuvarāja (planned)",
+          "locus": "vr:1.1.20"
+        },
+        {
+          "cast": [],
+          "id": "ram:event/kaikeyi-claims-boons",
+          "kind": "event",
+          "label": "Kaikeyī claims her boon",
+          "locus": "vr:1.1.21"
+        }
+      ],
+      "title": "Mantharā incites Kaikeyī → Kaikeyī's resolve to die unless Rāma is exiled → Rāma's consecration as yuvarāja (planned) → Kaikeyī claims her boon"
+    },
+    {
+      "books": [
+        "1"
+      ],
+      "explicit_ratio": 1.0,
+      "id": "chain-007",
+      "length": 2,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "ram:conflict/dasharatha-rama-exile",
+          "locus": "vr:1.1.23",
+          "p": "RESOLVED_BY",
+          "quote": "vivāsayāmāsa sutaṃ rāmaṃ daśaratha: priyam",
+          "status": "auto",
+          "to": "ram:event/rama-exile"
+        },
+        {
+          "causal": "explicit",
+          "from": "ram:event/rama-exile",
+          "locus": "vr:1.1.32",
+          "p": "CAUSES",
+          "quote": "citrakūṭaṃ gate rāme putraśokāturastathā",
+          "status": "auto",
+          "to": "ram:event/death-of-dasharatha"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [
+            {
+              "id": "ram:person/dasharatha",
+              "label": "Daśaratha",
+              "role": "FACES"
+            }
+          ],
+          "id": "ram:conflict/dasharatha-rama-exile",
+          "kind": "conflict",
+          "label": "Daśaratha bound by the dharmapāśa of his word",
+          "locus": "vr:1.1.23"
+        },
+        {
+          "cast": [],
+          "id": "ram:event/rama-exile",
+          "kind": "event",
+          "label": "vivāsana of Rāma",
+          "locus": "vr:1.1.22"
+        },
+        {
+          "cast": [],
+          "id": "ram:event/death-of-dasharatha",
+          "kind": "event",
+          "label": "Death of Daśaratha",
+          "locus": "vr:1.1.32"
+        }
+      ],
+      "title": "Daśaratha bound by the dharmapāśa of his word → vivāsana of Rāma → Death of Daśaratha"
+    },
+    {
+      "books": [
+        "2"
+      ],
+      "explicit_ratio": 1.0,
+      "id": "chain-008",
+      "length": 2,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "ram:curse/blind-ascetic-dasharatha",
+          "locus": "vr:2.64.54",
+          "p": "TRIGGERED_BY",
+          "quote": "tvayā tu yadavijñānānnihato me sutaśśuciḥ",
+          "status": "auto",
+          "to": "ram:event/killing-of-ascetics-son"
+        },
+        {
+          "causal": "explicit",
+          "from": "ram:curse/blind-ascetic-dasharatha",
+          "locus": "vr:2.64.61",
+          "p": "FULFILLED_IN",
+          "quote": "yadahaṃ putraśokena santyakṣyāmyadya jīvitam",
+          "status": "auto",
+          "to": "ram:event/death-of-dasharatha"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "ram:event/killing-of-ascetics-son",
+          "kind": "event",
+          "label": "Daśaratha's killing of the ascetic's son",
+          "locus": "vr:2.63.11"
+        },
+        {
+          "cast": [
+            {
+              "id": "ram:person/blind-ascetic",
+              "label": "The blind ascetic",
+              "role": "UTTERED_BY"
+            },
+            {
+              "id": "ram:person/dasharatha",
+              "label": "Daśaratha",
+              "role": "CURSE_ON"
+            }
+          ],
+          "id": "ram:curse/blind-ascetic-dasharatha",
+          "kind": "curse",
+          "label": "The blind ascetic's curse on Daśaratha (to die of grief for a son)",
+          "locus": "vr:2.64.54"
+        },
+        {
+          "cast": [],
+          "id": "ram:event/death-of-dasharatha",
+          "kind": "event",
+          "label": "Death of Daśaratha",
+          "locus": "vr:1.1.32"
+        }
+      ],
+      "title": "Daśaratha's killing of the ascetic's son → The blind ascetic's curse on Daśaratha (to die of grief for a son) → Death of Daśaratha"
+    },
+    {
+      "books": [
+        "1",
+        "2"
+      ],
+      "explicit_ratio": 1.0,
+      "id": "chain-009",
+      "length": 2,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "ram:boon/dasharatha-kaikeyi",
+          "locus": "vr:2.9.16",
+          "p": "EARNED_BY",
+          "quote": "patiste rakṣitastvayā",
+          "status": "auto",
+          "to": "ram:event/devasura-war-against-shambara"
+        },
+        {
+          "causal": "explicit",
+          "from": "ram:boon/dasharatha-kaikeyi",
+          "locus": "vr:1.1.22",
+          "p": "INVOKED_IN",
+          "quote": "vivāsanaṃ ca rāmasya bharatasyābhiṣecanam",
+          "status": "auto",
+          "to": "ram:event/kaikeyi-claims-boons"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "ram:event/devasura-war-against-shambara",
+          "kind": "event",
+          "label": "War of gods and asuras against Śambara",
+          "locus": "vr:2.9.11"
+        },
+        {
+          "cast": [
+            {
+              "id": "ram:person/kaikeyi",
+              "label": "Kaikeyī",
+              "role": "GRANTED_TO"
+            },
+            {
+              "id": "ram:person/dasharatha",
+              "label": "Daśaratha",
+              "role": "GRANTED_BY"
+            },
+            {
+              "id": "ram:person/dasharatha",
+              "label": "Daśaratha",
+              "role": "CONSTRAINS"
+            },
+            {
+              "id": "ram:person/rama",
+              "label": "Rāma",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "ram:boon/dasharatha-kaikeyi",
+          "kind": "boon",
+          "label": "Kaikeyī's boon (dattavarā)",
+          "locus": "vr:1.1.21"
+        },
+        {
+          "cast": [],
+          "id": "ram:event/kaikeyi-claims-boons",
+          "kind": "event",
+          "label": "Kaikeyī claims her boon",
+          "locus": "vr:1.1.21"
+        }
+      ],
+      "title": "War of gods and asuras against Śambara → Kaikeyī's boon (dattavarā) → Kaikeyī claims her boon"
+    },
+    {
+      "books": [
+        "1"
+      ],
+      "explicit_ratio": 0.5,
+      "id": "chain-010",
+      "length": 2,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "ram:curse/valmiki-nishada",
+          "locus": "vr:1.2.15",
+          "p": "TRIGGERED_BY",
+          "quote": "yatkrauñcamithunādekamavadhī: kāmamohitam",
+          "status": "auto",
+          "to": "ram:event/killing-of-krauncha"
+        },
+        {
+          "causal": "implied",
+          "from": "ram:curse/valmiki-nishada",
+          "locus": "vr:1.2.30",
+          "p": "ENABLES",
+          "quote": "śloka eva tvayā baddho",
+          "status": "review",
+          "to": "ram:event/composition-of-ramayana"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "ram:event/killing-of-krauncha",
+          "kind": "event",
+          "label": "Killing of the krauñca",
+          "locus": "vr:1.2.3"
+        },
+        {
+          "cast": [
+            {
+              "id": "ram:person/valmiki",
+              "label": "Vālmīki",
+              "role": "UTTERED_BY"
+            },
+            {
+              "id": "ram:person/nishada-hunter",
+              "label": "Niṣāda (the fowler)",
+              "role": "CURSE_ON"
+            }
+          ],
+          "id": "ram:curse/valmiki-nishada",
+          "kind": "curse",
+          "label": "Vālmīki's curse on the niṣāda (mā niṣāda)",
+          "locus": "vr:1.2.14"
+        },
+        {
+          "cast": [],
+          "id": "ram:event/composition-of-ramayana",
+          "kind": "event",
+          "label": "Composition of the Rāmāyaṇa",
+          "locus": "vr:1.2.30"
+        }
+      ],
+      "title": "Killing of the krauñca → Vālmīki's curse on the niṣāda (mā niṣāda) → Composition of the Rāmāyaṇa"
+    },
+    {
+      "books": [
+        "2"
+      ],
+      "explicit_ratio": 0.5,
+      "id": "chain-011",
+      "length": 2,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "ram:boon/dasharatha-kaikeyi",
+          "locus": "vr:2.9.16",
+          "p": "EARNED_BY",
+          "quote": "patiste rakṣitastvayā",
+          "status": "auto",
+          "to": "ram:event/devasura-war-against-shambara"
+        },
+        {
+          "causal": "implied",
+          "from": "ram:boon/dasharatha-kaikeyi",
+          "locus": "vr:2.12.39",
+          "p": "CAUSES",
+          "quote": "yadi dattvā varau rājanpunaḥ pratyanutapyase",
+          "status": "review",
+          "to": "ram:conflict/dasharatha-boons-vs-rama"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "ram:event/devasura-war-against-shambara",
+          "kind": "event",
+          "label": "War of gods and asuras against Śambara",
+          "locus": "vr:2.9.11"
+        },
+        {
+          "cast": [
+            {
+              "id": "ram:person/kaikeyi",
+              "label": "Kaikeyī",
+              "role": "GRANTED_TO"
+            },
+            {
+              "id": "ram:person/dasharatha",
+              "label": "Daśaratha",
+              "role": "GRANTED_BY"
+            },
+            {
+              "id": "ram:person/dasharatha",
+              "label": "Daśaratha",
+              "role": "CONSTRAINS"
+            },
+            {
+              "id": "ram:person/rama",
+              "label": "Rāma",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "ram:boon/dasharatha-kaikeyi",
+          "kind": "boon",
+          "label": "Kaikeyī's boon (dattavarā)",
+          "locus": "vr:1.1.21"
+        },
+        {
+          "cast": [
+            {
+              "id": "ram:person/dasharatha",
+              "label": "Daśaratha",
+              "role": "FACES"
+            }
+          ],
+          "id": "ram:conflict/dasharatha-boons-vs-rama",
+          "kind": "conflict",
+          "label": "Daśaratha's dilemma: his pledged boons versus his son Rāma",
+          "locus": "vr:2.12.1"
+        }
+      ],
+      "title": "War of gods and asuras against Śambara → Kaikeyī's boon (dattavarā) → Daśaratha's dilemma: his pledged boons versus his son Rāma"
+    },
+    {
+      "books": [
+        "2"
+      ],
+      "explicit_ratio": 0.0,
+      "id": "chain-012",
+      "length": 2,
+      "links": [
+        {
+          "causal": "implied",
+          "from": "ram:vow/dasharatha-oath-to-please-kaikeyi",
+          "locus": "vr:2.10.32",
+          "p": "TRIGGERED_BY",
+          "quote": "mā rodīrmā ca kārṣīstvaṃ devi saṃpariśoṣaṇam",
+          "status": "review",
+          "to": "ram:event/dasharatha-meets-kaikeyi-in-anger-chamber"
+        },
+        {
+          "causal": "implied",
+          "from": "ram:vow/dasharatha-oath-to-please-kaikeyi",
+          "locus": "vr:2.11.22",
+          "p": "CAUSES",
+          "quote": "pracaskanda vināśāya pāśaṃ mṛga ivātmanaḥ",
+          "status": "review",
+          "to": "ram:event/death-of-dasharatha"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "ram:event/dasharatha-meets-kaikeyi-in-anger-chamber",
+          "kind": "event",
+          "label": "Daśaratha finds Kaikeyī in the anger chamber",
+          "locus": "vr:2.10.8"
+        },
+        {
+          "cast": [
+            {
+              "id": "ram:person/dasharatha",
+              "label": "Daśaratha",
+              "role": "VOW_OF"
+            },
+            {
+              "id": "ram:person/dasharatha",
+              "label": "Daśaratha",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "ram:vow/dasharatha-oath-to-please-kaikeyi",
+          "kind": "vow",
+          "label": "Daśaratha's oath to fulfil Kaikeyī's wish",
+          "locus": "vr:2.10.32"
+        },
+        {
+          "cast": [],
+          "id": "ram:event/death-of-dasharatha",
+          "kind": "event",
+          "label": "Death of Daśaratha",
+          "locus": "vr:1.1.32"
+        }
+      ],
+      "title": "Daśaratha finds Kaikeyī in the anger chamber → Daśaratha's oath to fulfil Kaikeyī's wish → Death of Daśaratha"
+    },
+    {
+      "books": [
+        "1"
+      ],
+      "explicit_ratio": 0.0,
+      "id": "chain-013",
+      "length": 2,
+      "links": [
+        {
+          "causal": "implied",
+          "from": "ram:vow/rama-kill-valin",
+          "locus": "vr:1.1.61",
+          "p": "TRIGGERED_BY",
+          "quote": "tato vānararājena vairānukathanaṃ prati",
+          "status": "review",
+          "to": "ram:event/rama-sugriva-alliance"
+        },
+        {
+          "causal": "implied",
+          "from": "ram:vow/rama-kill-valin",
+          "locus": "vr:1.1.70",
+          "p": "KEPT_IN",
+          "quote": "tatassugrīvavacanāddhatvā vālinamāhave",
+          "status": "review",
+          "to": "ram:event/death-of-valin"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "ram:event/rama-sugriva-alliance",
+          "kind": "event",
+          "label": "Rāma–Sugrīva friendship (agnisākṣika)",
+          "locus": "vr:1.1.61"
+        },
+        {
+          "cast": [
+            {
+              "id": "ram:person/rama",
+              "label": "Rāma",
+              "role": "VOW_OF"
+            }
+          ],
+          "id": "ram:vow/rama-kill-valin",
+          "kind": "vow",
+          "label": "Rāma's pratijñā to slay Vālin",
+          "locus": "vr:1.1.61"
+        },
+        {
+          "cast": [],
+          "id": "ram:event/death-of-valin",
+          "kind": "event",
+          "label": "Death of Vālin",
+          "locus": "vr:1.1.68"
+        }
+      ],
+      "title": "Rāma–Sugrīva friendship (agnisākṣika) → Rāma's pratijñā to slay Vālin → Death of Vālin"
+    },
+    {
+      "books": [
+        "1"
+      ],
+      "explicit_ratio": 1.0,
+      "id": "chain-014",
+      "length": 1,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "ram:boon/brahma-hanumat",
+          "locus": "vr:1.1.75",
+          "p": "INVOKED_IN",
+          "quote": "astreṇonmuktamātmānaṃ jñātvā paitāmahādvarāt",
+          "status": "auto",
+          "to": "ram:event/capture-of-hanumat"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [
+            {
+              "id": "ram:person/brahma",
+              "label": "Brahmā",
+              "role": "GRANTED_BY"
+            },
+            {
+              "id": "ram:person/hanumat",
+              "label": "Hanūmat",
+              "role": "GRANTED_TO"
+            }
+          ],
+          "id": "ram:boon/brahma-hanumat",
+          "kind": "boon",
+          "label": "paitāmaha vara (the Grandsire's boon to Hanūmat)",
+          "locus": "vr:1.1.75"
+        },
+        {
+          "cast": [],
+          "id": "ram:event/capture-of-hanumat",
+          "kind": "event",
+          "label": "Capture of Hanūmat in Laṅkā",
+          "locus": "vr:1.1.75"
+        }
+      ],
+      "title": "paitāmaha vara (the Grandsire's boon to Hanūmat) → Capture of Hanūmat in Laṅkā"
+    },
+    {
+      "books": [
+        "1"
+      ],
+      "explicit_ratio": 0.0,
+      "id": "chain-015",
+      "length": 1,
+      "links": [
+        {
+          "causal": "implied",
+          "from": "ram:boon/brahma-valmiki",
+          "locus": "vr:1.2.34",
+          "p": "ENABLES",
+          "quote": "taccāpyaviditaṃ sarvaṃ viditaṃ te",
+          "status": "review",
+          "to": "ram:event/composition-of-ramayana"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [
+            {
+              "id": "ram:person/brahma",
+              "label": "Brahmā",
+              "role": "GRANTED_BY"
+            },
+            {
+              "id": "ram:person/valmiki",
+              "label": "Vālmīki",
+              "role": "GRANTED_TO"
+            }
+          ],
+          "id": "ram:boon/brahma-valmiki",
+          "kind": "boon",
+          "label": "Brahmā's blessings to Vālmīki (truthful poem, knowledge of all events, abode in his worlds)",
+          "locus": "vr:1.2.30"
+        },
+        {
+          "cast": [],
+          "id": "ram:event/composition-of-ramayana",
+          "kind": "event",
+          "label": "Composition of the Rāmāyaṇa",
+          "locus": "vr:1.2.30"
+        }
+      ],
+      "title": "Brahmā's blessings to Vālmīki (truthful poem, knowledge of all events, abode in his worlds) → Composition of the Rāmāyaṇa"
+    }
+  ],
+  "count": 15
+}

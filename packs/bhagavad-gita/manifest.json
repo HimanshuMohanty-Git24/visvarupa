@@ -1,0 +1,70 @@
+{
+  "contract": "visvarupa.pack/1",
+  "corpora": [
+    {
+      "edition": "Vulgate (700 + 13.1 non-canonical)",
+      "id": "bg",
+      "levels": [
+        "adhyaya",
+        "shloka"
+      ],
+      "passages": "corpus/bg/",
+      "sources": [
+        "src:gita-gita",
+        "src:gitagraph"
+      ],
+      "structure": "corpus/bg.structure.json",
+      "title": "Bhagavad Gītā"
+    }
+  ],
+  "coverage": {
+    "commentary": "not imported (33.7 MB; link-out)",
+    "translations": "not imported (licence review pending)",
+    "verses": "700 + 13.1"
+  },
+  "id": "gita",
+  "licence": {
+    "graph": "CC-BY-4.0",
+    "text": "Unlicense (gita/gita)"
+  },
+  "maintainers": [],
+  "ontology": "ontology.json",
+  "slug": "bhagavad-gita",
+  "sources": [
+    {
+      "id": "src:gita-gita",
+      "lang": "sa",
+      "licence": "Unlicense",
+      "redistribute": true,
+      "role": "primary-text",
+      "title": "The Gita Initiative: gita/gita",
+      "url": "https://github.com/gita/gita"
+    },
+    {
+      "commit": "a9c8664d499109b25be1d4d6fdd86acfd304f197",
+      "id": "src:gitagraph",
+      "lang": "en",
+      "licence": "MIT (relicensed by owner for Viśvarūpa)",
+      "redistribute": true,
+      "role": "adapter-source",
+      "sha256": "7b4cd386efbb272ef5676fe54f8dd73a3d501154e832b4705eecd120738e12db",
+      "title": "GitaGraph / GitaViśva knowledge graph (curated ontology, threads, dilemmas)",
+      "url": "local:D:/GitaGraph"
+    }
+  ],
+  "thesis": "Seven hundred verses on acting rightly when every option costs something.",
+  "title": {
+    "en": "Bhagavad Gītā",
+    "iast": "bhagavadgītā",
+    "sa": "भगवद्गीता"
+  },
+  "tradition": "itihasa-embedded-text",
+  "ui": {
+    "accent": "#9a5a0c",
+    "default_view": "focus",
+    "featured": [
+      "gita:person/arjuna"
+    ]
+  },
+  "version": "0.1.0"
+}

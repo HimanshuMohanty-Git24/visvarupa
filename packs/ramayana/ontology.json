@@ -1,0 +1,6 @@
+{
+  "extends": "core",
+  "kinds": {},
+  "notes": "Itihāsa packs use the core 4-layer ontology (docs/ARCHITECTURE.md §4) unchanged; propose additions via proposals.jsonl.",
+  "predicates": {}
+}

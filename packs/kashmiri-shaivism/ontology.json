@@ -1,0 +1,80 @@
+{
+  "extends": "core",
+  "kinds": {
+    "concept": {
+      "classes": [
+        "aesthetics",
+        "cosmology",
+        "dharma",
+        "epistemology",
+        "ethics",
+        "grammar",
+        "linguistic",
+        "mala",
+        "metaphysics",
+        "other",
+        "polity",
+        "psychology",
+        "ritual",
+        "sadhana",
+        "soteriology",
+        "upaya",
+        "yoga"
+      ]
+    },
+    "practice": {
+      "classes": [
+        "dharana"
+      ],
+      "notes": "contemplative practice (Vijñānabhairava dhāraṇā); grounded in verses"
+    }
+  },
+  "predicates": {
+    "DISSOLVES_MALA": {
+      "domain": [
+        "concept"
+      ],
+      "group": "doctrine",
+      "range": [
+        "concept"
+      ]
+    },
+    "EXPLAINS_CONCEPT": {
+      "domain": [
+        "verse"
+      ],
+      "group": "doctrine",
+      "range": [
+        "concept"
+      ]
+    },
+    "GROUNDED_IN": {
+      "domain": [
+        "practice"
+      ],
+      "group": "textual",
+      "range": [
+        "verse"
+      ]
+    },
+    "MAPS_TO_TATTVA": {
+      "domain": [
+        "verse"
+      ],
+      "group": "doctrine",
+      "range": [
+        "concept"
+      ]
+    },
+    "USES_UPAYA": {
+      "domain": [
+        "verse",
+        "practice"
+      ],
+      "group": "doctrine",
+      "range": [
+        "concept"
+      ]
+    }
+  }
+}

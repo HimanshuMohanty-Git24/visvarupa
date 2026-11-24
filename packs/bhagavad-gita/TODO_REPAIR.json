@@ -1,0 +1,215 @@
+{
+  "count": 30,
+  "items": [
+    {
+      "kind": "edge-needs-verse-provenance",
+      "p": "EXPOUNDS",
+      "reason": "no verse provenance",
+      "s": "gita:text/adhyaya-1",
+      "t": "gita:concept/svadharma"
+    },
+    {
+      "kind": "edge-needs-verse-provenance",
+      "p": "EXPOUNDS",
+      "reason": "no verse provenance",
+      "s": "gita:text/adhyaya-10",
+      "t": "gita:concept/bhakti"
+    },
+    {
+      "kind": "edge-needs-verse-provenance",
+      "p": "RESOLVED_THROUGH",
+      "reason": "no verse provenance",
+      "s": "gita:dilemma/duty-vs-attachment",
+      "t": "gita:concept/nishkama-karma"
+    },
+    {
+      "kind": "edge-needs-verse-provenance",
+      "p": "EVOKES_STATE",
+      "reason": "no verse provenance",
+      "s": "gita:dilemma/outcome-anxiety",
+      "t": "gita:emotion/bhaya"
+    },
+    {
+      "kind": "edge-needs-verse-provenance",
+      "p": "EVOKES_STATE",
+      "reason": "no verse provenance",
+      "s": "gita:dilemma/burnout",
+      "t": "gita:emotion/klaibya"
+    },
+    {
+      "kind": "edge-needs-verse-provenance",
+      "p": "RESOLVED_THROUGH",
+      "reason": "no verse provenance",
+      "s": "gita:dilemma/self-doubt",
+      "t": "gita:concept/svadharma"
+    },
+    {
+      "kind": "edge-needs-verse-provenance",
+      "p": "EVOKES_STATE",
+      "reason": "no verse provenance",
+      "s": "gita:dilemma/leadership-ethics",
+      "t": "gita:emotion/moha"
+    },
+    {
+      "kind": "edge-needs-verse-provenance",
+      "p": "EVOKES_STATE",
+      "reason": "no verse provenance",
+      "s": "gita:dilemma/leadership-ethics",
+      "t": "gita:emotion/chinta"
+    },
+    {
+      "kind": "edge-needs-verse-provenance",
+      "p": "RESOLVED_THROUGH",
+      "reason": "no verse provenance",
+      "s": "gita:dilemma/leadership-ethics",
+      "t": "gita:concept/nishkama-karma"
+    },
+    {
+      "kind": "edge-needs-verse-provenance",
+      "p": "EVOKES_STATE",
+      "reason": "no verse provenance",
+      "s": "gita:dilemma/life-purpose",
+      "t": "gita:emotion/moha"
+    },
+    {
+      "kind": "edge-needs-verse-provenance",
+      "p": "EVOKES_STATE",
+      "reason": "no verse provenance",
+      "s": "gita:dilemma/life-purpose",
+      "t": "gita:emotion/vishada"
+    },
+    {
+      "kind": "edge-needs-verse-provenance",
+      "p": "RESOLVED_THROUGH",
+      "reason": "no verse provenance",
+      "s": "gita:dilemma/life-purpose",
+      "t": "gita:concept/yajna"
+    },
+    {
+      "kind": "edge-needs-verse-provenance",
+      "p": "RESOLVED_THROUGH",
+      "reason": "no verse provenance",
+      "s": "gita:dilemma/anger",
+      "t": "gita:concept/indriya-nigraha"
+    },
+    {
+      "kind": "edge-needs-verse-provenance",
+      "p": "RESOLVED_THROUGH",
+      "reason": "no verse provenance",
+      "s": "gita:dilemma/addiction",
+      "t": "gita:concept/vairagya"
+    },
+    {
+      "kind": "edge-needs-verse-provenance",
+      "p": "RESOLVED_THROUGH",
+      "reason": "no verse provenance",
+      "s": "gita:dilemma/addiction",
+      "t": "gita:concept/abhyasa"
+    },
+    {
+      "kind": "edge-needs-verse-provenance",
+      "p": "EVOKES_STATE",
+      "reason": "no verse provenance",
+      "s": "gita:dilemma/envy-comparison",
+      "t": "gita:emotion/dambha"
+    },
+    {
+      "kind": "edge-needs-verse-provenance",
+      "p": "EVOKES_STATE",
+      "reason": "no verse provenance",
+      "s": "gita:dilemma/fear-of-death",
+      "t": "gita:emotion/bhaya"
+    },
+    {
+      "kind": "edge-needs-verse-provenance",
+      "p": "RESOLVED_THROUGH",
+      "reason": "no verse provenance",
+      "s": "gita:dilemma/fear-of-death",
+      "t": "gita:concept/akshara"
+    },
+    {
+      "kind": "edge-needs-verse-provenance",
+      "p": "EVOKES_STATE",
+      "reason": "no verse provenance",
+      "s": "gita:dilemma/loneliness",
+      "t": "gita:emotion/vishada"
+    },
+    {
+      "kind": "edge-needs-verse-provenance",
+      "p": "EVOKES_STATE",
+      "reason": "no verse provenance",
+      "s": "gita:dilemma/loneliness",
+      "t": "gita:emotion/dukha"
+    },
+    {
+      "kind": "edge-needs-verse-provenance",
+      "p": "RESOLVED_THROUGH",
+      "reason": "no verse provenance",
+      "s": "gita:dilemma/loneliness",
+      "t": "gita:concept/paramatman"
+    },
+    {
+      "kind": "edge-needs-verse-provenance",
+      "p": "RESOLVED_THROUGH",
+      "reason": "no verse provenance",
+      "s": "gita:dilemma/pride-after-success",
+      "t": "gita:concept/nishkama-karma"
+    },
+    {
+      "kind": "edge-needs-verse-provenance",
+      "p": "EVOKES_STATE",
+      "reason": "no verse provenance",
+      "s": "gita:dilemma/instant-gratification",
+      "t": "gita:emotion/kama"
+    },
+    {
+      "kind": "edge-needs-verse-provenance",
+      "p": "RESOLVED_THROUGH",
+      "reason": "no verse provenance",
+      "s": "gita:dilemma/instant-gratification",
+      "t": "gita:concept/tapas"
+    },
+    {
+      "kind": "edge-needs-verse-provenance",
+      "p": "EVOKES_STATE",
+      "reason": "no verse provenance",
+      "s": "gita:dilemma/criticism-praise",
+      "t": "gita:emotion/ahamkara"
+    },
+    {
+      "kind": "edge-needs-verse-provenance",
+      "p": "EVOKES_STATE",
+      "reason": "no verse provenance",
+      "s": "gita:dilemma/criticism-praise",
+      "t": "gita:emotion/shoka"
+    },
+    {
+      "kind": "edge-needs-verse-provenance",
+      "p": "EVOKES_STATE",
+      "reason": "no verse provenance",
+      "s": "gita:dilemma/faith-crisis",
+      "t": "gita:emotion/vishada"
+    },
+    {
+      "kind": "edge-needs-verse-provenance",
+      "p": "RESOLVED_THROUGH",
+      "reason": "no verse provenance",
+      "s": "gita:dilemma/faith-crisis",
+      "t": "gita:concept/jnana"
+    },
+    {
+      "kind": "edge-needs-verse-provenance",
+      "p": "RESOLVED_THROUGH",
+      "reason": "no verse provenance",
+      "s": "gita:dilemma/setbacks",
+      "t": "gita:concept/abhyasa"
+    },
+    {
+      "kind": "edge-needs-verse-provenance",
+      "p": "RESOLVED_THROUGH",
+      "reason": "no verse provenance",
+      "s": "gita:dilemma/setbacks",
+      "t": "gita:concept/karma-yoga"
+    }
+  ]
+}

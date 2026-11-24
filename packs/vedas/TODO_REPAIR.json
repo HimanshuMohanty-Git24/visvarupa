@@ -1,0 +1,481 @@
+{
+  "count": 60,
+  "items": [
+    {
+      "corpus": "av",
+      "kind": "spine-gap",
+      "missing": [
+        49
+      ],
+      "reason": "canonical build mints no key for these verse numbers",
+      "unit": "9.6"
+    },
+    {
+      "corpus": "av",
+      "kind": "spine-gap",
+      "missing": [
+        1
+      ],
+      "reason": "canonical build mints no key for these verse numbers",
+      "unit": "12.5"
+    },
+    {
+      "corpus": "av",
+      "kind": "spine-gap",
+      "missing": [
+        1
+      ],
+      "reason": "canonical build mints no key for these verse numbers",
+      "unit": "13.4"
+    },
+    {
+      "hymn": "av:1.3",
+      "kind": "av-hymn-range-unprojected",
+      "locator": "Page:Atharva-Veda samhita.djvu/173 (AVS 1.3 Anukr. bracket)",
+      "p": "HAS_CHANDAS",
+      "reason": "MANTRA_RANGE row resolved only to the hymn; the verse range is not projected",
+      "value": "pathyāpan̄kti"
+    },
+    {
+      "hymn": "av:2.19",
+      "kind": "av-hymn-range-unprojected",
+      "locator": "Page:Atharva-Veda samhita.djvu/232 (AVS 2.19 Anukr. bracket)",
+      "p": "HAS_CHANDAS",
+      "reason": "MANTRA_RANGE row resolved only to the hymn; the verse range is not projected",
+      "value": "nicṛdviṣamāgāyatrī"
+    },
+    {
+      "hymn": "av:9.5",
+      "kind": "av-hymn-range-unprojected",
+      "locator": "Page:Atharva-Veda samhita volume 2.djvu/77 (AVS 9.5 Anukr. bracket)",
+      "p": "HAS_CHANDAS",
+      "reason": "MANTRA_RANGE row resolved only to the hymn; the verse range is not projected",
+      "value": "10-p. prakṛti"
+    },
+    {
+      "hymn": "av:4.11",
+      "kind": "av-hymn-range-unprojected",
+      "locator": "Page:Atharva-Veda samhita.djvu/333 (AVS 4.11 Anukr. bracket)",
+      "p": "HAS_CHANDAS",
+      "reason": "MANTRA_RANGE row resolved only to the hymn; the verse range is not projected",
+      "value": "anuṣṭubh"
+    },
+    {
+      "hymn": "av:6.49",
+      "kind": "av-hymn-range-unprojected",
+      "locator": "Page:Atharva-Veda samhita.djvu/486 (AVS 6.49 Anukr. bracket)",
+      "p": "HAS_CHANDAS",
+      "reason": "MANTRA_RANGE row resolved only to the hymn; the verse range is not projected",
+      "value": "jagatī"
+    },
+    {
+      "hymn": "av:5.6",
+      "kind": "av-hymn-range-unprojected",
+      "locator": "Page:Atharva-Veda samhita.djvu/400 (AVS 5.6 Anukr. bracket)",
+      "p": "HAS_CHANDAS",
+      "reason": "MANTRA_RANGE row resolved only to the hymn; the verse range is not projected",
+      "value": "pan̄kti"
+    },
+    {
+      "hymn": "av:3.27",
+      "kind": "av-hymn-range-unprojected",
+      "locator": "Page:Atharva-Veda samhita.djvu/303 (AVS 3.27 Anukr. bracket)",
+      "p": "HAS_CHANDAS",
+      "reason": "MANTRA_RANGE row resolved only to the hymn; the verse range is not projected",
+      "value": "5-p. kakummatīgarbhā ’ṣṭi"
+    },
+    {
+      "hymn": "av:5.6",
+      "kind": "av-hymn-range-unprojected",
+      "locator": "Page:Atharva-Veda samhita.djvu/400 (AVS 5.6 Anukr. bracket)",
+      "p": "HAS_CHANDAS",
+      "reason": "MANTRA_RANGE row resolved only to the hymn; the verse range is not projected",
+      "value": "3-p. virāṇnāmagāyatrī"
+    },
+    {
+      "hymn": "av:6.2",
+      "kind": "av-hymn-range-unprojected",
+      "locator": "Page:Atharva-Veda samhita.djvu/453 (AVS 6.2 Anukr. bracket)",
+      "p": "HAS_CHANDAS",
+      "reason": "MANTRA_RANGE row resolved only to the hymn; the verse range is not projected",
+      "value": "paroṣṇiḥ"
+    },
+    {
+      "hymn": "av:19.53",
+      "kind": "av-hymn-range-unprojected",
+      "locator": "Page:Atharva-Veda samhita volume 2.djvu/531 (AVS 19.53 Anukr. bracket)",
+      "p": "HAS_CHANDAS",
+      "reason": "MANTRA_RANGE row resolved only to the hymn; the verse range is not projected",
+      "value": "triṣṭubh"
+    },
+    {
+      "hymn": "av:16.6",
+      "kind": "av-hymn-range-unprojected",
+      "locator": "Page:Atharva-Veda samhita volume 2.djvu/342 (AVS 16.6 Anukr. bracket)",
+      "p": "HAS_CHANDAS",
+      "reason": "MANTRA_RANGE row resolved only to the hymn; the verse range is not projected",
+      "value": "prājāpatyā ’nuṣṭubh"
+    },
+    {
+      "hymn": "av:19.39",
+      "kind": "av-hymn-range-unprojected",
+      "locator": "Page:Atharva-Veda samhita volume 2.djvu/503 (AVS 19.39 Anukr. bracket)",
+      "p": "HAS_CHANDAS",
+      "reason": "MANTRA_RANGE row resolved only to the hymn; the verse range is not projected",
+      "value": "aṣṭi"
+    },
+    {
+      "hymn": "av:10.6",
+      "kind": "av-hymn-range-unprojected",
+      "locator": "Page:Atharva-Veda samhita volume 2.djvu/129 (AVS 10.6 Anukr. bracket)",
+      "p": "HAS_CHANDAS",
+      "reason": "MANTRA_RANGE row resolved only to the hymn; the verse range is not projected",
+      "value": "3-av. 8-p. aṣṭi"
+    },
+    {
+      "hymn": "av:10.6",
+      "kind": "av-hymn-range-unprojected",
+      "locator": "Page:Atharva-Veda samhita volume 2.djvu/129 (AVS 10.6 Anukr. bracket)",
+      "p": "HAS_CHANDAS",
+      "reason": "MANTRA_RANGE row resolved only to the hymn; the verse range is not projected",
+      "value": "3-av. 7-p. çakvarī"
+    },
+    {
+      "hymn": "av:19.18",
+      "kind": "av-hymn-range-unprojected",
+      "locator": "Page:Atharva-Veda samhita volume 2.djvu/469 (AVS 19.18 Anukr. bracket)",
+      "p": "HAS_CHANDAS",
+      "reason": "MANTRA_RANGE row resolved only to the hymn; the verse range is not projected",
+      "value": "ārcy anuṣṭubh"
+    },
+    {
+      "hymn": "av:2.17",
+      "kind": "av-hymn-range-unprojected",
+      "locator": "Page:Atharva-Veda samhita.djvu/231 (AVS 2.17 Anukr. bracket)",
+      "p": "HAS_CHANDAS",
+      "reason": "MANTRA_RANGE row resolved only to the hymn; the verse range is not projected",
+      "value": "1-p. āsurī triṣṭubh"
+    },
+    {
+      "hymn": "av:4.21",
+      "kind": "av-hymn-range-unprojected",
+      "locator": "Page:Atharva-Veda samhita.djvu/356 (AVS 4.21 Anukr. bracket)",
+      "p": "HAS_CHANDAS",
+      "reason": "MANTRA_RANGE row resolved only to the hymn; the verse range is not projected",
+      "value": "jagatī"
+    },
+    {
+      "hymn": "av:9.3",
+      "kind": "av-hymn-range-unprojected",
+      "locator": "Page:Atharva-Veda samhita volume 2.djvu/69 (AVS 9.3 Anukr. bracket)",
+      "p": "HAS_CHANDAS",
+      "reason": "MANTRA_RANGE row resolved only to the hymn; the verse range is not projected",
+      "value": "pratiṣṭhānāmagāyatrī"
+    },
+    {
+      "hymn": "av:18.1",
+      "kind": "av-hymn-range-unprojected",
+      "locator": "Page:Atharva-Veda samhita volume 2.djvu/359 (AVS 18.1 Anukr. bracket)",
+      "p": "HAS_CHANDAS",
+      "reason": "MANTRA_RANGE row resolved only to the hymn; the verse range is not projected",
+      "value": "jagatī"
+    },
+    {
+      "hymn": "av:7.53",
+      "kind": "av-hymn-range-unprojected",
+      "locator": "Page:Atharva-Veda samhita.djvu/593 (AVS 7.53 Anukr. bracket)",
+      "p": "HAS_CHANDAS",
+      "reason": "MANTRA_RANGE row resolved only to the hymn; the verse range is not projected",
+      "value": "anuṣṭubh"
+    },
+    {
+      "hymn": "av:7.70",
+      "kind": "av-hymn-range-unprojected",
+      "locator": "Page:Atharva-Veda samhita.djvu/604 (AVS 7.70 Anukr. bracket)",
+      "p": "HAS_CHANDAS",
+      "reason": "MANTRA_RANGE row resolved only to the hymn; the verse range is not projected",
+      "value": "anuṣṭubh"
+    },
+    {
+      "hymn": "av:19.22",
+      "kind": "av-hymn-range-unprojected",
+      "locator": "Page:Atharva-Veda samhita volume 2.djvu/473 (AVS 19.22 Anukr. bracket)",
+      "p": "HAS_CHANDAS",
+      "reason": "MANTRA_RANGE row resolved only to the hymn; the verse range is not projected",
+      "value": "āsurī jagatī"
+    },
+    {
+      "hymn": "av:12.3",
+      "kind": "av-hymn-range-unprojected",
+      "locator": "Page:Atharva-Veda samhita volume 2.djvu/226 (AVS 12.3 Anukr. bracket)",
+      "p": "HAS_CHANDAS",
+      "reason": "MANTRA_RANGE row resolved only to the hymn; the verse range is not projected",
+      "value": "3-av. 7-p. çan̄kumaty atijāgataçākvarātiçākvaradhārtyagarbhā ’tidhṛti"
+    },
+    {
+      "hymn": "av:2.11",
+      "kind": "av-hymn-range-unprojected",
+      "locator": "Page:Atharva-Veda samhita.djvu/223 (AVS 2.11 Anukr. bracket)",
+      "p": "HAS_CHANDAS",
+      "reason": "MANTRA_RANGE row resolved only to the hymn; the verse range is not projected",
+      "value": "3-p. paroṣṇih"
+    },
+    {
+      "hymn": "av:5.17",
+      "kind": "av-hymn-range-unprojected",
+      "locator": "Page:Atharva-Veda samhita.djvu/417 (AVS 5.17 Anukr. bracket)",
+      "p": "HAS_CHANDAS",
+      "reason": "MANTRA_RANGE row resolved only to the hymn; the verse range is not projected",
+      "value": "triṣṭubh"
+    },
+    {
+      "hymn": "av:12.2",
+      "kind": "av-hymn-range-unprojected",
+      "locator": "Page:Atharva-Veda samhita volume 2.djvu/216 (AVS 12.2 Anukr. bracket)",
+      "p": "HAS_CHANDAS",
+      "reason": "MANTRA_RANGE row resolved only to the hymn; the verse range is not projected",
+      "value": "mārtvyaḥ. trāiṣṭubham"
+    },
+    {
+      "hymn": "av:4.31",
+      "kind": "av-hymn-range-unprojected",
+      "locator": "Page:Atharva-Veda samhita.djvu/371 (AVS 4.31 Anukr. bracket)",
+      "p": "HAS_CHANDAS",
+      "reason": "MANTRA_RANGE row resolved only to the hymn; the verse range is not projected",
+      "value": "jagatī"
+    },
+    {
+      "hymn": "av:5.27",
+      "kind": "av-hymn-range-unprojected",
+      "locator": "Page:Atharva-Veda samhita.djvu/439 (AVS 5.27 Anukr. bracket)",
+      "p": "HAS_CHANDAS",
+      "reason": "MANTRA_RANGE row resolved only to the hymn; the verse range is not projected",
+      "value": "purauṣṇih"
+    },
+    {
+      "hymn": "av:5.24",
+      "kind": "av-hymn-range-unprojected",
+      "locator": "Page:Atharva-Veda samhita.djvu/433 (AVS 5.24 Anukr. bracket)",
+      "p": "HAS_CHANDAS",
+      "reason": "MANTRA_RANGE row resolved only to the hymn; the verse range is not projected",
+      "value": "3-p"
+    },
+    {
+      "hymn": "av:1.11",
+      "kind": "av-hymn-range-unprojected",
+      "locator": "Page:Atharva-Veda samhita.djvu/181 (AVS 1.11 Anukr. bracket)",
+      "p": "HAS_CHANDAS",
+      "reason": "MANTRA_RANGE row resolved only to the hymn; the verse range is not projected",
+      "value": "pathyapan̄kti"
+    },
+    {
+      "hymn": "av:18.4",
+      "kind": "av-hymn-range-unprojected",
+      "locator": "Page:Atharva-Veda samhita volume 2.djvu/413 (AVS 18.4 Anukr. bracket)",
+      "p": "HAS_CHANDAS",
+      "reason": "MANTRA_RANGE row resolved only to the hymn; the verse range is not projected",
+      "value": "3-p. bhurin̄ mahābṛhatī"
+    },
+    {
+      "hymn": "av:5.29",
+      "kind": "av-hymn-range-unprojected",
+      "locator": "Page:Atharva-Veda samhita.djvu/444 (AVS 5.29 Anukr. bracket)",
+      "p": "HAS_CHANDAS",
+      "reason": "MANTRA_RANGE row resolved only to the hymn; the verse range is not projected",
+      "value": "anuṣṭubh"
+    },
+    {
+      "hymn": "av:19.43",
+      "kind": "av-hymn-range-unprojected",
+      "locator": "Page:Atharva-Veda samhita volume 2.djvu/509 (AVS 19.43 Anukr. bracket)",
+      "p": "HAS_CHANDAS",
+      "reason": "MANTRA_RANGE row resolved only to the hymn; the verse range is not projected",
+      "value": "3-av. çan̄kumatī pathyāpan̄kti"
+    },
+    {
+      "hymn": "av:19.45",
+      "kind": "av-hymn-range-unprojected",
+      "locator": "Page:Atharva-Veda samhita volume 2.djvu/513 (AVS 19.45 Anukr. bracket)",
+      "p": "HAS_CHANDAS",
+      "reason": "MANTRA_RANGE row resolved only to the hymn; the verse range is not projected",
+      "value": "1-av. mahābṛhatī"
+    },
+    {
+      "hymn": "av:13.3",
+      "kind": "av-hymn-range-unprojected",
+      "locator": "Page:Atharva-Veda samhita volume 2.djvu/271 (AVS 13.3 Anukr. bracket)",
+      "p": "HAS_CHANDAS",
+      "reason": "MANTRA_RANGE row resolved only to the hymn; the verse range is not projected",
+      "value": "4-av"
+    },
+    {
+      "hymn": "av:5.24",
+      "kind": "av-hymn-range-unprojected",
+      "locator": "Page:Atharva-Veda samhita.djvu/433 (AVS 5.24 Anukr. bracket)",
+      "p": "HAS_CHANDAS",
+      "reason": "MANTRA_RANGE row resolved only to the hymn; the verse range is not projected",
+      "value": "4-p. atiçakvarī"
+    },
+    {
+      "hymn": "av:13.2",
+      "kind": "av-hymn-range-unprojected",
+      "locator": "Page:Atharva-Veda samhita volume 2.djvu/263 (AVS 13.2 Anukr. bracket)",
+      "p": "HAS_CHANDAS",
+      "reason": "MANTRA_RANGE row resolved only to the hymn; the verse range is not projected",
+      "value": "ārṣī gāyatrī"
+    },
+    {
+      "hymn": "av:3.2",
+      "kind": "av-hymn-range-unprojected",
+      "locator": "Page:Atharva-Veda samhita.djvu/256 (AVS 3.2 Anukr. bracket)",
+      "p": "HAS_CHANDAS",
+      "reason": "MANTRA_RANGE row resolved only to the hymn; the verse range is not projected",
+      "value": "anuṣṭubh"
+    },
+    {
+      "hymn": "av:7.26",
+      "kind": "av-hymn-range-unprojected",
+      "locator": "Page:Atharva-Veda samhita.djvu/575 (AVS 7.26 Anukr. bracket)",
+      "p": "HAS_CHANDAS",
+      "reason": "MANTRA_RANGE row resolved only to the hymn; the verse range is not projected",
+      "value": "gāyatrī"
+    },
+    {
+      "hymn": "av:18.2",
+      "kind": "av-hymn-range-unprojected",
+      "locator": "Page:Atharva-Veda samhita volume 2.djvu/374 (AVS 18.2 Anukr. bracket)",
+      "p": "HAS_CHANDAS",
+      "reason": "MANTRA_RANGE row resolved only to the hymn; the verse range is not projected",
+      "value": "ārṣī gāyatrī"
+    },
+    {
+      "hymn": "av:18.1",
+      "kind": "av-hymn-range-unprojected",
+      "locator": "Page:Atharva-Veda samhita volume 2.djvu/359 (AVS 18.1 Anukr. bracket)",
+      "p": "HAS_CHANDAS",
+      "reason": "MANTRA_RANGE row resolved only to the hymn; the verse range is not projected",
+      "value": "jagatī"
+    },
+    {
+      "hymn": "av:5.10",
+      "kind": "av-hymn-range-unprojected",
+      "locator": "Page:Atharva-Veda samhita.djvu/406 (AVS 5.10 Anukr. bracket)",
+      "p": "HAS_CHANDAS",
+      "reason": "MANTRA_RANGE row resolved only to the hymn; the verse range is not projected",
+      "value": "yavamadhyā 3-p. gāyatrī"
+    },
+    {
+      "hymn": "av:19.45",
+      "kind": "av-hymn-range-unprojected",
+      "locator": "Page:Atharva-Veda samhita volume 2.djvu/513 (AVS 19.45 Anukr. bracket)",
+      "p": "HAS_CHANDAS",
+      "reason": "MANTRA_RANGE row resolved only to the hymn; the verse range is not projected",
+      "value": "triṣṭubh"
+    },
+    {
+      "kind": "av-rishi-apparatus-label",
+      "mantra_rows": 3,
+      "reason": "index cross-reference / per-verse split parsed as one ṛṣi name; edges withheld",
+      "value": "1, 2. Cātana; 3. Atharvan",
+      "vg_key": "VG:RISHI:AV:1-2-CATANA-3-ATHARVAN-9153"
+    },
+    {
+      "kind": "av-rishi-apparatus-label",
+      "mantra_rows": 3,
+      "reason": "index cross-reference / per-verse split parsed as one ṛṣi name; edges withheld",
+      "value": "Atharvan (?: 1-2. abhayakāmaḥ; 3. svastyayanakāmaḥ)",
+      "vg_key": "VG:RISHI:AV:ATHARVAN-1-2-ABHAYAKAMAH-3-SVASTYAYANAKAMAH-B28E"
+    },
+    {
+      "kind": "av-rishi-apparatus-label",
+      "mantra_rows": 9,
+      "reason": "index cross-reference / per-verse split parsed as one ṛṣi name; edges withheld",
+      "value": "Atharvan (as above)",
+      "vg_key": "VG:RISHI:AV:ATHARVAN-AS-ABOVE-25B1"
+    },
+    {
+      "kind": "av-rishi-apparatus-label",
+      "mantra_rows": 5,
+      "reason": "index cross-reference / per-verse split parsed as one ṛṣi name; edges withheld",
+      "value": "Bhṛgu etc. (as 53)",
+      "vg_key": "VG:RISHI:AV:BHRGU-ETC-AS-53-4531"
+    },
+    {
+      "kind": "av-rishi-apparatus-label",
+      "mantra_rows": 2,
+      "reason": "index cross-reference / per-verse split parsed as one ṛṣi name; edges withheld",
+      "value": "Brahman (etc., as 61)",
+      "vg_key": "VG:RISHI:AV:BRAHMAN-ETC-AS-61-FD43"
+    },
+    {
+      "kind": "av-rishi-apparatus-label",
+      "mantra_rows": 7,
+      "reason": "index cross-reference / per-verse split parsed as one ṛṣi name; edges withheld",
+      "value": "Vasiṣṭha (? Atharvan ?)",
+      "vg_key": "VG:RISHI:AV:VASISTHA-ATHARVAN-368F"
+    },
+    {
+      "clashes_with": "VG:RISHI:YV:AGASTYA-594E",
+      "kind": "label-key-collision",
+      "label": "Āgastya (ṛṣi, VS)",
+      "reason": "labels differ only in diacritics/visarga; VedaGraph keeps two entities; disambiguated with the VG key tail pending review",
+      "vg_key": "VG:RISHI:YV:AGASTYA-F297"
+    },
+    {
+      "clashes_with": "VG:RISHI:YV:BARHASPATYAH-SAMYU-20FC",
+      "kind": "label-key-collision",
+      "label": "Bārhaspatyaḥ (śaṃyuḥ) (ṛṣi, VS)",
+      "reason": "labels differ only in diacritics/visarga; VedaGraph keeps two entities; disambiguated with the VG key tail pending review",
+      "vg_key": "VG:RISHI:YV:BARHASPATYAH-SAMYUH-75C0"
+    },
+    {
+      "clashes_with": "VG:RISHI:YV:BHARADVAJA-4DCE",
+      "kind": "label-key-collision",
+      "label": "Bhāradvāja (ṛṣi, VS)",
+      "reason": "labels differ only in diacritics/visarga; VedaGraph keeps two entities; disambiguated with the VG key tail pending review",
+      "vg_key": "VG:RISHI:YV:BHARADVAJA-FA83"
+    },
+    {
+      "clashes_with": "VG:RISHI:YV:BRHASPATI-0AF3",
+      "kind": "label-key-collision",
+      "label": "Bṛhaspatī (ṛṣi, VS)",
+      "reason": "labels differ only in diacritics/visarga; VedaGraph keeps two entities; disambiguated with the VG key tail pending review",
+      "vg_key": "VG:RISHI:YV:BRHASPATI-784A"
+    },
+    {
+      "ids": [
+        "veda:person/dadhikra",
+        "veda:person/dadhikra-dadhikrah"
+      ],
+      "kind": "possible-duplicate-devata",
+      "reason": "same stem, kept separate by VedaGraph; merge only after review",
+      "vg_keys": [
+        "VG:DEVATA:DADHIKRA",
+        "VG:DEVATA:DADHIKRAH"
+      ]
+    },
+    {
+      "ids": [
+        "veda:group/vishve-devah",
+        "veda:group/vishvedevah-vishvedevah"
+      ],
+      "kind": "possible-duplicate-devata",
+      "reason": "same stem, kept separate by VedaGraph; merge only after review",
+      "vg_keys": [
+        "VG:DEVATA:VISVE-DEVAH",
+        "VG:DEVATA:VISVEDEVAH"
+      ]
+    },
+    {
+      "corpus": "sv",
+      "kind": "corpus-not-imported",
+      "reason": "key_pattern declared FINAL (2026-09-07) but coverage_status INCOMPLETE_BOUNDED: 31 of 1,875 printed verses withheld (non-contiguous daśati runs), gāna collections unaddressed, and VedaGraph's own docs disagree on the freeze (ID_SPEC 'not frozen'). No Anukramaṇī layer exists for SV; its MENTIONS_DEVATA / ABOUT_CONCEPT rows are quarantined until the spine is clean.",
+      "source": "data/canonical/samaveda_arcika_v1/",
+      "work": "VG:WORK:SV:KAU (Kauthuma ārcika)"
+    },
+    {
+      "kind": "meter-normalisation",
+      "reason": "metre names are merged only when their visarga-folded match keys are identical; pausal variants (triṣṭup~triṣṭubh, anuṣṭup~anuṣṭubh, virāṭ~virāj, kakup~kakubh) and the AV compound descriptions stay separate entities pending a reviewed metre lexicon"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+import { lazy, Suspense } from "react";
+import { Emblem } from "./components/Asset";
+import { Loading } from "./components/Bits";
+import { CommandPalette } from "./components/CommandPalette";
+import { Drawer } from "./components/Drawer";
+import { href, useRoute, type Route } from "./lib/router";
+import { UIProvider, useUI } from "./lib/store";
+
+const CosmicMap = lazy(() => import("./views/CosmicMap"));
+const Explorer = lazy(() => import("./views/Explorer"));
+const Observatory = lazy(() => import("./views/Observatory")); // three.js loads only from inside this chunk
+const Comparator = lazy(() => import("./views/Comparator"));
+const Chains = lazy(() => import("./views/Chains"));
+const Renaissance = lazy(() => import("./views/Renaissance"));
+const Scholar = lazy(() => import("./views/Scholar"));
+
+// Four pillars. The Comparator (#/compare) and Karma Chains (#/chains/…) stay reachable by link; the chains
+// themselves now live inside the Mahābhārata / Rāmāyaṇa study workspace (tab "Karma Chains").
+const NAV: { view: Route["view"]; label: string; route: Route; also?: Route["view"][] }[] = [
+  { view: "map", label: "Viśvarūpa", route: { view: "map" } },
+  { view: "observatory", label: "3D Cosmos", route: { view: "observatory" } },
+  { view: "explore", label: "Sacred Texts", route: { view: "explore" }, also: ["chains", "compare"] },
+  { view: "renaissance", label: "Open Renaissance", route: { view: "renaissance" } },
+];
+
+function Shell() {
+  const route = useRoute();
+  const { setPaletteOpen, scholarOpen, setScholarOpen, theme, toggleTheme } = useUI();
+  const fullBleed = route.view === "observatory";
+  return (
+    <>
+      <nav className="topnav">
+        <a className="wordmark" href="#/"><Emblem size={28} /><b>Viśvarūpa</b><span>The cosmic form of Indian knowledge</span></a>
+        <div className="navlinks">
+          {NAV.map((n) => (
+            <a key={n.view} href={href(n.route)} className={route.view === n.view || n.also?.includes(route.view) ? "on" : ""}>
+              {n.label.startsWith("Open ") ? <><span className="nav-long">Open </span>{n.label.slice(5)}</> : n.label}
+            </a>
+          ))}
+        </div>
+        <div className="navactions">
+          <button className="btn" onClick={() => setPaletteOpen(true)} title="Search (Ctrl/⌘ K)">
+            Search <span className="kbd">⌘K</span>
+          </button>
+          <button className={`btn ${scholarOpen ? "solid" : "gilt"}`} onClick={() => setScholarOpen(!scholarOpen)}>Scholar</button>
+          <button className="btn icon" onClick={toggleTheme} title="Toggle ink / parchment">{theme === "dark" ? "☾" : "☼"}</button>
+        </div>
+      </nav>
+      <main>
+        <Suspense fallback={<div className="page"><Loading h={360} /></div>}>
+          {route.view === "map" && <CosmicMap route={route} />}
+          {route.view === "explore" && <Explorer route={route} />}
+          {route.view === "observatory" && <Observatory route={route} />}
+          {route.view === "compare" && <Comparator />}
+          {route.view === "chains" && <Chains route={route} />}
+          {route.view === "renaissance" && <Renaissance />}
+        </Suspense>
+      </main>
+      {fullBleed ? null : (
+        <footer className="footer">
+          <Emblem size={18} />
+          <span>Every edge cites a verse. BORI Critical Edition (Mahābhārata) · RSVP / IIT Kanpur (Rāmāyaṇa) · public-domain glosses by K.M. Ganguli & M.N. Dutt.</span>
+          <span className="spacer" />
+          <span>Code MIT · Graph data CC BY 4.0</span>
+        </footer>
+      )}
+      {scholarOpen ? <Suspense fallback={null}><Scholar /></Suspense> : null}
+      <Drawer />
+      <CommandPalette />
+    </>
+  );
+}
+
+export default function App() {
+  return (
+    <UIProvider>
+      <Shell />
+    </UIProvider>
+  );
+}

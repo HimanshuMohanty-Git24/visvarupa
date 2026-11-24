@@ -1,0 +1,87 @@
+{
+  "extends": "core",
+  "kinds": {
+    "concept": {
+      "classes": [
+        "aesthetics",
+        "bondage",
+        "cosmology",
+        "cosmos",
+        "dharma",
+        "discernment",
+        "ethics",
+        "grammar",
+        "knowledge",
+        "metaphysics",
+        "other",
+        "path",
+        "polity",
+        "practice",
+        "psychology",
+        "ritual",
+        "self",
+        "soteriology",
+        "states",
+        "truth",
+        "yoga"
+      ]
+    },
+    "text": {
+      "classes": [
+        "commentary",
+        "embedded-text",
+        "hymn",
+        "other",
+        "scripture",
+        "treatise",
+        "upanishad",
+        "veda"
+      ],
+      "orphan_ok": true
+    }
+  },
+  "predicates": {
+    "CITES": {
+      "domain": [
+        "verse"
+      ],
+      "group": "textual",
+      "notes": "Śaṅkara, commenting on the source passage, cites or quotes the target passage",
+      "range": [
+        "verse"
+      ]
+    },
+    "DIAGNOSES": {
+      "domain": [
+        "verse",
+        "concept"
+      ],
+      "group": "doctrine",
+      "notes": "passage or idea that names (or remedies, props.role) a modern-reader dilemma",
+      "range": [
+        "dilemma"
+      ]
+    },
+    "DISTILLS": {
+      "domain": [
+        "text"
+      ],
+      "group": "textual",
+      "notes": "an Upaniṣad belongs to / closes this Veda (lineage)",
+      "range": [
+        "text"
+      ]
+    },
+    "PARALLEL": {
+      "domain": [
+        "verse"
+      ],
+      "group": "textual",
+      "notes": "the same or a closely parallel passage in two Upaniṣads (props.kind identical|parallel|echo)",
+      "range": [
+        "verse"
+      ],
+      "symmetric": true
+    }
+  }
+}

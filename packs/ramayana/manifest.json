@@ -1,0 +1,101 @@
+{
+  "contract": "visvarupa.pack/1",
+  "corpora": [
+    {
+      "edition": "Rashtriya Sanskrit Vidyapeetha, Tirupati – via IIT Kanpur Heritage (VRAM)",
+      "id": "vr",
+      "levels": [
+        "kanda",
+        "sarga",
+        "shloka"
+      ],
+      "sources": [
+        "src:iitk-vram",
+        "src:mnd-ram-en"
+      ],
+      "structure": "corpus/vr.structure.json",
+      "title": "Vālmīki Rāmāyaṇa (southern vulgate)"
+    },
+    {
+      "edition": "Baroda CE via Digital Corpus of Sanskrit",
+      "id": "vr-ce",
+      "levels": [
+        "kanda",
+        "sarga",
+        "shloka"
+      ],
+      "sources": [
+        "src:dcs-ram"
+      ],
+      "structure": "corpus/vr-ce.structure.json",
+      "title": "Vālmīki Rāmāyaṇa (Baroda Critical Edition)"
+    }
+  ],
+  "coverage": {
+    "known_gaps": "213 IITK verse refs without text (listed in data/staged)",
+    "layers": [
+      "L1 spine+segments (heuristic speakers)",
+      "L2 alias registry (seed)"
+    ],
+    "pending": "L2 relations + L3 mechanics via workqueue/ramayana"
+  },
+  "id": "ram",
+  "licence": {
+    "graph": "CC-BY-4.0",
+    "text": "see sources[]"
+  },
+  "maintainers": [],
+  "ontology": "ontology.json",
+  "slug": "ramayana",
+  "sources": [
+    {
+      "author": "IIT Kanpur / RSVP Tirupati",
+      "id": "src:iitk-vram",
+      "lang": "sa",
+      "licence": "HCAL – local use; packs cite loci + short quotes",
+      "redistribute": false,
+      "retrieved": "2026-11-23",
+      "role": "primary-text",
+      "title": "Vālmīki Rāmāyaṇa mūla – IIT Kanpur Heritage (RSVP ed.)",
+      "url": "https://heritage.iitk.ac.in/VRAM"
+    },
+    {
+      "author": "M.N. Dutt",
+      "id": "src:mnd-ram-en",
+      "lang": "en",
+      "licence": "Public domain",
+      "redistribute": true,
+      "retrieved": "2026-11-23",
+      "role": "gloss",
+      "title": "The Ramayana, tr. Manmatha Nath Dutt (1891–94): PG #57265 (vols 1–2) + Internet Archive OCR (vols 3–7)",
+      "url": "https://archive.org/details/Valmiki_Ramayana_English_Prose_Translation_7_volumes_by_Manmatha_Nath_Dutt_1891_to_1894"
+    },
+    {
+      "author": "O. Hellwig",
+      "commit": "8aeed5a1343d0e48b64eb32af8c00e8c6eb29359",
+      "id": "src:dcs-ram",
+      "lang": "sa",
+      "licence": "CC BY 4.0",
+      "redistribute": true,
+      "retrieved": "2026-11-23",
+      "role": "lexical",
+      "title": "Digital Corpus of Sanskrit – Rāmāyaṇa (Baroda CE), CoNLL-U",
+      "url": "https://github.com/OliverHellwig/sanskrit"
+    }
+  ],
+  "thesis": "The ideal tested: what a promise, a boon and an exile cost a kingdom.",
+  "title": {
+    "en": "Vālmīki Rāmāyaṇa",
+    "iast": "rāmāyaṇa",
+    "sa": "रामायणम्"
+  },
+  "tradition": "itihasa",
+  "ui": {
+    "accent": "#2f6b3a",
+    "default_view": "overview",
+    "featured": [
+      "ram:person/rama"
+    ]
+  },
+  "version": "0.1.0"
+}

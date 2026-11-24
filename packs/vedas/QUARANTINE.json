@@ -1,0 +1,182 @@
+{
+  "contract": "visvarupa.quarantine/1",
+  "items": [
+    {
+      "graph_edges": {
+        "ASSERTION_AGENT": 2660,
+        "ASSERTION_PREDICATE": 32938,
+        "ASSERTION_ROLE": 2052,
+        "ASSERTION_TARGET": 918,
+        "HAS_SEMANTIC_ASSERTION": 35131
+      },
+      "graph_nodes": 35131,
+      "layer": "SemanticAssertion (reified LLM/rule candidates)",
+      "reason": "candidate assertions (TIER_B rule co-location + TIER_C/D model output); noisy, reified n-ary nodes would explode the graph; re-extract through Viśvarūpa's checkpointed queue with verified quotes",
+      "sources": [
+        "data/semantic/",
+        "data/enrichment/vedagraph_enrichment_v1/semantic_candidates.jsonl",
+        "data/staging/semantic_roles/"
+      ]
+    },
+    {
+      "graph_edges": {
+        "MENTIONS_LEMMA": 154261
+      },
+      "graph_nodes": 10031,
+      "layer": "Lemma + MENTIONS_LEMMA",
+      "reason": "lexical tooling, not graph content (lemmas are never drawn as dots); keep as a lookup service",
+      "sources": [
+        "data/knowledge/rigveda_lexical_v1/lemmas.jsonl",
+        "data/knowledge/rigveda_lexical_v1/mentions.jsonl",
+        "data/knowledge/rigveda_lexical_v1/tokens.jsonl"
+      ]
+    },
+    {
+      "graph_edges": {
+        "HAS_TEXT_VERSION": 58786,
+        "HAS_TRANSLATION": 18427
+      },
+      "graph_nodes": {
+        "TextVersion": 58786,
+        "Translation": 18427
+      },
+      "layer": "TextVersion / Translation",
+      "reason": "RV Sanskrit (GRETIL/VedaWeb Aufrecht) is CC BY-NC-SA, AV GRETIL is reference-only; translations are Griffith/Whitney (excluded by the authenticity rule). Loci only; choose a redistributable Sanskrit source in Phase 1b",
+      "sources": [
+        "data/canonical/rigveda_full_v1/text_versions.jsonl",
+        "data/canonical/atharvaveda_saunaka_digital_working_v1/text_versions.jsonl",
+        "data/canonical/yajurveda_vsm_v1/text_versions.jsonl",
+        "data/canonical/rigveda_full_v1/translations.jsonl",
+        "data/canonical/atharvaveda_saunaka_digital_working_v1/translations.jsonl",
+        "data/canonical/yajurveda_vsm_v1/translations.jsonl"
+      ]
+    },
+    {
+      "graph_edges": {
+        "HAS_FORMULA": 2037,
+        "HAS_PARALLEL_PADA": 4079,
+        "MEASURES": 472,
+        "MEMBER_OF_FAMILY": 2037,
+        "QA_ISSUE_ON": 915,
+        "QUALITY_VERDICT_ABOUT": 2568,
+        "SHARES_FORMULA_WITH": 6148,
+        "USES_FORMULA": 22686
+      },
+      "graph_nodes": {
+        "DerivedMetric": 1485,
+        "Formula": 4825,
+        "FormulaFamily": 720,
+        "Internal": 92828,
+        "PadaParallelGroup": 1434,
+        "QAIssue": 915,
+        "QualityVerdict": 2568
+      },
+      "layer": "QualityVerdict / DerivedMetric / QAIssue / Formula internals",
+      "reason": "pipeline internals and measurements, not textual claims",
+      "sources": [
+        "data/enrichment/vedagraph_enrichment_v1/formula*.jsonl",
+        "data/domain/vedagraph_domain_v2/",
+        "data/qa/"
+      ]
+    },
+    {
+      "graph_edges": {
+        "EXACT_PARALLEL_OF": 1006,
+        "NEAR_PARALLEL_OF": 3049,
+        "REUSES_TEXT_FROM": 1995,
+        "VARIANT_OF": 788
+      },
+      "layer": "Cross-Veda verse parallels",
+      "reason": "verse↔verse links belong in bridges/textual (and touch the unimported SV corpus); not imported",
+      "sources": [
+        "data/enrichment/vedagraph_enrichment_v1/cross_veda_parallels.jsonl"
+      ]
+    },
+    {
+      "graph_edges": {
+        "ASCRIBES_TO_DEVATA": 47,
+        "BELONGS_TO_FAMILY": 305,
+        "HAS_DEVATA_DERIVED": 882,
+        "HAS_RITUAL_STEP": 3121,
+        "MENTIONS_ENTITY": 28122,
+        "PROTECTS_FROM": 659,
+        "TREATS": 160,
+        "USED_FOR_RITE": 529
+      },
+      "graph_nodes": {
+        "DomainEntity": 384,
+        "InterpretiveClaim": 6,
+        "RishiFamily": 87,
+        "Ritual": 103,
+        "RitualStep": 3121,
+        "ScholarlyDisagreement": 113
+      },
+      "layer": "Domain entities / ritual / AV ascription bridge",
+      "reason": "graph-load-time layers without a canonical build, mixed tiers (incl. TIER_D TREATS); HAS_DEVATA_DERIVED is a morphological bridge over descriptors that needs review before it may assert a deity; not imported in this pass",
+      "sources": [
+        "data/domain/vedagraph_domain_v2/",
+        "data/staging/samaveda_music_002_final/backup/relationships.jsonl"
+      ]
+    },
+    {
+      "counts": {
+        "mentions_devata_ambiguous": {
+          "AV:DEITY_AMBIGUOUS": 1820,
+          "RV:DEITY_AMBIGUOUS": 3377,
+          "YV:DEITY_AMBIGUOUS": 1087
+        },
+        "mentions_devata_corpus_not_imported": {
+          "SV": 1335
+        }
+      },
+      "layer": "MENTIONS_DEVATA filtered",
+      "reason": "DEITY_AMBIGUOUS referents (name also a common noun; no annotation to settle it) need closed-candidate adjudication (CLAUDE.md rule 8); SV rows wait for the sv spine",
+      "sources": [
+        "data/staging/samaveda_music_002_final/backup/relationships.jsonl"
+      ]
+    },
+    {
+      "counts": {
+        "about_concept_corpus_not_imported": {
+          "SV": 2005
+        },
+        "about_concept_translation_only": {
+          "AV": 4141,
+          "RV": 14571,
+          "YV": 2814
+        }
+      },
+      "layer": "ABOUT_CONCEPT filtered",
+      "reason": "translation-only matches measure Griffith/Whitney's English, not the mantra (VedaGraph retires them too); SV rows wait for the sv spine",
+      "sources": [
+        "data/enrichment/vedagraph_enrichment_v1/concept_assertions.jsonl"
+      ]
+    },
+    {
+      "counts": {
+        "labels": 6,
+        "mantra_rows": 29
+      },
+      "layer": "AV ṛṣi apparatus labels",
+      "reason": "see TODO_REPAIR av-rishi-apparatus-label",
+      "sources": [
+        "data/knowledge/atharvaveda_deterministic_v1/knowledge_assertions.jsonl"
+      ]
+    }
+  ],
+  "note": "Nothing below is copied into this pack; counts and paths only.",
+  "pack": "veda",
+  "source": {
+    "commit": "6ddb31f0d14e5ded66065f620c3d2f396469ea26",
+    "graph_export": {
+      "nodes": 164601,
+      "path": "data/staging/samaveda_music_002_final/backup",
+      "relationships": 509769,
+      "sha256": {
+        "nodes.jsonl": "c76cfee1b3d35e73244025a9aed9b6d8de2766d2476bfedfac5d76fc02a69da8",
+        "relationships.jsonl": "9702622f868ecb2e1783e823ab8de272231410fc3da71407ff26c81d580f6eaf"
+      }
+    },
+    "repo": "local:D:/VedaGraph"
+  }
+}

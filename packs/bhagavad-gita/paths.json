@@ -1,0 +1,829 @@
+{
+  "chains": [
+    {
+      "id": "ladder-of-fall",
+      "steps": [
+        "emotion:vishaya-dhyana",
+        "emotion:sanga",
+        "emotion:kama",
+        "emotion:krodha",
+        "emotion:sammoha",
+        "emotion:smriti-vibhrama",
+        "emotion:buddhi-nasha",
+        "emotion:pranasha"
+      ],
+      "summary": "Brooding on sense-objects breeds attachment; attachment, desire; desire, anger; anger, bewilderment; bewilderment, loss of memory; loss of memory, the ruin of reason — and with reason lost, one perishes.",
+      "title": "The Ladder of Fall",
+      "verses": [
+        "BG_2.62",
+        "BG_2.63"
+      ]
+    },
+    {
+      "id": "ladder-of-ascent",
+      "steps": [
+        "concept:indriya-nigraha",
+        "emotion:prasada",
+        "emotion:shanti",
+        "emotion:sukha"
+      ],
+      "summary": "Moving among objects with senses under control, free of attachment and aversion, one attains serenity; in serenity sorrows end; without peace, how can there be happiness?",
+      "title": "The Ladder of Ascent",
+      "verses": [
+        "BG_2.64",
+        "BG_2.65",
+        "BG_2.66"
+      ]
+    },
+    {
+      "id": "born-of-rajas",
+      "steps": [
+        "concept:rajas",
+        "emotion:kama",
+        "emotion:krodha"
+      ],
+      "summary": "It is desire, it is anger, born of the guṇa of rajas — all-devouring, the enemy here.",
+      "title": "Desire and Anger, Born of Rajas",
+      "verses": [
+        "BG_3.37"
+      ]
+    },
+    {
+      "id": "three-gates",
+      "steps": [
+        "emotion:kama",
+        "emotion:krodha",
+        "emotion:lobha",
+        "emotion:pranasha"
+      ],
+      "summary": "Desire, anger and greed — the threefold gate of hell that destroys the self. Freed from these three, one walks the highest path.",
+      "title": "The Threefold Gate of Ruin",
+      "verses": [
+        "BG_16.21",
+        "BG_16.22"
+      ]
+    },
+    {
+      "id": "fruits-of-gunas",
+      "steps": [
+        "concept:sattva",
+        "concept:jnana",
+        "concept:rajas",
+        "emotion:lobha",
+        "concept:tamas",
+        "emotion:pramada",
+        "concept:tamas",
+        "emotion:moha",
+        "concept:tamas",
+        "concept:ajnana"
+      ],
+      "summary": "From sattva arises knowledge; from rajas, greed; from tamas, heedlessness, delusion and ignorance.",
+      "title": "What Each Guṇa Yields",
+      "verses": [
+        "BG_14.17"
+      ]
+    },
+    {
+      "id": "faith-to-peace",
+      "steps": [
+        "emotion:shraddha",
+        "concept:jnana",
+        "emotion:shanti"
+      ],
+      "summary": "The one with faith, devoted and master of the senses, attains knowledge; having attained it, soon reaches supreme peace.",
+      "title": "From Faith to Peace",
+      "verses": [
+        "BG_4.39"
+      ]
+    },
+    {
+      "id": "doubt-to-ruin",
+      "steps": [
+        "concept:ajnana",
+        "emotion:samshaya",
+        "emotion:pranasha"
+      ],
+      "summary": "The ignorant, the faithless and the doubting soul perish; for the doubter there is neither this world, nor the next, nor happiness.",
+      "title": "The Doubting Soul",
+      "verses": [
+        "BG_4.40"
+      ]
+    },
+    {
+      "id": "ladder-of-practice",
+      "steps": [
+        "concept:abhyasa",
+        "concept:jnana",
+        "concept:dhyana",
+        "concept:tyaga",
+        "emotion:shanti"
+      ],
+      "summary": "Knowledge is better than mere practice; meditation better than knowledge; renouncing the fruits of action better than meditation — and from renunciation, peace follows at once.",
+      "title": "The Ladder of Practice",
+      "verses": [
+        "BG_12.12"
+      ]
+    },
+    {
+      "id": "arjunas-collapse",
+      "steps": [
+        "emotion:sanga",
+        "emotion:moha",
+        "emotion:vishada",
+        "emotion:klaibya"
+      ],
+      "summary": "Attachment to kin clouds Arjuna's judgment of dharma; confusion sinks into despair, and despair into the faint-heartedness Krishna rebukes in 2.3.",
+      "title": "Arjuna's Collapse",
+      "verses": [
+        "BG_1.28",
+        "BG_1.30",
+        "BG_1.47",
+        "BG_2.7"
+      ]
+    },
+    {
+      "id": "brahma-bhuta",
+      "steps": [
+        "emotion:prasada",
+        "concept:samatva",
+        "concept:bhakti"
+      ],
+      "summary": "Abandoning ego, force, arrogance, desire, anger and possessiveness, one becomes fit for Brahman; serene, neither grieving nor craving, equal to all beings, one attains supreme devotion.",
+      "title": "Ascent to Supreme Devotion",
+      "verses": [
+        "BG_18.53",
+        "BG_18.54"
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "a": "2.11-2.30",
+      "aVerses": [
+        "BG_2.11",
+        "BG_2.12",
+        "BG_2.13",
+        "BG_2.14",
+        "BG_2.15",
+        "BG_2.16",
+        "BG_2.17",
+        "BG_2.18",
+        "BG_2.19",
+        "BG_2.20",
+        "BG_2.21",
+        "BG_2.22",
+        "BG_2.23",
+        "BG_2.24",
+        "BG_2.25",
+        "BG_2.26",
+        "BG_2.27",
+        "BG_2.28",
+        "BG_2.29",
+        "BG_2.30"
+      ],
+      "anchor": "BG_1.32",
+      "asker": "arjuna",
+      "id": "collapse",
+      "q": "1.28-1.46",
+      "qVerses": [
+        "BG_1.28",
+        "BG_1.29",
+        "BG_1.30",
+        "BG_1.31",
+        "BG_1.32",
+        "BG_1.33",
+        "BG_1.34",
+        "BG_1.35",
+        "BG_1.36",
+        "BG_1.37",
+        "BG_1.38",
+        "BG_1.39",
+        "BG_1.40",
+        "BG_1.41",
+        "BG_1.42",
+        "BG_1.43",
+        "BG_1.44",
+        "BG_1.45",
+        "BG_1.46"
+      ],
+      "question": "How can I fight my own kin? Victory, kingdom, pleasure — what are they worth?",
+      "theme": "The immortality of the Self dissolves grief."
+    },
+    {
+      "a": "2.11-2.13",
+      "aVerses": [
+        "BG_2.11",
+        "BG_2.12",
+        "BG_2.13"
+      ],
+      "anchor": "BG_2.7",
+      "asker": "arjuna",
+      "id": "surrender",
+      "q": "2.4-2.8",
+      "qVerses": [
+        "BG_2.4",
+        "BG_2.5",
+        "BG_2.6",
+        "BG_2.7",
+        "BG_2.8"
+      ],
+      "question": "My nature is overcome by pity; my mind is confused about dharma — tell me decisively what is good.",
+      "theme": "The disciple's surrender opens the teaching."
+    },
+    {
+      "a": "2.55-2.72",
+      "aVerses": [
+        "BG_2.55",
+        "BG_2.56",
+        "BG_2.57",
+        "BG_2.58",
+        "BG_2.59",
+        "BG_2.60",
+        "BG_2.61",
+        "BG_2.62",
+        "BG_2.63",
+        "BG_2.64",
+        "BG_2.65",
+        "BG_2.66",
+        "BG_2.67",
+        "BG_2.68",
+        "BG_2.69",
+        "BG_2.70",
+        "BG_2.71",
+        "BG_2.72"
+      ],
+      "anchor": "BG_2.54",
+      "asker": "arjuna",
+      "id": "sthitaprajna",
+      "q": "2.54",
+      "qVerses": [
+        "BG_2.54"
+      ],
+      "question": "What are the marks of one whose wisdom is steady? How do they speak, sit and walk?",
+      "theme": "Portrait of the person of steady wisdom."
+    },
+    {
+      "a": "3.3-3.9",
+      "aVerses": [
+        "BG_3.3",
+        "BG_3.4",
+        "BG_3.5",
+        "BG_3.6",
+        "BG_3.7",
+        "BG_3.8",
+        "BG_3.9"
+      ],
+      "anchor": "BG_3.1",
+      "asker": "arjuna",
+      "id": "action-vs-knowledge",
+      "q": "3.1-3.2",
+      "qVerses": [
+        "BG_3.1",
+        "BG_3.2"
+      ],
+      "question": "If knowledge is superior to action, why urge me to this terrible deed?",
+      "theme": "Two paths, one goal: no one can remain actionless."
+    },
+    {
+      "a": "3.37-3.43",
+      "aVerses": [
+        "BG_3.37",
+        "BG_3.38",
+        "BG_3.39",
+        "BG_3.40",
+        "BG_3.41",
+        "BG_3.42",
+        "BG_3.43"
+      ],
+      "anchor": "BG_3.36",
+      "asker": "arjuna",
+      "id": "impelled-to-sin",
+      "q": "3.36",
+      "qVerses": [
+        "BG_3.36"
+      ],
+      "question": "By what is a person impelled to sin, even unwillingly, as if by force?",
+      "theme": "Desire and anger, born of rajas, are the enemy."
+    },
+    {
+      "a": "4.5-4.8",
+      "aVerses": [
+        "BG_4.5",
+        "BG_4.6",
+        "BG_4.7",
+        "BG_4.8"
+      ],
+      "anchor": "BG_4.4",
+      "asker": "arjuna",
+      "id": "lineage",
+      "q": "4.4",
+      "qVerses": [
+        "BG_4.4"
+      ],
+      "question": "Your birth is recent, Vivasvān's ancient — how could you have taught him in the beginning?",
+      "theme": "The doctrine of divine descent (avatāra)."
+    },
+    {
+      "a": "5.2-5.6",
+      "aVerses": [
+        "BG_5.2",
+        "BG_5.3",
+        "BG_5.4",
+        "BG_5.5",
+        "BG_5.6"
+      ],
+      "anchor": "BG_5.1",
+      "asker": "arjuna",
+      "id": "renunciation-or-yoga",
+      "q": "5.1",
+      "qVerses": [
+        "BG_5.1"
+      ],
+      "question": "You praise renunciation of action and also its yoga — tell me which one is better.",
+      "theme": "Karma-yoga is superior; both lead to the same goal."
+    },
+    {
+      "a": "6.35-6.36",
+      "aVerses": [
+        "BG_6.35",
+        "BG_6.36"
+      ],
+      "anchor": "BG_6.34",
+      "asker": "arjuna",
+      "id": "restless-mind",
+      "q": "6.33-6.34",
+      "qVerses": [
+        "BG_6.33",
+        "BG_6.34"
+      ],
+      "question": "The mind is restless, turbulent and obstinate — as hard to control as the wind.",
+      "theme": "Practice (abhyāsa) and dispassion (vairāgya)."
+    },
+    {
+      "a": "6.40-6.45",
+      "aVerses": [
+        "BG_6.40",
+        "BG_6.41",
+        "BG_6.42",
+        "BG_6.43",
+        "BG_6.44",
+        "BG_6.45"
+      ],
+      "anchor": "BG_6.37",
+      "asker": "arjuna",
+      "id": "unsuccessful-yogi",
+      "q": "6.37-6.39",
+      "qVerses": [
+        "BG_6.37",
+        "BG_6.38",
+        "BG_6.39"
+      ],
+      "question": "What becomes of one with faith whose mind strays from yoga — do they perish like a broken cloud?",
+      "theme": "No doer of good ever comes to grief."
+    },
+    {
+      "a": "8.3-8.8",
+      "aVerses": [
+        "BG_8.3",
+        "BG_8.4",
+        "BG_8.5",
+        "BG_8.6",
+        "BG_8.7",
+        "BG_8.8"
+      ],
+      "anchor": "BG_8.1",
+      "asker": "arjuna",
+      "id": "seven-questions",
+      "q": "8.1-8.2",
+      "qVerses": [
+        "BG_8.1",
+        "BG_8.2"
+      ],
+      "question": "What is Brahman? What is adhyātma, karma, adhibhūta, adhidaiva, adhiyajña — and how are you known at death?",
+      "theme": "Remembrance at the hour of death."
+    },
+    {
+      "a": "10.19-10.42",
+      "aVerses": [
+        "BG_10.19",
+        "BG_10.20",
+        "BG_10.21",
+        "BG_10.22",
+        "BG_10.23",
+        "BG_10.24",
+        "BG_10.25",
+        "BG_10.26",
+        "BG_10.27",
+        "BG_10.28",
+        "BG_10.29",
+        "BG_10.30",
+        "BG_10.31",
+        "BG_10.32",
+        "BG_10.33",
+        "BG_10.34",
+        "BG_10.35",
+        "BG_10.36",
+        "BG_10.37",
+        "BG_10.38",
+        "BG_10.39",
+        "BG_10.40",
+        "BG_10.41",
+        "BG_10.42"
+      ],
+      "anchor": "BG_10.17",
+      "asker": "arjuna",
+      "id": "vibhutis",
+      "q": "10.12-10.18",
+      "qVerses": [
+        "BG_10.12",
+        "BG_10.13",
+        "BG_10.14",
+        "BG_10.15",
+        "BG_10.16",
+        "BG_10.17",
+        "BG_10.18"
+      ],
+      "question": "Tell me fully your divine glories — in what forms should I contemplate you?",
+      "theme": "The divine manifest in the excellent of every kind."
+    },
+    {
+      "a": "11.5-11.8",
+      "aVerses": [
+        "BG_11.5",
+        "BG_11.6",
+        "BG_11.7",
+        "BG_11.8"
+      ],
+      "anchor": "BG_11.3",
+      "asker": "arjuna",
+      "id": "cosmic-form",
+      "q": "11.1-11.4",
+      "qVerses": [
+        "BG_11.1",
+        "BG_11.2",
+        "BG_11.3",
+        "BG_11.4"
+      ],
+      "question": "I wish to see your Īśvara form, O Supreme Person — if you think I am able.",
+      "theme": "The gift of divine sight."
+    },
+    {
+      "a": "11.32-11.34",
+      "aVerses": [
+        "BG_11.32",
+        "BG_11.33",
+        "BG_11.34"
+      ],
+      "anchor": "BG_11.31",
+      "asker": "arjuna",
+      "id": "who-are-you",
+      "q": "11.31",
+      "qVerses": [
+        "BG_11.31"
+      ],
+      "question": "Tell me who you are, so terrible in form — I do not understand your purpose.",
+      "theme": "'I am Time, destroyer of worlds' — be merely the instrument."
+    },
+    {
+      "a": "11.47-11.55",
+      "aVerses": [
+        "BG_11.47",
+        "BG_11.48",
+        "BG_11.49",
+        "BG_11.50",
+        "BG_11.51",
+        "BG_11.52",
+        "BG_11.53",
+        "BG_11.54",
+        "BG_11.55"
+      ],
+      "anchor": "BG_11.45",
+      "asker": "arjuna",
+      "id": "gentle-form",
+      "q": "11.36-11.46",
+      "qVerses": [
+        "BG_11.36",
+        "BG_11.37",
+        "BG_11.38",
+        "BG_11.39",
+        "BG_11.40",
+        "BG_11.41",
+        "BG_11.42",
+        "BG_11.43",
+        "BG_11.44",
+        "BG_11.45",
+        "BG_11.46"
+      ],
+      "question": "Overjoyed yet shaken with fear — show me again your gentle four-armed form.",
+      "theme": "Only by undivided devotion can I be seen thus."
+    },
+    {
+      "a": "12.2-12.7",
+      "aVerses": [
+        "BG_12.2",
+        "BG_12.3",
+        "BG_12.4",
+        "BG_12.5",
+        "BG_12.6",
+        "BG_12.7"
+      ],
+      "anchor": "BG_12.1",
+      "asker": "arjuna",
+      "id": "personal-or-unmanifest",
+      "q": "12.1",
+      "qVerses": [
+        "BG_12.1"
+      ],
+      "question": "Who are better versed in yoga — devotees of your form, or those who worship the imperishable unmanifest?",
+      "theme": "Both reach me; the path of devotion is easier for the embodied."
+    },
+    {
+      "a": "13.2-13.4",
+      "aVerses": [
+        "BG_13.2",
+        "BG_13.3",
+        "BG_13.4"
+      ],
+      "anchor": "BG_13.1",
+      "asker": "arjuna",
+      "id": "field-and-knower",
+      "q": "13.1",
+      "qVerses": [
+        "BG_13.1"
+      ],
+      "question": "I wish to know prakṛti and puruṣa, the field and its knower, knowledge and its object.",
+      "theme": "The body is the field; the Self, its knower."
+    },
+    {
+      "a": "14.22-14.27",
+      "aVerses": [
+        "BG_14.22",
+        "BG_14.23",
+        "BG_14.24",
+        "BG_14.25",
+        "BG_14.26",
+        "BG_14.27"
+      ],
+      "anchor": "BG_14.21",
+      "asker": "arjuna",
+      "id": "beyond-gunas",
+      "q": "14.21",
+      "qVerses": [
+        "BG_14.21"
+      ],
+      "question": "By what marks is one known who has gone beyond the three guṇas? How do they transcend them?",
+      "theme": "Equality in all dualities; unswerving devotion."
+    },
+    {
+      "a": "17.2-17.6",
+      "aVerses": [
+        "BG_17.2",
+        "BG_17.3",
+        "BG_17.4",
+        "BG_17.5",
+        "BG_17.6"
+      ],
+      "anchor": "BG_17.1",
+      "asker": "arjuna",
+      "id": "faith-without-scripture",
+      "q": "17.1",
+      "qVerses": [
+        "BG_17.1"
+      ],
+      "question": "What is the standing of those who worship with faith but set aside scriptural injunctions?",
+      "theme": "Faith takes the shape of one's guṇa."
+    },
+    {
+      "a": "18.2-18.12",
+      "aVerses": [
+        "BG_18.2",
+        "BG_18.3",
+        "BG_18.4",
+        "BG_18.5",
+        "BG_18.6",
+        "BG_18.7",
+        "BG_18.8",
+        "BG_18.9",
+        "BG_18.10",
+        "BG_18.11",
+        "BG_18.12"
+      ],
+      "anchor": "BG_18.1",
+      "asker": "arjuna",
+      "id": "sannyasa-tyaga",
+      "q": "18.1",
+      "qVerses": [
+        "BG_18.1"
+      ],
+      "question": "I wish to know the essence of saṃnyāsa and of tyāga, and the difference between them.",
+      "theme": "Renounce the fruit, not the duty."
+    },
+    {
+      "a": "18.73",
+      "aVerses": [
+        "BG_18.73"
+      ],
+      "anchor": "BG_18.72",
+      "asker": "krishna",
+      "id": "resolution",
+      "q": "18.72",
+      "qVerses": [
+        "BG_18.72"
+      ],
+      "question": "Have you heard this with a one-pointed mind? Is your delusion born of ignorance destroyed?",
+      "theme": "'My delusion is gone, my memory regained… I shall do your word.'"
+    }
+  ],
+  "threads": [
+    {
+      "color": "#D4AF37",
+      "id": "karma-yoga",
+      "note": "From the right to action without its fruit, through unattached work offered to Brahman, to natural duty — and finally to surrender beyond all duties.",
+      "title": "The Sutra of Selfless Action",
+      "verses": [
+        "2.47",
+        "3.19",
+        "5.10",
+        "18.48",
+        "18.66"
+      ]
+    },
+    {
+      "color": "#E05A2B",
+      "id": "immortal-self",
+      "note": "From 'never was there a time when I did not exist' to the Lord seated in every heart.",
+      "title": "The Sutra of the Undying Self",
+      "verses": [
+        "2.12",
+        "2.20",
+        "2.22",
+        "2.24",
+        "13.28",
+        "15.7",
+        "18.61"
+      ]
+    },
+    {
+      "color": "#2E6F65",
+      "id": "steady-wisdom",
+      "note": "Evenness of mind as yoga, matured into the steady sage, the beloved devotee, the one beyond the guṇas — and the serenity that leads to supreme devotion.",
+      "title": "The Sutra of Equanimity",
+      "verses": [
+        "2.48",
+        "2.56",
+        "5.19",
+        "6.8",
+        "12.18",
+        "14.24",
+        "18.54"
+      ]
+    },
+    {
+      "color": "#C9772C",
+      "id": "devotion",
+      "note": "From the dear jñānī-devotee to 'fix your mind on me' — sealed by the call to take refuge.",
+      "title": "The Sutra of Devotion",
+      "verses": [
+        "7.17",
+        "9.22",
+        "9.26",
+        "9.34",
+        "12.8",
+        "18.65",
+        "18.66"
+      ]
+    },
+    {
+      "color": "#B38728",
+      "id": "surrender",
+      "note": "Arjuna's first surrender as disciple deepens into the final 'take refuge in me alone'.",
+      "title": "The Sutra of Surrender",
+      "verses": [
+        "2.7",
+        "7.14",
+        "15.4",
+        "18.62",
+        "18.66"
+      ]
+    },
+    {
+      "color": "#9E3316",
+      "id": "divine-descent",
+      "note": "The avatāra who comes age after age; the promise that 'my devotee never perishes'.",
+      "title": "The Sutra of Divine Protection",
+      "verses": [
+        "4.7",
+        "4.8",
+        "9.22",
+        "9.31",
+        "18.66"
+      ]
+    },
+    {
+      "color": "#5F8F7F",
+      "id": "mind-mastery",
+      "note": "From the senses that carry away the mind to the discipline of practice and dispassion and the solitary meditator of Chapter 18.",
+      "title": "The Sutra of the Mind",
+      "verses": [
+        "2.60",
+        "2.67",
+        "6.5",
+        "6.26",
+        "6.35",
+        "8.12",
+        "18.52"
+      ]
+    },
+    {
+      "color": "#A39B8B",
+      "id": "knowledge",
+      "note": "Knowledge as the highest sacrifice and purifier, maturing into 'Vāsudeva is all' and knowing him in truth.",
+      "title": "The Sutra of Knowledge",
+      "verses": [
+        "4.33",
+        "4.38",
+        "7.19",
+        "13.12",
+        "18.55"
+      ]
+    },
+    {
+      "color": "#D98C5F",
+      "id": "svadharma",
+      "note": "The warrior's duty widened into the universal principle of one's own dharma.",
+      "title": "The Sutra of One's Own Path",
+      "verses": [
+        "2.31",
+        "3.35",
+        "18.45",
+        "18.47"
+      ]
+    },
+    {
+      "color": "#8E7CC3",
+      "id": "faith",
+      "note": "Faith that leads to knowledge and peace, shaped by one's nature, and that liberates the listener.",
+      "title": "The Sutra of Faith",
+      "verses": [
+        "4.39",
+        "7.21",
+        "17.3",
+        "18.71"
+      ]
+    },
+    {
+      "color": "#7A8B5A",
+      "id": "gunas",
+      "note": "From 'the guṇas act' to the guṇas binding the Self and shaping faith, food, sacrifice and happiness.",
+      "title": "The Sutra of the Three Qualities",
+      "verses": [
+        "3.27",
+        "7.13",
+        "14.5",
+        "14.19",
+        "17.2",
+        "18.40"
+      ]
+    },
+    {
+      "color": "#C96A3A",
+      "id": "yajna",
+      "note": "Work as yajña, the cosmic wheel of sacrifice, Brahman-as-offering, and 'whatever you do, offer it to me'.",
+      "title": "The Sutra of Sacrifice",
+      "verses": [
+        "3.9",
+        "3.14",
+        "4.24",
+        "4.33",
+        "9.27",
+        "17.11"
+      ]
+    },
+    {
+      "color": "#6E7FA8",
+      "id": "remembrance",
+      "note": "Whatever one remembers at death, to that one goes — so 'remember me always and fight'.",
+      "title": "The Sutra of the Final Hour",
+      "verses": [
+        "8.5",
+        "8.6",
+        "8.7",
+        "8.14",
+        "18.65"
+      ]
+    },
+    {
+      "color": "#E3B85C",
+      "id": "cosmic-vision",
+      "note": "From the Self in every heart and the spark of glory, to a thousand suns, Time the destroyer, and the vision granted only to devotion.",
+      "title": "The Sutra of the Cosmic Vision",
+      "verses": [
+        "10.20",
+        "10.41",
+        "11.12",
+        "11.32",
+        "11.54"
+      ]
+    }
+  ]
+}

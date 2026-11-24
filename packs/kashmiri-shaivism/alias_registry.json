@@ -1,0 +1,1242 @@
+{
+  "contract": "visvarupa.aliases/1",
+  "entities": [
+    {
+      "aliases": [],
+      "cls": "epistemology",
+      "id": "trika:concept/abhasa",
+      "kind": "concept",
+      "label": "Ābhāsa",
+      "sa": "आभास"
+    },
+    {
+      "aliases": [],
+      "cls": "sadhana",
+      "id": "trika:concept/abhava",
+      "kind": "concept",
+      "label": "Abhāva",
+      "sa": "अभाव"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "id": "trika:concept/adhvan",
+      "kind": "concept",
+      "label": "Adhvan",
+      "sa": "अध्वन्"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "id": "trika:concept/aham",
+      "kind": "concept",
+      "label": "Aham",
+      "sa": "अहम्"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "en": "Ego-Sense / Individuated I-Maker",
+      "id": "trika:concept/ahankara-tattva",
+      "kind": "concept",
+      "label": "Ahaṅkāra Tattva",
+      "sa": "अहङ्कारतत्त्व"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "en": "Gross Element Ether / Space",
+      "id": "trika:concept/akasha-tattva",
+      "kind": "concept",
+      "label": "Ākāśa Tattva",
+      "sa": "आकाशतत्त्व"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "id": "trika:concept/akula",
+      "kind": "concept",
+      "label": "Akula",
+      "sa": "अकुल"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "id": "trika:concept/alakhya",
+      "kind": "concept",
+      "label": "Alākhya",
+      "sa": "अनाख्य"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "id": "trika:concept/ananda",
+      "kind": "concept",
+      "label": "Ānanda",
+      "sa": "आनन्द"
+    },
+    {
+      "aliases": [],
+      "cls": "mala",
+      "id": "trika:concept/anava-mala",
+      "kind": "concept",
+      "label": "Āṇava Mala",
+      "sa": "आणवमल"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Kriyopāya",
+          "t": "name"
+        }
+      ],
+      "cls": "upaya",
+      "id": "trika:concept/anavopaya",
+      "kind": "concept",
+      "label": "Āṇavopāya",
+      "sa": "आणवोपाय"
+    },
+    {
+      "aliases": [],
+      "cls": "psychology",
+      "id": "trika:concept/antahkarana",
+      "kind": "concept",
+      "label": "Antaḥkaraṇa",
+      "sa": "अन्तःकरण"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "id": "trika:concept/anugraha",
+      "kind": "concept",
+      "label": "Anugraha",
+      "sa": "अनुग्रह"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Ānandopāya",
+          "t": "name"
+        }
+      ],
+      "cls": "upaya",
+      "id": "trika:concept/anupaya",
+      "kind": "concept",
+      "label": "Anupāya",
+      "sa": "अनुपाय"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Jala",
+          "t": "name"
+        }
+      ],
+      "cls": "metaphysics",
+      "en": "Gross Element Water",
+      "id": "trika:concept/apas-tattva",
+      "kind": "concept",
+      "label": "Āpas Tattva",
+      "sa": "आपस्तत्त्व"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "id": "trika:concept/bhairava",
+      "kind": "concept",
+      "label": "Bhairava",
+      "sa": "भैरव"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "id": "trika:concept/bhairavi",
+      "kind": "concept",
+      "label": "Bhairavī",
+      "sa": "भैरवी"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "id": "trika:concept/bhava",
+      "kind": "concept",
+      "label": "Bhāva",
+      "sa": "भाव"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "id": "trika:concept/bindu",
+      "kind": "concept",
+      "label": "Bindu",
+      "sa": "बिन्दु"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "en": "Higher Intellect / Decisive Faculty",
+      "id": "trika:concept/buddhi-tattva",
+      "kind": "concept",
+      "label": "Buddhi Tattva",
+      "sa": "बुद्धितत्त्व"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "id": "trika:concept/chaitanya",
+      "kind": "concept",
+      "label": "Caitanya",
+      "sa": "चैतन्य"
+    },
+    {
+      "aliases": [],
+      "cls": "sadhana",
+      "id": "trika:concept/chakreshvara",
+      "kind": "concept",
+      "label": "Cakreśvara",
+      "sa": "चक्रेश्वर"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "en": "Visual Cognitive Sense (Sight)",
+      "id": "trika:concept/chakshus-tattva",
+      "kind": "concept",
+      "label": "Cakṣus Tattva",
+      "sa": "चक्षुस्तत्त्व"
+    },
+    {
+      "aliases": [],
+      "cls": "sadhana",
+      "id": "trika:concept/chamatkara",
+      "kind": "concept",
+      "label": "Camatkāra",
+      "sa": "चमत्कार"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "id": "trika:concept/chit",
+      "kind": "concept",
+      "label": "Cit",
+      "sa": "चित्"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "id": "trika:concept/chiti",
+      "kind": "concept",
+      "label": "Citi",
+      "sa": "चिति"
+    },
+    {
+      "aliases": [],
+      "cls": "linguistic",
+      "id": "trika:concept/dhvani",
+      "kind": "concept",
+      "label": "Dhvani",
+      "sa": "ध्वनि"
+    },
+    {
+      "aliases": [],
+      "cls": "sadhana",
+      "id": "trika:concept/diksha",
+      "kind": "concept",
+      "label": "Dīkṣā",
+      "sa": "दीक्षा"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "en": "Subtle Essence of Odor",
+      "id": "trika:concept/gandha-tanmatra",
+      "kind": "concept",
+      "label": "Gandha Tanmātra",
+      "sa": "गन्धतन्मात्र"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "en": "Olfactory Cognitive Sense (Smell)",
+      "id": "trika:concept/ghrana-tattva",
+      "kind": "concept",
+      "label": "Ghrāṇa Tattva",
+      "sa": "घ्राणतत्त्व"
+    },
+    {
+      "aliases": [],
+      "cls": "sadhana",
+      "id": "trika:concept/guru",
+      "kind": "concept",
+      "label": "Guru",
+      "sa": "गुरु"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "id": "trika:concept/hridaya",
+      "kind": "concept",
+      "label": "Hṛdaya",
+      "sa": "हृदय"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "id": "trika:concept/ichcha",
+      "kind": "concept",
+      "label": "Icchā",
+      "sa": "इच्छा"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "id": "trika:concept/idam",
+      "kind": "concept",
+      "label": "Idam",
+      "sa": "इदम्"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "en": "Cosmic Objective Vision (Idam Aham)",
+      "id": "trika:concept/ishvara-tattva",
+      "kind": "concept",
+      "label": "Īśvara Tattva",
+      "sa": "ईश्वरतत्त्व"
+    },
+    {
+      "aliases": [],
+      "cls": "psychology",
+      "id": "trika:concept/jagrat",
+      "kind": "concept",
+      "label": "Jāgrat",
+      "sa": "जाग्रत्"
+    },
+    {
+      "aliases": [],
+      "cls": "sadhana",
+      "id": "trika:concept/jivanmukti",
+      "kind": "concept",
+      "label": "Jīvanmukti",
+      "sa": "जीवन्मुक्ति"
+    },
+    {
+      "aliases": [],
+      "cls": "epistemology",
+      "id": "trika:concept/jnana",
+      "kind": "concept",
+      "label": "Jñāna",
+      "sa": "ज्ञान"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Kāla Tattva",
+          "ambiguous": true,
+          "t": "name"
+        }
+      ],
+      "cls": "metaphysics",
+      "en": "Cloak of Sequential Time",
+      "id": "trika:concept/kala-tattva-10",
+      "kind": "concept",
+      "label": "Kāla Tattva (10)",
+      "sa": "कालतत्त्व"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Kalā Tattva",
+          "ambiguous": true,
+          "t": "name"
+        }
+      ],
+      "cls": "metaphysics",
+      "en": "Cloak of Limited Agency",
+      "id": "trika:concept/kala-tattva-7",
+      "kind": "concept",
+      "label": "Kalā Tattva (7)",
+      "sa": "कलातत्त्व"
+    },
+    {
+      "aliases": [],
+      "cls": "psychology",
+      "id": "trika:concept/kanchuka",
+      "kind": "concept",
+      "label": "Kañcuka",
+      "sa": "कञ्चुक"
+    },
+    {
+      "aliases": [],
+      "cls": "mala",
+      "id": "trika:concept/karma-mala",
+      "kind": "concept",
+      "label": "Kārma Mala",
+      "sa": "कार्ममल"
+    },
+    {
+      "aliases": [],
+      "cls": "sadhana",
+      "id": "trika:concept/khechari",
+      "kind": "concept",
+      "label": "Khecarī",
+      "sa": "खेचरी"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "id": "trika:concept/krama",
+      "kind": "concept",
+      "label": "Krama",
+      "sa": "क्रम"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "id": "trika:concept/kriya",
+      "kind": "concept",
+      "label": "Kriyā",
+      "sa": "क्रिया"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "id": "trika:concept/kula",
+      "kind": "concept",
+      "label": "Kula",
+      "sa": "कुल"
+    },
+    {
+      "aliases": [],
+      "cls": "sadhana",
+      "id": "trika:concept/kundalini",
+      "kind": "concept",
+      "label": "Kuṇḍalinī",
+      "sa": "कुण्डलिनी"
+    },
+    {
+      "aliases": [],
+      "cls": "sadhana",
+      "id": "trika:concept/madhya",
+      "kind": "concept",
+      "label": "Madhya",
+      "sa": "मध्य"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "id": "trika:concept/mahabhuta",
+      "kind": "concept",
+      "label": "Mahābhūta",
+      "sa": "महाभूत"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "id": "trika:concept/mahesha",
+      "kind": "concept",
+      "label": "Maheśa",
+      "sa": "महेश"
+    },
+    {
+      "aliases": [],
+      "cls": "linguistic",
+      "id": "trika:concept/malini",
+      "kind": "concept",
+      "label": "Mālinī",
+      "sa": "मालिनी"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "en": "Deliberating Mind / Sensory Coordinator",
+      "id": "trika:concept/manas-tattva",
+      "kind": "concept",
+      "label": "Manas Tattva",
+      "sa": "मनस्तत्त्व"
+    },
+    {
+      "aliases": [],
+      "cls": "linguistic",
+      "id": "trika:concept/matrika",
+      "kind": "concept",
+      "label": "Mātṛkā",
+      "sa": "मातृका"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "en": "Cosmic Obscuration & Differentiation",
+      "id": "trika:concept/maya-tattva",
+      "kind": "concept",
+      "label": "Māyā Tattva",
+      "sa": "मायातत्त्व"
+    },
+    {
+      "aliases": [],
+      "cls": "mala",
+      "id": "trika:concept/mayiya-mala",
+      "kind": "concept",
+      "label": "Māyīya Mala",
+      "sa": "मायीयमल"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "id": "trika:concept/nada",
+      "kind": "concept",
+      "label": "Nāda",
+      "sa": "नाद"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "id": "trika:concept/nimesha",
+      "kind": "concept",
+      "label": "Nimeṣa",
+      "sa": "निमेष"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "id": "trika:concept/nirmala",
+      "kind": "concept",
+      "label": "Nirmala",
+      "sa": "निर्मल"
+    },
+    {
+      "aliases": [],
+      "cls": "epistemology",
+      "id": "trika:concept/nirvikalpa",
+      "kind": "concept",
+      "label": "Nirvikalpa",
+      "sa": "निर्विकल्प"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "id": "trika:concept/nityodita",
+      "kind": "concept",
+      "label": "Nityodita",
+      "sa": "नित्योदित"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "en": "Cloak of Spatial & Causal Constraint",
+      "id": "trika:concept/niyati-tattva",
+      "kind": "concept",
+      "label": "Niyati Tattva",
+      "sa": "नियत्तितत्त्व"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "en": "Instrument of Locomotion",
+      "id": "trika:concept/pada-tattva",
+      "kind": "concept",
+      "label": "Pāda Tattva",
+      "sa": "पादतत्त्व"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "id": "trika:concept/panchakritya",
+      "kind": "concept",
+      "label": "Pañcakṛtya",
+      "sa": "पञ्चकृत्य"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "en": "Instrument of Grasping & Manipulation",
+      "id": "trika:concept/pani-tattva",
+      "kind": "concept",
+      "label": "Pāṇi Tattva",
+      "sa": "पाणितत्त्व"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "id": "trika:concept/paramashiva",
+      "kind": "concept",
+      "label": "Paramaśiva",
+      "sa": "परमशिव"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "id": "trika:concept/pasha",
+      "kind": "concept",
+      "label": "Pāśa",
+      "sa": "पाश"
+    },
+    {
+      "aliases": [],
+      "cls": "psychology",
+      "id": "trika:concept/pashu",
+      "kind": "concept",
+      "label": "Paśu",
+      "sa": "पशु"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "id": "trika:concept/pati",
+      "kind": "concept",
+      "label": "Pati",
+      "sa": "पति"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "en": "Instrument of Elimination",
+      "id": "trika:concept/payu-tattva",
+      "kind": "concept",
+      "label": "Pāyu Tattva",
+      "sa": "पायुतत्त्व"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "id": "trika:concept/prakasha",
+      "kind": "concept",
+      "label": "Prakāśa",
+      "sa": "प्रकाश"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "en": "The Objective Matrix of Nature",
+      "id": "trika:concept/prakriti-tattva",
+      "kind": "concept",
+      "label": "Prakṛti Tattva",
+      "sa": "प्रकृतितत्त्व"
+    },
+    {
+      "aliases": [],
+      "cls": "sadhana",
+      "id": "trika:concept/pranasamachara",
+      "kind": "concept",
+      "label": "Prāṇasamācāra",
+      "sa": "प्राणसमाचार"
+    },
+    {
+      "aliases": [],
+      "cls": "epistemology",
+      "id": "trika:concept/pratibha",
+      "kind": "concept",
+      "label": "Pratibhā",
+      "sa": "प्रतिभा"
+    },
+    {
+      "aliases": [],
+      "cls": "epistemology",
+      "id": "trika:concept/pratyabhijna",
+      "kind": "concept",
+      "label": "Pratyabhijñā",
+      "sa": "प्रत्यभिज्ञा"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "en": "Gross Element Earth",
+      "id": "trika:concept/prithivi-tattva",
+      "kind": "concept",
+      "label": "Pṛthivī Tattva",
+      "sa": "पृथिवीतत्त्व"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "en": "The Contracted Experiencer / Limited Soul",
+      "id": "trika:concept/purusha-tattva",
+      "kind": "concept",
+      "label": "Puruṣa Tattva",
+      "sa": "पुरुषतत्त्व"
+    },
+    {
+      "aliases": [],
+      "cls": "psychology",
+      "id": "trika:concept/raga",
+      "kind": "concept",
+      "label": "Rāga",
+      "sa": "राग"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "en": "Cloak of Attachment & Craving",
+      "id": "trika:concept/raga-tattva",
+      "kind": "concept",
+      "label": "Rāga Tattva",
+      "sa": "रागतत्त्व"
+    },
+    {
+      "aliases": [],
+      "cls": "psychology",
+      "id": "trika:concept/rajas",
+      "kind": "concept",
+      "label": "Rajas",
+      "sa": "रजस्"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "en": "Subtle Essence of Taste / Flavor",
+      "id": "trika:concept/rasa-tanmatra",
+      "kind": "concept",
+      "label": "Rasa Tanmātra",
+      "sa": "रसतन्मात्र"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "en": "Gustatory Cognitive Sense (Taste)",
+      "id": "trika:concept/rasana-tattva",
+      "kind": "concept",
+      "label": "Rasanā Tattva",
+      "sa": "रसनातत्त्व"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "en": "Subtle Essence of Form & Color",
+      "id": "trika:concept/rupa-tanmatra",
+      "kind": "concept",
+      "label": "Rūpa Tanmātra",
+      "sa": "रूपतन्मात्र"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Sādākhya",
+          "t": "name"
+        }
+      ],
+      "cls": "metaphysics",
+      "en": "Will to Manifest (Aham Idam)",
+      "id": "trika:concept/sadashiva-tattva",
+      "kind": "concept",
+      "label": "Sadāśiva Tattva",
+      "sa": "सदाशिवतत्त्व"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "id": "trika:concept/sadbhava",
+      "kind": "concept",
+      "label": "Sadbhāva",
+      "sa": "सद्भाव"
+    },
+    {
+      "aliases": [],
+      "cls": "sadhana",
+      "id": "trika:concept/sadhana",
+      "kind": "concept",
+      "label": "Sādhana",
+      "sa": "साधना"
+    },
+    {
+      "aliases": [],
+      "cls": "sadhana",
+      "id": "trika:concept/sahaja",
+      "kind": "concept",
+      "label": "Sahaja",
+      "sa": "सहज"
+    },
+    {
+      "aliases": [],
+      "cls": "sadhana",
+      "id": "trika:concept/samarasya",
+      "kind": "concept",
+      "label": "Sāmarasya",
+      "sa": "सामरस्य"
+    },
+    {
+      "aliases": [],
+      "cls": "sadhana",
+      "id": "trika:concept/samavesha",
+      "kind": "concept",
+      "label": "Samāveśa",
+      "sa": "समावेश"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "id": "trika:concept/samhara",
+      "kind": "concept",
+      "label": "Saṃhāra",
+      "sa": "संहार"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "id": "trika:concept/sankocha",
+      "kind": "concept",
+      "label": "Saṅkoca",
+      "sa": "सङ्कोच"
+    },
+    {
+      "aliases": [],
+      "cls": "psychology",
+      "id": "trika:concept/sattva",
+      "kind": "concept",
+      "label": "Sattva",
+      "sa": "सत्त्व"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "en": "Subtle Essence of Sound",
+      "id": "trika:concept/shabda-tanmatra",
+      "kind": "concept",
+      "label": "Śabda Tanmātra",
+      "sa": "शब्दतन्मात्र"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "en": "Dynamic Self-Awareness / Reflective Pulsation",
+      "id": "trika:concept/shakti-tattva",
+      "kind": "concept",
+      "label": "Śakti Tattva",
+      "sa": "शक्तितत्त्व"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Jñānopāya",
+          "t": "name"
+        }
+      ],
+      "cls": "upaya",
+      "id": "trika:concept/shaktopaya",
+      "kind": "concept",
+      "label": "Śāktopāya",
+      "sa": "शाक्तोपाय"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Icchopāya",
+          "t": "name"
+        }
+      ],
+      "cls": "upaya",
+      "id": "trika:concept/shambhavopaya",
+      "kind": "concept",
+      "label": "Śāmbhavopāya",
+      "sa": "शाम्भवोपाय"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "en": "Pure Consciousness / Transcendent Light",
+      "id": "trika:concept/shiva-tattva",
+      "kind": "concept",
+      "label": "Śiva Tattva",
+      "sa": "शिवतत्त्व"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "en": "Auditory Cognitive Sense (Hearing)",
+      "id": "trika:concept/shrotra-tattva",
+      "kind": "concept",
+      "label": "Śrotra Tattva",
+      "sa": "श्रोत्रतत्त्व"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Sadvidyā",
+          "t": "name"
+        }
+      ],
+      "cls": "metaphysics",
+      "en": "Equilibrium of Subject & Object",
+      "id": "trika:concept/shuddhavidya-tattva",
+      "kind": "concept",
+      "label": "Śuddhavidyā Tattva",
+      "sa": "शुद्धविद्यातत्त्व"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "id": "trika:concept/spanda",
+      "kind": "concept",
+      "label": "Spanda",
+      "sa": "स्पन्द"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "en": "Subtle Essence of Touch",
+      "id": "trika:concept/sparsha-tanmatra",
+      "kind": "concept",
+      "label": "Sparśa Tanmātra",
+      "sa": "स्पर्गतन्मात्र"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "id": "trika:concept/srishti",
+      "kind": "concept",
+      "label": "Sṛṣṭi",
+      "sa": "सृष्टि"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "id": "trika:concept/sthiti",
+      "kind": "concept",
+      "label": "Sthiti",
+      "sa": "स्थिति"
+    },
+    {
+      "aliases": [],
+      "cls": "epistemology",
+      "id": "trika:concept/suchikabhedana",
+      "kind": "concept",
+      "label": "Sūcikābhedana",
+      "sa": "सूचिकाभेदन"
+    },
+    {
+      "aliases": [],
+      "cls": "psychology",
+      "id": "trika:concept/sushupti",
+      "kind": "concept",
+      "label": "Suṣupti",
+      "sa": "सुषुप्ति"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "id": "trika:concept/svachchanda",
+      "kind": "concept",
+      "label": "Svacchanda",
+      "sa": "स्वच्छन्द"
+    },
+    {
+      "aliases": [],
+      "cls": "psychology",
+      "id": "trika:concept/svapna",
+      "kind": "concept",
+      "label": "Svapna",
+      "sa": "स्वप्न"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "id": "trika:concept/svarupa",
+      "kind": "concept",
+      "label": "Svarūpa",
+      "sa": "स्वरूप"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "id": "trika:concept/svatantrya",
+      "kind": "concept",
+      "label": "Svātantrya",
+      "sa": "स्वातन्त्र्य"
+    },
+    {
+      "aliases": [],
+      "cls": "psychology",
+      "id": "trika:concept/tamas",
+      "kind": "concept",
+      "label": "Tamas",
+      "sa": "तमस्"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "id": "trika:concept/tanmatra",
+      "kind": "concept",
+      "label": "Tanmātra",
+      "sa": "तन्मात्र"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "id": "trika:concept/tantra",
+      "kind": "concept",
+      "label": "Tantra",
+      "sa": "तन्त्र"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Agni",
+          "t": "name"
+        }
+      ],
+      "cls": "metaphysics",
+      "en": "Gross Element Fire",
+      "id": "trika:concept/tejas-tattva",
+      "kind": "concept",
+      "label": "Tejas Tattva",
+      "sa": "तेजस्तत्त्व"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Vilaya",
+          "t": "name"
+        }
+      ],
+      "cls": "metaphysics",
+      "id": "trika:concept/tirodhana",
+      "kind": "concept",
+      "label": "Tirodhāna",
+      "sa": "तिरोधान"
+    },
+    {
+      "aliases": [],
+      "cls": "psychology",
+      "id": "trika:concept/turya",
+      "kind": "concept",
+      "label": "Turya",
+      "sa": "तुर्य"
+    },
+    {
+      "aliases": [],
+      "cls": "psychology",
+      "id": "trika:concept/turyatita",
+      "kind": "concept",
+      "label": "Turyātīta",
+      "sa": "तुर्यातीत"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "en": "Tactile Cognitive Sense (Touch)",
+      "id": "trika:concept/tvak-tattva",
+      "kind": "concept",
+      "label": "Tvak Tattva",
+      "sa": "त्वक्तत्त्व"
+    },
+    {
+      "aliases": [],
+      "cls": "sadhana",
+      "id": "trika:concept/udyama",
+      "kind": "concept",
+      "label": "Udyama",
+      "sa": "उद्यम"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "id": "trika:concept/unmesha",
+      "kind": "concept",
+      "label": "Unmeṣa",
+      "sa": "उन्मेष"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "en": "Instrument of Generation & Orgasm",
+      "id": "trika:concept/upastha-tattva",
+      "kind": "concept",
+      "label": "Upastha Tattva",
+      "sa": "उपस्थतत्त्व"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "en": "Instrument of Articulate Speech",
+      "id": "trika:concept/vak-tattva",
+      "kind": "concept",
+      "label": "Vāk Tattva",
+      "sa": "वाक्तत्त्व"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "en": "Gross Element Air",
+      "id": "trika:concept/vayu-tattva",
+      "kind": "concept",
+      "label": "Vāyu Tattva",
+      "sa": "वायुतत्त्व"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Aśuddhavidyā",
+          "t": "name"
+        }
+      ],
+      "cls": "metaphysics",
+      "en": "Cloak of Limited Knowledge",
+      "id": "trika:concept/vidya-tattva",
+      "kind": "concept",
+      "label": "Vidyā Tattva",
+      "sa": "विद्यातत्त्व"
+    },
+    {
+      "aliases": [],
+      "cls": "epistemology",
+      "id": "trika:concept/vikalpa",
+      "kind": "concept",
+      "label": "Vikalpa",
+      "sa": "विकल्प"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "id": "trika:concept/vikasa",
+      "kind": "concept",
+      "label": "Vikāsa",
+      "sa": "विकास"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "id": "trika:concept/vimarsha",
+      "kind": "concept",
+      "label": "Vimarśa",
+      "sa": "विमर्श"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "id": "trika:concept/visarga",
+      "kind": "concept",
+      "label": "Visarga",
+      "sa": "विसर्ग"
+    },
+    {
+      "aliases": [],
+      "cls": "sadhana",
+      "id": "trika:concept/vismaya",
+      "kind": "concept",
+      "label": "Vismaya",
+      "sa": "विस्मय"
+    },
+    {
+      "aliases": [],
+      "cls": "metaphysics",
+      "id": "trika:concept/vyoma",
+      "kind": "concept",
+      "label": "Vyoma",
+      "sa": "व्योम"
+    },
+    {
+      "aliases": [],
+      "cls": "teacher",
+      "id": "trika:person/abhinavagupta",
+      "kind": "person",
+      "label": "Abhinavagupta",
+      "sa": "अभिनवगुप्त"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Kallaṭa",
+          "t": "name"
+        }
+      ],
+      "cls": "teacher",
+      "id": "trika:person/bhatta-kallata",
+      "kind": "person",
+      "label": "Bhaṭṭa Kallaṭa",
+      "note": "not materialised as a node (no verse-cited edge); see TODO_REPAIR.json",
+      "sa": "भट्टकल्लट"
+    },
+    {
+      "aliases": [],
+      "cls": "teacher",
+      "id": "trika:person/jayaratha",
+      "kind": "person",
+      "label": "Jayaratha",
+      "note": "not materialised as a node (no verse-cited edge); see TODO_REPAIR.json",
+      "sa": "जयरथ"
+    },
+    {
+      "aliases": [],
+      "cls": "teacher",
+      "id": "trika:person/kshemaraja",
+      "kind": "person",
+      "label": "Kṣemarāja",
+      "note": "not materialised as a node (no verse-cited edge); see TODO_REPAIR.json",
+      "sa": "क्षेमराज"
+    },
+    {
+      "aliases": [],
+      "cls": "teacher",
+      "id": "trika:person/lakshmanagupta",
+      "kind": "person",
+      "label": "Lakṣmaṇagupta",
+      "note": "not materialised as a node (no verse-cited edge); see TODO_REPAIR.json",
+      "sa": "लक्ष्मणगुप्त"
+    },
+    {
+      "aliases": [],
+      "cls": "teacher",
+      "id": "trika:person/somananda",
+      "kind": "person",
+      "label": "Somānanda",
+      "note": "not materialised as a node (no verse-cited edge); see TODO_REPAIR.json",
+      "sa": "सोमानन्द"
+    },
+    {
+      "aliases": [],
+      "cls": "teacher",
+      "id": "trika:person/utpaladeva",
+      "kind": "person",
+      "label": "Utpaladeva",
+      "note": "not materialised as a node (no verse-cited edge); see TODO_REPAIR.json",
+      "sa": "उत्पलदेव"
+    },
+    {
+      "aliases": [],
+      "cls": "teacher",
+      "id": "trika:person/vasugupta",
+      "kind": "person",
+      "label": "Vasugupta",
+      "sa": "वसुगुप्त"
+    },
+    {
+      "aliases": [],
+      "cls": "hymn",
+      "id": "trika:text/bhairava-stava",
+      "kind": "text",
+      "label": "Bhairava Stava",
+      "sa": "भैरवस्तवः"
+    },
+    {
+      "aliases": [],
+      "cls": "treatise",
+      "id": "trika:text/pratyabhijnahridayam",
+      "kind": "text",
+      "label": "Pratyabhijñāhṛdayam",
+      "sa": "प्रत्यभिज्ञाहृदयम्"
+    },
+    {
+      "aliases": [],
+      "cls": "scripture",
+      "id": "trika:text/shiva-sutras",
+      "kind": "text",
+      "label": "Śiva Sūtras",
+      "sa": "शिवसूत्राणि"
+    },
+    {
+      "aliases": [],
+      "cls": "treatise",
+      "id": "trika:text/spanda-karikas",
+      "kind": "text",
+      "label": "Spanda Kārikās",
+      "sa": "स्पन्दकारिकाः"
+    },
+    {
+      "aliases": [],
+      "cls": "scripture",
+      "id": "trika:text/vijnana-bhairava-tantra",
+      "kind": "text",
+      "label": "Vijñāna Bhairava Tantra",
+      "sa": "विज्ञानभैरवतन्त्रम्"
+    }
+  ]
+}

@@ -1,0 +1,1850 @@
+{
+  "contract": "visvarupa.aliases/1",
+  "entities": [
+    {
+      "aliases": [
+        {
+          "a": "Persistent Practice",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/abhyasa",
+      "kind": "concept",
+      "label": "abhyāsa",
+      "sa": "अभ्यास"
+    },
+    {
+      "aliases": [
+        {
+          "a": "The Inner Self-Nature",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/adhyatma",
+      "kind": "concept",
+      "label": "adhyātma",
+      "sa": "अध्यात्म"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Non-Violence",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/ahimsa",
+      "kind": "concept",
+      "label": "ahiṃsā",
+      "sa": "अहिंसा"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Ignorance",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/ajnana",
+      "kind": "concept",
+      "label": "ajñāna",
+      "sa": "अज्ञान"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Inaction-in-Action",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/akarma",
+      "kind": "concept",
+      "label": "akarma",
+      "sa": "अकर्म"
+    },
+    {
+      "aliases": [
+        {
+          "a": "The Imperishable",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/akshara",
+      "kind": "concept",
+      "label": "akṣara",
+      "sa": "अक्षर"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Undivided Devotion",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/ananya-bhakti",
+      "kind": "concept",
+      "label": "ananya bhakti",
+      "sa": "अनन्य भक्ति"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Divine Grace",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/anugraha",
+      "kind": "concept",
+      "label": "anugraha",
+      "sa": "अनुग्रह"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Demonic Endowments",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/asuri-sampat",
+      "kind": "concept",
+      "label": "āsurī sampat",
+      "sa": "आसुरी सम्पत्"
+    },
+    {
+      "aliases": [
+        {
+          "a": "The Self",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/atman",
+      "kind": "concept",
+      "label": "ātman",
+      "sa": "आत्मन्"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Divine Descent",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/avatara",
+      "kind": "concept",
+      "label": "avatāra",
+      "sa": "अवतार"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Devotion",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/bhakti",
+      "kind": "concept",
+      "label": "bhakti",
+      "sa": "भक्ति"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Yoga of Devotion",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/bhakti-yoga",
+      "kind": "concept",
+      "label": "bhaktiyoga",
+      "sa": "भक्तियोग"
+    },
+    {
+      "aliases": [
+        {
+          "a": "The Absolute",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/brahman",
+      "kind": "concept",
+      "label": "brahman",
+      "sa": "ब्रह्मन्"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Discerning Intellect",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/buddhi",
+      "kind": "concept",
+      "label": "buddhi",
+      "sa": "बुद्धि"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Divine Endowments",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/daivi-sampat",
+      "kind": "concept",
+      "label": "daivī sampat",
+      "sa": "दैवी सम्पत्"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Charity",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/dana",
+      "kind": "concept",
+      "label": "dāna",
+      "sa": "दान"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Righteous Order & Duty",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/dharma",
+      "kind": "concept",
+      "label": "dharma",
+      "sa": "धर्म"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Meditation",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/dhyana",
+      "kind": "concept",
+      "label": "dhyāna",
+      "sa": "ध्यान"
+    },
+    {
+      "aliases": [
+        {
+          "a": "The Three Qualities",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/gunas",
+      "kind": "concept",
+      "label": "triguṇa",
+      "sa": "त्रिगुण"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Transcender of the Guṇas",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/gunatita",
+      "kind": "concept",
+      "label": "guṇātīta",
+      "sa": "गुणातीत"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Mastery of the Senses",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/indriya-nigraha",
+      "kind": "concept",
+      "label": "indriyanigraha",
+      "sa": "इन्द्रियनिग्रह"
+    },
+    {
+      "aliases": [
+        {
+          "a": "The Lord",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/ishvara",
+      "kind": "concept",
+      "label": "īśvara",
+      "sa": "ईश्वर"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Liberating Knowledge",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/jnana",
+      "kind": "concept",
+      "label": "jñāna",
+      "sa": "ज्ञान"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Yoga of Knowledge",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/jnana-yoga",
+      "kind": "concept",
+      "label": "jñānayoga",
+      "sa": "ज्ञानयोग"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Time",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/kala",
+      "kind": "concept",
+      "label": "kāla",
+      "sa": "काल"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Action",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/karma",
+      "kind": "concept",
+      "label": "karma",
+      "sa": "कर्म"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Yoga of Action",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/karma-yoga",
+      "kind": "concept",
+      "label": "karmayoga",
+      "sa": "कर्मयोग"
+    },
+    {
+      "aliases": [
+        {
+          "a": "The Field & Its Knower",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/kshetra",
+      "kind": "concept",
+      "label": "kṣetra-kṣetrajña",
+      "sa": "क्षेत्र-क्षेत्रज्ञ"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Welfare & Holding-Together of the World",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/lokasangraha",
+      "kind": "concept",
+      "label": "lokasaṅgraha",
+      "sa": "लोकसंग्रह"
+    },
+    {
+      "aliases": [
+        {
+          "a": "The Mind",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/manas",
+      "kind": "concept",
+      "label": "manas",
+      "sa": "मनस्"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Divine Power of Appearance",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/maya",
+      "kind": "concept",
+      "label": "māyā",
+      "sa": "माया"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Liberation",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/moksha",
+      "kind": "concept",
+      "label": "mokṣa",
+      "sa": "मोक्ष"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Extinction in the Absolute",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/nirvana",
+      "kind": "concept",
+      "label": "nirvāṇa",
+      "sa": "निर्वाण"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Desireless Action",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/nishkama-karma",
+      "kind": "concept",
+      "label": "niṣkāma karma",
+      "sa": "निष्काम कर्म"
+    },
+    {
+      "aliases": [
+        {
+          "a": "The Sacred Syllable",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/om",
+      "kind": "concept",
+      "label": "oṃ",
+      "sa": "ॐ"
+    },
+    {
+      "aliases": [
+        {
+          "a": "The Supreme Self",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/paramatman",
+      "kind": "concept",
+      "label": "paramātman",
+      "sa": "परमात्मन्"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Primordial Nature",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/prakriti",
+      "kind": "concept",
+      "label": "prakṛti",
+      "sa": "प्रकृति"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Vital Breath",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/prana",
+      "kind": "concept",
+      "label": "prāṇa",
+      "sa": "प्राण"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Rebirth",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/punarjanma",
+      "kind": "concept",
+      "label": "punarjanma",
+      "sa": "पुनर्जन्म"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Conscious Spirit",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/purusha",
+      "kind": "concept",
+      "label": "puruṣa",
+      "sa": "पुरुष"
+    },
+    {
+      "aliases": [
+        {
+          "a": "The Supreme Person",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/purushottama",
+      "kind": "concept",
+      "label": "puruṣottama",
+      "sa": "पुरुषोत्तम"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Passion & Activity",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/rajas",
+      "kind": "concept",
+      "label": "rajas",
+      "sa": "रजस्"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Equanimity (Yoga of Evenness)",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/samatva",
+      "kind": "concept",
+      "label": "samatva",
+      "sa": "समत्व"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Cycle of Birth & Death",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/samsara",
+      "kind": "concept",
+      "label": "saṃsāra",
+      "sa": "संसार"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Discriminative Insight",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/sankhya",
+      "kind": "concept",
+      "label": "sāṃkhya",
+      "sa": "सांख्य"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Renunciation",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/sannyasa",
+      "kind": "concept",
+      "label": "saṃnyāsa",
+      "sa": "संन्यास"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Luminosity & Harmony",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/sattva",
+      "kind": "concept",
+      "label": "sattva",
+      "sa": "सत्त्व"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Truthfulness",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/satya",
+      "kind": "concept",
+      "label": "satya",
+      "sa": "सत्य"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Surrender & Refuge",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/sharanagati",
+      "kind": "concept",
+      "label": "śaraṇāgati",
+      "sa": "शरणागति"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Threefold Faith",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/shraddha-traya",
+      "kind": "concept",
+      "label": "śraddhātraya",
+      "sa": "श्रद्धात्रय"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Remembrance",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/smarana",
+      "kind": "concept",
+      "label": "smaraṇa",
+      "sa": "स्मरण"
+    },
+    {
+      "aliases": [
+        {
+          "a": "One of Steady Wisdom",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/sthitaprajna",
+      "kind": "concept",
+      "label": "sthitaprajña",
+      "sa": "स्थितप्रज्ञ"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Inherent Nature",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/svabhava",
+      "kind": "concept",
+      "label": "svabhāva",
+      "sa": "स्वभाव"
+    },
+    {
+      "aliases": [
+        {
+          "a": "One's Own Dharma",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/svadharma",
+      "kind": "concept",
+      "label": "svadharma",
+      "sa": "स्वधर्म"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Inertia & Darkness",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/tamas",
+      "kind": "concept",
+      "label": "tamas",
+      "sa": "तमस्"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Austerity",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/tapas",
+      "kind": "concept",
+      "label": "tapas",
+      "sa": "तपस्"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Renunciation of Fruits",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/tyaga",
+      "kind": "concept",
+      "label": "tyāga",
+      "sa": "त्याग"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Dispassion",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/vairagya",
+      "kind": "concept",
+      "label": "vairāgya",
+      "sa": "वैराग्य"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Social Order by Guṇa & Karma",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/varna",
+      "kind": "concept",
+      "label": "varṇa",
+      "sa": "वर्ण"
+    },
+    {
+      "aliases": [
+        {
+          "a": "The Vedas & Scripture",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/vedas",
+      "kind": "concept",
+      "label": "veda",
+      "sa": "वेद"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Divine Manifestations",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/vibhuti",
+      "kind": "concept",
+      "label": "vibhūti",
+      "sa": "विभूति"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Realised Wisdom",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/vijnana",
+      "kind": "concept",
+      "label": "vijñāna",
+      "sa": "विज्ञान"
+    },
+    {
+      "aliases": [
+        {
+          "a": "The Cosmic Form",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/vishvarupa",
+      "kind": "concept",
+      "label": "viśvarūpa",
+      "sa": "विश्वरूप"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Sacrifice & Offering",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/yajna",
+      "kind": "concept",
+      "label": "yajña",
+      "sa": "यज्ञ"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Union & Discipline",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/yoga",
+      "kind": "concept",
+      "label": "yoga",
+      "sa": "योग"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Balance & Moderation",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:concept/yukta",
+      "kind": "concept",
+      "label": "yuktāhāravihāra",
+      "sa": "युक्ताहारविहार"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Fearlessness",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:emotion/abhaya",
+      "kind": "emotion",
+      "label": "abhaya",
+      "sa": "अभय"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Ego & Doership",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:emotion/ahamkara",
+      "kind": "emotion",
+      "label": "ahaṅkāra",
+      "sa": "अहङ्कार"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Fear & Anxiety",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:emotion/bhaya",
+      "kind": "emotion",
+      "label": "bhaya",
+      "sa": "भय"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Collapse of Discernment",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:emotion/buddhi-nasha",
+      "kind": "emotion",
+      "label": "buddhi-nāśa",
+      "sa": "बुद्धिनाश"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Restless Mind",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:emotion/chanchalata",
+      "kind": "emotion",
+      "label": "cāñcalya",
+      "sa": "चाञ्चल्य"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Worry & Outcome-Fixation",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:emotion/chinta",
+      "kind": "emotion",
+      "label": "cintā",
+      "sa": "चिन्ता"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Arrogance & Pretence",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:emotion/dambha",
+      "kind": "emotion",
+      "label": "dambha",
+      "sa": "दम्भ"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Fortitude & Resolve",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:emotion/dhriti",
+      "kind": "emotion",
+      "label": "dhṛti",
+      "sa": "धृति"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Suffering",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:emotion/dukha",
+      "kind": "emotion",
+      "label": "duḥkha",
+      "sa": "दुःख"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Aversion & Hatred",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:emotion/dvesha",
+      "kind": "emotion",
+      "label": "dveṣa",
+      "sa": "द्वेष"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Craving & Compulsion",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:emotion/kama",
+      "kind": "emotion",
+      "label": "kāma",
+      "sa": "काम"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Compassion",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:emotion/karuna",
+      "kind": "emotion",
+      "label": "karuṇā",
+      "sa": "करुणा"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Faint-heartedness",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:emotion/klaibya",
+      "kind": "emotion",
+      "label": "klaibya",
+      "sa": "क्लैब्य"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Anger",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:emotion/krodha",
+      "kind": "emotion",
+      "label": "krodha",
+      "sa": "क्रोध"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Forgiveness & Patience",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:emotion/kshama",
+      "kind": "emotion",
+      "label": "kṣamā",
+      "sa": "क्षमा"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Greed",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:emotion/lobha",
+      "kind": "emotion",
+      "label": "lobha",
+      "sa": "लोभ"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Friendliness",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:emotion/maitri",
+      "kind": "emotion",
+      "label": "maitrī",
+      "sa": "मैत्री"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Delusion & Confusion",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:emotion/moha",
+      "kind": "emotion",
+      "label": "moha",
+      "sa": "मोह"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Lethargy & Negligence",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:emotion/pramada",
+      "kind": "emotion",
+      "label": "pramāda",
+      "sa": "प्रमाद"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Self-Ruin",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:emotion/pranasha",
+      "kind": "emotion",
+      "label": "praṇāśa",
+      "sa": "प्रणाश"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Serenity & Clarity",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:emotion/prasada",
+      "kind": "emotion",
+      "label": "prasāda",
+      "sa": "प्रसाद"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Bewilderment",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:emotion/sammoha",
+      "kind": "emotion",
+      "label": "sammoha",
+      "sa": "सम्मोह"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Doubt",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:emotion/samshaya",
+      "kind": "emotion",
+      "label": "saṃśaya",
+      "sa": "संशय"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Attachment",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:emotion/sanga",
+      "kind": "emotion",
+      "label": "saṅga",
+      "sa": "सङ्ग"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Contentment",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:emotion/santosha",
+      "kind": "emotion",
+      "label": "santoṣa",
+      "sa": "सन्तोष"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Inner Peace",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:emotion/shanti",
+      "kind": "emotion",
+      "label": "śānti",
+      "sa": "शान्ति"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Grief & Sorrow",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:emotion/shoka",
+      "kind": "emotion",
+      "label": "śoka",
+      "sa": "शोक"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Faith & Trust",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:emotion/shraddha",
+      "kind": "emotion",
+      "label": "śraddhā",
+      "sa": "श्रद्धा"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Loss of Bearings",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:emotion/smriti-vibhrama",
+      "kind": "emotion",
+      "label": "smṛti-vibhrama",
+      "sa": "स्मृतिविभ्रम"
+    },
+    {
+      "aliases": [
+        {
+          "a": "True Happiness",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:emotion/sukha",
+      "kind": "emotion",
+      "label": "sukha",
+      "sa": "सुख"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Enthusiasm & Zeal",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:emotion/utsaha",
+      "kind": "emotion",
+      "label": "utsāha",
+      "sa": "उत्साह"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Despair",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:emotion/vishada",
+      "kind": "emotion",
+      "label": "viṣāda",
+      "sa": "विषाद"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Brooding on Sense-Objects",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "gita:emotion/vishaya-dhyana",
+      "kind": "emotion",
+      "label": "viṣaya-dhyāna",
+      "sa": "विषयध्यान"
+    },
+    {
+      "aliases": [
+        {
+          "a": "abhimanyu",
+          "t": "epithet"
+        },
+        {
+          "a": "Abhimanyu (Saubhadra)",
+          "lang": "en",
+          "t": "source-label"
+        },
+        {
+          "a": "saubhadra",
+          "t": "epithet"
+        }
+      ],
+      "id": "gita:person/abhimanyu",
+      "kind": "person",
+      "label": "Abhimanyu",
+      "sa": "अभिमन्यु"
+    },
+    {
+      "aliases": [
+        {
+          "a": "anagha",
+          "t": "epithet"
+        },
+        {
+          "a": "arjuna",
+          "t": "epithet"
+        },
+        {
+          "a": "arjunam",
+          "t": "epithet"
+        },
+        {
+          "a": "bharataśreṣṭha",
+          "t": "epithet"
+        },
+        {
+          "a": "bharataṛṣabha",
+          "t": "epithet"
+        },
+        {
+          "a": "bhārata",
+          "ambiguous": true,
+          "t": "epithet"
+        },
+        {
+          "a": "bhīmaarjunasamā",
+          "ambiguous": true,
+          "t": "epithet"
+        },
+        {
+          "a": "dhanamjaya",
+          "t": "epithet"
+        },
+        {
+          "a": "dhanañjaya",
+          "t": "epithet"
+        },
+        {
+          "a": "guḍākeśa",
+          "t": "epithet"
+        },
+        {
+          "a": "guḍākeśena",
+          "t": "epithet"
+        },
+        {
+          "a": "kaunteya",
+          "t": "epithet"
+        },
+        {
+          "a": "keśavaarjunayo",
+          "ambiguous": true,
+          "t": "epithet"
+        },
+        {
+          "a": "kirītī",
+          "t": "epithet"
+        },
+        {
+          "a": "kurunandana",
+          "t": "epithet"
+        },
+        {
+          "a": "kurusattama",
+          "t": "epithet"
+        },
+        {
+          "a": "mahābāho",
+          "ambiguous": true,
+          "t": "epithet"
+        },
+        {
+          "a": "parantapa",
+          "t": "epithet"
+        },
+        {
+          "a": "puruṣaṛṣabha",
+          "t": "epithet"
+        },
+        {
+          "a": "pārtha",
+          "t": "epithet"
+        },
+        {
+          "a": "pārthasya",
+          "t": "epithet"
+        },
+        {
+          "a": "pārthāya",
+          "t": "epithet"
+        },
+        {
+          "a": "pāṇḍava",
+          "t": "epithet"
+        },
+        {
+          "a": "savyasācin",
+          "t": "epithet"
+        },
+        {
+          "a": "tam",
+          "t": "epithet"
+        }
+      ],
+      "id": "gita:person/arjuna",
+      "kind": "person",
+      "label": "Arjuna",
+      "sa": "अर्जुन"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Bhima",
+          "lang": "en",
+          "t": "source-label"
+        },
+        {
+          "a": "bhīma",
+          "t": "epithet"
+        },
+        {
+          "a": "bhīmaarjunasamā",
+          "ambiguous": true,
+          "t": "epithet"
+        },
+        {
+          "a": "vṛkaudara",
+          "t": "epithet"
+        }
+      ],
+      "id": "gita:person/bhima",
+      "kind": "person",
+      "label": "Bhīma",
+      "sa": "भीम"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Bhishma",
+          "lang": "en",
+          "t": "source-label"
+        },
+        {
+          "a": "bhīṣma",
+          "t": "epithet"
+        },
+        {
+          "a": "bhīṣmam",
+          "t": "epithet"
+        },
+        {
+          "a": "kuruvṛddha",
+          "t": "epithet"
+        }
+      ],
+      "id": "gita:person/bhishma",
+      "kind": "person",
+      "label": "Bhīṣma",
+      "sa": "भीष्म"
+    },
+    {
+      "aliases": [
+        {
+          "a": "bhārata",
+          "ambiguous": true,
+          "t": "epithet"
+        },
+        {
+          "a": "Dhritarashtra",
+          "lang": "en",
+          "t": "source-label"
+        },
+        {
+          "a": "dhārtarāṣṭrā",
+          "t": "epithet"
+        },
+        {
+          "a": "dhārtarāṣṭrān",
+          "t": "epithet"
+        },
+        {
+          "a": "dhṛtarāśtrasya",
+          "t": "epithet"
+        },
+        {
+          "a": "dhṛtarāṣṭra",
+          "t": "epithet"
+        }
+      ],
+      "id": "gita:person/dhritarashtra",
+      "kind": "person",
+      "label": "Dhṛtarāṣṭra",
+      "sa": "धृतराष्ट्र"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Dronacharya",
+          "lang": "en",
+          "t": "source-label"
+        },
+        {
+          "a": "droṇa",
+          "t": "epithet"
+        },
+        {
+          "a": "droṇam",
+          "t": "epithet"
+        }
+      ],
+      "id": "gita:person/drona",
+      "kind": "person",
+      "label": "Droṇa",
+      "sa": "द्रोण"
+    },
+    {
+      "aliases": [
+        {
+          "a": "dhṛṣṭadyumna",
+          "t": "epithet"
+        },
+        {
+          "a": "drupada",
+          "t": "epithet"
+        },
+        {
+          "a": "Drupada & Dhrishtadyumna",
+          "lang": "en",
+          "t": "source-label"
+        },
+        {
+          "a": "drupadaputreṇa",
+          "t": "epithet"
+        }
+      ],
+      "id": "gita:person/drupada",
+      "kind": "person",
+      "label": "Drupada",
+      "sa": "द्रुपद"
+    },
+    {
+      "aliases": [
+        {
+          "a": "duryodhana",
+          "t": "epithet"
+        }
+      ],
+      "id": "gita:person/duryodhana",
+      "kind": "person",
+      "label": "Duryodhana",
+      "sa": "दुर्योधन"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Ikshvaku",
+          "lang": "en",
+          "t": "source-label"
+        },
+        {
+          "a": "ikṣvākave",
+          "t": "epithet"
+        },
+        {
+          "a": "ikṣvāku",
+          "t": "epithet"
+        }
+      ],
+      "id": "gita:person/ikshvaku",
+      "kind": "person",
+      "label": "Ikṣvāku",
+      "sa": "इक्ष्वाकु"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Karna",
+          "lang": "en",
+          "t": "source-label"
+        },
+        {
+          "a": "karṇa",
+          "t": "epithet"
+        },
+        {
+          "a": "karṇam",
+          "t": "epithet"
+        },
+        {
+          "a": "sūtaputra",
+          "t": "epithet"
+        }
+      ],
+      "id": "gita:person/karna",
+      "kind": "person",
+      "label": "Karṇa",
+      "sa": "कर्ण"
+    },
+    {
+      "aliases": [
+        {
+          "a": "acyuta",
+          "t": "epithet"
+        },
+        {
+          "a": "govinda",
+          "t": "epithet"
+        },
+        {
+          "a": "govindam",
+          "t": "epithet"
+        },
+        {
+          "a": "hare",
+          "t": "epithet"
+        },
+        {
+          "a": "hari",
+          "t": "epithet"
+        },
+        {
+          "a": "he kṛṣṇa",
+          "t": "epithet"
+        },
+        {
+          "a": "he yādava",
+          "t": "epithet"
+        },
+        {
+          "a": "hṛṣīkaīśa",
+          "t": "epithet"
+        },
+        {
+          "a": "hṛṣīkeśa",
+          "t": "epithet"
+        },
+        {
+          "a": "hṛṣīkeśam",
+          "t": "epithet"
+        },
+        {
+          "a": "janaārdana",
+          "t": "epithet"
+        },
+        {
+          "a": "janārdana",
+          "t": "epithet"
+        },
+        {
+          "a": "keśava",
+          "t": "epithet"
+        },
+        {
+          "a": "keśavaarjunayo",
+          "ambiguous": true,
+          "t": "epithet"
+        },
+        {
+          "a": "keśavasya",
+          "t": "epithet"
+        },
+        {
+          "a": "keśīniṣūdana",
+          "t": "epithet"
+        },
+        {
+          "a": "kṛṣṇa",
+          "t": "epithet"
+        },
+        {
+          "a": "kṛṣṇam",
+          "t": "epithet"
+        },
+        {
+          "a": "kṛṣṇāt",
+          "t": "epithet"
+        },
+        {
+          "a": "mahābāho",
+          "ambiguous": true,
+          "t": "epithet"
+        },
+        {
+          "a": "mādhava",
+          "t": "epithet"
+        },
+        {
+          "a": "puruṣauttama",
+          "t": "epithet"
+        },
+        {
+          "a": "Sri Krishna",
+          "lang": "en",
+          "t": "source-label"
+        },
+        {
+          "a": "vārṣṇeya",
+          "t": "epithet"
+        },
+        {
+          "a": "vāsudeva",
+          "t": "epithet"
+        },
+        {
+          "a": "vāsudevasya",
+          "t": "epithet"
+        },
+        {
+          "a": "yogaīśvara",
+          "t": "epithet"
+        },
+        {
+          "a": "śrīkṛṣṇa",
+          "t": "epithet"
+        }
+      ],
+      "id": "gita:person/krishna",
+      "kind": "person",
+      "label": "Śrī Kṛṣṇa",
+      "sa": "श्रीकृष्ण"
+    },
+    {
+      "aliases": [
+        {
+          "a": "manava",
+          "t": "epithet"
+        },
+        {
+          "a": "manave",
+          "t": "epithet"
+        },
+        {
+          "a": "manu",
+          "t": "epithet"
+        }
+      ],
+      "id": "gita:person/manu",
+      "kind": "person",
+      "label": "Manu",
+      "sa": "मनु"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Sanjaya",
+          "lang": "en",
+          "t": "source-label"
+        },
+        {
+          "a": "sañjaya",
+          "t": "epithet"
+        }
+      ],
+      "id": "gita:person/sanjaya",
+      "kind": "person",
+      "label": "Sañjaya",
+      "sa": "सञ्जय"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Vivasvan (Sun)",
+          "lang": "en",
+          "t": "source-label"
+        },
+        {
+          "a": "vivasvata",
+          "t": "epithet"
+        },
+        {
+          "a": "vivasvate",
+          "t": "epithet"
+        },
+        {
+          "a": "vivasvān",
+          "t": "epithet"
+        }
+      ],
+      "id": "gita:person/vivasvan",
+      "kind": "person",
+      "label": "Vivasvān",
+      "sa": "विवस्वान्"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Ved Vyasa",
+          "lang": "en",
+          "t": "source-label"
+        },
+        {
+          "a": "vyāsa",
+          "t": "epithet"
+        },
+        {
+          "a": "vyāsaprasādāt",
+          "t": "epithet"
+        }
+      ],
+      "id": "gita:person/vyasa",
+      "kind": "person",
+      "label": "Vyāsa",
+      "sa": "व्यास"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Yudhishthira",
+          "lang": "en",
+          "t": "source-label"
+        },
+        {
+          "a": "yudhiṣṭhira",
+          "t": "epithet"
+        }
+      ],
+      "id": "gita:person/yudhishthira",
+      "kind": "person",
+      "label": "Yudhiṣṭhira",
+      "sa": "युधिष्ठिर"
+    }
+  ]
+}

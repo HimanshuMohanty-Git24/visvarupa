@@ -1,0 +1,96 @@
+{
+  "contract": "visvarupa.pack/1",
+  "corpora": [
+    {
+      "edition": "BORI Critical Edition (Poona 1933–66), e-text J.D. Smith",
+      "id": "mbh",
+      "levels": [
+        "parvan",
+        "adhyaya",
+        "shloka"
+      ],
+      "sources": [
+        "src:bori-ce-mbh",
+        "src:kmg-en",
+        "src:mnd-mbh-en"
+      ],
+      "structure": "corpus/mbh.structure.json",
+      "title": "Mahābhārata"
+    }
+  ],
+  "coverage": {
+    "excluded": "star passages, appendices, Harivaṃśa",
+    "layers": [
+      "L1 spine+segments",
+      "L2 alias registry (seed)"
+    ],
+    "pending": "L2 relations + L3 mechanics via workqueue/mahabharata"
+  },
+  "id": "mbh",
+  "licence": {
+    "graph": "CC-BY-4.0",
+    "text": "see sources[]"
+  },
+  "maintainers": [],
+  "ontology": "ontology.json",
+  "slug": "mahabharata",
+  "sources": [
+    {
+      "author": "Bhandarkar Oriental Research Institute; e-text J.D. Smith",
+      "id": "src:bori-ce-mbh",
+      "lang": "sa",
+      "licence": "© BORI 1999 (electronic text) – local use only; packs cite loci + short quotes",
+      "redistribute": false,
+      "retrieved": "2026-11-23",
+      "role": "primary-text",
+      "title": "Mahābhārata, BORI Critical Edition – electronic text",
+      "url": "https://indology.info/bombay/mahabharata/welcome.html"
+    },
+    {
+      "author": "K.M. Ganguli",
+      "id": "src:kmg-en",
+      "lang": "en",
+      "licence": "Public domain (repo MIT)",
+      "redistribute": true,
+      "role": "gloss",
+      "title": "The Mahabharata, tr. Kisari Mohan Ganguli (1883–96), clean text via shreevatsa/mahabharata-align-copy",
+      "url": "https://github.com/shreevatsa/mahabharata-align-copy"
+    },
+    {
+      "author": "M.N. Dutt",
+      "id": "src:mnd-mbh-en",
+      "lang": "en",
+      "licence": "Public domain",
+      "redistribute": true,
+      "retrieved": "2026-11-23",
+      "role": "gloss",
+      "title": "A Prose English Translation of the Mahabharata, tr. M.N. Dutt (1895–1905), Internet Archive OCR (partial: Ādi, Bhīṣma, Śānti, Anuśāsana, Āśvamedhika)",
+      "url": "https://archive.org"
+    },
+    {
+      "author": "S. Brodbeck; B. Black",
+      "id": "src:ce-kmg-concordance",
+      "lang": "en",
+      "licence": "MIT (repo)",
+      "redistribute": true,
+      "role": "alignment",
+      "title": "Brodbeck & Black, Concordance of the Critical Edition and the Ganguli translation (digitised)",
+      "url": "https://github.com/shreevatsa/mahabharata-align-copy"
+    }
+  ],
+  "thesis": "Dharma under pressure: every boon, curse and vow is a debt that comes due on the field.",
+  "title": {
+    "en": "Mahābhārata",
+    "iast": "mahābhārata",
+    "sa": "महाभारतम्"
+  },
+  "tradition": "itihasa",
+  "ui": {
+    "accent": "#8a3b12",
+    "default_view": "overview",
+    "featured": [
+      "mbh:person/bhishma"
+    ]
+  },
+  "version": "0.1.0"
+}

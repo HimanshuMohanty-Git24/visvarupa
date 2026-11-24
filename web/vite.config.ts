@@ -1,0 +1,35 @@
+import { rmSync } from "node:fs";
+import { resolve } from "node:path";
+import react from "@vitejs/plugin-react";
+import { defineConfig, type Plugin } from "vite";
+
+// The raw generated artwork (public/images/*.png, ~34 MB) is the *source* for pipeline/scripts/process_assets.py;
+// only the optimised WebP in public/assets ships. Vite copies all of public/ into dist/, so drop the originals.
+const dropRawImages = (): Plugin => ({
+  name: "visvarupa-drop-raw-images",
+  apply: "build",
+  closeBundle() {
+    rmSync(resolve(__dirname, "dist/images"), { recursive: true, force: true });
+  },
+});
+
+// Static SPA (hash routing) – deployable to Cloudflare Pages / Vercel / GitHub Pages with no server.
+// Data lives in public/data (built by `uv run visvarupa compile`) and is fetched lazily, shard by shard.
+// three.js is reachable only through dynamic import() from the 3D Observatory, so it lands in its own lazy chunk.
+export default defineConfig({
+  base: "./",
+  plugins: [react(), dropRawImages()],
+  build: {
+    // hashed JS/CSS → dist/build/ (immutable). dist/assets/ holds the un-hashed copperplate WebP (revalidated).
+    assetsDir: "build",
+    target: "es2022",
+    // the only large chunk is the lazy 3D scene (three.js, ~147 KB gz) – fetched only when the Observatory opens
+    chunkSizeWarningLimit: 650,
+    sourcemap: false,
+    cssCodeSplit: true,
+    rollupOptions: {
+      output: { manualChunks: { react: ["react", "react-dom"] } },
+    },
+  },
+  server: { port: 5173 },
+});

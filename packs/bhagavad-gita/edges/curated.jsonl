@@ -1,0 +1,942 @@
+{"basis":"editorial","p":"ANTIDOTE_TO","props":{"prov_method":"explicit"},"prov":[{"locus":"bg:6.35"}],"s":"gita:concept/abhyasa","status":"auto","t":"gita:emotion/chanchalata","why":"Curated (GitaGraph): Abhyāsa is the antidote to Cāñcalya."}
+{"basis":"editorial","p":"CAUSES_STATE","props":{"chains":["ladder-of-practice"],"prov_method":"explicit","step":1},"prov":[{"locus":"bg:12.12"}],"s":"gita:concept/abhyasa","status":"auto","t":"gita:concept/jnana","why":"Curated chain (GitaGraph): Abhyāsa leads to Jñāna."}
+{"basis":"editorial","p":"CAUSES_STATE","props":{"chains":["doubt-to-ruin"],"prov_method":"explicit"},"prov":[{"locus":"bg:4.40"}],"s":"gita:concept/ajnana","status":"auto","t":"gita:emotion/pranasha","why":"Curated chain (GitaGraph): Ajñāna leads to Praṇāśa."}
+{"basis":"editorial","p":"ANTIDOTE_TO","props":{"prov_method":"explicit"},"prov":[{"locus":"bg:9.22"}],"s":"gita:concept/ananya-bhakti","status":"auto","t":"gita:emotion/chinta","why":"Curated (GitaGraph): Ananya bhakti is the antidote to Cintā."}
+{"basis":"editorial","p":"ANTIDOTE_TO","props":{"prov_method":"explicit"},"prov":[{"locus":"bg:18.56"}],"s":"gita:concept/anugraha","status":"auto","t":"gita:emotion/shoka","why":"Curated (GitaGraph): Anugraha is the antidote to Śoka."}
+{"basis":"editorial","p":"ANTIDOTE_TO","props":{"prov_method":"explicit"},"prov":[{"locus":"bg:2.23"}],"s":"gita:concept/atman","status":"auto","t":"gita:emotion/bhaya","why":"Curated (GitaGraph): Ātman is the antidote to Bhaya."}
+{"basis":"editorial","p":"ANTIDOTE_TO","props":{"prov_method":"explicit"},"prov":[{"locus":"bg:2.20"}],"s":"gita:concept/atman","status":"auto","t":"gita:emotion/shoka","why":"Curated (GitaGraph): Ātman is the antidote to Śoka."}
+{"basis":"editorial","p":"ANTIDOTE_TO","props":{"prov_method":"explicit"},"prov":[{"locus":"bg:9.31"}],"s":"gita:concept/bhakti","status":"auto","t":"gita:emotion/pranasha","why":"Curated (GitaGraph): Bhakti is the antidote to Praṇāśa."}
+{"basis":"editorial","p":"ANTIDOTE_TO","props":{"prov_method":"explicit"},"prov":[{"locus":"bg:9.31"}],"s":"gita:concept/bhakti","status":"auto","t":"gita:emotion/vishada","why":"Curated (GitaGraph): Bhakti is the antidote to Viṣāda."}
+{"basis":"editorial","p":"ANTIDOTE_TO","props":{"prov_method":"explicit"},"prov":[{"locus":"bg:6.26"}],"s":"gita:concept/dhyana","status":"auto","t":"gita:emotion/chanchalata","why":"Curated (GitaGraph): Dhyāna is the antidote to Cāñcalya."}
+{"basis":"editorial","p":"CAUSES_STATE","props":{"chains":["ladder-of-practice"],"prov_method":"explicit","step":3},"prov":[{"locus":"bg:12.12"}],"s":"gita:concept/dhyana","status":"auto","t":"gita:concept/tyaga","why":"Curated chain (GitaGraph): Dhyāna leads to Tyāga."}
+{"basis":"editorial","p":"ANTIDOTE_TO","props":{"prov_method":"explicit"},"prov":[{"locus":"bg:3.28"}],"s":"gita:concept/gunas","status":"auto","t":"gita:emotion/ahamkara","why":"Curated (GitaGraph): Triguṇa is the antidote to Ahaṅkāra."}
+{"basis":"editorial","p":"ANTIDOTE_TO","props":{"prov_method":"explicit"},"prov":[{"locus":"bg:14.20"}],"s":"gita:concept/gunatita","status":"auto","t":"gita:emotion/dukha","why":"Curated (GitaGraph): Guṇātīta is the antidote to Duḥkha."}
+{"basis":"editorial","p":"ANTIDOTE_TO","props":{"prov_method":"explicit"},"prov":[{"locus":"bg:3.41"}],"s":"gita:concept/indriya-nigraha","status":"auto","t":"gita:emotion/kama","why":"Curated (GitaGraph): Indriyanigraha is the antidote to Kāma."}
+{"basis":"editorial","p":"ANTIDOTE_TO","props":{"prov_method":"explicit"},"prov":[{"locus":"bg:2.58"}],"s":"gita:concept/indriya-nigraha","status":"auto","t":"gita:emotion/vishaya-dhyana","why":"Curated (GitaGraph): Indriyanigraha is the antidote to Viṣaya-dhyāna."}
+{"basis":"editorial","p":"CAUSES_STATE","props":{"chains":["ladder-of-ascent"],"prov_method":"explicit","step":1},"prov":[{"locus":"bg:2.64"}],"s":"gita:concept/indriya-nigraha","status":"auto","t":"gita:emotion/prasada","why":"Curated chain (GitaGraph): Indriyanigraha leads to Prasāda."}
+{"basis":"editorial","p":"ANTIDOTE_TO","props":{"prov_method":"explicit"},"prov":[{"locus":"bg:4.35"}],"s":"gita:concept/jnana","status":"auto","t":"gita:emotion/moha","why":"Curated (GitaGraph): Jñāna is the antidote to Moha."}
+{"basis":"editorial","p":"ANTIDOTE_TO","props":{"prov_method":"explicit"},"prov":[{"locus":"bg:4.42"}],"s":"gita:concept/jnana","status":"auto","t":"gita:emotion/samshaya","why":"Curated (GitaGraph): Jñāna is the antidote to Saṃśaya."}
+{"basis":"editorial","p":"CAUSES_STATE","props":{"chains":["ladder-of-practice"],"prov_method":"explicit","step":2},"prov":[{"locus":"bg:12.12"}],"s":"gita:concept/jnana","status":"auto","t":"gita:concept/dhyana","why":"Curated chain (GitaGraph): Jñāna leads to Dhyāna."}
+{"basis":"editorial","p":"CAUSES_STATE","props":{"chains":["faith-to-peace"],"prov_method":"explicit","step":2},"prov":[{"locus":"bg:4.39"}],"s":"gita:concept/jnana","status":"auto","t":"gita:emotion/shanti","why":"Curated chain (GitaGraph): Jñāna leads to Śānti."}
+{"basis":"editorial","p":"ANTIDOTE_TO","props":{"prov_method":"explicit"},"prov":[{"locus":"bg:2.47"}],"s":"gita:concept/nishkama-karma","status":"auto","t":"gita:emotion/bhaya","why":"Curated (GitaGraph): Niṣkāma karma is the antidote to Bhaya."}
+{"basis":"editorial","p":"ANTIDOTE_TO","props":{"prov_method":"explicit"},"prov":[{"locus":"bg:2.47"}],"s":"gita:concept/nishkama-karma","status":"auto","t":"gita:emotion/chinta","why":"Curated (GitaGraph): Niṣkāma karma is the antidote to Cintā."}
+{"basis":"editorial","p":"ANTIDOTE_TO","props":{"prov_method":"explicit"},"prov":[{"locus":"bg:3.27"}],"s":"gita:concept/prakriti","status":"auto","t":"gita:emotion/ahamkara","why":"Curated (GitaGraph): Prakṛti is the antidote to Ahaṅkāra."}
+{"basis":"editorial","p":"ANTIDOTE_TO","props":{"prov_method":"explicit"},"prov":[{"locus":"bg:2.22"}],"s":"gita:concept/punarjanma","status":"auto","t":"gita:emotion/shoka","why":"Curated (GitaGraph): Punarjanma is the antidote to Śoka."}
+{"basis":"editorial","p":"CAUSES_STATE","props":{"chains":["born-of-rajas"],"prov_method":"explicit","step":1},"prov":[{"locus":"bg:3.37"}],"s":"gita:concept/rajas","status":"auto","t":"gita:emotion/kama","why":"Curated chain (GitaGraph): Rajas leads to Kāma."}
+{"basis":"editorial","p":"CAUSES_STATE","props":{"chains":["fruits-of-gunas"],"prov_method":"explicit"},"prov":[{"locus":"bg:14.17"}],"s":"gita:concept/rajas","status":"auto","t":"gita:emotion/lobha","why":"Curated chain (GitaGraph): Rajas leads to Lobha."}
+{"basis":"editorial","p":"ANTIDOTE_TO","props":{"prov_method":"explicit"},"prov":[{"locus":"bg:2.48"}],"s":"gita:concept/samatva","status":"auto","t":"gita:emotion/chinta","why":"Curated (GitaGraph): Samatva is the antidote to Cintā."}
+{"basis":"editorial","p":"ANTIDOTE_TO","props":{"prov_method":"explicit"},"prov":[{"locus":"bg:2.38"}],"s":"gita:concept/samatva","status":"auto","t":"gita:emotion/dukha","why":"Curated (GitaGraph): Samatva is the antidote to Duḥkha."}
+{"basis":"editorial","p":"ANTIDOTE_TO","props":{"prov_method":"explicit"},"prov":[{"locus":"bg:6.9"}],"s":"gita:concept/samatva","status":"auto","t":"gita:emotion/dvesha","why":"Curated (GitaGraph): Samatva is the antidote to Dveṣa."}
+{"basis":"editorial","p":"CAUSES_STATE","props":{"chains":["brahma-bhuta"],"prov_method":"explicit","step":2},"prov":[{"locus":"bg:18.54"}],"s":"gita:concept/samatva","status":"auto","t":"gita:concept/bhakti","why":"Curated chain (GitaGraph): Samatva leads to Bhakti."}
+{"basis":"editorial","p":"CAUSES_STATE","props":{"chains":["fruits-of-gunas"],"prov_method":"explicit"},"prov":[{"locus":"bg:14.17"}],"s":"gita:concept/sattva","status":"auto","t":"gita:concept/jnana","why":"Curated chain (GitaGraph): Sattva leads to Jñāna."}
+{"basis":"editorial","p":"ANTIDOTE_TO","props":{"prov_method":"explicit"},"prov":[{"locus":"bg:18.66"}],"s":"gita:concept/sharanagati","status":"auto","t":"gita:emotion/bhaya","why":"Curated (GitaGraph): Śaraṇāgati is the antidote to Bhaya."}
+{"basis":"editorial","p":"ANTIDOTE_TO","props":{"prov_method":"explicit"},"prov":[{"locus":"bg:18.66"}],"s":"gita:concept/sharanagati","status":"auto","t":"gita:emotion/shoka","why":"Curated (GitaGraph): Śaraṇāgati is the antidote to Śoka."}
+{"basis":"editorial","p":"ANTIDOTE_TO","props":{"prov_method":"explicit"},"prov":[{"locus":"bg:18.73"}],"s":"gita:concept/smarana","status":"auto","t":"gita:emotion/smriti-vibhrama","why":"Curated (GitaGraph): Smaraṇa is the antidote to Smṛti-vibhrama."}
+{"basis":"editorial","p":"ANTIDOTE_TO","props":{"prov_method":"explicit"},"prov":[{"locus":"bg:2.56"}],"s":"gita:concept/sthitaprajna","status":"auto","t":"gita:emotion/bhaya","why":"Curated (GitaGraph): Sthitaprajña is the antidote to Bhaya."}
+{"basis":"editorial","p":"ANTIDOTE_TO","props":{"prov_method":"explicit"},"prov":[{"locus":"bg:2.56"}],"s":"gita:concept/sthitaprajna","status":"auto","t":"gita:emotion/krodha","why":"Curated (GitaGraph): Sthitaprajña is the antidote to Krodha."}
+{"basis":"editorial","p":"ANTIDOTE_TO","props":{"prov_method":"explicit"},"prov":[{"locus":"bg:2.31"}],"s":"gita:concept/svadharma","status":"auto","t":"gita:emotion/klaibya","why":"Curated (GitaGraph): Svadharma is the antidote to Klaibya."}
+{"basis":"editorial","p":"ANTIDOTE_TO","props":{"prov_method":"explicit"},"prov":[{"locus":"bg:3.35"}],"s":"gita:concept/svadharma","status":"auto","t":"gita:emotion/moha","why":"Curated (GitaGraph): Svadharma is the antidote to Moha."}
+{"basis":"editorial","p":"CAUSES_STATE","props":{"chains":["fruits-of-gunas"],"prov_method":"explicit"},"prov":[{"locus":"bg:14.17"}],"s":"gita:concept/tamas","status":"auto","t":"gita:concept/ajnana","why":"Curated chain (GitaGraph): Tamas leads to Ajñāna."}
+{"basis":"editorial","p":"CAUSES_STATE","props":{"chains":["fruits-of-gunas"],"prov_method":"explicit"},"prov":[{"locus":"bg:14.17"}],"s":"gita:concept/tamas","status":"auto","t":"gita:emotion/moha","why":"Curated chain (GitaGraph): Tamas leads to Moha."}
+{"basis":"editorial","p":"CAUSES_STATE","props":{"chains":["fruits-of-gunas"],"prov_method":"explicit"},"prov":[{"locus":"bg:14.17"}],"s":"gita:concept/tamas","status":"auto","t":"gita:emotion/pramada","why":"Curated chain (GitaGraph): Tamas leads to Pramāda."}
+{"basis":"editorial","p":"CAUSES_STATE","props":{"chains":["ladder-of-practice"],"prov_method":"explicit","step":4},"prov":[{"locus":"bg:12.12"}],"s":"gita:concept/tyaga","status":"auto","t":"gita:emotion/shanti","why":"Curated chain (GitaGraph): Tyāga leads to Śānti."}
+{"basis":"editorial","p":"ANTIDOTE_TO","props":{"prov_method":"explicit"},"prov":[{"locus":"bg:6.35"}],"s":"gita:concept/vairagya","status":"auto","t":"gita:emotion/chanchalata","why":"Curated (GitaGraph): Vairāgya is the antidote to Cāñcalya."}
+{"basis":"editorial","p":"ANTIDOTE_TO","props":{"prov_method":"explicit"},"prov":[{"locus":"bg:2.59"}],"s":"gita:concept/vairagya","status":"auto","t":"gita:emotion/kama","why":"Curated (GitaGraph): Vairāgya is the antidote to Kāma."}
+{"basis":"editorial","p":"ANTIDOTE_TO","props":{"prov_method":"explicit"},"prov":[{"locus":"bg:6.23"}],"s":"gita:concept/yoga","status":"auto","t":"gita:emotion/dukha","why":"Curated (GitaGraph): Yoga is the antidote to Duḥkha."}
+{"basis":"editorial","p":"ANTIDOTE_TO","props":{"prov_method":"explicit"},"prov":[{"locus":"bg:6.17"}],"s":"gita:concept/yukta","status":"auto","t":"gita:emotion/pramada","why":"Curated (GitaGraph): Yuktāhāravihāra is the antidote to Pramāda."}
+{"basis":"editorial","p":"EVOKES_STATE","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:2.62"},{"locus":"bg:3.39"},{"locus":"bg:3.41"}],"s":"gita:dilemma/addiction","status":"auto","t":"gita:emotion/kama","why":"Curated (GitaGraph): the dilemma evokes Kāma."}
+{"basis":"editorial","p":"EVOKES_STATE","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:2.62"}],"s":"gita:dilemma/addiction","status":"auto","t":"gita:emotion/sanga","why":"Curated (GitaGraph): the dilemma evokes Saṅga."}
+{"basis":"editorial","p":"EVOKES_STATE","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:2.58"},{"locus":"bg:2.59"},{"locus":"bg:2.62"}],"s":"gita:dilemma/addiction","status":"auto","t":"gita:emotion/vishaya-dhyana","why":"Curated (GitaGraph): the dilemma evokes Viṣaya-dhyāna."}
+{"basis":"editorial","p":"RESOLVED_THROUGH","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:2.58"},{"locus":"bg:3.41"}],"s":"gita:dilemma/addiction","status":"auto","t":"gita:concept/indriya-nigraha","why":"Curated (GitaGraph): the dilemma resolves through Indriyanigraha."}
+{"basis":"editorial","p":"EVOKES_STATE","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:2.63"}],"s":"gita:dilemma/anger","status":"auto","t":"gita:emotion/buddhi-nasha","why":"Curated (GitaGraph): the dilemma evokes Buddhi-nāśa."}
+{"basis":"editorial","p":"EVOKES_STATE","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:2.62"},{"locus":"bg:2.63"},{"locus":"bg:3.37"}],"s":"gita:dilemma/anger","status":"auto","t":"gita:emotion/krodha","why":"Curated (GitaGraph): the dilemma evokes Krodha."}
+{"basis":"editorial","p":"EVOKES_STATE","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:2.63"}],"s":"gita:dilemma/anger","status":"auto","t":"gita:emotion/sammoha","why":"Curated (GitaGraph): the dilemma evokes Sammoha."}
+{"basis":"editorial","p":"RESOLVED_THROUGH","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:12.13"}],"s":"gita:dilemma/anger","status":"auto","t":"gita:concept/samatva","why":"Curated (GitaGraph): the dilemma resolves through Samatva."}
+{"basis":"editorial","p":"EVOKES_STATE","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:2.11"},{"locus":"bg:2.12"},{"locus":"bg:2.13"}],"s":"gita:dilemma/bereavement","status":"auto","t":"gita:emotion/shoka","why":"Curated (GitaGraph): the dilemma evokes Śoka."}
+{"basis":"editorial","p":"EVOKES_STATE","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:2.11"}],"s":"gita:dilemma/bereavement","status":"auto","t":"gita:emotion/vishada","why":"Curated (GitaGraph): the dilemma evokes Viṣāda."}
+{"basis":"editorial","p":"RESOLVED_THROUGH","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:2.20"},{"locus":"bg:2.22"}],"s":"gita:dilemma/bereavement","status":"auto","t":"gita:concept/atman","why":"Curated (GitaGraph): the dilemma resolves through Ātman."}
+{"basis":"editorial","p":"RESOLVED_THROUGH","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:2.13"},{"locus":"bg:2.22"}],"s":"gita:dilemma/bereavement","status":"auto","t":"gita:concept/punarjanma","why":"Curated (GitaGraph): the dilemma resolves through Punarjanma."}
+{"basis":"editorial","p":"EVOKES_STATE","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:6.17"}],"s":"gita:dilemma/burnout","status":"auto","t":"gita:emotion/dukha","why":"Curated (GitaGraph): the dilemma evokes Duḥkha."}
+{"basis":"editorial","p":"EVOKES_STATE","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:3.8"},{"locus":"bg:6.16"},{"locus":"bg:6.17"}],"s":"gita:dilemma/burnout","status":"auto","t":"gita:emotion/pramada","why":"Curated (GitaGraph): the dilemma evokes Pramāda."}
+{"basis":"editorial","p":"RESOLVED_THROUGH","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:3.8"}],"s":"gita:dilemma/burnout","status":"auto","t":"gita:concept/karma-yoga","why":"Curated (GitaGraph): the dilemma resolves through Karmayoga."}
+{"basis":"editorial","p":"RESOLVED_THROUGH","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:5.29"}],"s":"gita:dilemma/burnout","status":"auto","t":"gita:concept/yajna","why":"Curated (GitaGraph): the dilemma resolves through Yajña."}
+{"basis":"editorial","p":"RESOLVED_THROUGH","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:6.16"},{"locus":"bg:6.17"}],"s":"gita:dilemma/burnout","status":"auto","t":"gita:concept/yukta","why":"Curated (GitaGraph): the dilemma resolves through Yuktāhāravihāra."}
+{"basis":"editorial","p":"EVOKES_STATE","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:2.57"}],"s":"gita:dilemma/criticism-praise","status":"auto","t":"gita:emotion/dvesha","why":"Curated (GitaGraph): the dilemma evokes Dveṣa."}
+{"basis":"editorial","p":"RESOLVED_THROUGH","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:14.24"},{"locus":"bg:14.25"}],"s":"gita:dilemma/criticism-praise","status":"auto","t":"gita:concept/gunatita","why":"Curated (GitaGraph): the dilemma resolves through Guṇātīta."}
+{"basis":"editorial","p":"RESOLVED_THROUGH","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:2.38"},{"locus":"bg:12.18"},{"locus":"bg:12.19"}],"s":"gita:dilemma/criticism-praise","status":"auto","t":"gita:concept/samatva","why":"Curated (GitaGraph): the dilemma resolves through Samatva."}
+{"basis":"editorial","p":"RESOLVED_THROUGH","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:2.57"}],"s":"gita:dilemma/criticism-praise","status":"auto","t":"gita:concept/sthitaprajna","why":"Curated (GitaGraph): the dilemma resolves through Sthitaprajña."}
+{"basis":"editorial","p":"EVOKES_STATE","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:2.7"},{"locus":"bg:3.2"},{"locus":"bg:18.73"}],"s":"gita:dilemma/decision-paralysis","status":"auto","t":"gita:emotion/moha","why":"Curated (GitaGraph): the dilemma evokes Moha."}
+{"basis":"editorial","p":"EVOKES_STATE","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:18.73"}],"s":"gita:dilemma/decision-paralysis","status":"auto","t":"gita:emotion/samshaya","why":"Curated (GitaGraph): the dilemma evokes Saṃśaya."}
+{"basis":"editorial","p":"RESOLVED_THROUGH","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:2.41"},{"locus":"bg:3.2"},{"locus":"bg:18.30"}],"s":"gita:dilemma/decision-paralysis","status":"auto","t":"gita:concept/buddhi","why":"Curated (GitaGraph): the dilemma resolves through Buddhi."}
+{"basis":"editorial","p":"RESOLVED_THROUGH","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:18.63"}],"s":"gita:dilemma/decision-paralysis","status":"auto","t":"gita:concept/jnana","why":"Curated (GitaGraph): the dilemma resolves through Jñāna."}
+{"basis":"editorial","p":"RESOLVED_THROUGH","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:2.7"}],"s":"gita:dilemma/decision-paralysis","status":"auto","t":"gita:concept/sharanagati","why":"Curated (GitaGraph): the dilemma resolves through Śaraṇāgati."}
+{"basis":"editorial","p":"EVOKES_STATE","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:2.7"}],"s":"gita:dilemma/duty-vs-attachment","status":"auto","t":"gita:emotion/moha","why":"Curated (GitaGraph): the dilemma evokes Moha."}
+{"basis":"editorial","p":"EVOKES_STATE","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:1.31"}],"s":"gita:dilemma/duty-vs-attachment","status":"auto","t":"gita:emotion/sanga","why":"Curated (GitaGraph): the dilemma evokes Saṅga."}
+{"basis":"editorial","p":"EVOKES_STATE","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:1.28"},{"locus":"bg:18.66"}],"s":"gita:dilemma/duty-vs-attachment","status":"auto","t":"gita:emotion/vishada","why":"Curated (GitaGraph): the dilemma evokes Viṣāda."}
+{"basis":"editorial","p":"RESOLVED_THROUGH","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:2.7"},{"locus":"bg:2.31"},{"locus":"bg:3.35"}],"s":"gita:dilemma/duty-vs-attachment","status":"auto","t":"gita:concept/dharma","why":"Curated (GitaGraph): the dilemma resolves through Dharma."}
+{"basis":"editorial","p":"RESOLVED_THROUGH","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:2.31"},{"locus":"bg:3.35"},{"locus":"bg:18.47"}],"s":"gita:dilemma/duty-vs-attachment","status":"auto","t":"gita:concept/svadharma","why":"Curated (GitaGraph): the dilemma resolves through Svadharma."}
+{"basis":"editorial","p":"EVOKES_STATE","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:2.57"},{"locus":"bg:12.13"}],"s":"gita:dilemma/envy-comparison","status":"auto","t":"gita:emotion/dvesha","why":"Curated (GitaGraph): the dilemma evokes Dveṣa."}
+{"basis":"editorial","p":"EVOKES_STATE","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:4.22"}],"s":"gita:dilemma/envy-comparison","status":"auto","t":"gita:emotion/lobha","why":"Curated (GitaGraph): the dilemma evokes Lobha."}
+{"basis":"editorial","p":"RESOLVED_THROUGH","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:12.13"}],"s":"gita:dilemma/envy-comparison","status":"auto","t":"gita:concept/samatva","why":"Curated (GitaGraph): the dilemma resolves through Samatva."}
+{"basis":"editorial","p":"RESOLVED_THROUGH","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:3.35"}],"s":"gita:dilemma/envy-comparison","status":"auto","t":"gita:concept/svadharma","why":"Curated (GitaGraph): the dilemma resolves through Svadharma."}
+{"basis":"editorial","p":"EVOKES_STATE","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:4.40"},{"locus":"bg:6.37"},{"locus":"bg:6.40"}],"s":"gita:dilemma/faith-crisis","status":"auto","t":"gita:emotion/samshaya","why":"Curated (GitaGraph): the dilemma evokes Saṃśaya."}
+{"basis":"editorial","p":"RESOLVED_THROUGH","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:7.21"},{"locus":"bg:18.65"}],"s":"gita:dilemma/faith-crisis","status":"auto","t":"gita:concept/bhakti","why":"Curated (GitaGraph): the dilemma resolves through Bhakti."}
+{"basis":"editorial","p":"RESOLVED_THROUGH","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:17.3"}],"s":"gita:dilemma/faith-crisis","status":"auto","t":"gita:concept/shraddha-traya","why":"Curated (GitaGraph): the dilemma resolves through Śraddhātraya."}
+{"basis":"editorial","p":"EVOKES_STATE","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:2.13"},{"locus":"bg:2.20"},{"locus":"bg:2.22"}],"s":"gita:dilemma/fear-of-death","status":"auto","t":"gita:emotion/shoka","why":"Curated (GitaGraph): the dilemma evokes Śoka."}
+{"basis":"editorial","p":"RESOLVED_THROUGH","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:2.20"},{"locus":"bg:2.22"}],"s":"gita:dilemma/fear-of-death","status":"auto","t":"gita:concept/atman","why":"Curated (GitaGraph): the dilemma resolves through Ātman."}
+{"basis":"editorial","p":"RESOLVED_THROUGH","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:2.13"},{"locus":"bg:2.22"}],"s":"gita:dilemma/fear-of-death","status":"auto","t":"gita:concept/punarjanma","why":"Curated (GitaGraph): the dilemma resolves through Punarjanma."}
+{"basis":"editorial","p":"RESOLVED_THROUGH","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:8.5"},{"locus":"bg:8.6"}],"s":"gita:dilemma/fear-of-death","status":"auto","t":"gita:concept/smarana","why":"Curated (GitaGraph): the dilemma resolves through Smaraṇa."}
+{"basis":"editorial","p":"EVOKES_STATE","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:18.66"}],"s":"gita:dilemma/guilt","status":"auto","t":"gita:emotion/shoka","why":"Curated (GitaGraph): the dilemma evokes Śoka."}
+{"basis":"editorial","p":"EVOKES_STATE","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:18.66"}],"s":"gita:dilemma/guilt","status":"auto","t":"gita:emotion/vishada","why":"Curated (GitaGraph): the dilemma evokes Viṣāda."}
+{"basis":"editorial","p":"RESOLVED_THROUGH","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:9.31"}],"s":"gita:dilemma/guilt","status":"auto","t":"gita:concept/bhakti","why":"Curated (GitaGraph): the dilemma resolves through Bhakti."}
+{"basis":"editorial","p":"RESOLVED_THROUGH","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:4.36"},{"locus":"bg:4.37"}],"s":"gita:dilemma/guilt","status":"auto","t":"gita:concept/jnana","why":"Curated (GitaGraph): the dilemma resolves through Jñāna."}
+{"basis":"editorial","p":"RESOLVED_THROUGH","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:18.66"}],"s":"gita:dilemma/guilt","status":"auto","t":"gita:concept/sharanagati","why":"Curated (GitaGraph): the dilemma resolves through Śaraṇāgati."}
+{"basis":"editorial","p":"EVOKES_STATE","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:18.39"}],"s":"gita:dilemma/instant-gratification","status":"auto","t":"gita:emotion/pramada","why":"Curated (GitaGraph): the dilemma evokes Pramāda."}
+{"basis":"editorial","p":"RESOLVED_THROUGH","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:18.38"}],"s":"gita:dilemma/instant-gratification","status":"auto","t":"gita:concept/rajas","why":"Curated (GitaGraph): the dilemma resolves through Rajas."}
+{"basis":"editorial","p":"RESOLVED_THROUGH","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:18.37"}],"s":"gita:dilemma/instant-gratification","status":"auto","t":"gita:concept/sattva","why":"Curated (GitaGraph): the dilemma resolves through Sattva."}
+{"basis":"editorial","p":"RESOLVED_THROUGH","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:18.39"}],"s":"gita:dilemma/instant-gratification","status":"auto","t":"gita:concept/tamas","why":"Curated (GitaGraph): the dilemma resolves through Tamas."}
+{"basis":"editorial","p":"RESOLVED_THROUGH","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:2.33"}],"s":"gita:dilemma/leadership-ethics","status":"auto","t":"gita:concept/dharma","why":"Curated (GitaGraph): the dilemma resolves through Dharma."}
+{"basis":"editorial","p":"RESOLVED_THROUGH","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:3.20"},{"locus":"bg:3.21"},{"locus":"bg:3.25"}],"s":"gita:dilemma/leadership-ethics","status":"auto","t":"gita:concept/lokasangraha","why":"Curated (GitaGraph): the dilemma resolves through Lokasaṅgraha."}
+{"basis":"editorial","p":"RESOLVED_THROUGH","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:3.33"},{"locus":"bg:18.47"}],"s":"gita:dilemma/life-purpose","status":"auto","t":"gita:concept/svabhava","why":"Curated (GitaGraph): the dilemma resolves through Svabhāva."}
+{"basis":"editorial","p":"RESOLVED_THROUGH","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:2.31"},{"locus":"bg:3.35"},{"locus":"bg:18.45"}],"s":"gita:dilemma/life-purpose","status":"auto","t":"gita:concept/svadharma","why":"Curated (GitaGraph): the dilemma resolves through Svadharma."}
+{"basis":"editorial","p":"RESOLVED_THROUGH","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:9.29"}],"s":"gita:dilemma/loneliness","status":"auto","t":"gita:concept/bhakti","why":"Curated (GitaGraph): the dilemma resolves through Bhakti."}
+{"basis":"editorial","p":"RESOLVED_THROUGH","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:5.29"},{"locus":"bg:18.61"}],"s":"gita:dilemma/loneliness","status":"auto","t":"gita:concept/ishvara","why":"Curated (GitaGraph): the dilemma resolves through Īśvara."}
+{"basis":"editorial","p":"EVOKES_STATE","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:2.47"},{"locus":"bg:2.48"},{"locus":"bg:2.50"}],"s":"gita:dilemma/outcome-anxiety","status":"auto","t":"gita:emotion/chinta","why":"Curated (GitaGraph): the dilemma evokes Cintā."}
+{"basis":"editorial","p":"RESOLVED_THROUGH","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:2.50"}],"s":"gita:dilemma/outcome-anxiety","status":"auto","t":"gita:concept/karma-yoga","why":"Curated (GitaGraph): the dilemma resolves through Karmayoga."}
+{"basis":"editorial","p":"RESOLVED_THROUGH","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:2.47"},{"locus":"bg:2.48"},{"locus":"bg:4.20"}],"s":"gita:dilemma/outcome-anxiety","status":"auto","t":"gita:concept/nishkama-karma","why":"Curated (GitaGraph): the dilemma resolves through Niṣkāma karma."}
+{"basis":"editorial","p":"RESOLVED_THROUGH","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:2.48"}],"s":"gita:dilemma/outcome-anxiety","status":"auto","t":"gita:concept/samatva","why":"Curated (GitaGraph): the dilemma resolves through Samatva."}
+{"basis":"editorial","p":"EVOKES_STATE","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:3.27"},{"locus":"bg:5.8"},{"locus":"bg:18.17"}],"s":"gita:dilemma/pride-after-success","status":"auto","t":"gita:emotion/ahamkara","why":"Curated (GitaGraph): the dilemma evokes Ahaṅkāra."}
+{"basis":"editorial","p":"EVOKES_STATE","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:13.8"}],"s":"gita:dilemma/pride-after-success","status":"auto","t":"gita:emotion/dambha","why":"Curated (GitaGraph): the dilemma evokes Dambha."}
+{"basis":"editorial","p":"RESOLVED_THROUGH","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:3.27"}],"s":"gita:dilemma/pride-after-success","status":"auto","t":"gita:concept/gunas","why":"Curated (GitaGraph): the dilemma resolves through Triguṇa."}
+{"basis":"editorial","p":"RESOLVED_THROUGH","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:3.27"}],"s":"gita:dilemma/pride-after-success","status":"auto","t":"gita:concept/prakriti","why":"Curated (GitaGraph): the dilemma resolves through Prakṛti."}
+{"basis":"editorial","p":"EVOKES_STATE","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:2.60"},{"locus":"bg:2.67"},{"locus":"bg:6.19"}],"s":"gita:dilemma/restless-mind","status":"auto","t":"gita:emotion/chanchalata","why":"Curated (GitaGraph): the dilemma evokes Cāñcalya."}
+{"basis":"editorial","p":"EVOKES_STATE","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:2.60"}],"s":"gita:dilemma/restless-mind","status":"auto","t":"gita:emotion/vishaya-dhyana","why":"Curated (GitaGraph): the dilemma evokes Viṣaya-dhyāna."}
+{"basis":"editorial","p":"RESOLVED_THROUGH","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:6.35"}],"s":"gita:dilemma/restless-mind","status":"auto","t":"gita:concept/abhyasa","why":"Curated (GitaGraph): the dilemma resolves through Abhyāsa."}
+{"basis":"editorial","p":"RESOLVED_THROUGH","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:6.19"},{"locus":"bg:6.26"}],"s":"gita:dilemma/restless-mind","status":"auto","t":"gita:concept/dhyana","why":"Curated (GitaGraph): the dilemma resolves through Dhyāna."}
+{"basis":"editorial","p":"RESOLVED_THROUGH","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:2.60"},{"locus":"bg:2.67"},{"locus":"bg:6.5"}],"s":"gita:dilemma/restless-mind","status":"auto","t":"gita:concept/manas","why":"Curated (GitaGraph): the dilemma resolves through Manas."}
+{"basis":"editorial","p":"RESOLVED_THROUGH","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:6.35"}],"s":"gita:dilemma/restless-mind","status":"auto","t":"gita:concept/vairagya","why":"Curated (GitaGraph): the dilemma resolves through Vairāgya."}
+{"basis":"editorial","p":"EVOKES_STATE","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:2.3"},{"locus":"bg:6.5"}],"s":"gita:dilemma/self-doubt","status":"auto","t":"gita:emotion/klaibya","why":"Curated (GitaGraph): the dilemma evokes Klaibya."}
+{"basis":"editorial","p":"EVOKES_STATE","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:4.40"},{"locus":"bg:4.42"}],"s":"gita:dilemma/self-doubt","status":"auto","t":"gita:emotion/samshaya","why":"Curated (GitaGraph): the dilemma evokes Saṃśaya."}
+{"basis":"editorial","p":"RESOLVED_THROUGH","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:4.40"},{"locus":"bg:4.42"},{"locus":"bg:6.5"}],"s":"gita:dilemma/self-doubt","status":"auto","t":"gita:concept/atman","why":"Curated (GitaGraph): the dilemma resolves through Ātman."}
+{"basis":"editorial","p":"RESOLVED_THROUGH","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:4.42"}],"s":"gita:dilemma/self-doubt","status":"auto","t":"gita:concept/jnana","why":"Curated (GitaGraph): the dilemma resolves through Jñāna."}
+{"basis":"editorial","p":"EVOKES_STATE","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:2.3"},{"locus":"bg:6.5"}],"s":"gita:dilemma/setbacks","status":"auto","t":"gita:emotion/klaibya","why":"Curated (GitaGraph): the dilemma evokes Klaibya."}
+{"basis":"editorial","p":"EVOKES_STATE","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:6.40"}],"s":"gita:dilemma/setbacks","status":"auto","t":"gita:emotion/samshaya","why":"Curated (GitaGraph): the dilemma evokes Saṃśaya."}
+{"basis":"editorial","p":"EVOKES_STATE","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:2.3"},{"locus":"bg:6.5"}],"s":"gita:dilemma/setbacks","status":"auto","t":"gita:emotion/vishada","why":"Curated (GitaGraph): the dilemma evokes Viṣāda."}
+{"basis":"editorial","p":"RESOLVED_THROUGH","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:6.41"},{"locus":"bg:6.43"},{"locus":"bg:6.45"}],"s":"gita:dilemma/setbacks","status":"auto","t":"gita:concept/yoga","why":"Curated (GitaGraph): the dilemma resolves through Yoga."}
+{"basis":"editorial","p":"EVOKES_STATE","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:6.9"},{"locus":"bg:12.13"}],"s":"gita:dilemma/toxic-people","status":"auto","t":"gita:emotion/dvesha","why":"Curated (GitaGraph): the dilemma evokes Dveṣa."}
+{"basis":"editorial","p":"EVOKES_STATE","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:12.13"},{"locus":"bg:16.4"}],"s":"gita:dilemma/toxic-people","status":"auto","t":"gita:emotion/krodha","why":"Curated (GitaGraph): the dilemma evokes Krodha."}
+{"basis":"editorial","p":"RESOLVED_THROUGH","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:16.4"}],"s":"gita:dilemma/toxic-people","status":"auto","t":"gita:concept/asuri-sampat","why":"Curated (GitaGraph): the dilemma resolves through Āsurī sampat."}
+{"basis":"editorial","p":"RESOLVED_THROUGH","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:2.31"},{"locus":"bg:4.8"}],"s":"gita:dilemma/toxic-people","status":"auto","t":"gita:concept/dharma","why":"Curated (GitaGraph): the dilemma resolves through Dharma."}
+{"basis":"editorial","p":"RESOLVED_THROUGH","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:5.18"},{"locus":"bg:6.9"},{"locus":"bg:12.13"}],"s":"gita:dilemma/toxic-people","status":"auto","t":"gita:concept/samatva","why":"Curated (GitaGraph): the dilemma resolves through Samatva."}
+{"basis":"editorial","p":"EVOKES_STATE","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:2.48"}],"s":"gita:dilemma/work-life-balance","status":"auto","t":"gita:emotion/chinta","why":"Curated (GitaGraph): the dilemma evokes Cintā."}
+{"basis":"editorial","p":"EVOKES_STATE","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:3.8"},{"locus":"bg:6.16"},{"locus":"bg:6.17"}],"s":"gita:dilemma/work-life-balance","status":"auto","t":"gita:emotion/pramada","why":"Curated (GitaGraph): the dilemma evokes Pramāda."}
+{"basis":"editorial","p":"RESOLVED_THROUGH","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:3.8"}],"s":"gita:dilemma/work-life-balance","status":"auto","t":"gita:concept/karma-yoga","why":"Curated (GitaGraph): the dilemma resolves through Karmayoga."}
+{"basis":"editorial","p":"RESOLVED_THROUGH","props":{"prov_method":"co-linked-verses"},"prov":[{"locus":"bg:6.16"},{"locus":"bg:6.17"}],"s":"gita:dilemma/work-life-balance","status":"auto","t":"gita:concept/yukta","why":"Curated (GitaGraph): the dilemma resolves through Yuktāhāravihāra."}
+{"basis":"editorial","p":"ANTIDOTE_TO","props":{"prov_method":"explicit"},"prov":[{"locus":"bg:16.1"}],"s":"gita:emotion/abhaya","status":"auto","t":"gita:emotion/bhaya","why":"Curated (GitaGraph): Abhaya is the antidote to Bhaya."}
+{"basis":"editorial","p":"CAUSES_STATE","props":{"chains":["ladder-of-fall"],"prov_method":"explicit","step":7},"prov":[{"locus":"bg:2.63"}],"s":"gita:emotion/buddhi-nasha","status":"auto","t":"gita:emotion/pranasha","why":"Curated chain (GitaGraph): Buddhi-nāśa leads to Praṇāśa."}
+{"basis":"editorial","p":"ANTIDOTE_TO","props":{"prov_method":"explicit"},"prov":[{"locus":"bg:18.33"}],"s":"gita:emotion/dhriti","status":"auto","t":"gita:emotion/klaibya","why":"Curated (GitaGraph): Dhṛti is the antidote to Klaibya."}
+{"basis":"editorial","p":"CAUSES_STATE","props":{"chains":["ladder-of-fall","born-of-rajas"],"prov_method":"explicit","step":3},"prov":[{"locus":"bg:2.62"},{"locus":"bg:3.37"}],"s":"gita:emotion/kama","status":"auto","t":"gita:emotion/krodha","why":"Curated chain (GitaGraph): Kāma leads to Krodha."}
+{"basis":"editorial","p":"CAUSES_STATE","props":{"chains":["three-gates"],"prov_method":"explicit"},"prov":[{"locus":"bg:16.21"}],"s":"gita:emotion/kama","status":"auto","t":"gita:emotion/pranasha","why":"Curated chain (GitaGraph): Kāma leads to Praṇāśa."}
+{"basis":"editorial","p":"ANTIDOTE_TO","props":{"prov_method":"explicit"},"prov":[{"locus":"bg:12.13"}],"s":"gita:emotion/karuna","status":"auto","t":"gita:emotion/dvesha","why":"Curated (GitaGraph): Karuṇā is the antidote to Dveṣa."}
+{"basis":"editorial","p":"CAUSES_STATE","props":{"chains":["three-gates"],"prov_method":"explicit"},"prov":[{"locus":"bg:16.21"}],"s":"gita:emotion/krodha","status":"auto","t":"gita:emotion/pranasha","why":"Curated chain (GitaGraph): Krodha leads to Praṇāśa."}
+{"basis":"editorial","p":"CAUSES_STATE","props":{"chains":["ladder-of-fall"],"prov_method":"explicit","step":4},"prov":[{"locus":"bg:2.63"}],"s":"gita:emotion/krodha","status":"auto","t":"gita:emotion/sammoha","why":"Curated chain (GitaGraph): Krodha leads to Sammoha."}
+{"basis":"editorial","p":"ANTIDOTE_TO","props":{"prov_method":"explicit"},"prov":[{"locus":"bg:12.13"}],"s":"gita:emotion/kshama","status":"auto","t":"gita:emotion/krodha","why":"Curated (GitaGraph): Kṣamā is the antidote to Krodha."}
+{"basis":"editorial","p":"CAUSES_STATE","props":{"chains":["three-gates"],"prov_method":"explicit"},"prov":[{"locus":"bg:16.21"}],"s":"gita:emotion/lobha","status":"auto","t":"gita:emotion/pranasha","why":"Curated chain (GitaGraph): Lobha leads to Praṇāśa."}
+{"basis":"editorial","p":"ANTIDOTE_TO","props":{"prov_method":"explicit"},"prov":[{"locus":"bg:12.13"}],"s":"gita:emotion/maitri","status":"auto","t":"gita:emotion/dvesha","why":"Curated (GitaGraph): Maitrī is the antidote to Dveṣa."}
+{"basis":"editorial","p":"CAUSES_STATE","props":{"chains":["arjunas-collapse"],"prov_method":"explicit","step":2},"prov":[{"locus":"bg:2.7"}],"s":"gita:emotion/moha","status":"auto","t":"gita:emotion/vishada","why":"Curated chain (GitaGraph): Moha leads to Viṣāda."}
+{"basis":"editorial","p":"ANTIDOTE_TO","props":{"prov_method":"explicit"},"prov":[{"locus":"bg:2.65"}],"s":"gita:emotion/prasada","status":"auto","t":"gita:emotion/dukha","why":"Curated (GitaGraph): Prasāda is the antidote to Duḥkha."}
+{"basis":"editorial","p":"ANTIDOTE_TO","props":{"prov_method":"explicit"},"prov":[{"locus":"bg:2.65"}],"s":"gita:emotion/prasada","status":"auto","t":"gita:emotion/sammoha","why":"Curated (GitaGraph): Prasāda is the antidote to Sammoha."}
+{"basis":"editorial","p":"CAUSES_STATE","props":{"chains":["brahma-bhuta"],"prov_method":"explicit","step":1},"prov":[{"locus":"bg:18.54"}],"s":"gita:emotion/prasada","status":"auto","t":"gita:concept/samatva","why":"Curated chain (GitaGraph): Prasāda leads to Samatva."}
+{"basis":"editorial","p":"CAUSES_STATE","props":{"chains":["ladder-of-ascent"],"prov_method":"explicit","step":2},"prov":[{"locus":"bg:2.65"}],"s":"gita:emotion/prasada","status":"auto","t":"gita:emotion/shanti","why":"Curated chain (GitaGraph): Prasāda leads to Śānti."}
+{"basis":"editorial","p":"CAUSES_STATE","props":{"chains":["ladder-of-fall"],"prov_method":"explicit","step":5},"prov":[{"locus":"bg:2.63"}],"s":"gita:emotion/sammoha","status":"auto","t":"gita:emotion/smriti-vibhrama","why":"Curated chain (GitaGraph): Sammoha leads to Smṛti-vibhrama."}
+{"basis":"editorial","p":"CAUSES_STATE","props":{"chains":["doubt-to-ruin"],"prov_method":"explicit"},"prov":[{"locus":"bg:4.40"}],"s":"gita:emotion/samshaya","status":"auto","t":"gita:emotion/pranasha","why":"Curated chain (GitaGraph): Saṃśaya leads to Praṇāśa."}
+{"basis":"editorial","p":"CAUSES_STATE","props":{"chains":["ladder-of-fall"],"prov_method":"explicit","step":2},"prov":[{"locus":"bg:2.62"}],"s":"gita:emotion/sanga","status":"auto","t":"gita:emotion/kama","why":"Curated chain (GitaGraph): Saṅga leads to Kāma."}
+{"basis":"editorial","p":"CAUSES_STATE","props":{"chains":["arjunas-collapse"],"prov_method":"explicit","step":1},"prov":[{"locus":"bg:1.31"}],"s":"gita:emotion/sanga","status":"auto","t":"gita:emotion/moha","why":"Curated chain (GitaGraph): Saṅga leads to Moha."}
+{"basis":"editorial","p":"ANTIDOTE_TO","props":{"prov_method":"explicit"},"prov":[{"locus":"bg:2.55"}],"s":"gita:emotion/santosha","status":"auto","t":"gita:emotion/kama","why":"Curated (GitaGraph): Santoṣa is the antidote to Kāma."}
+{"basis":"editorial","p":"ANTIDOTE_TO","props":{"prov_method":"explicit"},"prov":[{"locus":"bg:4.22"}],"s":"gita:emotion/santosha","status":"auto","t":"gita:emotion/lobha","why":"Curated (GitaGraph): Santoṣa is the antidote to Lobha."}
+{"basis":"editorial","p":"ANTIDOTE_TO","props":{"prov_method":"explicit"},"prov":[{"locus":"bg:5.26"}],"s":"gita:emotion/shanti","status":"auto","t":"gita:emotion/krodha","why":"Curated (GitaGraph): Śānti is the antidote to Krodha."}
+{"basis":"editorial","p":"CAUSES_STATE","props":{"chains":["ladder-of-ascent"],"prov_method":"explicit","step":3},"prov":[{"locus":"bg:2.66"}],"s":"gita:emotion/shanti","status":"auto","t":"gita:emotion/sukha","why":"Curated chain (GitaGraph): Śānti leads to Sukha."}
+{"basis":"editorial","p":"ANTIDOTE_TO","props":{"prov_method":"explicit"},"prov":[{"locus":"bg:4.39"}],"s":"gita:emotion/shraddha","status":"auto","t":"gita:emotion/samshaya","why":"Curated (GitaGraph): Śraddhā is the antidote to Saṃśaya."}
+{"basis":"editorial","p":"CAUSES_STATE","props":{"chains":["faith-to-peace"],"prov_method":"explicit","step":1},"prov":[{"locus":"bg:4.39"}],"s":"gita:emotion/shraddha","status":"auto","t":"gita:concept/jnana","why":"Curated chain (GitaGraph): Śraddhā leads to Jñāna."}
+{"basis":"editorial","p":"CAUSES_STATE","props":{"chains":["ladder-of-fall"],"prov_method":"explicit","step":6},"prov":[{"locus":"bg:2.63"}],"s":"gita:emotion/smriti-vibhrama","status":"auto","t":"gita:emotion/buddhi-nasha","why":"Curated chain (GitaGraph): Smṛti-vibhrama leads to Buddhi-nāśa."}
+{"basis":"editorial","p":"ANTIDOTE_TO","props":{"prov_method":"explicit"},"prov":[{"locus":"bg:18.26"}],"s":"gita:emotion/utsaha","status":"auto","t":"gita:emotion/pramada","why":"Curated (GitaGraph): Utsāha is the antidote to Pramāda."}
+{"basis":"editorial","p":"CAUSES_STATE","props":{"chains":["arjunas-collapse"],"prov_method":"explicit","step":3},"prov":[{"locus":"bg:2.3"}],"s":"gita:emotion/vishada","status":"auto","t":"gita:emotion/klaibya","why":"Curated chain (GitaGraph): Viṣāda leads to Klaibya."}
+{"basis":"editorial","p":"CAUSES_STATE","props":{"chains":["ladder-of-fall"],"prov_method":"explicit","step":1},"prov":[{"locus":"bg:2.62"}],"s":"gita:emotion/vishaya-dhyana","status":"auto","t":"gita:emotion/sanga","why":"Curated chain (GitaGraph): Viṣaya-dhyāna leads to Saṅga."}
+{"basis":"derived","p":"ADDRESSES","props":{"turns":86},"prov":[{"locus":"bg:1.21"}],"s":"gita:person/arjuna","status":"auto","t":"gita:person/krishna"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:1.21"}],"s":"gita:person/arjuna","status":"auto","t":"bg:1.21"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:1.22"}],"s":"gita:person/arjuna","status":"auto","t":"bg:1.22"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:1.23"}],"s":"gita:person/arjuna","status":"auto","t":"bg:1.23"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:1.28"}],"s":"gita:person/arjuna","status":"auto","t":"bg:1.28"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:1.29"}],"s":"gita:person/arjuna","status":"auto","t":"bg:1.29"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:1.30"}],"s":"gita:person/arjuna","status":"auto","t":"bg:1.30"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:1.31"}],"s":"gita:person/arjuna","status":"auto","t":"bg:1.31"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:1.32"}],"s":"gita:person/arjuna","status":"auto","t":"bg:1.32"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:1.33"}],"s":"gita:person/arjuna","status":"auto","t":"bg:1.33"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:1.34"}],"s":"gita:person/arjuna","status":"auto","t":"bg:1.34"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:1.35"}],"s":"gita:person/arjuna","status":"auto","t":"bg:1.35"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:1.36"}],"s":"gita:person/arjuna","status":"auto","t":"bg:1.36"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:1.37"}],"s":"gita:person/arjuna","status":"auto","t":"bg:1.37"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:1.38"}],"s":"gita:person/arjuna","status":"auto","t":"bg:1.38"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:1.39"}],"s":"gita:person/arjuna","status":"auto","t":"bg:1.39"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:1.40"}],"s":"gita:person/arjuna","status":"auto","t":"bg:1.40"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:1.41"}],"s":"gita:person/arjuna","status":"auto","t":"bg:1.41"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:1.42"}],"s":"gita:person/arjuna","status":"auto","t":"bg:1.42"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:1.43"}],"s":"gita:person/arjuna","status":"auto","t":"bg:1.43"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:1.44"}],"s":"gita:person/arjuna","status":"auto","t":"bg:1.44"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:1.45"}],"s":"gita:person/arjuna","status":"auto","t":"bg:1.45"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:1.46"}],"s":"gita:person/arjuna","status":"auto","t":"bg:1.46"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:10.12"}],"s":"gita:person/arjuna","status":"auto","t":"bg:10.12"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:10.13"}],"s":"gita:person/arjuna","status":"auto","t":"bg:10.13"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:10.14"}],"s":"gita:person/arjuna","status":"auto","t":"bg:10.14"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:10.15"}],"s":"gita:person/arjuna","status":"auto","t":"bg:10.15"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:10.16"}],"s":"gita:person/arjuna","status":"auto","t":"bg:10.16"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:10.17"}],"s":"gita:person/arjuna","status":"auto","t":"bg:10.17"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:10.18"}],"s":"gita:person/arjuna","status":"auto","t":"bg:10.18"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:11.1"}],"s":"gita:person/arjuna","status":"auto","t":"bg:11.1"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:11.15"}],"s":"gita:person/arjuna","status":"auto","t":"bg:11.15"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:11.16"}],"s":"gita:person/arjuna","status":"auto","t":"bg:11.16"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:11.17"}],"s":"gita:person/arjuna","status":"auto","t":"bg:11.17"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:11.18"}],"s":"gita:person/arjuna","status":"auto","t":"bg:11.18"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:11.19"}],"s":"gita:person/arjuna","status":"auto","t":"bg:11.19"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:11.2"}],"s":"gita:person/arjuna","status":"auto","t":"bg:11.2"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:11.20"}],"s":"gita:person/arjuna","status":"auto","t":"bg:11.20"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:11.21"}],"s":"gita:person/arjuna","status":"auto","t":"bg:11.21"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:11.22"}],"s":"gita:person/arjuna","status":"auto","t":"bg:11.22"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:11.23"}],"s":"gita:person/arjuna","status":"auto","t":"bg:11.23"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:11.24"}],"s":"gita:person/arjuna","status":"auto","t":"bg:11.24"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:11.25"}],"s":"gita:person/arjuna","status":"auto","t":"bg:11.25"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:11.26"}],"s":"gita:person/arjuna","status":"auto","t":"bg:11.26"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:11.27"}],"s":"gita:person/arjuna","status":"auto","t":"bg:11.27"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:11.28"}],"s":"gita:person/arjuna","status":"auto","t":"bg:11.28"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:11.29"}],"s":"gita:person/arjuna","status":"auto","t":"bg:11.29"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:11.3"}],"s":"gita:person/arjuna","status":"auto","t":"bg:11.3"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:11.30"}],"s":"gita:person/arjuna","status":"auto","t":"bg:11.30"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:11.31"}],"s":"gita:person/arjuna","status":"auto","t":"bg:11.31"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:11.36"}],"s":"gita:person/arjuna","status":"auto","t":"bg:11.36"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:11.37"}],"s":"gita:person/arjuna","status":"auto","t":"bg:11.37"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:11.38"}],"s":"gita:person/arjuna","status":"auto","t":"bg:11.38"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:11.39"}],"s":"gita:person/arjuna","status":"auto","t":"bg:11.39"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:11.4"}],"s":"gita:person/arjuna","status":"auto","t":"bg:11.4"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:11.40"}],"s":"gita:person/arjuna","status":"auto","t":"bg:11.40"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:11.41"}],"s":"gita:person/arjuna","status":"auto","t":"bg:11.41"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:11.42"}],"s":"gita:person/arjuna","status":"auto","t":"bg:11.42"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:11.43"}],"s":"gita:person/arjuna","status":"auto","t":"bg:11.43"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:11.44"}],"s":"gita:person/arjuna","status":"auto","t":"bg:11.44"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:11.45"}],"s":"gita:person/arjuna","status":"auto","t":"bg:11.45"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:11.46"}],"s":"gita:person/arjuna","status":"auto","t":"bg:11.46"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:11.51"}],"s":"gita:person/arjuna","status":"auto","t":"bg:11.51"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:12.1"}],"s":"gita:person/arjuna","status":"auto","t":"bg:12.1"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:13.1"}],"s":"gita:person/arjuna","status":"auto","t":"bg:13.1"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:14.21"}],"s":"gita:person/arjuna","status":"auto","t":"bg:14.21"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:17.1"}],"s":"gita:person/arjuna","status":"auto","t":"bg:17.1"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.1"}],"s":"gita:person/arjuna","status":"auto","t":"bg:18.1"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.73"}],"s":"gita:person/arjuna","status":"auto","t":"bg:18.73"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.4"}],"s":"gita:person/arjuna","status":"auto","t":"bg:2.4"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.5"}],"s":"gita:person/arjuna","status":"auto","t":"bg:2.5"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.54"}],"s":"gita:person/arjuna","status":"auto","t":"bg:2.54"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.6"}],"s":"gita:person/arjuna","status":"auto","t":"bg:2.6"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.7"}],"s":"gita:person/arjuna","status":"auto","t":"bg:2.7"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.8"}],"s":"gita:person/arjuna","status":"auto","t":"bg:2.8"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:3.1"}],"s":"gita:person/arjuna","status":"auto","t":"bg:3.1"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:3.2"}],"s":"gita:person/arjuna","status":"auto","t":"bg:3.2"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:3.36"}],"s":"gita:person/arjuna","status":"auto","t":"bg:3.36"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:4.4"}],"s":"gita:person/arjuna","status":"auto","t":"bg:4.4"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:5.1"}],"s":"gita:person/arjuna","status":"auto","t":"bg:5.1"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:6.33"}],"s":"gita:person/arjuna","status":"auto","t":"bg:6.33"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:6.34"}],"s":"gita:person/arjuna","status":"auto","t":"bg:6.34"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:6.37"}],"s":"gita:person/arjuna","status":"auto","t":"bg:6.37"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:6.38"}],"s":"gita:person/arjuna","status":"auto","t":"bg:6.38"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:6.39"}],"s":"gita:person/arjuna","status":"auto","t":"bg:6.39"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:8.1"}],"s":"gita:person/arjuna","status":"auto","t":"bg:8.1"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:8.2"}],"s":"gita:person/arjuna","status":"auto","t":"bg:8.2"}
+{"basis":"derived","p":"ADDRESSES","props":{"turns":1},"prov":[{"locus":"bg:1.1"}],"s":"gita:person/dhritarashtra","status":"auto","t":"gita:person/sanjaya"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:1.1"}],"s":"gita:person/dhritarashtra","status":"auto","t":"bg:1.1"}
+{"basis":"derived","p":"ADDRESSES","props":{"turns":9},"prov":[{"locus":"bg:1.3"}],"s":"gita:person/duryodhana","status":"auto","t":"gita:person/drona"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:1.10"}],"s":"gita:person/duryodhana","status":"auto","t":"bg:1.10"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:1.11"}],"s":"gita:person/duryodhana","status":"auto","t":"bg:1.11"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:1.3"}],"s":"gita:person/duryodhana","status":"auto","t":"bg:1.3"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:1.4"}],"s":"gita:person/duryodhana","status":"auto","t":"bg:1.4"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:1.5"}],"s":"gita:person/duryodhana","status":"auto","t":"bg:1.5"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:1.6"}],"s":"gita:person/duryodhana","status":"auto","t":"bg:1.6"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:1.7"}],"s":"gita:person/duryodhana","status":"auto","t":"bg:1.7"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:1.8"}],"s":"gita:person/duryodhana","status":"auto","t":"bg:1.8"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:1.9"}],"s":"gita:person/duryodhana","status":"auto","t":"bg:1.9"}
+{"basis":"derived","p":"ADDRESSES","props":{"turns":574},"prov":[{"locus":"bg:2.2"}],"s":"gita:person/krishna","status":"auto","t":"gita:person/arjuna"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:10.1"}],"s":"gita:person/krishna","status":"auto","t":"bg:10.1"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:10.10"}],"s":"gita:person/krishna","status":"auto","t":"bg:10.10"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:10.11"}],"s":"gita:person/krishna","status":"auto","t":"bg:10.11"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:10.19"}],"s":"gita:person/krishna","status":"auto","t":"bg:10.19"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:10.2"}],"s":"gita:person/krishna","status":"auto","t":"bg:10.2"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:10.20"}],"s":"gita:person/krishna","status":"auto","t":"bg:10.20"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:10.21"}],"s":"gita:person/krishna","status":"auto","t":"bg:10.21"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:10.22"}],"s":"gita:person/krishna","status":"auto","t":"bg:10.22"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:10.23"}],"s":"gita:person/krishna","status":"auto","t":"bg:10.23"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:10.24"}],"s":"gita:person/krishna","status":"auto","t":"bg:10.24"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:10.25"}],"s":"gita:person/krishna","status":"auto","t":"bg:10.25"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:10.26"}],"s":"gita:person/krishna","status":"auto","t":"bg:10.26"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:10.27"}],"s":"gita:person/krishna","status":"auto","t":"bg:10.27"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:10.28"}],"s":"gita:person/krishna","status":"auto","t":"bg:10.28"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:10.29"}],"s":"gita:person/krishna","status":"auto","t":"bg:10.29"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:10.3"}],"s":"gita:person/krishna","status":"auto","t":"bg:10.3"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:10.30"}],"s":"gita:person/krishna","status":"auto","t":"bg:10.30"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:10.31"}],"s":"gita:person/krishna","status":"auto","t":"bg:10.31"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:10.32"}],"s":"gita:person/krishna","status":"auto","t":"bg:10.32"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:10.33"}],"s":"gita:person/krishna","status":"auto","t":"bg:10.33"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:10.34"}],"s":"gita:person/krishna","status":"auto","t":"bg:10.34"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:10.35"}],"s":"gita:person/krishna","status":"auto","t":"bg:10.35"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:10.36"}],"s":"gita:person/krishna","status":"auto","t":"bg:10.36"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:10.37"}],"s":"gita:person/krishna","status":"auto","t":"bg:10.37"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:10.38"}],"s":"gita:person/krishna","status":"auto","t":"bg:10.38"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:10.39"}],"s":"gita:person/krishna","status":"auto","t":"bg:10.39"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:10.4"}],"s":"gita:person/krishna","status":"auto","t":"bg:10.4"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:10.40"}],"s":"gita:person/krishna","status":"auto","t":"bg:10.40"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:10.41"}],"s":"gita:person/krishna","status":"auto","t":"bg:10.41"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:10.42"}],"s":"gita:person/krishna","status":"auto","t":"bg:10.42"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:10.5"}],"s":"gita:person/krishna","status":"auto","t":"bg:10.5"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:10.6"}],"s":"gita:person/krishna","status":"auto","t":"bg:10.6"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:10.7"}],"s":"gita:person/krishna","status":"auto","t":"bg:10.7"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:10.8"}],"s":"gita:person/krishna","status":"auto","t":"bg:10.8"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:10.9"}],"s":"gita:person/krishna","status":"auto","t":"bg:10.9"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:11.32"}],"s":"gita:person/krishna","status":"auto","t":"bg:11.32"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:11.33"}],"s":"gita:person/krishna","status":"auto","t":"bg:11.33"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:11.34"}],"s":"gita:person/krishna","status":"auto","t":"bg:11.34"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:11.47"}],"s":"gita:person/krishna","status":"auto","t":"bg:11.47"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:11.48"}],"s":"gita:person/krishna","status":"auto","t":"bg:11.48"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:11.49"}],"s":"gita:person/krishna","status":"auto","t":"bg:11.49"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:11.5"}],"s":"gita:person/krishna","status":"auto","t":"bg:11.5"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:11.52"}],"s":"gita:person/krishna","status":"auto","t":"bg:11.52"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:11.53"}],"s":"gita:person/krishna","status":"auto","t":"bg:11.53"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:11.54"}],"s":"gita:person/krishna","status":"auto","t":"bg:11.54"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:11.55"}],"s":"gita:person/krishna","status":"auto","t":"bg:11.55"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:11.6"}],"s":"gita:person/krishna","status":"auto","t":"bg:11.6"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:11.7"}],"s":"gita:person/krishna","status":"auto","t":"bg:11.7"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:11.8"}],"s":"gita:person/krishna","status":"auto","t":"bg:11.8"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:12.10"}],"s":"gita:person/krishna","status":"auto","t":"bg:12.10"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:12.11"}],"s":"gita:person/krishna","status":"auto","t":"bg:12.11"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:12.12"}],"s":"gita:person/krishna","status":"auto","t":"bg:12.12"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:12.13"}],"s":"gita:person/krishna","status":"auto","t":"bg:12.13"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:12.14"}],"s":"gita:person/krishna","status":"auto","t":"bg:12.14"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:12.15"}],"s":"gita:person/krishna","status":"auto","t":"bg:12.15"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:12.16"}],"s":"gita:person/krishna","status":"auto","t":"bg:12.16"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:12.17"}],"s":"gita:person/krishna","status":"auto","t":"bg:12.17"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:12.18"}],"s":"gita:person/krishna","status":"auto","t":"bg:12.18"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:12.19"}],"s":"gita:person/krishna","status":"auto","t":"bg:12.19"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:12.2"}],"s":"gita:person/krishna","status":"auto","t":"bg:12.2"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:12.20"}],"s":"gita:person/krishna","status":"auto","t":"bg:12.20"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:12.3"}],"s":"gita:person/krishna","status":"auto","t":"bg:12.3"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:12.4"}],"s":"gita:person/krishna","status":"auto","t":"bg:12.4"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:12.5"}],"s":"gita:person/krishna","status":"auto","t":"bg:12.5"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:12.6"}],"s":"gita:person/krishna","status":"auto","t":"bg:12.6"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:12.7"}],"s":"gita:person/krishna","status":"auto","t":"bg:12.7"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:12.8"}],"s":"gita:person/krishna","status":"auto","t":"bg:12.8"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:12.9"}],"s":"gita:person/krishna","status":"auto","t":"bg:12.9"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:13.10"}],"s":"gita:person/krishna","status":"auto","t":"bg:13.10"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:13.11"}],"s":"gita:person/krishna","status":"auto","t":"bg:13.11"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:13.12"}],"s":"gita:person/krishna","status":"auto","t":"bg:13.12"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:13.13"}],"s":"gita:person/krishna","status":"auto","t":"bg:13.13"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:13.14"}],"s":"gita:person/krishna","status":"auto","t":"bg:13.14"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:13.15"}],"s":"gita:person/krishna","status":"auto","t":"bg:13.15"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:13.16"}],"s":"gita:person/krishna","status":"auto","t":"bg:13.16"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:13.17"}],"s":"gita:person/krishna","status":"auto","t":"bg:13.17"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:13.18"}],"s":"gita:person/krishna","status":"auto","t":"bg:13.18"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:13.19"}],"s":"gita:person/krishna","status":"auto","t":"bg:13.19"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:13.2"}],"s":"gita:person/krishna","status":"auto","t":"bg:13.2"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:13.20"}],"s":"gita:person/krishna","status":"auto","t":"bg:13.20"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:13.21"}],"s":"gita:person/krishna","status":"auto","t":"bg:13.21"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:13.22"}],"s":"gita:person/krishna","status":"auto","t":"bg:13.22"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:13.23"}],"s":"gita:person/krishna","status":"auto","t":"bg:13.23"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:13.24"}],"s":"gita:person/krishna","status":"auto","t":"bg:13.24"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:13.25"}],"s":"gita:person/krishna","status":"auto","t":"bg:13.25"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:13.26"}],"s":"gita:person/krishna","status":"auto","t":"bg:13.26"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:13.27"}],"s":"gita:person/krishna","status":"auto","t":"bg:13.27"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:13.28"}],"s":"gita:person/krishna","status":"auto","t":"bg:13.28"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:13.29"}],"s":"gita:person/krishna","status":"auto","t":"bg:13.29"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:13.3"}],"s":"gita:person/krishna","status":"auto","t":"bg:13.3"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:13.30"}],"s":"gita:person/krishna","status":"auto","t":"bg:13.30"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:13.31"}],"s":"gita:person/krishna","status":"auto","t":"bg:13.31"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:13.32"}],"s":"gita:person/krishna","status":"auto","t":"bg:13.32"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:13.33"}],"s":"gita:person/krishna","status":"auto","t":"bg:13.33"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:13.34"}],"s":"gita:person/krishna","status":"auto","t":"bg:13.34"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:13.35"}],"s":"gita:person/krishna","status":"auto","t":"bg:13.35"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:13.4"}],"s":"gita:person/krishna","status":"auto","t":"bg:13.4"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:13.5"}],"s":"gita:person/krishna","status":"auto","t":"bg:13.5"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:13.6"}],"s":"gita:person/krishna","status":"auto","t":"bg:13.6"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:13.7"}],"s":"gita:person/krishna","status":"auto","t":"bg:13.7"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:13.8"}],"s":"gita:person/krishna","status":"auto","t":"bg:13.8"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:13.9"}],"s":"gita:person/krishna","status":"auto","t":"bg:13.9"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:14.1"}],"s":"gita:person/krishna","status":"auto","t":"bg:14.1"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:14.10"}],"s":"gita:person/krishna","status":"auto","t":"bg:14.10"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:14.11"}],"s":"gita:person/krishna","status":"auto","t":"bg:14.11"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:14.12"}],"s":"gita:person/krishna","status":"auto","t":"bg:14.12"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:14.13"}],"s":"gita:person/krishna","status":"auto","t":"bg:14.13"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:14.14"}],"s":"gita:person/krishna","status":"auto","t":"bg:14.14"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:14.15"}],"s":"gita:person/krishna","status":"auto","t":"bg:14.15"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:14.16"}],"s":"gita:person/krishna","status":"auto","t":"bg:14.16"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:14.17"}],"s":"gita:person/krishna","status":"auto","t":"bg:14.17"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:14.18"}],"s":"gita:person/krishna","status":"auto","t":"bg:14.18"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:14.19"}],"s":"gita:person/krishna","status":"auto","t":"bg:14.19"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:14.2"}],"s":"gita:person/krishna","status":"auto","t":"bg:14.2"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:14.20"}],"s":"gita:person/krishna","status":"auto","t":"bg:14.20"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:14.22"}],"s":"gita:person/krishna","status":"auto","t":"bg:14.22"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:14.23"}],"s":"gita:person/krishna","status":"auto","t":"bg:14.23"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:14.24"}],"s":"gita:person/krishna","status":"auto","t":"bg:14.24"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:14.25"}],"s":"gita:person/krishna","status":"auto","t":"bg:14.25"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:14.26"}],"s":"gita:person/krishna","status":"auto","t":"bg:14.26"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:14.27"}],"s":"gita:person/krishna","status":"auto","t":"bg:14.27"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:14.3"}],"s":"gita:person/krishna","status":"auto","t":"bg:14.3"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:14.4"}],"s":"gita:person/krishna","status":"auto","t":"bg:14.4"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:14.5"}],"s":"gita:person/krishna","status":"auto","t":"bg:14.5"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:14.6"}],"s":"gita:person/krishna","status":"auto","t":"bg:14.6"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:14.7"}],"s":"gita:person/krishna","status":"auto","t":"bg:14.7"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:14.8"}],"s":"gita:person/krishna","status":"auto","t":"bg:14.8"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:14.9"}],"s":"gita:person/krishna","status":"auto","t":"bg:14.9"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:15.1"}],"s":"gita:person/krishna","status":"auto","t":"bg:15.1"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:15.10"}],"s":"gita:person/krishna","status":"auto","t":"bg:15.10"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:15.11"}],"s":"gita:person/krishna","status":"auto","t":"bg:15.11"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:15.12"}],"s":"gita:person/krishna","status":"auto","t":"bg:15.12"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:15.13"}],"s":"gita:person/krishna","status":"auto","t":"bg:15.13"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:15.14"}],"s":"gita:person/krishna","status":"auto","t":"bg:15.14"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:15.15"}],"s":"gita:person/krishna","status":"auto","t":"bg:15.15"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:15.16"}],"s":"gita:person/krishna","status":"auto","t":"bg:15.16"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:15.17"}],"s":"gita:person/krishna","status":"auto","t":"bg:15.17"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:15.18"}],"s":"gita:person/krishna","status":"auto","t":"bg:15.18"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:15.19"}],"s":"gita:person/krishna","status":"auto","t":"bg:15.19"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:15.2"}],"s":"gita:person/krishna","status":"auto","t":"bg:15.2"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:15.20"}],"s":"gita:person/krishna","status":"auto","t":"bg:15.20"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:15.3"}],"s":"gita:person/krishna","status":"auto","t":"bg:15.3"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:15.4"}],"s":"gita:person/krishna","status":"auto","t":"bg:15.4"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:15.5"}],"s":"gita:person/krishna","status":"auto","t":"bg:15.5"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:15.6"}],"s":"gita:person/krishna","status":"auto","t":"bg:15.6"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:15.7"}],"s":"gita:person/krishna","status":"auto","t":"bg:15.7"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:15.8"}],"s":"gita:person/krishna","status":"auto","t":"bg:15.8"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:15.9"}],"s":"gita:person/krishna","status":"auto","t":"bg:15.9"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:16.1"}],"s":"gita:person/krishna","status":"auto","t":"bg:16.1"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:16.10"}],"s":"gita:person/krishna","status":"auto","t":"bg:16.10"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:16.11"}],"s":"gita:person/krishna","status":"auto","t":"bg:16.11"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:16.12"}],"s":"gita:person/krishna","status":"auto","t":"bg:16.12"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:16.13"}],"s":"gita:person/krishna","status":"auto","t":"bg:16.13"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:16.14"}],"s":"gita:person/krishna","status":"auto","t":"bg:16.14"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:16.15"}],"s":"gita:person/krishna","status":"auto","t":"bg:16.15"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:16.16"}],"s":"gita:person/krishna","status":"auto","t":"bg:16.16"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:16.17"}],"s":"gita:person/krishna","status":"auto","t":"bg:16.17"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:16.18"}],"s":"gita:person/krishna","status":"auto","t":"bg:16.18"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:16.19"}],"s":"gita:person/krishna","status":"auto","t":"bg:16.19"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:16.2"}],"s":"gita:person/krishna","status":"auto","t":"bg:16.2"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:16.20"}],"s":"gita:person/krishna","status":"auto","t":"bg:16.20"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:16.21"}],"s":"gita:person/krishna","status":"auto","t":"bg:16.21"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:16.22"}],"s":"gita:person/krishna","status":"auto","t":"bg:16.22"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:16.23"}],"s":"gita:person/krishna","status":"auto","t":"bg:16.23"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:16.24"}],"s":"gita:person/krishna","status":"auto","t":"bg:16.24"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:16.3"}],"s":"gita:person/krishna","status":"auto","t":"bg:16.3"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:16.4"}],"s":"gita:person/krishna","status":"auto","t":"bg:16.4"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:16.5"}],"s":"gita:person/krishna","status":"auto","t":"bg:16.5"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:16.6"}],"s":"gita:person/krishna","status":"auto","t":"bg:16.6"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:16.7"}],"s":"gita:person/krishna","status":"auto","t":"bg:16.7"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:16.8"}],"s":"gita:person/krishna","status":"auto","t":"bg:16.8"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:16.9"}],"s":"gita:person/krishna","status":"auto","t":"bg:16.9"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:17.10"}],"s":"gita:person/krishna","status":"auto","t":"bg:17.10"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:17.11"}],"s":"gita:person/krishna","status":"auto","t":"bg:17.11"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:17.12"}],"s":"gita:person/krishna","status":"auto","t":"bg:17.12"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:17.13"}],"s":"gita:person/krishna","status":"auto","t":"bg:17.13"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:17.14"}],"s":"gita:person/krishna","status":"auto","t":"bg:17.14"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:17.15"}],"s":"gita:person/krishna","status":"auto","t":"bg:17.15"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:17.16"}],"s":"gita:person/krishna","status":"auto","t":"bg:17.16"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:17.17"}],"s":"gita:person/krishna","status":"auto","t":"bg:17.17"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:17.18"}],"s":"gita:person/krishna","status":"auto","t":"bg:17.18"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:17.19"}],"s":"gita:person/krishna","status":"auto","t":"bg:17.19"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:17.2"}],"s":"gita:person/krishna","status":"auto","t":"bg:17.2"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:17.20"}],"s":"gita:person/krishna","status":"auto","t":"bg:17.20"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:17.21"}],"s":"gita:person/krishna","status":"auto","t":"bg:17.21"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:17.22"}],"s":"gita:person/krishna","status":"auto","t":"bg:17.22"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:17.23"}],"s":"gita:person/krishna","status":"auto","t":"bg:17.23"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:17.24"}],"s":"gita:person/krishna","status":"auto","t":"bg:17.24"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:17.25"}],"s":"gita:person/krishna","status":"auto","t":"bg:17.25"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:17.26"}],"s":"gita:person/krishna","status":"auto","t":"bg:17.26"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:17.27"}],"s":"gita:person/krishna","status":"auto","t":"bg:17.27"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:17.28"}],"s":"gita:person/krishna","status":"auto","t":"bg:17.28"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:17.3"}],"s":"gita:person/krishna","status":"auto","t":"bg:17.3"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:17.4"}],"s":"gita:person/krishna","status":"auto","t":"bg:17.4"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:17.5"}],"s":"gita:person/krishna","status":"auto","t":"bg:17.5"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:17.6"}],"s":"gita:person/krishna","status":"auto","t":"bg:17.6"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:17.7"}],"s":"gita:person/krishna","status":"auto","t":"bg:17.7"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:17.8"}],"s":"gita:person/krishna","status":"auto","t":"bg:17.8"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:17.9"}],"s":"gita:person/krishna","status":"auto","t":"bg:17.9"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.10"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.10"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.11"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.11"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.12"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.12"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.13"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.13"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.14"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.14"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.15"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.15"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.16"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.16"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.17"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.17"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.18"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.18"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.19"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.19"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.2"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.2"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.20"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.20"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.21"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.21"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.22"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.22"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.23"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.23"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.24"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.24"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.25"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.25"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.26"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.26"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.27"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.27"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.28"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.28"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.29"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.29"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.3"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.3"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.30"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.30"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.31"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.31"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.32"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.32"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.33"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.33"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.34"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.34"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.35"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.35"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.36"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.36"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.37"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.37"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.38"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.38"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.39"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.39"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.4"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.4"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.40"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.40"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.41"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.41"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.42"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.42"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.43"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.43"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.44"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.44"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.45"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.45"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.46"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.46"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.47"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.47"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.48"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.48"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.49"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.49"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.5"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.5"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.50"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.50"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.51"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.51"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.52"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.52"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.53"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.53"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.54"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.54"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.55"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.55"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.56"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.56"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.57"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.57"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.58"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.58"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.59"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.59"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.6"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.6"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.60"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.60"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.61"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.61"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.62"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.62"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.63"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.63"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.64"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.64"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.65"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.65"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.66"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.66"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.67"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.67"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.68"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.68"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.69"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.69"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.7"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.7"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.70"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.70"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.71"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.71"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.72"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.72"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.8"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.8"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.9"}],"s":"gita:person/krishna","status":"auto","t":"bg:18.9"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.11"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.11"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.12"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.12"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.13"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.13"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.14"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.14"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.15"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.15"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.16"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.16"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.17"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.17"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.18"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.18"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.19"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.19"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.2"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.2"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.20"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.20"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.21"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.21"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.22"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.22"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.23"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.23"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.24"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.24"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.25"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.25"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.26"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.26"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.27"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.27"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.28"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.28"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.29"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.29"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.3"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.3"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.30"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.30"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.31"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.31"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.32"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.32"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.33"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.33"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.34"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.34"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.35"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.35"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.36"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.36"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.37"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.37"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.38"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.38"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.39"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.39"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.40"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.40"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.41"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.41"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.42"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.42"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.43"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.43"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.44"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.44"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.45"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.45"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.46"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.46"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.47"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.47"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.48"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.48"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.49"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.49"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.50"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.50"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.51"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.51"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.52"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.52"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.53"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.53"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.55"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.55"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.56"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.56"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.57"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.57"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.58"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.58"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.59"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.59"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.60"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.60"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.61"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.61"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.62"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.62"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.63"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.63"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.64"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.64"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.65"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.65"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.66"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.66"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.67"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.67"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.68"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.68"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.69"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.69"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.70"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.70"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.71"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.71"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.72"}],"s":"gita:person/krishna","status":"auto","t":"bg:2.72"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:3.10"}],"s":"gita:person/krishna","status":"auto","t":"bg:3.10"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:3.11"}],"s":"gita:person/krishna","status":"auto","t":"bg:3.11"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:3.12"}],"s":"gita:person/krishna","status":"auto","t":"bg:3.12"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:3.13"}],"s":"gita:person/krishna","status":"auto","t":"bg:3.13"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:3.14"}],"s":"gita:person/krishna","status":"auto","t":"bg:3.14"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:3.15"}],"s":"gita:person/krishna","status":"auto","t":"bg:3.15"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:3.16"}],"s":"gita:person/krishna","status":"auto","t":"bg:3.16"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:3.17"}],"s":"gita:person/krishna","status":"auto","t":"bg:3.17"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:3.18"}],"s":"gita:person/krishna","status":"auto","t":"bg:3.18"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:3.19"}],"s":"gita:person/krishna","status":"auto","t":"bg:3.19"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:3.20"}],"s":"gita:person/krishna","status":"auto","t":"bg:3.20"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:3.21"}],"s":"gita:person/krishna","status":"auto","t":"bg:3.21"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:3.22"}],"s":"gita:person/krishna","status":"auto","t":"bg:3.22"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:3.23"}],"s":"gita:person/krishna","status":"auto","t":"bg:3.23"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:3.24"}],"s":"gita:person/krishna","status":"auto","t":"bg:3.24"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:3.25"}],"s":"gita:person/krishna","status":"auto","t":"bg:3.25"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:3.26"}],"s":"gita:person/krishna","status":"auto","t":"bg:3.26"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:3.27"}],"s":"gita:person/krishna","status":"auto","t":"bg:3.27"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:3.28"}],"s":"gita:person/krishna","status":"auto","t":"bg:3.28"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:3.29"}],"s":"gita:person/krishna","status":"auto","t":"bg:3.29"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:3.3"}],"s":"gita:person/krishna","status":"auto","t":"bg:3.3"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:3.30"}],"s":"gita:person/krishna","status":"auto","t":"bg:3.30"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:3.31"}],"s":"gita:person/krishna","status":"auto","t":"bg:3.31"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:3.32"}],"s":"gita:person/krishna","status":"auto","t":"bg:3.32"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:3.33"}],"s":"gita:person/krishna","status":"auto","t":"bg:3.33"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:3.34"}],"s":"gita:person/krishna","status":"auto","t":"bg:3.34"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:3.35"}],"s":"gita:person/krishna","status":"auto","t":"bg:3.35"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:3.37"}],"s":"gita:person/krishna","status":"auto","t":"bg:3.37"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:3.38"}],"s":"gita:person/krishna","status":"auto","t":"bg:3.38"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:3.39"}],"s":"gita:person/krishna","status":"auto","t":"bg:3.39"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:3.4"}],"s":"gita:person/krishna","status":"auto","t":"bg:3.4"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:3.40"}],"s":"gita:person/krishna","status":"auto","t":"bg:3.40"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:3.41"}],"s":"gita:person/krishna","status":"auto","t":"bg:3.41"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:3.42"}],"s":"gita:person/krishna","status":"auto","t":"bg:3.42"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:3.43"}],"s":"gita:person/krishna","status":"auto","t":"bg:3.43"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:3.5"}],"s":"gita:person/krishna","status":"auto","t":"bg:3.5"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:3.6"}],"s":"gita:person/krishna","status":"auto","t":"bg:3.6"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:3.7"}],"s":"gita:person/krishna","status":"auto","t":"bg:3.7"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:3.8"}],"s":"gita:person/krishna","status":"auto","t":"bg:3.8"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:3.9"}],"s":"gita:person/krishna","status":"auto","t":"bg:3.9"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:4.1"}],"s":"gita:person/krishna","status":"auto","t":"bg:4.1"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:4.10"}],"s":"gita:person/krishna","status":"auto","t":"bg:4.10"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:4.11"}],"s":"gita:person/krishna","status":"auto","t":"bg:4.11"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:4.12"}],"s":"gita:person/krishna","status":"auto","t":"bg:4.12"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:4.13"}],"s":"gita:person/krishna","status":"auto","t":"bg:4.13"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:4.14"}],"s":"gita:person/krishna","status":"auto","t":"bg:4.14"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:4.15"}],"s":"gita:person/krishna","status":"auto","t":"bg:4.15"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:4.16"}],"s":"gita:person/krishna","status":"auto","t":"bg:4.16"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:4.17"}],"s":"gita:person/krishna","status":"auto","t":"bg:4.17"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:4.18"}],"s":"gita:person/krishna","status":"auto","t":"bg:4.18"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:4.19"}],"s":"gita:person/krishna","status":"auto","t":"bg:4.19"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:4.2"}],"s":"gita:person/krishna","status":"auto","t":"bg:4.2"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:4.20"}],"s":"gita:person/krishna","status":"auto","t":"bg:4.20"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:4.21"}],"s":"gita:person/krishna","status":"auto","t":"bg:4.21"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:4.22"}],"s":"gita:person/krishna","status":"auto","t":"bg:4.22"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:4.23"}],"s":"gita:person/krishna","status":"auto","t":"bg:4.23"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:4.24"}],"s":"gita:person/krishna","status":"auto","t":"bg:4.24"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:4.25"}],"s":"gita:person/krishna","status":"auto","t":"bg:4.25"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:4.26"}],"s":"gita:person/krishna","status":"auto","t":"bg:4.26"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:4.27"}],"s":"gita:person/krishna","status":"auto","t":"bg:4.27"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:4.28"}],"s":"gita:person/krishna","status":"auto","t":"bg:4.28"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:4.29"}],"s":"gita:person/krishna","status":"auto","t":"bg:4.29"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:4.3"}],"s":"gita:person/krishna","status":"auto","t":"bg:4.3"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:4.30"}],"s":"gita:person/krishna","status":"auto","t":"bg:4.30"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:4.31"}],"s":"gita:person/krishna","status":"auto","t":"bg:4.31"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:4.32"}],"s":"gita:person/krishna","status":"auto","t":"bg:4.32"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:4.33"}],"s":"gita:person/krishna","status":"auto","t":"bg:4.33"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:4.34"}],"s":"gita:person/krishna","status":"auto","t":"bg:4.34"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:4.35"}],"s":"gita:person/krishna","status":"auto","t":"bg:4.35"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:4.36"}],"s":"gita:person/krishna","status":"auto","t":"bg:4.36"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:4.37"}],"s":"gita:person/krishna","status":"auto","t":"bg:4.37"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:4.38"}],"s":"gita:person/krishna","status":"auto","t":"bg:4.38"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:4.39"}],"s":"gita:person/krishna","status":"auto","t":"bg:4.39"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:4.40"}],"s":"gita:person/krishna","status":"auto","t":"bg:4.40"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:4.41"}],"s":"gita:person/krishna","status":"auto","t":"bg:4.41"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:4.42"}],"s":"gita:person/krishna","status":"auto","t":"bg:4.42"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:4.5"}],"s":"gita:person/krishna","status":"auto","t":"bg:4.5"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:4.6"}],"s":"gita:person/krishna","status":"auto","t":"bg:4.6"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:4.7"}],"s":"gita:person/krishna","status":"auto","t":"bg:4.7"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:4.8"}],"s":"gita:person/krishna","status":"auto","t":"bg:4.8"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:4.9"}],"s":"gita:person/krishna","status":"auto","t":"bg:4.9"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:5.10"}],"s":"gita:person/krishna","status":"auto","t":"bg:5.10"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:5.11"}],"s":"gita:person/krishna","status":"auto","t":"bg:5.11"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:5.12"}],"s":"gita:person/krishna","status":"auto","t":"bg:5.12"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:5.13"}],"s":"gita:person/krishna","status":"auto","t":"bg:5.13"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:5.14"}],"s":"gita:person/krishna","status":"auto","t":"bg:5.14"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:5.15"}],"s":"gita:person/krishna","status":"auto","t":"bg:5.15"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:5.16"}],"s":"gita:person/krishna","status":"auto","t":"bg:5.16"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:5.17"}],"s":"gita:person/krishna","status":"auto","t":"bg:5.17"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:5.18"}],"s":"gita:person/krishna","status":"auto","t":"bg:5.18"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:5.19"}],"s":"gita:person/krishna","status":"auto","t":"bg:5.19"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:5.2"}],"s":"gita:person/krishna","status":"auto","t":"bg:5.2"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:5.20"}],"s":"gita:person/krishna","status":"auto","t":"bg:5.20"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:5.21"}],"s":"gita:person/krishna","status":"auto","t":"bg:5.21"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:5.22"}],"s":"gita:person/krishna","status":"auto","t":"bg:5.22"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:5.23"}],"s":"gita:person/krishna","status":"auto","t":"bg:5.23"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:5.24"}],"s":"gita:person/krishna","status":"auto","t":"bg:5.24"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:5.25"}],"s":"gita:person/krishna","status":"auto","t":"bg:5.25"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:5.26"}],"s":"gita:person/krishna","status":"auto","t":"bg:5.26"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:5.27"}],"s":"gita:person/krishna","status":"auto","t":"bg:5.27"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:5.28"}],"s":"gita:person/krishna","status":"auto","t":"bg:5.28"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:5.29"}],"s":"gita:person/krishna","status":"auto","t":"bg:5.29"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:5.3"}],"s":"gita:person/krishna","status":"auto","t":"bg:5.3"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:5.4"}],"s":"gita:person/krishna","status":"auto","t":"bg:5.4"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:5.5"}],"s":"gita:person/krishna","status":"auto","t":"bg:5.5"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:5.6"}],"s":"gita:person/krishna","status":"auto","t":"bg:5.6"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:5.7"}],"s":"gita:person/krishna","status":"auto","t":"bg:5.7"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:5.8"}],"s":"gita:person/krishna","status":"auto","t":"bg:5.8"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:5.9"}],"s":"gita:person/krishna","status":"auto","t":"bg:5.9"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:6.1"}],"s":"gita:person/krishna","status":"auto","t":"bg:6.1"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:6.10"}],"s":"gita:person/krishna","status":"auto","t":"bg:6.10"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:6.11"}],"s":"gita:person/krishna","status":"auto","t":"bg:6.11"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:6.12"}],"s":"gita:person/krishna","status":"auto","t":"bg:6.12"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:6.13"}],"s":"gita:person/krishna","status":"auto","t":"bg:6.13"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:6.14"}],"s":"gita:person/krishna","status":"auto","t":"bg:6.14"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:6.15"}],"s":"gita:person/krishna","status":"auto","t":"bg:6.15"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:6.16"}],"s":"gita:person/krishna","status":"auto","t":"bg:6.16"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:6.17"}],"s":"gita:person/krishna","status":"auto","t":"bg:6.17"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:6.18"}],"s":"gita:person/krishna","status":"auto","t":"bg:6.18"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:6.19"}],"s":"gita:person/krishna","status":"auto","t":"bg:6.19"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:6.2"}],"s":"gita:person/krishna","status":"auto","t":"bg:6.2"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:6.20"}],"s":"gita:person/krishna","status":"auto","t":"bg:6.20"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:6.21"}],"s":"gita:person/krishna","status":"auto","t":"bg:6.21"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:6.22"}],"s":"gita:person/krishna","status":"auto","t":"bg:6.22"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:6.23"}],"s":"gita:person/krishna","status":"auto","t":"bg:6.23"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:6.24"}],"s":"gita:person/krishna","status":"auto","t":"bg:6.24"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:6.25"}],"s":"gita:person/krishna","status":"auto","t":"bg:6.25"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:6.26"}],"s":"gita:person/krishna","status":"auto","t":"bg:6.26"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:6.27"}],"s":"gita:person/krishna","status":"auto","t":"bg:6.27"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:6.28"}],"s":"gita:person/krishna","status":"auto","t":"bg:6.28"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:6.29"}],"s":"gita:person/krishna","status":"auto","t":"bg:6.29"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:6.3"}],"s":"gita:person/krishna","status":"auto","t":"bg:6.3"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:6.30"}],"s":"gita:person/krishna","status":"auto","t":"bg:6.30"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:6.31"}],"s":"gita:person/krishna","status":"auto","t":"bg:6.31"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:6.32"}],"s":"gita:person/krishna","status":"auto","t":"bg:6.32"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:6.35"}],"s":"gita:person/krishna","status":"auto","t":"bg:6.35"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:6.36"}],"s":"gita:person/krishna","status":"auto","t":"bg:6.36"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:6.4"}],"s":"gita:person/krishna","status":"auto","t":"bg:6.4"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:6.40"}],"s":"gita:person/krishna","status":"auto","t":"bg:6.40"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:6.41"}],"s":"gita:person/krishna","status":"auto","t":"bg:6.41"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:6.42"}],"s":"gita:person/krishna","status":"auto","t":"bg:6.42"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:6.43"}],"s":"gita:person/krishna","status":"auto","t":"bg:6.43"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:6.44"}],"s":"gita:person/krishna","status":"auto","t":"bg:6.44"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:6.45"}],"s":"gita:person/krishna","status":"auto","t":"bg:6.45"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:6.46"}],"s":"gita:person/krishna","status":"auto","t":"bg:6.46"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:6.47"}],"s":"gita:person/krishna","status":"auto","t":"bg:6.47"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:6.5"}],"s":"gita:person/krishna","status":"auto","t":"bg:6.5"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:6.6"}],"s":"gita:person/krishna","status":"auto","t":"bg:6.6"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:6.7"}],"s":"gita:person/krishna","status":"auto","t":"bg:6.7"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:6.8"}],"s":"gita:person/krishna","status":"auto","t":"bg:6.8"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:6.9"}],"s":"gita:person/krishna","status":"auto","t":"bg:6.9"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:7.1"}],"s":"gita:person/krishna","status":"auto","t":"bg:7.1"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:7.10"}],"s":"gita:person/krishna","status":"auto","t":"bg:7.10"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:7.11"}],"s":"gita:person/krishna","status":"auto","t":"bg:7.11"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:7.12"}],"s":"gita:person/krishna","status":"auto","t":"bg:7.12"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:7.13"}],"s":"gita:person/krishna","status":"auto","t":"bg:7.13"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:7.14"}],"s":"gita:person/krishna","status":"auto","t":"bg:7.14"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:7.15"}],"s":"gita:person/krishna","status":"auto","t":"bg:7.15"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:7.16"}],"s":"gita:person/krishna","status":"auto","t":"bg:7.16"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:7.17"}],"s":"gita:person/krishna","status":"auto","t":"bg:7.17"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:7.18"}],"s":"gita:person/krishna","status":"auto","t":"bg:7.18"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:7.19"}],"s":"gita:person/krishna","status":"auto","t":"bg:7.19"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:7.2"}],"s":"gita:person/krishna","status":"auto","t":"bg:7.2"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:7.20"}],"s":"gita:person/krishna","status":"auto","t":"bg:7.20"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:7.21"}],"s":"gita:person/krishna","status":"auto","t":"bg:7.21"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:7.22"}],"s":"gita:person/krishna","status":"auto","t":"bg:7.22"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:7.23"}],"s":"gita:person/krishna","status":"auto","t":"bg:7.23"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:7.24"}],"s":"gita:person/krishna","status":"auto","t":"bg:7.24"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:7.25"}],"s":"gita:person/krishna","status":"auto","t":"bg:7.25"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:7.26"}],"s":"gita:person/krishna","status":"auto","t":"bg:7.26"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:7.27"}],"s":"gita:person/krishna","status":"auto","t":"bg:7.27"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:7.28"}],"s":"gita:person/krishna","status":"auto","t":"bg:7.28"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:7.29"}],"s":"gita:person/krishna","status":"auto","t":"bg:7.29"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:7.3"}],"s":"gita:person/krishna","status":"auto","t":"bg:7.3"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:7.30"}],"s":"gita:person/krishna","status":"auto","t":"bg:7.30"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:7.4"}],"s":"gita:person/krishna","status":"auto","t":"bg:7.4"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:7.5"}],"s":"gita:person/krishna","status":"auto","t":"bg:7.5"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:7.6"}],"s":"gita:person/krishna","status":"auto","t":"bg:7.6"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:7.7"}],"s":"gita:person/krishna","status":"auto","t":"bg:7.7"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:7.8"}],"s":"gita:person/krishna","status":"auto","t":"bg:7.8"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:7.9"}],"s":"gita:person/krishna","status":"auto","t":"bg:7.9"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:8.10"}],"s":"gita:person/krishna","status":"auto","t":"bg:8.10"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:8.11"}],"s":"gita:person/krishna","status":"auto","t":"bg:8.11"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:8.12"}],"s":"gita:person/krishna","status":"auto","t":"bg:8.12"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:8.13"}],"s":"gita:person/krishna","status":"auto","t":"bg:8.13"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:8.14"}],"s":"gita:person/krishna","status":"auto","t":"bg:8.14"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:8.15"}],"s":"gita:person/krishna","status":"auto","t":"bg:8.15"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:8.16"}],"s":"gita:person/krishna","status":"auto","t":"bg:8.16"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:8.17"}],"s":"gita:person/krishna","status":"auto","t":"bg:8.17"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:8.18"}],"s":"gita:person/krishna","status":"auto","t":"bg:8.18"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:8.19"}],"s":"gita:person/krishna","status":"auto","t":"bg:8.19"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:8.20"}],"s":"gita:person/krishna","status":"auto","t":"bg:8.20"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:8.21"}],"s":"gita:person/krishna","status":"auto","t":"bg:8.21"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:8.22"}],"s":"gita:person/krishna","status":"auto","t":"bg:8.22"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:8.23"}],"s":"gita:person/krishna","status":"auto","t":"bg:8.23"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:8.24"}],"s":"gita:person/krishna","status":"auto","t":"bg:8.24"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:8.25"}],"s":"gita:person/krishna","status":"auto","t":"bg:8.25"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:8.26"}],"s":"gita:person/krishna","status":"auto","t":"bg:8.26"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:8.27"}],"s":"gita:person/krishna","status":"auto","t":"bg:8.27"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:8.28"}],"s":"gita:person/krishna","status":"auto","t":"bg:8.28"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:8.3"}],"s":"gita:person/krishna","status":"auto","t":"bg:8.3"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:8.4"}],"s":"gita:person/krishna","status":"auto","t":"bg:8.4"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:8.5"}],"s":"gita:person/krishna","status":"auto","t":"bg:8.5"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:8.6"}],"s":"gita:person/krishna","status":"auto","t":"bg:8.6"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:8.7"}],"s":"gita:person/krishna","status":"auto","t":"bg:8.7"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:8.8"}],"s":"gita:person/krishna","status":"auto","t":"bg:8.8"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:8.9"}],"s":"gita:person/krishna","status":"auto","t":"bg:8.9"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:9.1"}],"s":"gita:person/krishna","status":"auto","t":"bg:9.1"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:9.10"}],"s":"gita:person/krishna","status":"auto","t":"bg:9.10"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:9.11"}],"s":"gita:person/krishna","status":"auto","t":"bg:9.11"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:9.12"}],"s":"gita:person/krishna","status":"auto","t":"bg:9.12"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:9.13"}],"s":"gita:person/krishna","status":"auto","t":"bg:9.13"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:9.14"}],"s":"gita:person/krishna","status":"auto","t":"bg:9.14"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:9.15"}],"s":"gita:person/krishna","status":"auto","t":"bg:9.15"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:9.16"}],"s":"gita:person/krishna","status":"auto","t":"bg:9.16"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:9.17"}],"s":"gita:person/krishna","status":"auto","t":"bg:9.17"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:9.18"}],"s":"gita:person/krishna","status":"auto","t":"bg:9.18"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:9.19"}],"s":"gita:person/krishna","status":"auto","t":"bg:9.19"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:9.2"}],"s":"gita:person/krishna","status":"auto","t":"bg:9.2"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:9.20"}],"s":"gita:person/krishna","status":"auto","t":"bg:9.20"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:9.21"}],"s":"gita:person/krishna","status":"auto","t":"bg:9.21"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:9.22"}],"s":"gita:person/krishna","status":"auto","t":"bg:9.22"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:9.23"}],"s":"gita:person/krishna","status":"auto","t":"bg:9.23"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:9.24"}],"s":"gita:person/krishna","status":"auto","t":"bg:9.24"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:9.25"}],"s":"gita:person/krishna","status":"auto","t":"bg:9.25"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:9.26"}],"s":"gita:person/krishna","status":"auto","t":"bg:9.26"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:9.27"}],"s":"gita:person/krishna","status":"auto","t":"bg:9.27"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:9.28"}],"s":"gita:person/krishna","status":"auto","t":"bg:9.28"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:9.29"}],"s":"gita:person/krishna","status":"auto","t":"bg:9.29"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:9.3"}],"s":"gita:person/krishna","status":"auto","t":"bg:9.3"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:9.30"}],"s":"gita:person/krishna","status":"auto","t":"bg:9.30"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:9.31"}],"s":"gita:person/krishna","status":"auto","t":"bg:9.31"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:9.32"}],"s":"gita:person/krishna","status":"auto","t":"bg:9.32"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:9.33"}],"s":"gita:person/krishna","status":"auto","t":"bg:9.33"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:9.34"}],"s":"gita:person/krishna","status":"auto","t":"bg:9.34"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:9.4"}],"s":"gita:person/krishna","status":"auto","t":"bg:9.4"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:9.5"}],"s":"gita:person/krishna","status":"auto","t":"bg:9.5"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:9.6"}],"s":"gita:person/krishna","status":"auto","t":"bg:9.6"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:9.7"}],"s":"gita:person/krishna","status":"auto","t":"bg:9.7"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:9.8"}],"s":"gita:person/krishna","status":"auto","t":"bg:9.8"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:9.9"}],"s":"gita:person/krishna","status":"auto","t":"bg:9.9"}
+{"basis":"derived","p":"ADDRESSES","props":{"turns":31},"prov":[{"locus":"bg:1.2"}],"s":"gita:person/sanjaya","status":"auto","t":"gita:person/dhritarashtra"}
+{"basis":"text","p":"NARRATED","prov":[{"locus":"bg:1.10"}],"s":"gita:person/sanjaya","status":"auto","t":"bg:1.10"}
+{"basis":"text","p":"NARRATED","prov":[{"locus":"bg:1.11"}],"s":"gita:person/sanjaya","status":"auto","t":"bg:1.11"}
+{"basis":"text","p":"NARRATED","prov":[{"locus":"bg:1.21"}],"s":"gita:person/sanjaya","status":"auto","t":"bg:1.21"}
+{"basis":"text","p":"NARRATED","prov":[{"locus":"bg:1.3"}],"s":"gita:person/sanjaya","status":"auto","t":"bg:1.3"}
+{"basis":"text","p":"NARRATED","prov":[{"locus":"bg:1.4"}],"s":"gita:person/sanjaya","status":"auto","t":"bg:1.4"}
+{"basis":"text","p":"NARRATED","prov":[{"locus":"bg:1.5"}],"s":"gita:person/sanjaya","status":"auto","t":"bg:1.5"}
+{"basis":"text","p":"NARRATED","prov":[{"locus":"bg:1.6"}],"s":"gita:person/sanjaya","status":"auto","t":"bg:1.6"}
+{"basis":"text","p":"NARRATED","prov":[{"locus":"bg:1.7"}],"s":"gita:person/sanjaya","status":"auto","t":"bg:1.7"}
+{"basis":"text","p":"NARRATED","prov":[{"locus":"bg:1.8"}],"s":"gita:person/sanjaya","status":"auto","t":"bg:1.8"}
+{"basis":"text","p":"NARRATED","prov":[{"locus":"bg:1.9"}],"s":"gita:person/sanjaya","status":"auto","t":"bg:1.9"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:1.12"}],"s":"gita:person/sanjaya","status":"auto","t":"bg:1.12"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:1.13"}],"s":"gita:person/sanjaya","status":"auto","t":"bg:1.13"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:1.14"}],"s":"gita:person/sanjaya","status":"auto","t":"bg:1.14"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:1.15"}],"s":"gita:person/sanjaya","status":"auto","t":"bg:1.15"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:1.16"}],"s":"gita:person/sanjaya","status":"auto","t":"bg:1.16"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:1.17"}],"s":"gita:person/sanjaya","status":"auto","t":"bg:1.17"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:1.18"}],"s":"gita:person/sanjaya","status":"auto","t":"bg:1.18"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:1.19"}],"s":"gita:person/sanjaya","status":"auto","t":"bg:1.19"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:1.2"}],"s":"gita:person/sanjaya","status":"auto","t":"bg:1.2"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:1.20"}],"s":"gita:person/sanjaya","status":"auto","t":"bg:1.20"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:1.24"}],"s":"gita:person/sanjaya","status":"auto","t":"bg:1.24"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:1.25"}],"s":"gita:person/sanjaya","status":"auto","t":"bg:1.25"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:1.26"}],"s":"gita:person/sanjaya","status":"auto","t":"bg:1.26"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:1.27"}],"s":"gita:person/sanjaya","status":"auto","t":"bg:1.27"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:1.47"}],"s":"gita:person/sanjaya","status":"auto","t":"bg:1.47"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:11.10"}],"s":"gita:person/sanjaya","status":"auto","t":"bg:11.10"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:11.11"}],"s":"gita:person/sanjaya","status":"auto","t":"bg:11.11"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:11.12"}],"s":"gita:person/sanjaya","status":"auto","t":"bg:11.12"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:11.13"}],"s":"gita:person/sanjaya","status":"auto","t":"bg:11.13"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:11.14"}],"s":"gita:person/sanjaya","status":"auto","t":"bg:11.14"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:11.35"}],"s":"gita:person/sanjaya","status":"auto","t":"bg:11.35"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:11.50"}],"s":"gita:person/sanjaya","status":"auto","t":"bg:11.50"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:11.9"}],"s":"gita:person/sanjaya","status":"auto","t":"bg:11.9"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.74"}],"s":"gita:person/sanjaya","status":"auto","t":"bg:18.74"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.75"}],"s":"gita:person/sanjaya","status":"auto","t":"bg:18.75"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.76"}],"s":"gita:person/sanjaya","status":"auto","t":"bg:18.76"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.77"}],"s":"gita:person/sanjaya","status":"auto","t":"bg:18.77"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:18.78"}],"s":"gita:person/sanjaya","status":"auto","t":"bg:18.78"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.1"}],"s":"gita:person/sanjaya","status":"auto","t":"bg:2.1"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.10"}],"s":"gita:person/sanjaya","status":"auto","t":"bg:2.10"}
+{"basis":"text","p":"SPOKE","prov":[{"locus":"bg:2.9"}],"s":"gita:person/sanjaya","status":"auto","t":"bg:2.9"}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":1},"prov":[{"locus":"bg:1.1"},{"locus":"bg:1.40"},{"locus":"bg:1.41"}],"s":"gita:text/adhyaya-1","status":"auto","t":"gita:concept/dharma","why":"Curated (GitaGraph): this chapter expounds Dharma."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":1},"prov":[{"locus":"bg:10.7"},{"locus":"bg:10.16"},{"locus":"bg:10.18"}],"s":"gita:text/adhyaya-10","status":"auto","t":"gita:concept/vibhuti","why":"Curated (GitaGraph): this chapter expounds Vibhūti."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":2},"prov":[{"locus":"bg:11.25"},{"locus":"bg:11.32"}],"s":"gita:text/adhyaya-11","status":"auto","t":"gita:concept/kala","why":"Curated (GitaGraph): this chapter expounds Kāla."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":1},"prov":[{"locus":"bg:11.3"},{"locus":"bg:11.5"},{"locus":"bg:11.8"}],"s":"gita:text/adhyaya-11","status":"auto","t":"gita:concept/vishvarupa","why":"Curated (GitaGraph): this chapter expounds Viśvarūpa."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":3},"prov":[{"locus":"bg:12.9"},{"locus":"bg:12.10"},{"locus":"bg:12.12"}],"s":"gita:text/adhyaya-12","status":"auto","t":"gita:concept/abhyasa","why":"Curated (GitaGraph): this chapter expounds Abhyāsa."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":2},"prov":[{"locus":"bg:12.1"},{"locus":"bg:12.13"},{"locus":"bg:12.14"}],"s":"gita:text/adhyaya-12","status":"auto","t":"gita:concept/bhakti","why":"Curated (GitaGraph): this chapter expounds Bhakti."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":1},"prov":[{"locus":"bg:12.2"},{"locus":"bg:12.6"},{"locus":"bg:12.7"}],"s":"gita:text/adhyaya-12","status":"auto","t":"gita:concept/bhakti-yoga","why":"Curated (GitaGraph): this chapter expounds Bhaktiyoga."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":4},"prov":[{"locus":"bg:13.1"},{"locus":"bg:13.3"},{"locus":"bg:13.8"}],"s":"gita:text/adhyaya-13","status":"auto","t":"gita:concept/jnana","why":"Curated (GitaGraph): this chapter expounds Jñāna."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":1},"prov":[{"locus":"bg:13.1"},{"locus":"bg:13.2"},{"locus":"bg:13.3"}],"s":"gita:text/adhyaya-13","status":"auto","t":"gita:concept/kshetra","why":"Curated (GitaGraph): this chapter expounds Kṣetra-kṣetrajña."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":2},"prov":[{"locus":"bg:13.1"},{"locus":"bg:13.20"},{"locus":"bg:13.21"}],"s":"gita:text/adhyaya-13","status":"auto","t":"gita:concept/prakriti","why":"Curated (GitaGraph): this chapter expounds Prakṛti."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":3},"prov":[{"locus":"bg:13.1"},{"locus":"bg:13.20"},{"locus":"bg:13.21"}],"s":"gita:text/adhyaya-13","status":"auto","t":"gita:concept/purusha","why":"Curated (GitaGraph): this chapter expounds Puruṣa."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":1},"prov":[{"locus":"bg:14.5"},{"locus":"bg:14.18"},{"locus":"bg:14.19"}],"s":"gita:text/adhyaya-14","status":"auto","t":"gita:concept/gunas","why":"Curated (GitaGraph): this chapter expounds Triguṇa."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":5},"prov":[{"locus":"bg:14.20"},{"locus":"bg:14.22"},{"locus":"bg:14.23"}],"s":"gita:text/adhyaya-14","status":"auto","t":"gita:concept/gunatita","why":"Curated (GitaGraph): this chapter expounds Guṇātīta."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":3},"prov":[{"locus":"bg:14.5"},{"locus":"bg:14.7"},{"locus":"bg:14.9"}],"s":"gita:text/adhyaya-14","status":"auto","t":"gita:concept/rajas","why":"Curated (GitaGraph): this chapter expounds Rajas."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":2},"prov":[{"locus":"bg:14.5"},{"locus":"bg:14.6"},{"locus":"bg:14.9"}],"s":"gita:text/adhyaya-14","status":"auto","t":"gita:concept/sattva","why":"Curated (GitaGraph): this chapter expounds Sattva."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":4},"prov":[{"locus":"bg:14.5"},{"locus":"bg:14.8"},{"locus":"bg:14.9"}],"s":"gita:text/adhyaya-14","status":"auto","t":"gita:concept/tamas","why":"Curated (GitaGraph): this chapter expounds Tamas."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":3},"prov":[{"locus":"bg:15.17"}],"s":"gita:text/adhyaya-15","status":"auto","t":"gita:concept/paramatman","why":"Curated (GitaGraph): this chapter expounds Paramātman."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":1},"prov":[{"locus":"bg:15.16"},{"locus":"bg:15.17"},{"locus":"bg:15.18"}],"s":"gita:text/adhyaya-15","status":"auto","t":"gita:concept/purushottama","why":"Curated (GitaGraph): this chapter expounds Puruṣottama."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":2},"prov":[{"locus":"bg:15.1"},{"locus":"bg:15.2"},{"locus":"bg:15.3"}],"s":"gita:text/adhyaya-15","status":"auto","t":"gita:concept/samsara","why":"Curated (GitaGraph): this chapter expounds Saṃsāra."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":2},"prov":[{"locus":"bg:16.4"},{"locus":"bg:16.5"},{"locus":"bg:16.6"}],"s":"gita:text/adhyaya-16","status":"auto","t":"gita:concept/asuri-sampat","why":"Curated (GitaGraph): this chapter expounds Āsurī sampat."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":1},"prov":[{"locus":"bg:16.1"},{"locus":"bg:16.2"},{"locus":"bg:16.3"}],"s":"gita:text/adhyaya-16","status":"auto","t":"gita:concept/daivi-sampat","why":"Curated (GitaGraph): this chapter expounds Daivī sampat."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":3},"prov":[{"locus":"bg:17.7"},{"locus":"bg:17.20"},{"locus":"bg:17.21"}],"s":"gita:text/adhyaya-17","status":"auto","t":"gita:concept/dana","why":"Curated (GitaGraph): this chapter expounds Dāna."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":4},"prov":[{"locus":"bg:17.23"},{"locus":"bg:17.24"}],"s":"gita:text/adhyaya-17","status":"auto","t":"gita:concept/om","why":"Curated (GitaGraph): this chapter expounds Oṃ."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":1},"prov":[{"locus":"bg:17.2"},{"locus":"bg:17.3"},{"locus":"bg:17.4"}],"s":"gita:text/adhyaya-17","status":"auto","t":"gita:concept/shraddha-traya","why":"Curated (GitaGraph): this chapter expounds Śraddhātraya."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":2},"prov":[{"locus":"bg:17.5"},{"locus":"bg:17.14"},{"locus":"bg:17.15"}],"s":"gita:text/adhyaya-17","status":"auto","t":"gita:concept/tapas","why":"Curated (GitaGraph): this chapter expounds Tapas."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":5},"prov":[{"locus":"bg:18.23"},{"locus":"bg:18.25"},{"locus":"bg:18.30"}],"s":"gita:text/adhyaya-18","status":"auto","t":"gita:concept/moksha","why":"Curated (GitaGraph): this chapter expounds Mokṣa."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":2},"prov":[{"locus":"bg:18.1"},{"locus":"bg:18.2"},{"locus":"bg:18.7"}],"s":"gita:text/adhyaya-18","status":"auto","t":"gita:concept/sannyasa","why":"Curated (GitaGraph): this chapter expounds Saṃnyāsa."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":4},"prov":[{"locus":"bg:18.62"},{"locus":"bg:18.66"}],"s":"gita:text/adhyaya-18","status":"auto","t":"gita:concept/sharanagati","why":"Curated (GitaGraph): this chapter expounds Śaraṇāgati."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":3},"prov":[{"locus":"bg:18.41"},{"locus":"bg:18.42"},{"locus":"bg:18.43"}],"s":"gita:text/adhyaya-18","status":"auto","t":"gita:concept/svabhava","why":"Curated (GitaGraph): this chapter expounds Svabhāva."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":1},"prov":[{"locus":"bg:18.1"},{"locus":"bg:18.2"},{"locus":"bg:18.4"}],"s":"gita:text/adhyaya-18","status":"auto","t":"gita:concept/tyaga","why":"Curated (GitaGraph): this chapter expounds Tyāga."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":1},"prov":[{"locus":"bg:2.16"},{"locus":"bg:2.17"},{"locus":"bg:2.18"}],"s":"gita:text/adhyaya-2","status":"auto","t":"gita:concept/atman","why":"Curated (GitaGraph): this chapter expounds Ātman."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":3},"prov":[{"locus":"bg:2.43"},{"locus":"bg:2.47"},{"locus":"bg:2.48"}],"s":"gita:text/adhyaya-2","status":"auto","t":"gita:concept/nishkama-karma","why":"Curated (GitaGraph): this chapter expounds Niṣkāma karma."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":5},"prov":[{"locus":"bg:2.15"},{"locus":"bg:2.38"},{"locus":"bg:2.48"}],"s":"gita:text/adhyaya-2","status":"auto","t":"gita:concept/samatva","why":"Curated (GitaGraph): this chapter expounds Samatva."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":2},"prov":[{"locus":"bg:2.39"}],"s":"gita:text/adhyaya-2","status":"auto","t":"gita:concept/sankhya","why":"Curated (GitaGraph): this chapter expounds Sāṃkhya."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":4},"prov":[{"locus":"bg:2.54"},{"locus":"bg:2.55"},{"locus":"bg:2.56"}],"s":"gita:text/adhyaya-2","status":"auto","t":"gita:concept/sthitaprajna","why":"Curated (GitaGraph): this chapter expounds Sthitaprajña."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":1},"prov":[{"locus":"bg:3.3"},{"locus":"bg:3.7"},{"locus":"bg:3.8"}],"s":"gita:text/adhyaya-3","status":"auto","t":"gita:concept/karma-yoga","why":"Curated (GitaGraph): this chapter expounds Karmayoga."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":3},"prov":[{"locus":"bg:3.20"},{"locus":"bg:3.21"},{"locus":"bg:3.25"}],"s":"gita:text/adhyaya-3","status":"auto","t":"gita:concept/lokasangraha","why":"Curated (GitaGraph): this chapter expounds Lokasaṅgraha."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":4},"prov":[{"locus":"bg:3.35"}],"s":"gita:text/adhyaya-3","status":"auto","t":"gita:concept/svadharma","why":"Curated (GitaGraph): this chapter expounds Svadharma."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":2},"prov":[{"locus":"bg:3.9"},{"locus":"bg:3.10"},{"locus":"bg:3.12"}],"s":"gita:text/adhyaya-3","status":"auto","t":"gita:concept/yajna","why":"Curated (GitaGraph): this chapter expounds Yajña."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":2},"prov":[{"locus":"bg:4.16"},{"locus":"bg:4.17"},{"locus":"bg:4.18"}],"s":"gita:text/adhyaya-4","status":"auto","t":"gita:concept/akarma","why":"Curated (GitaGraph): this chapter expounds Akarma."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":1},"prov":[{"locus":"bg:4.5"},{"locus":"bg:4.6"},{"locus":"bg:4.7"}],"s":"gita:text/adhyaya-4","status":"auto","t":"gita:concept/avatara","why":"Curated (GitaGraph): this chapter expounds Avatāra."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":4},"prov":[{"locus":"bg:4.33"},{"locus":"bg:4.34"},{"locus":"bg:4.35"}],"s":"gita:text/adhyaya-4","status":"auto","t":"gita:concept/jnana-yoga","why":"Curated (GitaGraph): this chapter expounds Jñānayoga."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":3},"prov":[{"locus":"bg:4.23"},{"locus":"bg:4.24"},{"locus":"bg:4.25"}],"s":"gita:text/adhyaya-4","status":"auto","t":"gita:concept/yajna","why":"Curated (GitaGraph): this chapter expounds Yajña."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":2},"prov":[{"locus":"bg:5.2"}],"s":"gita:text/adhyaya-5","status":"auto","t":"gita:concept/karma-yoga","why":"Curated (GitaGraph): this chapter expounds Karmayoga."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":3},"prov":[{"locus":"bg:5.24"},{"locus":"bg:5.25"},{"locus":"bg:5.26"}],"s":"gita:text/adhyaya-5","status":"auto","t":"gita:concept/nirvana","why":"Curated (GitaGraph): this chapter expounds Nirvāṇa."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":1},"prov":[{"locus":"bg:5.1"},{"locus":"bg:5.2"},{"locus":"bg:5.3"}],"s":"gita:text/adhyaya-5","status":"auto","t":"gita:concept/sannyasa","why":"Curated (GitaGraph): this chapter expounds Saṃnyāsa."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":2},"prov":[{"locus":"bg:6.35"},{"locus":"bg:6.44"}],"s":"gita:text/adhyaya-6","status":"auto","t":"gita:concept/abhyasa","why":"Curated (GitaGraph): this chapter expounds Abhyāsa."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":1},"prov":[{"locus":"bg:6.10"},{"locus":"bg:6.11"},{"locus":"bg:6.12"}],"s":"gita:text/adhyaya-6","status":"auto","t":"gita:concept/dhyana","why":"Curated (GitaGraph): this chapter expounds Dhyāna."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":4},"prov":[{"locus":"bg:6.5"},{"locus":"bg:6.6"},{"locus":"bg:6.7"}],"s":"gita:text/adhyaya-6","status":"auto","t":"gita:concept/manas","why":"Curated (GitaGraph): this chapter expounds Manas."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":3},"prov":[{"locus":"bg:6.35"}],"s":"gita:text/adhyaya-6","status":"auto","t":"gita:concept/vairagya","why":"Curated (GitaGraph): this chapter expounds Vairāgya."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":5},"prov":[{"locus":"bg:6.16"},{"locus":"bg:6.17"}],"s":"gita:text/adhyaya-6","status":"auto","t":"gita:concept/yukta","why":"Curated (GitaGraph): this chapter expounds Yuktāhāravihāra."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":1},"prov":[{"locus":"bg:7.2"},{"locus":"bg:7.15"},{"locus":"bg:7.16"}],"s":"gita:text/adhyaya-7","status":"auto","t":"gita:concept/jnana","why":"Curated (GitaGraph): this chapter expounds Jñāna."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":4},"prov":[{"locus":"bg:7.14"},{"locus":"bg:7.15"},{"locus":"bg:7.25"}],"s":"gita:text/adhyaya-7","status":"auto","t":"gita:concept/maya","why":"Curated (GitaGraph): this chapter expounds Māyā."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":3},"prov":[{"locus":"bg:7.4"},{"locus":"bg:7.5"},{"locus":"bg:7.20"}],"s":"gita:text/adhyaya-7","status":"auto","t":"gita:concept/prakriti","why":"Curated (GitaGraph): this chapter expounds Prakṛti."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":2},"prov":[{"locus":"bg:7.2"}],"s":"gita:text/adhyaya-7","status":"auto","t":"gita:concept/vijnana","why":"Curated (GitaGraph): this chapter expounds Vijñāna."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":4},"prov":[{"locus":"bg:8.1"},{"locus":"bg:8.3"}],"s":"gita:text/adhyaya-8","status":"auto","t":"gita:concept/adhyatma","why":"Curated (GitaGraph): this chapter expounds Adhyātma."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":1},"prov":[{"locus":"bg:8.3"},{"locus":"bg:8.11"},{"locus":"bg:8.13"}],"s":"gita:text/adhyaya-8","status":"auto","t":"gita:concept/akshara","why":"Curated (GitaGraph): this chapter expounds Akṣara."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":3},"prov":[{"locus":"bg:8.1"},{"locus":"bg:8.3"},{"locus":"bg:8.11"}],"s":"gita:text/adhyaya-8","status":"auto","t":"gita:concept/brahman","why":"Curated (GitaGraph): this chapter expounds Brahman."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":2},"prov":[{"locus":"bg:8.2"},{"locus":"bg:8.5"},{"locus":"bg:8.6"}],"s":"gita:text/adhyaya-8","status":"auto","t":"gita:concept/smarana","why":"Curated (GitaGraph): this chapter expounds Smaraṇa."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":2},"prov":[{"locus":"bg:9.13"},{"locus":"bg:9.22"},{"locus":"bg:9.30"}],"s":"gita:text/adhyaya-9","status":"auto","t":"gita:concept/ananya-bhakti","why":"Curated (GitaGraph): this chapter expounds Ananya bhakti."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":1},"prov":[{"locus":"bg:9.14"},{"locus":"bg:9.23"},{"locus":"bg:9.26"}],"s":"gita:text/adhyaya-9","status":"auto","t":"gita:concept/bhakti","why":"Curated (GitaGraph): this chapter expounds Bhakti."}
+{"basis":"editorial","p":"EXPOUNDS","props":{"prov_method":"co-linked-verses","rank":3},"prov":[{"locus":"bg:9.1"}],"s":"gita:text/adhyaya-9","status":"auto","t":"gita:concept/vijnana","why":"Curated (GitaGraph): this chapter expounds Vijñāna."}

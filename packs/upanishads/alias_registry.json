@@ -1,0 +1,1800 @@
+{
+  "contract": "visvarupa.aliases/1",
+  "entities": [
+    {
+      "aliases": [
+        {
+          "a": "fearlessness",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/abhaya",
+      "kind": "concept",
+      "label": "Abhaya",
+      "sa": "अभय"
+    },
+    {
+      "aliases": [
+        {
+          "a": "conceit",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/abhimana",
+      "kind": "concept",
+      "label": "Abhimāna",
+      "sa": "अभिमान"
+    },
+    {
+      "aliases": [
+        {
+          "a": "guru",
+          "lang": "sa",
+          "t": "name"
+        },
+        {
+          "a": "the qualified teacher",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/acharya",
+      "kind": "concept",
+      "label": "Ācārya",
+      "sa": "आचार्य"
+    },
+    {
+      "aliases": [
+        {
+          "a": "the imperishable",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/akshara",
+      "kind": "concept",
+      "label": "Akṣara",
+      "sa": "अक्षर"
+    },
+    {
+      "aliases": [
+        {
+          "a": "immortality",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/amrta",
+      "kind": "concept",
+      "label": "Amṛtatva",
+      "sa": "अमृतत्व"
+    },
+    {
+      "aliases": [
+        {
+          "a": "bliss",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/ananda",
+      "kind": "concept",
+      "label": "Ānanda",
+      "sa": "आनन्द"
+    },
+    {
+      "aliases": [
+        {
+          "a": "food, the body",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/anna",
+      "kind": "concept",
+      "label": "Anna",
+      "sa": "अन्न"
+    },
+    {
+      "aliases": [
+        {
+          "a": "untruth",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/anrta",
+      "kind": "concept",
+      "label": "Anṛta",
+      "sa": "अनृत"
+    },
+    {
+      "aliases": [
+        {
+          "a": "the inner controller",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/antaryamin",
+      "kind": "concept",
+      "label": "Antaryāmin",
+      "sa": "अन्तर्यामिन्"
+    },
+    {
+      "aliases": [
+        {
+          "a": "the lower knowledge",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/apara-vidya",
+      "kind": "concept",
+      "label": "Aparā vidyā",
+      "sa": "अपरा विद्या"
+    },
+    {
+      "aliases": [
+        {
+          "a": "the Self",
+          "lang": "en",
+          "t": "name"
+        },
+        {
+          "a": "ātmā",
+          "lang": "sa",
+          "t": "translit"
+        }
+      ],
+      "id": "upan:concept/atman",
+      "kind": "concept",
+      "label": "Ātman",
+      "sa": "आत्मन्"
+    },
+    {
+      "aliases": [
+        {
+          "a": "waking, dream and deep sleep",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/avastha",
+      "kind": "concept",
+      "label": "Avasthā-traya",
+      "sa": "अवस्थात्रय"
+    },
+    {
+      "aliases": [
+        {
+          "a": "ignorance",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/avidya",
+      "kind": "concept",
+      "label": "Avidyā",
+      "sa": "अविद्या"
+    },
+    {
+      "aliases": [
+        {
+          "a": "knowing that one does not know",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/avijnata",
+      "kind": "concept",
+      "label": "Avijñāta",
+      "sa": "अविज्ञात"
+    },
+    {
+      "aliases": [
+        {
+          "a": "the one who eats the fruit",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/bhoktr",
+      "kind": "concept",
+      "label": "Bhoktṛ",
+      "sa": "भोक्तृ"
+    },
+    {
+      "aliases": [
+        {
+          "a": "the boundless",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/bhuman",
+      "kind": "concept",
+      "label": "Bhūman",
+      "sa": "भूमन्"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Brahman, the Real",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/brahman",
+      "kind": "concept",
+      "label": "Brahman",
+      "sa": "ब्रह्मन्"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Buddhi",
+          "lang": "sa",
+          "t": "name"
+        },
+        {
+          "a": "Sārathi",
+          "lang": "sa",
+          "t": "name"
+        },
+        {
+          "a": "the intellect as charioteer",
+          "lang": "en",
+          "t": "name"
+        },
+        {
+          "a": "upasārathi",
+          "lang": "sa",
+          "t": "translit"
+        }
+      ],
+      "id": "upan:concept/buddhi-sarathi",
+      "kind": "concept",
+      "label": "Buddhi as sārathi",
+      "sa": "बुद्धिः सारथिः"
+    },
+    {
+      "aliases": [
+        {
+          "a": "datta",
+          "lang": "sa",
+          "t": "translit"
+        },
+        {
+          "a": "dayadhvam",
+          "lang": "sa",
+          "t": "translit"
+        },
+        {
+          "a": "dāmyata",
+          "lang": "sa",
+          "t": "translit"
+        },
+        {
+          "a": "restrain, give, be compassionate",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/da",
+      "kind": "concept",
+      "label": "Dāmyata, datta, dayadhvam",
+      "sa": "दाम्यत दत्त दयध्वम्"
+    },
+    {
+      "aliases": [
+        {
+          "a": "seeing the one in all",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/ekatva",
+      "kind": "concept",
+      "label": "Ekatva",
+      "sa": "एकत्व"
+    },
+    {
+      "aliases": [
+        {
+          "a": "the householder's life",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/grhastha",
+      "kind": "concept",
+      "label": "Gṛhastha",
+      "sa": "गृहस्थ"
+    },
+    {
+      "aliases": [
+        {
+          "a": "the cave of the heart",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/guha",
+      "kind": "concept",
+      "label": "Guhā",
+      "sa": "गुहा"
+    },
+    {
+      "aliases": [
+        {
+          "a": "guṇas",
+          "lang": "sa",
+          "t": "translit"
+        },
+        {
+          "a": "the three qualities of nature",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/guna",
+      "kind": "concept",
+      "label": "Guṇa",
+      "sa": "गुण"
+    },
+    {
+      "aliases": [
+        {
+          "a": "the golden womb",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/hiranyagarbha",
+      "kind": "concept",
+      "label": "Hiraṇyagarbha",
+      "sa": "हिरण्यगर्भ"
+    },
+    {
+      "aliases": [
+        {
+          "a": "indriyas",
+          "lang": "sa",
+          "t": "name"
+        },
+        {
+          "a": "the senses (the horses)",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/indriya",
+      "kind": "concept",
+      "label": "Indriya",
+      "sa": "इन्द्रिय"
+    },
+    {
+      "aliases": [
+        {
+          "a": "the Lord",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/ishvara",
+      "kind": "concept",
+      "label": "Īśvara",
+      "sa": "ईश्वर"
+    },
+    {
+      "aliases": [
+        {
+          "a": "desire",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/kama",
+      "kind": "concept",
+      "label": "Kāma",
+      "sa": "काम"
+    },
+    {
+      "aliases": [
+        {
+          "a": "action and its fruit",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/karma",
+      "kind": "concept",
+      "label": "Karma",
+      "sa": "कर्म"
+    },
+    {
+      "aliases": [
+        {
+          "a": "mahāvākyas",
+          "lang": "sa",
+          "t": "translit"
+        },
+        {
+          "a": "Tat tvam asi",
+          "lang": "sa",
+          "t": "name"
+        },
+        {
+          "a": "that thou art",
+          "lang": "en",
+          "t": "name"
+        },
+        {
+          "a": "the great sayings",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/mahavakya",
+      "kind": "concept",
+      "label": "Mahāvākya",
+      "sa": "महावाक्य"
+    },
+    {
+      "aliases": [
+        {
+          "a": "the mind",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/manas",
+      "kind": "concept",
+      "label": "Manas",
+      "sa": "मनस्"
+    },
+    {
+      "aliases": [
+        {
+          "a": "the power of appearance",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/maya",
+      "kind": "concept",
+      "label": "Māyā",
+      "sa": "माया"
+    },
+    {
+      "aliases": [
+        {
+          "a": "freedom",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/moksha",
+      "kind": "concept",
+      "label": "Mokṣa",
+      "sa": "मोक्ष"
+    },
+    {
+      "aliases": [
+        {
+          "a": "death",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/mrtyu",
+      "kind": "concept",
+      "label": "Mṛtyu",
+      "sa": "मृत्यु"
+    },
+    {
+      "aliases": [
+        {
+          "a": "not this, not this",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/neti-neti",
+      "kind": "concept",
+      "label": "Neti neti",
+      "sa": "नेति नेति"
+    },
+    {
+      "aliases": [
+        {
+          "a": "aum",
+          "lang": "sa",
+          "t": "name"
+        },
+        {
+          "a": "praṇava",
+          "lang": "sa",
+          "t": "translit"
+        },
+        {
+          "a": "the syllable OM",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/om",
+      "kind": "concept",
+      "label": "Oṃ",
+      "sa": "ॐ"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Kośa",
+          "lang": "sa",
+          "t": "name"
+        },
+        {
+          "a": "the five sheaths",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/panchakosha",
+      "kind": "concept",
+      "label": "Pañca-kośa",
+      "sa": "पञ्चकोश"
+    },
+    {
+      "aliases": [
+        {
+          "a": "the higher knowledge",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/para-vidya",
+      "kind": "concept",
+      "label": "Parā vidyā",
+      "sa": "परा विद्या"
+    },
+    {
+      "aliases": [
+        {
+          "a": "the line of teachers",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/parampara",
+      "kind": "concept",
+      "label": "Paramparā",
+      "sa": "परम्परा"
+    },
+    {
+      "aliases": [
+        {
+          "a": "breath, life-force",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/prana",
+      "kind": "concept",
+      "label": "Prāṇa",
+      "sa": "प्राण"
+    },
+    {
+      "aliases": [
+        {
+          "a": "grace",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/prasada",
+      "kind": "concept",
+      "label": "Prasāda",
+      "sa": "प्रसाद"
+    },
+    {
+      "aliases": [
+        {
+          "a": "turning inward",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/pratyak",
+      "kind": "concept",
+      "label": "Pratyag-ātmā",
+      "sa": "प्रत्यगात्मा"
+    },
+    {
+      "aliases": [
+        {
+          "a": "the pleasant",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/preyas",
+      "kind": "concept",
+      "label": "Preyas",
+      "sa": "प्रेयस्"
+    },
+    {
+      "aliases": [
+        {
+          "a": "rebirth",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/punarjanma",
+      "kind": "concept",
+      "label": "Punarjanma",
+      "sa": "पुनर्जन्म"
+    },
+    {
+      "aliases": [
+        {
+          "a": "the Person",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/purusha",
+      "kind": "concept",
+      "label": "Puruṣa",
+      "sa": "पुरुष"
+    },
+    {
+      "aliases": [
+        {
+          "a": "dharma",
+          "lang": "sa",
+          "t": "translit"
+        },
+        {
+          "a": "order and right",
+          "lang": "en",
+          "t": "name"
+        },
+        {
+          "a": "ṛta",
+          "lang": "sa",
+          "t": "translit"
+        }
+      ],
+      "id": "upan:concept/rta-dharma",
+      "kind": "concept",
+      "label": "Ṛta, dharma",
+      "sa": "ऋत धर्म"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Rudra, the Lord as Śiva",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/rudra",
+      "kind": "concept",
+      "label": "Rudra",
+      "sa": "रुद्र"
+    },
+    {
+      "aliases": [
+        {
+          "a": "sākṣin",
+          "lang": "sa",
+          "t": "translit"
+        },
+        {
+          "a": "the one who looks on",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/sakshin",
+      "kind": "concept",
+      "label": "Sākṣī",
+      "sa": "साक्षी"
+    },
+    {
+      "aliases": [
+        {
+          "a": "the manifest and the unmanifest",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/sambhuti",
+      "kind": "concept",
+      "label": "Sambhūti",
+      "sa": "सम्भूति"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Being",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/sat",
+      "kind": "concept",
+      "label": "Sat",
+      "sa": "सत्"
+    },
+    {
+      "aliases": [
+        {
+          "a": "truth",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/satya",
+      "kind": "concept",
+      "label": "Satya",
+      "sa": "सत्य"
+    },
+    {
+      "aliases": [
+        {
+          "a": "trust, faith",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/shraddha",
+      "kind": "concept",
+      "label": "Śraddhā",
+      "sa": "श्रद्धा"
+    },
+    {
+      "aliases": [
+        {
+          "a": "the lasting good",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/shreyas",
+      "kind": "concept",
+      "label": "Śreyas",
+      "sa": "श्रेयस्"
+    },
+    {
+      "aliases": [
+        {
+          "a": "creation from the Self",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/srshti",
+      "kind": "concept",
+      "label": "Sṛṣṭi",
+      "sa": "सृष्टि"
+    },
+    {
+      "aliases": [
+        {
+          "a": "one's own study",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/svadhyaya",
+      "kind": "concept",
+      "label": "Svādhyāya",
+      "sa": "स्वाध्याय"
+    },
+    {
+      "aliases": [
+        {
+          "a": "disciplined inquiry",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/tapas",
+      "kind": "concept",
+      "label": "Tapas",
+      "sa": "तपस्"
+    },
+    {
+      "aliases": [
+        {
+          "a": "the Fourth",
+          "lang": "en",
+          "t": "name"
+        },
+        {
+          "a": "turiya",
+          "lang": "sa",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/turiya",
+      "kind": "concept",
+      "label": "Turīya",
+      "sa": "तुरीय"
+    },
+    {
+      "aliases": [
+        {
+          "a": "devayāna",
+          "lang": "sa",
+          "t": "translit"
+        },
+        {
+          "a": "pitṛyāṇa",
+          "lang": "sa",
+          "t": "translit"
+        },
+        {
+          "a": "the two paths after death",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/two-paths",
+      "kind": "concept",
+      "label": "Devayāna, pitṛyāṇa",
+      "sa": "देवयान पितृयाण"
+    },
+    {
+      "aliases": [
+        {
+          "a": "letting go",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/tyaga",
+      "kind": "concept",
+      "label": "Tyāga",
+      "sa": "त्याग"
+    },
+    {
+      "aliases": [
+        {
+          "a": "speech",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/vach",
+      "kind": "concept",
+      "label": "Vāc",
+      "sa": "वाच्"
+    },
+    {
+      "aliases": [
+        {
+          "a": "dispassion",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/vairagya",
+      "kind": "concept",
+      "label": "Vairāgya",
+      "sa": "वैराग्य"
+    },
+    {
+      "aliases": [
+        {
+          "a": "knowledge (that frees)",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/vidya",
+      "kind": "concept",
+      "label": "Vidyā",
+      "sa": "विद्या"
+    },
+    {
+      "aliases": [
+        {
+          "a": "the meditations",
+          "lang": "en",
+          "t": "name"
+        },
+        {
+          "a": "upāsanā",
+          "lang": "sa",
+          "t": "translit"
+        },
+        {
+          "a": "vidyā",
+          "ambiguous": true,
+          "lang": "sa",
+          "t": "translit"
+        }
+      ],
+      "id": "upan:concept/vidya-upasana",
+      "kind": "concept",
+      "label": "Upāsanā, vidyā",
+      "sa": "उपासना"
+    },
+    {
+      "aliases": [
+        {
+          "a": "discernment",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/viveka",
+      "kind": "concept",
+      "label": "Viveka",
+      "sa": "विवेक"
+    },
+    {
+      "aliases": [
+        {
+          "a": "sacrifice, turned inward",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/yajna",
+      "kind": "concept",
+      "label": "Yajña",
+      "sa": "यज्ञ"
+    },
+    {
+      "aliases": [
+        {
+          "a": "yoga, the stilling of the senses",
+          "lang": "en",
+          "t": "name"
+        }
+      ],
+      "id": "upan:concept/yoga",
+      "kind": "concept",
+      "label": "Yoga",
+      "sa": "योग"
+    },
+    {
+      "aliases": [],
+      "id": "upan:person/ajatashatru",
+      "kind": "person",
+      "label": "Ajātaśatru"
+    },
+    {
+      "aliases": [],
+      "id": "upan:person/angiras",
+      "kind": "person",
+      "label": "Aṅgiras"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Ashvapati",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "upan:person/ashvapati",
+      "kind": "person",
+      "label": "Aśvapati Kaikeya"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Balaki",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "upan:person/balaki",
+      "kind": "person",
+      "label": "Bālāki Gārgya"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Bhrigu",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "upan:person/bhrigu",
+      "kind": "person",
+      "label": "Bhṛgu Vāruṇi",
+      "sa": "भृगु वारुणि"
+    },
+    {
+      "aliases": [],
+      "id": "upan:person/brihadratha",
+      "kind": "person",
+      "label": "Bṛhadratha"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Citra",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "upan:person/chitra",
+      "kind": "person",
+      "label": "Citra Gāṅgyāyani"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Gargi",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "upan:person/gargi",
+      "kind": "person",
+      "label": "Gārgī Vācaknavī"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Gautama",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "upan:person/gautama",
+      "kind": "person",
+      "label": "Hāridrumata Gautama",
+      "sa": "हारिद्रुमत गौतम"
+    },
+    {
+      "aliases": [],
+      "id": "upan:person/indra",
+      "kind": "person",
+      "label": "Indra",
+      "sa": "इन्द्र"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Janaka",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "upan:person/janaka",
+      "kind": "person",
+      "label": "Janaka of Videha"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Janashruti",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "upan:person/janashruti",
+      "kind": "person",
+      "label": "Jānaśruti Pautrāyaṇa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Kabandhi",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "upan:person/kabandhi",
+      "kind": "person",
+      "label": "Kabandhī Kātyāyana"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Kausalya",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "upan:person/kausalya",
+      "kind": "person",
+      "label": "Kausalya Āśvalāyana"
+    },
+    {
+      "aliases": [],
+      "id": "upan:person/maitreyi",
+      "kind": "person",
+      "label": "Maitreyī",
+      "sa": "मैत्रेयी"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Naciketas",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "upan:person/nachiketas",
+      "kind": "person",
+      "label": "Naciketā",
+      "sa": "नचिकेता"
+    },
+    {
+      "aliases": [],
+      "id": "upan:person/narada",
+      "kind": "person",
+      "label": "Nārada",
+      "sa": "नारद"
+    },
+    {
+      "aliases": [],
+      "id": "upan:person/pippalada",
+      "kind": "person",
+      "label": "Pippalāda",
+      "sa": "पिप्पलाद"
+    },
+    {
+      "aliases": [],
+      "id": "upan:person/prajapati",
+      "kind": "person",
+      "label": "Prajāpati",
+      "sa": "प्रजापति"
+    },
+    {
+      "aliases": [],
+      "id": "upan:person/pratardana",
+      "kind": "person",
+      "label": "Pratardana"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Pravahana",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "upan:person/pravahana",
+      "kind": "person",
+      "label": "Pravāhaṇa Jaivali"
+    },
+    {
+      "aliases": [],
+      "id": "upan:person/raikva",
+      "kind": "person",
+      "label": "Raikva"
+    },
+    {
+      "aliases": [],
+      "id": "upan:person/sanatkumara",
+      "kind": "person",
+      "label": "Sanatkumāra",
+      "sa": "सनत्कुमार"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Satyakama",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "upan:person/satyakama",
+      "kind": "person",
+      "label": "Satyakāma Jābāla",
+      "sa": "सत्यकाम जाबाल"
+    },
+    {
+      "aliases": [],
+      "id": "upan:person/shakayanya",
+      "kind": "person",
+      "label": "Śākāyanya"
+    },
+    {
+      "aliases": [],
+      "id": "upan:person/shandilya",
+      "kind": "person",
+      "label": "Śāṇḍilya"
+    },
+    {
+      "aliases": [],
+      "id": "upan:person/shaunaka",
+      "kind": "person",
+      "label": "Śaunaka"
+    },
+    {
+      "aliases": [],
+      "id": "upan:person/shvetaketu",
+      "kind": "person",
+      "label": "Śvetaketu",
+      "sa": "श्वेतकेतु"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Sukesha",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "upan:person/sukesha",
+      "kind": "person",
+      "label": "Sukeśā Bhāradvāja",
+      "sa": "सुकेशा भारद्वाज"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Uddalaka",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "upan:person/uddalaka",
+      "kind": "person",
+      "label": "Uddālaka Āruṇi",
+      "sa": "उद्दालक आरुणि"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Uma",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "upan:person/uma",
+      "kind": "person",
+      "label": "Umā Haimavatī",
+      "sa": "उमा हैमवती"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Upakosala",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "upan:person/upakosala",
+      "kind": "person",
+      "label": "Upakosala Kāmalāyana"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Ushasti",
+          "lang": "en",
+          "t": "translit"
+        }
+      ],
+      "id": "upan:person/ushasti",
+      "kind": "person",
+      "label": "Uṣasti Cākrāyaṇa"
+    },
+    {
+      "aliases": [],
+      "id": "upan:person/vajashravasa",
+      "kind": "person",
+      "label": "Vājaśravasa",
+      "sa": "वाजश्रवस"
+    },
+    {
+      "aliases": [],
+      "id": "upan:person/varuna",
+      "kind": "person",
+      "label": "Varuṇa",
+      "sa": "वरुण"
+    },
+    {
+      "aliases": [],
+      "id": "upan:person/virochana",
+      "kind": "person",
+      "label": "Virocana",
+      "sa": "विरोचन"
+    },
+    {
+      "aliases": [],
+      "id": "upan:person/yajnavalkya",
+      "kind": "person",
+      "label": "Yājñavalkya",
+      "sa": "याज्ञवल्क्य"
+    },
+    {
+      "aliases": [],
+      "id": "upan:person/yama",
+      "kind": "person",
+      "label": "Yama",
+      "sa": "यम"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Aitareya",
+          "lang": "sa",
+          "t": "name"
+        },
+        {
+          "a": "Aitareyaopanishad",
+          "lang": "en",
+          "t": "name"
+        },
+        {
+          "a": "aitareyopaniṣad",
+          "lang": "sa",
+          "t": "name"
+        },
+        {
+          "a": "AiU",
+          "lang": "en",
+          "t": "title"
+        }
+      ],
+      "en": "Aitareya Upanishad",
+      "id": "upan:text/aitareya",
+      "kind": "text",
+      "label": "Aitareya Upaniṣad",
+      "sa": "ऐतरेयोपनिषद्"
+    },
+    {
+      "aliases": [
+        {
+          "a": "AV",
+          "lang": "en",
+          "t": "title"
+        }
+      ],
+      "id": "upan:text/atharvaveda",
+      "kind": "text",
+      "label": "Atharvaveda",
+      "sa": "अथर्ववेदः"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Brihadaranyakaopanishad",
+          "lang": "en",
+          "t": "name"
+        },
+        {
+          "a": "BU",
+          "lang": "en",
+          "t": "title"
+        },
+        {
+          "a": "Bṛhadāraṇyaka",
+          "lang": "sa",
+          "t": "name"
+        },
+        {
+          "a": "bṛhadāraṇyakopaniṣad",
+          "lang": "sa",
+          "t": "name"
+        }
+      ],
+      "en": "Brihadaranyaka Upanishad",
+      "id": "upan:text/brihadaranyaka",
+      "kind": "text",
+      "label": "Bṛhadāraṇyaka Upaniṣad",
+      "sa": "बृहदारण्यकोपनिषद्"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Chandogyaopanishad",
+          "lang": "en",
+          "t": "name"
+        },
+        {
+          "a": "ChU",
+          "lang": "en",
+          "t": "title"
+        },
+        {
+          "a": "Chāndogya",
+          "lang": "sa",
+          "t": "name"
+        },
+        {
+          "a": "chāndogyopaniṣad",
+          "lang": "sa",
+          "t": "name"
+        }
+      ],
+      "en": "Chandogya Upanishad",
+      "id": "upan:text/chandogya",
+      "kind": "text",
+      "label": "Chāndogya Upaniṣad",
+      "sa": "छान्दोग्योपनिषद्"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Ishaopanishad",
+          "lang": "en",
+          "t": "name"
+        },
+        {
+          "a": "IU",
+          "lang": "en",
+          "t": "title"
+        },
+        {
+          "a": "īśopaniṣad",
+          "lang": "sa",
+          "t": "name"
+        },
+        {
+          "a": "Īśā",
+          "lang": "sa",
+          "t": "name"
+        }
+      ],
+      "en": "Isha Upanishad",
+      "id": "upan:text/isha",
+      "kind": "text",
+      "label": "Īśā Upaniṣad",
+      "sa": "ईशोपनिषद्"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Kathaopanishad",
+          "lang": "en",
+          "t": "name"
+        },
+        {
+          "a": "KaU",
+          "lang": "en",
+          "t": "title"
+        },
+        {
+          "a": "Kaṭha",
+          "lang": "sa",
+          "t": "name"
+        },
+        {
+          "a": "kaṭhopaniṣad",
+          "lang": "sa",
+          "t": "name"
+        }
+      ],
+      "en": "Katha Upanishad",
+      "id": "upan:text/katha",
+      "kind": "text",
+      "label": "Kaṭha Upaniṣad",
+      "sa": "कठोपनिषद्"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Kaushitaki Brahmana Upanishad",
+          "lang": "en",
+          "t": "name"
+        },
+        {
+          "a": "Kaushitakiopanishad",
+          "lang": "en",
+          "t": "name"
+        },
+        {
+          "a": "KauU",
+          "lang": "en",
+          "t": "title"
+        },
+        {
+          "a": "Kauṣītaki",
+          "lang": "sa",
+          "t": "name"
+        },
+        {
+          "a": "kauṣītakibrāhmaṇopaniṣad",
+          "lang": "sa",
+          "t": "name"
+        }
+      ],
+      "en": "Kaushitaki Upanishad",
+      "id": "upan:text/kaushitaki",
+      "kind": "text",
+      "label": "Kauṣītaki Upaniṣad",
+      "sa": "कौषीतकिब्राह्मणोपनिषद्"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Kena",
+          "lang": "sa",
+          "t": "name"
+        },
+        {
+          "a": "Kenaopanishad",
+          "lang": "en",
+          "t": "name"
+        },
+        {
+          "a": "kenopaniṣad",
+          "lang": "sa",
+          "t": "name"
+        },
+        {
+          "a": "KeU",
+          "lang": "en",
+          "t": "title"
+        }
+      ],
+      "en": "Kena Upanishad",
+      "id": "upan:text/kena",
+      "kind": "text",
+      "label": "Kena Upaniṣad",
+      "sa": "केनोपनिषद्"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Maitrayani Upanishad",
+          "lang": "en",
+          "t": "name"
+        },
+        {
+          "a": "Maitrayaniya",
+          "lang": "en",
+          "t": "name"
+        },
+        {
+          "a": "Maitri",
+          "lang": "en",
+          "t": "name"
+        },
+        {
+          "a": "Maitri Upanishad",
+          "lang": "en",
+          "t": "name"
+        },
+        {
+          "a": "Maitriopanishad",
+          "lang": "en",
+          "t": "name"
+        },
+        {
+          "a": "Maitrāyaṇī",
+          "lang": "sa",
+          "t": "name"
+        },
+        {
+          "a": "maitrāyaṇīyopaniṣad",
+          "lang": "sa",
+          "t": "name"
+        },
+        {
+          "a": "Maitrī",
+          "lang": "sa",
+          "t": "name"
+        },
+        {
+          "a": "MaiU",
+          "lang": "en",
+          "t": "title"
+        }
+      ],
+      "en": "Maitri Upanishad",
+      "id": "upan:text/maitri",
+      "kind": "text",
+      "label": "Maitrī Upaniṣad",
+      "sa": "मैत्रायणीयोपनिषद्"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Mandukyaopanishad",
+          "lang": "en",
+          "t": "name"
+        },
+        {
+          "a": "MaU",
+          "lang": "en",
+          "t": "title"
+        },
+        {
+          "a": "Māṇḍūkya",
+          "lang": "sa",
+          "t": "name"
+        },
+        {
+          "a": "māṇḍūkyopaniṣad",
+          "lang": "sa",
+          "t": "name"
+        }
+      ],
+      "en": "Mandukya Upanishad",
+      "id": "upan:text/mandukya",
+      "kind": "text",
+      "label": "Māṇḍūkya Upaniṣad",
+      "sa": "माण्डूक्योपनिषद्"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Mundakaopanishad",
+          "lang": "en",
+          "t": "name"
+        },
+        {
+          "a": "MuU",
+          "lang": "en",
+          "t": "title"
+        },
+        {
+          "a": "Muṇḍaka",
+          "lang": "sa",
+          "t": "name"
+        },
+        {
+          "a": "muṇḍakopaniṣad",
+          "lang": "sa",
+          "t": "name"
+        }
+      ],
+      "en": "Mundaka Upanishad",
+      "id": "upan:text/mundaka",
+      "kind": "text",
+      "label": "Muṇḍaka Upaniṣad",
+      "sa": "मुण्डकोपनिषद्"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Prashnaopanishad",
+          "lang": "en",
+          "t": "name"
+        },
+        {
+          "a": "Praśna",
+          "lang": "sa",
+          "t": "name"
+        },
+        {
+          "a": "praśnopaniṣad",
+          "lang": "sa",
+          "t": "name"
+        },
+        {
+          "a": "PU",
+          "lang": "en",
+          "t": "title"
+        }
+      ],
+      "en": "Prashna Upanishad",
+      "id": "upan:text/prashna",
+      "kind": "text",
+      "label": "Praśna Upaniṣad",
+      "sa": "प्रश्नोपनिषद्"
+    },
+    {
+      "aliases": [
+        {
+          "a": "RV",
+          "lang": "en",
+          "t": "title"
+        }
+      ],
+      "id": "upan:text/rigveda",
+      "kind": "text",
+      "label": "Ṛgveda",
+      "sa": "ऋग्वेदः"
+    },
+    {
+      "aliases": [
+        {
+          "a": "SV",
+          "lang": "en",
+          "t": "title"
+        }
+      ],
+      "id": "upan:text/samaveda",
+      "kind": "text",
+      "label": "Sāmaveda",
+      "sa": "सामवेदः"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Shvetashvataraopanishad",
+          "lang": "en",
+          "t": "name"
+        },
+        {
+          "a": "SU",
+          "lang": "en",
+          "t": "name"
+        },
+        {
+          "a": "SvU",
+          "lang": "en",
+          "t": "title"
+        },
+        {
+          "a": "Śvetāśvatara",
+          "lang": "sa",
+          "t": "name"
+        },
+        {
+          "a": "śvetāśvataropaniṣad",
+          "lang": "sa",
+          "t": "name"
+        }
+      ],
+      "en": "Shvetashvatara Upanishad",
+      "id": "upan:text/shvetashvatara",
+      "kind": "text",
+      "label": "Śvetāśvatara Upaniṣad",
+      "sa": "श्वेताश्वतरोपनिषद्"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Taittiriya",
+          "lang": "en",
+          "t": "name"
+        },
+        {
+          "a": "Taittiriya Upanishad",
+          "lang": "en",
+          "t": "name"
+        },
+        {
+          "a": "Taittiriyaopanishad",
+          "lang": "en",
+          "t": "name"
+        },
+        {
+          "a": "Taittirīya",
+          "lang": "sa",
+          "t": "name"
+        },
+        {
+          "a": "taittirīyopaniṣad",
+          "lang": "sa",
+          "t": "name"
+        },
+        {
+          "a": "TU",
+          "lang": "en",
+          "t": "title"
+        }
+      ],
+      "en": "Taittiriya Upanishad",
+      "id": "upan:text/taittiriya",
+      "kind": "text",
+      "label": "Taittirīya Upaniṣad",
+      "sa": "तैत्तिरीयोपनिषद्"
+    },
+    {
+      "aliases": [
+        {
+          "a": "YV",
+          "lang": "en",
+          "t": "title"
+        }
+      ],
+      "id": "upan:text/yajurveda",
+      "kind": "text",
+      "label": "Yajurveda",
+      "sa": "यजुर्वेदः"
+    }
+  ]
+}

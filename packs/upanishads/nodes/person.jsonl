@@ -1,0 +1,38 @@
+{"basis":"text","id":"upan:person/ajatashatru","kind":"person","label":"Ajātaśatru","props":{"role":"king of Kāśī"},"prov":[{"locus":"up:brihadaranyaka.2.1.1"}]}
+{"basis":"text","id":"upan:person/angiras","kind":"person","label":"Aṅgiras","props":{"role":"teacher of the Muṇḍaka"},"prov":[{"locus":"up:mundaka.1.1.3"}]}
+{"basis":"text","id":"upan:person/ashvapati","kind":"person","label":"Aśvapati Kaikeya","props":{"role":"king who teaches the Vaiśvānara self"},"prov":[{"locus":"up:chandogya.5.11.1"}]}
+{"basis":"text","id":"upan:person/balaki","kind":"person","label":"Bālāki Gārgya","props":{"role":"proud scholar"},"prov":[{"locus":"up:brihadaranyaka.2.1.1"}]}
+{"basis":"text","id":"upan:person/bhrigu","kind":"person","label":"Bhṛgu Vāruṇi","props":{"role":"seeker"},"prov":[{"locus":"up:taittiriya.3.1"}],"sa":"भृगु वारुणि"}
+{"basis":"text","id":"upan:person/brihadratha","kind":"person","label":"Bṛhadratha","props":{"role":"king who renounces his kingdom"},"prov":[{"locus":"up:maitri.1.1"}]}
+{"basis":"text","id":"upan:person/chitra","kind":"person","label":"Citra Gāṅgyāyani","props":{"role":"king who questions Śvetaketu"},"prov":[{"locus":"up:kaushitaki.1.1"}]}
+{"basis":"text","id":"upan:person/gargi","kind":"person","label":"Gārgī Vācaknavī","props":{"role":"philosopher who questions Yājñavalkya"},"prov":[{"locus":"up:brihadaranyaka.3.6.1"}]}
+{"basis":"text","id":"upan:person/gautama","kind":"person","label":"Hāridrumata Gautama","props":{"role":"teacher"},"prov":[{"locus":"up:chandogya.4.4.1"}],"sa":"हारिद्रुमत गौतम"}
+{"basis":"text","id":"upan:person/indra","kind":"person","label":"Indra","props":{"role":"seeker"},"prov":[{"locus":"up:chandogya.8.7.1"}],"sa":"इन्द्र"}
+{"basis":"text","id":"upan:person/janaka","kind":"person","label":"Janaka of Videha","props":{"role":"king and seeker"},"prov":[{"locus":"up:brihadaranyaka.3.6.1"}]}
+{"basis":"text","id":"upan:person/janashruti","kind":"person","label":"Jānaśruti Pautrāyaṇa","props":{"role":"generous king"},"prov":[{"locus":"up:chandogya.4.1.1"}]}
+{"basis":"text","id":"upan:person/kabandhi","kind":"person","label":"Kabandhī Kātyāyana","props":{"role":"seeker before Pippalāda"},"prov":[{"locus":"up:prashna.1.1"}]}
+{"basis":"text","id":"upan:person/kausalya","kind":"person","label":"Kausalya Āśvalāyana","props":{"role":"seeker before Pippalāda"},"prov":[{"locus":"up:prashna.1.1"}]}
+{"basis":"text","id":"upan:person/maitreyi","kind":"person","label":"Maitreyī","props":{"role":"seeker"},"prov":[{"locus":"up:brihadaranyaka.2.4.1"}],"sa":"मैत्रेयी"}
+{"basis":"text","id":"upan:person/nachiketas","kind":"person","label":"Naciketā","props":{"role":"seeker"},"prov":[{"locus":"up:katha.1.1.1"}],"sa":"नचिकेता"}
+{"basis":"text","id":"upan:person/narada","kind":"person","label":"Nārada","props":{"role":"seeker"},"prov":[{"locus":"up:chandogya.7.1.1"}],"sa":"नारद"}
+{"basis":"text","id":"upan:person/pippalada","kind":"person","label":"Pippalāda","props":{"role":"teacher"},"prov":[{"locus":"up:prashna.6.1"}],"sa":"पिप्पलाद"}
+{"basis":"text","id":"upan:person/prajapati","kind":"person","label":"Prajāpati","props":{"role":"teacher"},"prov":[{"locus":"up:chandogya.8.7.1"}],"sa":"प्रजापति"}
+{"basis":"text","id":"upan:person/pratardana","kind":"person","label":"Pratardana","props":{"role":"king taught by Indra"},"prov":[{"locus":"up:kaushitaki.3.1"}]}
+{"basis":"text","id":"upan:person/pravahana","kind":"person","label":"Pravāhaṇa Jaivali","props":{"role":"king who teaches the five fires"},"prov":[{"locus":"up:chandogya.5.3.1"}]}
+{"basis":"text","id":"upan:person/raikva","kind":"person","label":"Raikva","props":{"role":"the sage with the cart"},"prov":[{"locus":"up:chandogya.4.1.1"}]}
+{"basis":"text","id":"upan:person/sanatkumara","kind":"person","label":"Sanatkumāra","props":{"role":"teacher"},"prov":[{"locus":"up:chandogya.7.1.1"}],"sa":"सनत्कुमार"}
+{"basis":"text","id":"upan:person/satyakama","kind":"person","label":"Satyakāma Jābāla","props":{"role":"seeker"},"prov":[{"locus":"up:chandogya.4.4.1"}],"sa":"सत्यकाम जाबाल"}
+{"basis":"text","id":"upan:person/shakayanya","kind":"person","label":"Śākāyanya","props":{"role":"sage who teaches the king"},"prov":[{"locus":"up:maitri.1.1"}]}
+{"basis":"text","id":"upan:person/shandilya","kind":"person","label":"Śāṇḍilya","props":{"role":"sage of the meditation on Brahman"},"prov":[{"locus":"up:chandogya.3.14.1"}]}
+{"basis":"text","id":"upan:person/shaunaka","kind":"person","label":"Śaunaka","props":{"role":"householder who asks the one question"},"prov":[{"locus":"up:mundaka.1.1.3"}]}
+{"basis":"text","id":"upan:person/shvetaketu","kind":"person","label":"Śvetaketu","props":{"role":"seeker"},"prov":[{"locus":"up:chandogya.6.1.1"}],"sa":"श्वेतकेतु"}
+{"basis":"text","id":"upan:person/sukesha","kind":"person","label":"Sukeśā Bhāradvāja","props":{"role":"seeker"},"prov":[{"locus":"up:prashna.6.1"}],"sa":"सुकेशा भारद्वाज"}
+{"basis":"text","id":"upan:person/uddalaka","kind":"person","label":"Uddālaka Āruṇi","props":{"role":"teacher"},"prov":[{"locus":"up:chandogya.6.1.1"}],"sa":"उद्दालक आरुणि"}
+{"basis":"text","id":"upan:person/uma","kind":"person","label":"Umā Haimavatī","props":{"role":"teacher"},"prov":[{"locus":"up:kena.3.1"}],"sa":"उमा हैमवती"}
+{"basis":"text","id":"upan:person/upakosala","kind":"person","label":"Upakosala Kāmalāyana","props":{"role":"student taught by the fires"},"prov":[{"locus":"up:chandogya.4.10.1"}]}
+{"basis":"text","id":"upan:person/ushasti","kind":"person","label":"Uṣasti Cākrāyaṇa","props":{"role":"starving priest"},"prov":[{"locus":"up:chandogya.1.10.1"}]}
+{"basis":"text","id":"upan:person/vajashravasa","kind":"person","label":"Vājaśravasa","props":{"role":"father"},"prov":[{"locus":"up:katha.1.1.1"}],"sa":"वाजश्रवस"}
+{"basis":"text","id":"upan:person/varuna","kind":"person","label":"Varuṇa","props":{"role":"teacher"},"prov":[{"locus":"up:taittiriya.3.1"}],"sa":"वरुण"}
+{"basis":"text","id":"upan:person/virochana","kind":"person","label":"Virocana","props":{"role":"seeker"},"prov":[{"locus":"up:chandogya.8.7.1"}],"sa":"विरोचन"}
+{"basis":"text","id":"upan:person/yajnavalkya","kind":"person","label":"Yājñavalkya","props":{"role":"teacher"},"prov":[{"locus":"up:brihadaranyaka.2.4.1"}],"sa":"याज्ञवल्क्य"}
+{"basis":"text","id":"upan:person/yama","kind":"person","label":"Yama","props":{"role":"teacher"},"prov":[{"locus":"up:katha.1.1.1"}],"sa":"यम"}

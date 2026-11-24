@@ -1,0 +1,187 @@
+{
+  "contract": "visvarupa.pack/1",
+  "corpora": [
+    {
+      "edition": "Śākala recension (VedaGraph rigveda_full_v1 keys)",
+      "id": "rv",
+      "levels": [
+        "mandala",
+        "sukta",
+        "rc"
+      ],
+      "sources": [
+        "src:gretil-rv-aufrecht",
+        "src:wsc2023-anukramani",
+        "src:vedagraph"
+      ],
+      "structure": "corpus/rv.structure.json",
+      "title": "Ṛgveda-Saṃhitā"
+    },
+    {
+      "edition": "Śaunaka recension (VedaGraph digital working edition keys)",
+      "id": "av",
+      "levels": [
+        "kanda",
+        "sukta",
+        "mantra"
+      ],
+      "sources": [
+        "src:gretil-avs",
+        "src:whitney-av-anukramani",
+        "src:vedagraph"
+      ],
+      "structure": "corpus/av.structure.json",
+      "title": "Atharvaveda-Saṃhitā"
+    },
+    {
+      "edition": "Mādhyandina (VedaGraph yajurveda_vsm_v1 keys)",
+      "id": "yv",
+      "levels": [
+        "adhyaya",
+        "mantra"
+      ],
+      "sources": [
+        "src:wikisource-sa-vsm",
+        "src:wikisource-sa-vsm-rsisuci",
+        "src:vedagraph"
+      ],
+      "structure": "corpus/yv.structure.json",
+      "title": "Vājasaneyi-Saṃhitā (Śukla Yajurveda)"
+    }
+  ],
+  "coverage": {
+    "about_concept": "Sanskrit-grounded alias matches only; translation-only matches quarantined",
+    "anukramani": {
+      "av": "ṛṣi + chandas + devatā descriptors (Whitney's Bṛhatsarvānukramaṇī excerpts); Kāṇḍa 20 has none (Whitney excluded it), Kāṇḍa 15 names no ṛṣi or devatā",
+      "rv": "ṛṣi + devatā + chandas (WSC2023 Sarvānukramaṇī)",
+      "yv": "ṛṣi only (ṛṣisūcī); the Sarvānukramaṇa-sūtra is not machine-resolved"
+    },
+    "imported_edges": {
+      "ABOUT_CONCEPT": 22908,
+      "HAS_CHANDAS": 15777,
+      "HAS_DEVATA": 10558,
+      "HAS_DEVATA_ASCRIPTION": 4816,
+      "HAS_RISHI": 17318,
+      "MENTIONS_DEVATA": 9546
+    },
+    "mentions_devata": "DEITY_CERTAIN + DEITY_PROBABLE only; ambiguous referents quarantined",
+    "not_imported": "sv corpus, SemanticAssertion, Lemma/MENTIONS_LEMMA, TextVersion/Translation, QualityVerdict/DerivedMetric/Formula, cross-Veda parallels, domain/ritual layers (see QUARANTINE.json)",
+    "passages": "none (redistribute:false); translations not imported (Western)",
+    "spine_verses": {
+      "av": 5839,
+      "rv": 10552,
+      "yv": 1975
+    }
+  },
+  "id": "veda",
+  "licence": {
+    "graph": "CC-BY-4.0",
+    "text": "none committed (loci only)"
+  },
+  "maintainers": [],
+  "ontology": "ontology.json",
+  "slug": "vedas",
+  "sources": [
+    {
+      "id": "src:gretil-rv-aufrecht",
+      "lang": "sa",
+      "licence": "CC BY-NC-SA",
+      "notes": "Loci only; no passages or quotes committed.",
+      "redistribute": false,
+      "role": "primary-text",
+      "title": "Ṛgveda-Saṃhitā, ed. Aufrecht (GRETIL TEI / VedaWeb)",
+      "url": "https://gretil.sub.uni-goettingen.de/"
+    },
+    {
+      "id": "src:gretil-avs",
+      "lang": "sa",
+      "licence": "Reference only (rights unknown per VedaGraph)",
+      "notes": "Loci only.",
+      "redistribute": false,
+      "role": "primary-text",
+      "title": "Atharvaveda-Saṃhitā, Śaunaka (GRETIL e-text)",
+      "url": "https://gretil.sub.uni-goettingen.de/"
+    },
+    {
+      "id": "src:wikisource-sa-vsm",
+      "lang": "sa",
+      "licence": "CC BY-SA 4.0",
+      "notes": "Not committed: share-alike would bind the CC-BY-4.0 graph. Loci only.",
+      "redistribute": false,
+      "role": "primary-text",
+      "title": "शुक्लयजुर्वेदः माध्यन्दिनसंहिता (Sanskrit Wikisource)",
+      "url": "https://sa.wikisource.org/"
+    },
+    {
+      "commit": "05b5987d6d8d6ec7228926eb68d6a21117c9b1f2",
+      "id": "src:wsc2023-anukramani",
+      "lang": "sa",
+      "licence": "No licence file recorded; facts (ṛṣi/devatā/chandas per verse) only",
+      "redistribute": false,
+      "role": "reference",
+      "title": "Ṛgveda Sarvānukramaṇī, digitised (mahesh-ak/WSC2023, Anukramani/Mandala_*.txt)",
+      "url": "https://github.com/mahesh-ak/WSC2023"
+    },
+    {
+      "id": "src:whitney-av-anukramani",
+      "lang": "sa",
+      "licence": "Public domain (1905)",
+      "notes": "Index metadata only; the English translation is not used.",
+      "redistribute": true,
+      "role": "reference",
+      "title": "Atharvaveda Bṛhatsarvānukramaṇī excerpts as printed in Atharva-Veda Saṃhitā (HOS 7-8, 1905)",
+      "url": "https://en.wikisource.org/wiki/Atharva-Veda_Samhita"
+    },
+    {
+      "id": "src:wikisource-sa-vsm-rsisuci",
+      "lang": "sa",
+      "licence": "CC BY-SA 4.0",
+      "notes": "Facts only (ṛṣi per mantra).",
+      "redistribute": true,
+      "role": "reference",
+      "title": "शुक्लयजुर्वेदः/ऋषिसूची (Sanskrit Wikisource)",
+      "url": "https://sa.wikisource.org/"
+    },
+    {
+      "commit": "6ddb31f0d14e5ded66065f620c3d2f396469ea26",
+      "id": "src:vedagraph",
+      "lang": "sa",
+      "licence": "MIT (relicensed by owner for Viśvarūpa)",
+      "notes": "sha256 is of data/knowledge/rigveda_deterministic_v1/knowledge_assertions.jsonl; see QUARANTINE.json for every other path read.",
+      "redistribute": true,
+      "role": "adapter-source",
+      "sha256": "6d29b83b160e6679dc401b2a26bb8704bf9d8ad72e5fe6327c4c43a5cfb9bb59",
+      "title": "VedaGraph canonical JSONL builds (spine, Anukramaṇī knowledge layer, concept lexicon)",
+      "url": "local:D:/VedaGraph"
+    },
+    {
+      "commit": "6ddb31f0d14e5ded66065f620c3d2f396469ea26",
+      "id": "src:vedagraph-export",
+      "lang": "sa",
+      "licence": "MIT (relicensed by owner for Viśvarūpa)",
+      "notes": "Logical export (not a .dump); sha256 as recorded in its MANIFEST.json.",
+      "redistribute": true,
+      "role": "adapter-source",
+      "sha256": "9702622f868ecb2e1783e823ab8de272231410fc3da71407ff26c81d580f6eaf",
+      "title": "VedaGraph live-graph logical JSONL export (MENTIONS_DEVATA layer only)",
+      "url": "local:D:/VedaGraph/data/staging/samaveda_music_002_final/backup"
+    }
+  ],
+  "thesis": "Who saw each mantra, whom it addresses and in what metre: the Anukramaṇīs, verse by verse.",
+  "title": {
+    "en": "Vedic Saṃhitās",
+    "iast": "vedasaṃhitā",
+    "sa": "वेदसंहिता"
+  },
+  "tradition": "shruti-samhita",
+  "ui": {
+    "accent": "#7a4b12",
+    "default_view": "focus",
+    "featured": [
+      "veda:person/indra",
+      "veda:person/agni",
+      "veda:person/soma"
+    ]
+  },
+  "version": "0.1.0"
+}

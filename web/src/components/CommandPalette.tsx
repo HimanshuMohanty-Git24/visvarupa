@@ -1,0 +1,133 @@
+// ⌘K / Ctrl+K – instant search across all packs, hubs and karma chains (search shards load on first open).
+import { useEffect, useMemo, useRef, useState } from "react";
+import { entityTable, loadChains, loadHubs, loadSearch, packs } from "../lib/data";
+import { fold, kindGlyph, kindVar, packColor } from "../lib/format";
+import { navigate } from "../lib/router";
+import { useUI } from "../lib/store";
+
+interface Item {
+  kind: "entity" | "hub" | "chain" | "locus";
+  key: string;
+  label: string;
+  meta: string;
+  color: string;
+  glyph: string;
+  glyphColor: string;
+  rank: number;
+  go: () => void;
+}
+
+let corpus: Promise<Item[]> | null = null;
+
+function buildCorpus(openLocus: (l: string) => void): Promise<Item[]> {
+  return (async () => {
+    const ps = await packs();
+    const items: Item[] = [];
+    await Promise.all(ps.map(async (p) => {
+      const [s, t] = await Promise.all([loadSearch(p.slug), entityTable(p.slug)]);
+      const seen = new Set<number>();
+      for (const [key, idxs] of s.keys) {
+        for (const i of idxs) {
+          const r = t.rows[i];
+          if (!r) continue;
+          const first = !seen.has(i);
+          seen.add(i);
+          items.push({
+            kind: "entity", key: fold(key), label: r[1], meta: `${p.title.en} · ${r[2]}`, color: packColor(p.slug),
+            glyph: kindGlyph(r[2]), glyphColor: kindVar(r[2]), rank: r[4] + (first ? 0.5 : 0),
+            go: () => navigate({ view: "explore", slug: p.slug, focus: r[0] }),
+          });
+        }
+      }
+      if (p.counts.karma_chains) {
+        const c = await loadChains(p.slug);
+        for (const ch of c.chains) {
+          items.push({
+            kind: "chain", key: fold(ch.title), label: ch.title, meta: `${p.title.en} · karma chain · ${ch.length} hops`,
+            color: packColor(p.slug), glyph: "⟿", glyphColor: "var(--vermilion)", rank: ch.length * 10,
+            go: () => navigate({ view: "chains", slug: p.slug, chain: ch.id }),
+          });
+        }
+      }
+    }));
+    for (const h of await loadHubs()) {
+      items.push({
+        kind: "hub", key: fold(h.label), label: h.label, meta: `shared hub · ${new Set(h.members.map((m) => m.pack)).size} Sacred Texts`,
+        color: "var(--gilt)", glyph: "✺", glyphColor: "var(--gilt)", rank: 1000 + h.members.length,
+        go: () => navigate({ view: "map", hub: h.id }),
+      });
+    }
+    void openLocus;
+    return items;
+  })();
+}
+
+export function CommandPalette() {
+  const { paletteOpen, setPaletteOpen, openDrawer } = useUI();
+  const [q, setQ] = useState("");
+  const [items, setItems] = useState<Item[] | null>(null);
+  const [sel, setSel] = useState(0);
+  const input = useRef<HTMLInputElement>(null);
+
+  useEffect(() => {
+    if (!paletteOpen) return;
+    setQ("");
+    setSel(0);
+    setTimeout(() => input.current?.focus(), 0);
+    corpus ??= buildCorpus((l) => openDrawer({ type: "locus", locus: l }));
+    corpus.then(setItems);
+  }, [paletteOpen, openDrawer]);
+
+  const results = useMemo<Item[]>(() => {
+    const t = q.trim();
+    if (!t) return [];
+    if (/^[a-z][a-z0-9-]*:[a-z0-9.]+$/i.test(t)) {
+      return [{ kind: "locus", key: t, label: t, meta: "open verse", color: "var(--gilt)", glyph: "¶",
+        glyphColor: "var(--gilt)", rank: 1e9, go: () => openDrawer({ type: "locus", locus: t.toLowerCase() }) }];
+    }
+    if (!items) return [];
+    const f = fold(t);
+    const best = new Map<string, Item & { score: number }>();
+    for (const it of items) {
+      const pos = it.key.indexOf(f);
+      if (pos < 0) continue;
+      const score = (pos === 0 ? 2000 : 0) + (it.key.length === f.length ? 3000 : 0) + Math.min(it.rank, 900) - it.key.length;
+      const k = `${it.kind}|${it.label}|${it.meta}`;
+      const prev = best.get(k);
+      if (!prev || prev.score < score) best.set(k, { ...it, score });
+    }
+    return [...best.values()].sort((a, b) => b.score - a.score).slice(0, 40);
+  }, [q, items, openDrawer]);
+
+  if (!paletteOpen) return null;
+  const choose = (it: Item) => {
+    setPaletteOpen(false);
+    it.go();
+  };
+  return (
+    <div className="palette-scrim" onClick={() => setPaletteOpen(false)}>
+      <div className="palette" onClick={(e) => e.stopPropagation()} role="dialog" aria-label="Search">
+        <input ref={input} value={q} placeholder="Search figures, places, concepts, hubs, karma chains — or a verse like mbh:6.24.47"
+          onChange={(e) => { setQ(e.target.value); setSel(0); }}
+          onKeyDown={(e) => {
+            if (e.key === "ArrowDown") { e.preventDefault(); setSel((s) => Math.min(s + 1, results.length - 1)); }
+            else if (e.key === "ArrowUp") { e.preventDefault(); setSel((s) => Math.max(s - 1, 0)); }
+            else if (e.key === "Enter" && results[sel]) choose(results[sel]);
+          }} />
+        <ul>
+          {!items && q ? <li className="empty">Loading search shards…</li> : null}
+          {items && q && !results.length ? <li className="empty">No match in the six Sacred Texts.</li> : null}
+          {!q ? <li className="empty small">Try “Bhīṣma”, “dharma”, “Hanumān”, “Kaikeyī”, “ātman” or “mbh:6.24.47”.</li> : null}
+          {results.map((r, i) => (
+            <li key={`${r.kind}${r.label}${r.meta}`} className={i === sel ? "on" : ""} onMouseEnter={() => setSel(i)} onClick={() => choose(r)}>
+              <span className="dot" style={{ background: r.color }} />
+              <span style={{ color: r.glyphColor, width: 14, textAlign: "center" }}>{r.glyph}</span>
+              <span className="lab">{r.label}</span>
+              <span className="meta">{r.meta}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  );
+}

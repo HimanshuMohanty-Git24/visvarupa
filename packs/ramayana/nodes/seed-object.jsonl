@@ -1,0 +1,3 @@
+{"basis":"text","class":"astra","id":"ram:object/brahmastra","kind":"object","label":"Brahmāstra","props":{"books":[1,5,7],"chapters":4,"layer":"structural","mentions":6},"prov":[{"by":"seed-topology","locus":"vr:1.56.14","quote":"brahmāstraṃ"}],"sa":"ब्रह्मास्त्र"}
+{"basis":"text","class":"jewel","id":"ram:object/chudamani","kind":"object","label":"Cūḍāmaṇi","props":{"books":[5],"chapters":1,"layer":"structural","mentions":1},"prov":[{"by":"seed-topology","locus":"vr:5.38.69","quote":"cūḍāmaṇiṃ"}],"sa":"चूडामणि"}
+{"basis":"text","class":"vessel","id":"ram:object/pushpaka","kind":"object","label":"Puṣpaka","props":{"books":[1,3,5,7],"chapters":24,"layer":"structural","mentions":48},"prov":[{"by":"seed-topology","locus":"vr:1.1.86","quote":"puṣpakeṇa"}],"sa":"पुष्पक"}

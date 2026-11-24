@@ -1,0 +1,89 @@
+# Open Renaissance · Bounty Board
+
+Claimable work for contributors and their coding agents (Claude Code, Cursor, Codex, OpenCode). Every item lands as
+a pull request that passes `visvarupa validate packs bridges` and `pytest`. See [CONTRIBUTING.md](../CONTRIBUTING.md).
+
+> The counts below come from `uv run visvarupa queue status <epic>` at the time of writing. Run it for live numbers.
+
+## 1 · The epics, batch by batch (causal extraction)
+
+**Highest value:** the *causal-priority* batches, where the deterministic tagger found curse / boon / vow / conflict cues.
+Claim them with `--priority causal`. Each finished batch can add a karma chain to the site.
+
+- **Mahābhārata:** **causal** 495 open / 11 done, **normal** 1483 open / 3 done, **pilot** 0 open / 40 done
+- **Rāmāyaṇa:** **causal** 163 open / 0 done, **normal** 485 open / 0 done, **pilot** 0 open / 11 done
+
+### Mahābhārata (2,000+ batches, one per adhyāya)
+
+| # | Book | Batches | Done | Open | Progress |
+|---|---|---|---|---|---|
+| 1 | Ādiparvan | 232 | 8 | 224 | 3.4% |
+| 2 | Sabhāparvan | 72 | 3 | 69 | 4.2% |
+| 3 | Āraṇyakaparvan | 305 | 19 | 286 | 6.2% |
+| 4 | Virāṭaparvan | 67 | 0 | 67 | 0.0% |
+| 5 | Udyogaparvan | 197 | 3 | 194 | 1.5% |
+| 6 | Bhīṣmaparvan | 119 | 18 | 101 | 15.1% |
+| 7 | Droṇaparvan | 176 | 0 | 176 | 0.0% |
+| 8 | Karṇaparvan | 72 | 2 | 70 | 2.8% |
+| 9 | Śalyaparvan | 64 | 0 | 64 | 0.0% |
+| 10 | Sauptikaparvan | 19 | 0 | 19 | 0.0% |
+| 11 | Strīparvan | 27 | 1 | 26 | 3.7% |
+| 12 | Śāntiparvan | 361 | 0 | 361 | 0.0% |
+| 13 | Anuśāsanaparvan | 161 | 0 | 161 | 0.0% |
+| 14 | Āśvamedhikaparvan | 96 | 0 | 96 | 0.0% |
+| 15 | Āśramavāsikaparvan | 47 | 0 | 47 | 0.0% |
+| 16 | Mausalaparvan | 9 | 0 | 9 | 0.0% |
+| 17 | Mahāprasthānikaparvan | 3 | 0 | 3 | 0.0% |
+| 18 | Svargārohaṇaparvan | 5 | 0 | 5 | 0.0% |
+
+### Vālmīki Rāmāyaṇa (one batch per sarga)
+
+| # | Book | Batches | Done | Open | Progress |
+|---|---|---|---|---|---|
+| 1 | Bālakāṇḍa | 77 | 5 | 72 | 6.5% |
+| 2 | Ayodhyākāṇḍa | 119 | 6 | 113 | 5.0% |
+| 3 | Araṇyakāṇḍa | 75 | 0 | 75 | 0.0% |
+| 4 | Kiṣkindhākāṇḍa | 68 | 0 | 68 | 0.0% |
+| 5 | Sundarakāṇḍa | 72 | 0 | 72 | 0.0% |
+| 6 | Yuddhakāṇḍa | 137 | 0 | 137 | 0.0% |
+| 7 | Uttarakāṇḍa | 111 | 0 | 111 | 0.0% |
+
+**Suggested episode sprints.** Claim them with `queue claim mahabharata --ids …` and pass shared slugs so the chapters
+merge into one chain:
+
+- The Nala–Damayantī upākhyāna.
+- Sāvitrī and Satyavān.
+- Yayāti's curse and the exchange of youth.
+- The Ṛṣyaśṛṅga cycle.
+- Śakuntalā.
+- The Khāṇḍava forest.
+- Jarāsaṃdha's death.
+- The Yakṣa's questions.
+- Abhimanyu in the cakravyūha.
+- Aśvatthāman's night raid.
+- The Mausala curse fulfilled.
+
+## 2 · New Sacred Texts (each one a new Tradition Pack)
+
+Start each pack with `uv run visvarupa new-pack <slug> --id <id> --title "<Title>"`. **Authentic Indian sources
+only**: record every source's licence, sha256 and `redistribute` flag, and never use Western translations.
+
+| Sacred Text | Suggested slug / id | First milestone |
+|---|---|---|
+| Kauṭilya's **Arthaśāstra** | `arthashastra` / `artha` | spine (15 adhikaraṇas → adhyāyas → sūtras) + offices, kings, policies as entities |
+| **Tamil Saṅgam corpus**: *Tirukkuṟaḷ*, *Cilappatikāram* | `tirukkural` / `kural`, `cilappatikaram` / `cilap` | Tamil primary text + spine; virtues (aṟam, poruḷ, iṉpam) as concepts |
+| **Caraka & Suśruta Saṃhitā** | `charaka` / `caraka`, `sushruta` / `susruta` | sthānas → adhyāyas; doṣas, substances, therapies |
+| **Sāraḷā Dāsa's Odia Mahābhārata** | `sarala-mahabharata` / `sarala` | Odia text + spine; bridges to the Sanskrit Mahābhārata (RETELLS, PARALLEL) |
+| **Pañcatantra** | `panchatantra` / `panca` | tantras → frame stories → embedded tales (a story-in-story graph) |
+| **Bhāgavata Purāṇa** | `bhagavata` / `bhag` | skandhas → adhyāyas; avatāras, devotees; hubs to Gītā & Upaniṣad concepts |
+| **Śākta Tantra**: Devī Māhātmya, Lalitā Sahasranāma | `shakta` / `shakta` | Devī's names and battles; hubs to the Vedic Devī-sūkta |
+| Patañjali's **Yoga Sūtras** | `yoga-sutra` / `yogas` | 4 pādas → 195 sūtras; aṣṭāṅga concepts; hubs to Gītā/Upaniṣad yoga |
+| Bharata's **Nāṭyaśāstra** | `natyashastra` / `natya` | 36 adhyāyas; rasas, bhāvas, theatre roles |
+
+## 3 · Repair & review (good first issues)
+
+- **Review queues:** edges in `review` per pack, listed by `uv run visvarupa validate packs/<slug> --human`. Approve one only with a verse that states it.
+- **`TODO_REPAIR.json`:** lineage and authorship claims waiting for a verse locus, mainly in Trika.
+- **Cross-text person/place hubs:** marked `review` because the same name doesn't prove the same figure. Confirm them or split them.
+- **Discovered names (`identity: by-name`):** split homonyms such as the several Bhīmas and Janamejayas.
+- **Ontology proposals from extractors:** `TRANSFORMS_INTO`, `WORSHIPS`, `COUSIN_OF`, `VOW_AGAINST`, `ESTABLISHES_NORM` and others. Discuss them, then adopt or decline.

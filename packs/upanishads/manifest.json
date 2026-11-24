@@ -1,0 +1,101 @@
+{
+  "contract": "visvarupa.pack/1",
+  "corpora": [
+    {
+      "edition": "upanishads.org.in (11 texts) + Sanskrit Wikisource (Kauṣītaki, Maitrī), as segmented by UpaSārathi; Bṛhadāraṇyaka and Īśā in the Kāṇva recension; Maitrī in Wikisource numbering; each text's śānti mantra is verse 0",
+      "id": "up",
+      "levels": [
+        "upanishad",
+        "part",
+        "section",
+        "mantra"
+      ],
+      "passages": "corpus/up/",
+      "sources": [
+        "src:upanishads-org-in",
+        "src:sa-wikisource",
+        "src:upasarathi"
+      ],
+      "structure": "corpus/up.structure.json",
+      "title": "The Thirteen Principal Upaniṣads"
+    }
+  ],
+  "coverage": {
+    "commentary": "not imported; Śaṅkara's cross-citations kept as CITES edges",
+    "cross_pack": "Gītā / Saṃhitā / Brahma Sūtra links in bridge_candidates.jsonl",
+    "harness": "not imported (axes, rubric, runs)",
+    "lemmas": "not imported (word-by-word, stems)",
+    "passages": 1706,
+    "shanti_mantras": 13,
+    "takeaways": "UpaSārathi editorial notes as passage props.takeaway (not translations)",
+    "texts": 13,
+    "translations": "not imported (modern translations under copyright; Hume excluded)"
+  },
+  "id": "upan",
+  "licence": {
+    "graph": "CC-BY-4.0",
+    "text": "Public domain Sanskrit (upanishads.org.in); CC BY-SA 4.0 (Sanskrit Wikisource: Kauṣītaki, Maitrī)"
+  },
+  "maintainers": [],
+  "ontology": "ontology.json",
+  "slug": "upanishads",
+  "sources": [
+    {
+      "id": "src:upanishads-org-in",
+      "lang": "sa",
+      "licence": "Public domain (ancient śruti text); the site states no licence and UpaSārathi records none",
+      "notes": "Retrieved via UpaSārathi data/corpus/<text>/verses.json; sha256 = sha256 over each file's sha256 in path order. English translations on the site are NOT imported.",
+      "redistribute": true,
+      "role": "primary-text",
+      "sha256": "65a6a2a29ff9c80b07dd0f177f6030e0d5dced234b7109d1022a60774145d48f",
+      "title": "upanishads.org.in: Sanskrit text (Devanāgarī + IAST) of 11 Principal Upaniṣads",
+      "url": "https://upanishads.org.in/"
+    },
+    {
+      "id": "src:sa-wikisource",
+      "lang": "sa",
+      "licence": "CC BY-SA 4.0 (Wikisource transcription); underlying text public domain",
+      "notes": "IAST transliterated from the Devanāgarī by UpaSārathi.",
+      "redistribute": true,
+      "role": "primary-text",
+      "sha256": "852cc83185e9b7177ab16c74e77aa275c532bf95e8364a717caa4f9e26d0c5d8",
+      "title": "Sanskrit Wikisource: Kauṣītaki-brāhmaṇa- and Maitrāyaṇīya-Upaniṣad",
+      "url": "https://sa.wikisource.org/"
+    },
+    {
+      "id": "src:shankara-bhashya",
+      "lang": "en",
+      "licence": "Translations © their translators/publishers; text NOT imported (CITES edges only)",
+      "redistribute": false,
+      "role": "commentary",
+      "title": "Śaṅkara's bhāṣya in English translation (Wisdom Library / archive.org scans), as mined by UpaSārathi for cross-citations",
+      "url": "https://www.wisdomlib.org/"
+    },
+    {
+      "commit": "85324ee8324d8d92de0b22d7ac5df116e35a2b43",
+      "id": "src:upasarathi",
+      "lang": "en",
+      "licence": "MIT (relicensed by owner for Viśvarūpa)",
+      "redistribute": true,
+      "role": "adapter-source",
+      "sha256": "55d9027654fa3c714e0d66a000711a41d5f78f8048f75d511cd0d7bc2d1face9",
+      "title": "UpaSārathi knowledge graph (curated concepts, dilemmas, stories, parallels, Veda lineage, guided paths, takeaways)",
+      "url": "local:D:/UpanishadGanga/upasarathi"
+    }
+  ],
+  "thesis": "Thirteen Upaniṣads on the choice that comes to every person: the good that lasts (śreyas) or the pleasant that pleases now (preyas). The wise examine both and choose the good.",
+  "title": {
+    "en": "The Principal Upaniṣads",
+    "iast": "upaniṣadaḥ",
+    "sa": "उपनिषदः"
+  },
+  "tradition": "shruti-vedanta",
+  "ui": {
+    "accent": "#b0782a",
+    "default_view": "focus",
+    "featured": [
+      "upan:concept/shreyas"
+    ]
+  },
+  "version": "0.1.0"
+}

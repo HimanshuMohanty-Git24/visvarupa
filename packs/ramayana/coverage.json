@@ -1,0 +1,112 @@
+{
+  "books": [
+    {
+      "batches": 77,
+      "causal_batches": 25,
+      "causal_done": 0,
+      "causal_edges": 180,
+      "claimed": 0,
+      "done": 5,
+      "n": 1,
+      "name": "Bālakāṇḍa",
+      "needs_fix": 0,
+      "pct": 6.5,
+      "review_edges": 19
+    },
+    {
+      "batches": 119,
+      "causal_batches": 31,
+      "causal_done": 0,
+      "causal_edges": 100,
+      "claimed": 0,
+      "done": 6,
+      "n": 2,
+      "name": "Ayodhyākāṇḍa",
+      "needs_fix": 0,
+      "pct": 5.0,
+      "review_edges": 24
+    },
+    {
+      "batches": 75,
+      "causal_batches": 12,
+      "causal_done": 0,
+      "causal_edges": 0,
+      "claimed": 0,
+      "done": 0,
+      "n": 3,
+      "name": "Araṇyakāṇḍa",
+      "needs_fix": 0,
+      "pct": 0.0,
+      "review_edges": 0
+    },
+    {
+      "batches": 68,
+      "causal_batches": 15,
+      "causal_done": 0,
+      "causal_edges": 0,
+      "claimed": 0,
+      "done": 0,
+      "n": 4,
+      "name": "Kiṣkindhākāṇḍa",
+      "needs_fix": 0,
+      "pct": 0.0,
+      "review_edges": 0
+    },
+    {
+      "batches": 72,
+      "causal_batches": 10,
+      "causal_done": 0,
+      "causal_edges": 0,
+      "claimed": 0,
+      "done": 0,
+      "n": 5,
+      "name": "Sundarakāṇḍa",
+      "needs_fix": 0,
+      "pct": 0.0,
+      "review_edges": 0
+    },
+    {
+      "batches": 137,
+      "causal_batches": 23,
+      "causal_done": 0,
+      "causal_edges": 0,
+      "claimed": 0,
+      "done": 0,
+      "n": 6,
+      "name": "Yuddhakāṇḍa",
+      "needs_fix": 0,
+      "pct": 0.0,
+      "review_edges": 0
+    },
+    {
+      "batches": 111,
+      "causal_batches": 47,
+      "causal_done": 0,
+      "causal_edges": 0,
+      "claimed": 0,
+      "done": 0,
+      "n": 7,
+      "name": "Uttarakāṇḍa",
+      "needs_fix": 0,
+      "pct": 0.0,
+      "review_edges": 0
+    }
+  ],
+  "epic": "ramayana",
+  "prompt_version": "itihasa-v1",
+  "totals": {
+    "batches": 659,
+    "causal_edges": 280,
+    "done": 11,
+    "mechanics": {
+      "boon": 4,
+      "conflict": 2,
+      "curse": 3,
+      "prophecy": 0,
+      "vow": 4
+    },
+    "pct": 1.67,
+    "review_edges": 43
+  },
+  "updated": "2026-11-24"
+}

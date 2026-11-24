@@ -1,0 +1,2 @@
+{"basis":"text","class":"people","id":"ram:group/rakshasas","kind":"group","label":"Rākṣasas","props":{"books":[1,2,3,4,5,6,7],"chapters":64,"layer":"structural","mentions":100},"prov":[{"by":"seed-topology","locus":"vr:1.19.10","quote":"rākṣasā"}],"sa":"राक्षसस्"}
+{"basis":"text","class":"people","id":"ram:group/vanaras","kind":"group","label":"Vānaras","props":{"books":[1,3,4,5,6,7],"chapters":48,"layer":"structural","mentions":107},"prov":[{"by":"seed-topology","locus":"vr:1.17.19","quote":"vānarā"}],"sa":"वानरस्"}
