@@ -442,7 +442,7 @@
           "t": "gloss-name"
         }
       ],
-      "id": "mbh:group/gamdharas-gandharas",
+      "id": "mbh:group/gamdharas",
       "kind": "group",
       "label": "Gāṃdhāras",
       "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
@@ -1092,7 +1092,7 @@
           "t": "gloss-name"
         }
       ],
-      "id": "mbh:object/anamtavijaya",
+      "id": "mbh:object/anamtavijaya-anantavijaya",
       "kind": "object",
       "label": "Anaṃtavijaya",
       "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
@@ -1660,7 +1660,7 @@
         }
       ],
       "class": "vanara",
-      "id": "mbh:person/amgada",
+      "id": "mbh:person/amgada-angada",
       "kind": "person",
       "label": "Aṃgada",
       "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
@@ -1744,7 +1744,7 @@
         }
       ],
       "class": "human",
-      "id": "mbh:person/animamdavya",
+      "id": "mbh:person/animamdavya-animandavya",
       "kind": "person",
       "label": "Aṇīmāṃḍavya",
       "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
@@ -1759,7 +1759,7 @@
         }
       ],
       "class": "human",
-      "id": "mbh:person/anuvimda",
+      "id": "mbh:person/anuvimda-anuvinda",
       "kind": "person",
       "label": "Anuviṃda",
       "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
@@ -2090,15 +2090,6 @@
     {
       "aliases": [],
       "class": "rishi",
-      "id": "mbh:person/asita",
-      "kind": "person",
-      "label": "Asita",
-      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
-      "sa": "असित"
-    },
-    {
-      "aliases": [],
-      "class": "rishi",
       "id": "mbh:person/astika",
       "kind": "person",
       "label": "Āstīka"
@@ -2154,7 +2145,7 @@
         }
       ],
       "class": "human",
-      "id": "mbh:person/avimdhya",
+      "id": "mbh:person/avimdhya-avindhya",
       "kind": "person",
       "label": "Aviṃdhya",
       "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
@@ -4093,7 +4084,7 @@
     {
       "aliases": [],
       "class": "human",
-      "id": "mbh:person/jatayu-jatayu",
+      "id": "mbh:person/jatayu",
       "kind": "person",
       "label": "Jaṭāyu",
       "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
@@ -4463,7 +4454,7 @@
     {
       "aliases": [],
       "class": "human",
-      "id": "mbh:person/keshi",
+      "id": "mbh:person/keshi-keshi",
       "kind": "person",
       "label": "Keśī",
       "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
@@ -4994,7 +4985,7 @@
         }
       ],
       "class": "human",
-      "id": "mbh:person/madayamti",
+      "id": "mbh:person/madayamti-madayanti",
       "kind": "person",
       "label": "Madayaṃtī",
       "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
@@ -5857,7 +5848,7 @@
         }
       ],
       "class": "human",
-      "id": "mbh:person/prativimdhya",
+      "id": "mbh:person/prativimdhya-prativindhya",
       "kind": "person",
       "label": "Prativiṃdhya",
       "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
@@ -6595,7 +6586,7 @@
     {
       "aliases": [],
       "class": "human",
-      "id": "mbh:person/saudasa-saudasa",
+      "id": "mbh:person/saudasa",
       "kind": "person",
       "label": "Saudāsa",
       "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
@@ -8404,7 +8395,7 @@
         }
       ],
       "class": "human",
-      "id": "mbh:person/vikumthana",
+      "id": "mbh:person/vikumthana-vikunthana",
       "kind": "person",
       "label": "Vikuṃṭhana",
       "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
@@ -8419,7 +8410,7 @@
         }
       ],
       "class": "human",
-      "id": "mbh:person/vimda-vinda",
+      "id": "mbh:person/vimda",
       "kind": "person",
       "label": "Viṃda",
       "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
@@ -8508,15 +8499,6 @@
       "id": "mbh:person/virata",
       "kind": "person",
       "label": "Virāṭa"
-    },
-    {
-      "aliases": [],
-      "class": "asura",
-      "id": "mbh:person/virochana",
-      "kind": "person",
-      "label": "Virocana",
-      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
-      "sa": "विरोचन"
     },
     {
       "aliases": [

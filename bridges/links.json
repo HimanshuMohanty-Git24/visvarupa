@@ -1149,7 +1149,7 @@
       "p": "INSTANCE_OF",
       "prov": [
         {
-          "locus": "mbh:1.11.14"
+          "locus": "mbh:18.3.29"
         }
       ],
       "s": "mbh:concept/kshama",
@@ -1539,7 +1539,7 @@
       "p": "INSTANCE_OF",
       "prov": [
         {
-          "locus": "mbh:1.1.80"
+          "locus": "mbh:4.38.11"
         }
       ],
       "s": "mbh:concept/shaucha",
@@ -1614,7 +1614,7 @@
       "p": "INSTANCE_OF",
       "prov": [
         {
-          "locus": "mbh:1.2.110"
+          "locus": "mbh:17.3.6"
         }
       ],
       "s": "mbh:concept/svarga",
@@ -3777,7 +3777,7 @@
           "locus": "mbh:3.266.27"
         }
       ],
-      "s": "mbh:person/amgada-angada",
+      "s": "mbh:person/amgada",
       "status": "auto",
       "t": "canon:person/angada",
       "why": "Aṅgada: named in 2 Sacred Texts"
@@ -3991,6 +3991,21 @@
       "status": "auto",
       "t": "canon:person/diti",
       "why": "Diti: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "mbh:17.2.11"
+        }
+      ],
+      "s": "mbh:person/dog-of-yudhishthira",
+      "status": "review",
+      "t": "canon:person/shvan",
+      "why": "Śvan: named in 2 Sacred Texts (same name; identity not yet verified)"
     },
     {
       "basis": "derived",
@@ -4302,7 +4317,7 @@
           "locus": "mbh:3.258.2"
         }
       ],
-      "s": "mbh:person/jatayu",
+      "s": "mbh:person/jatayu-jatayu",
       "status": "auto",
       "t": "canon:person/jatayus",
       "why": "Jaṭāyus: named in 2 Sacred Texts"
@@ -4381,6 +4396,21 @@
       "status": "auto",
       "t": "canon:person/kausalya",
       "why": "Kausalyā: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "mbh:14.68.23"
+        }
+      ],
+      "s": "mbh:person/keshi",
+      "status": "review",
+      "t": "canon:person/keshin",
+      "why": "Keśin: named in 2 Sacred Texts (same name; identity not yet verified)"
     },
     {
       "basis": "derived",
@@ -5154,6 +5184,21 @@
       "p": "SAME_AS",
       "prov": [
         {
+          "locus": "mbh:4.38.41"
+        }
+      ],
+      "s": "mbh:person/soma",
+      "status": "review",
+      "t": "canon:person/soma",
+      "why": "Soma: named in 2 Sacred Texts (same name; identity not yet verified)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
           "locus": "mbh:3.61.125"
         }
       ],
@@ -5439,7 +5484,7 @@
       "p": "SAME_AS",
       "prov": [
         {
-          "locus": "mbh:1.59.20"
+          "locus": "mbh:9.57.5"
         }
       ],
       "s": "mbh:person/virochana",
@@ -8124,6 +8169,21 @@
       "p": "SAME_AS",
       "prov": [
         {
+          "locus": "rv:1.164.44"
+        }
+      ],
+      "s": "veda:person/keshin",
+      "status": "review",
+      "t": "canon:person/keshin",
+      "why": "Keśin: named in 2 Sacred Texts (same name; identity not yet verified)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
           "locus": "yv:33.59"
         }
       ],
@@ -8236,6 +8296,36 @@
       "status": "review",
       "t": "canon:person/shukra",
       "why": "Śukra: named in 2 Sacred Texts (same name; identity not yet verified)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "rv:4.57.4"
+        }
+      ],
+      "s": "veda:person/shvan",
+      "status": "review",
+      "t": "canon:person/shvan",
+      "why": "Śvan: named in 2 Sacred Texts (same name; identity not yet verified)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "rv:1.28.9"
+        }
+      ],
+      "s": "veda:person/soma",
+      "status": "review",
+      "t": "canon:person/soma",
+      "why": "Soma: named in 2 Sacred Texts (same name; identity not yet verified)"
     },
     {
       "basis": "derived",

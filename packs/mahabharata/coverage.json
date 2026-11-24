@@ -4,7 +4,7 @@
       "batches": 232,
       "causal_batches": 77,
       "causal_done": 4,
-      "causal_edges": 526,
+      "causal_edges": 527,
       "claimed": 0,
       "done": 8,
       "n": 1,
@@ -43,20 +43,20 @@
       "batches": 67,
       "causal_batches": 10,
       "causal_done": 0,
-      "causal_edges": 0,
+      "causal_edges": 83,
       "claimed": 0,
-      "done": 0,
+      "done": 3,
       "n": 4,
       "name": "Virāṭaparvan",
       "needs_fix": 0,
-      "pct": 0.0,
-      "review_edges": 0
+      "pct": 4.5,
+      "review_edges": 12
     },
     {
       "batches": 197,
       "causal_batches": 42,
       "causal_done": 3,
-      "causal_edges": 153,
+      "causal_edges": 152,
       "claimed": 0,
       "done": 4,
       "n": 5,
@@ -69,14 +69,14 @@
       "batches": 119,
       "causal_batches": 25,
       "causal_done": 0,
-      "causal_edges": 430,
+      "causal_edges": 429,
       "claimed": 0,
       "done": 18,
       "n": 6,
       "name": "Bhīṣmaparvan",
       "needs_fix": 0,
       "pct": 15.1,
-      "review_edges": 42
+      "review_edges": 41
     },
     {
       "batches": 176,
@@ -107,15 +107,15 @@
     {
       "batches": 64,
       "causal_batches": 22,
-      "causal_done": 0,
-      "causal_edges": 0,
+      "causal_done": 1,
+      "causal_edges": 25,
       "claimed": 0,
-      "done": 0,
+      "done": 1,
       "n": 9,
       "name": "Śalyaparvan",
       "needs_fix": 0,
-      "pct": 0.0,
-      "review_edges": 0
+      "pct": 1.6,
+      "review_edges": 6
     },
     {
       "batches": 19,
@@ -146,54 +146,54 @@
     {
       "batches": 361,
       "causal_batches": 66,
-      "causal_done": 0,
-      "causal_edges": 0,
+      "causal_done": 1,
+      "causal_edges": 20,
       "claimed": 0,
-      "done": 0,
+      "done": 1,
       "n": 12,
       "name": "Śāntiparvan",
       "needs_fix": 0,
-      "pct": 0.0,
-      "review_edges": 0
+      "pct": 0.3,
+      "review_edges": 2
     },
     {
       "batches": 161,
       "causal_batches": 47,
-      "causal_done": 0,
-      "causal_edges": 0,
+      "causal_done": 1,
+      "causal_edges": 35,
       "claimed": 0,
-      "done": 0,
+      "done": 1,
       "n": 13,
       "name": "Anuśāsanaparvan",
       "needs_fix": 0,
-      "pct": 0.0,
-      "review_edges": 0
+      "pct": 0.6,
+      "review_edges": 5
     },
     {
       "batches": 96,
       "causal_batches": 22,
-      "causal_done": 0,
-      "causal_edges": 0,
+      "causal_done": 2,
+      "causal_edges": 28,
       "claimed": 0,
-      "done": 0,
+      "done": 2,
       "n": 14,
       "name": "Āśvamedhikaparvan",
       "needs_fix": 0,
-      "pct": 0.0,
-      "review_edges": 0
+      "pct": 2.1,
+      "review_edges": 2
     },
     {
       "batches": 47,
       "causal_batches": 5,
       "causal_done": 0,
-      "causal_edges": 0,
+      "causal_edges": 40,
       "claimed": 0,
-      "done": 0,
+      "done": 1,
       "n": 15,
       "name": "Āśramavāsikaparvan",
       "needs_fix": 0,
-      "pct": 0.0,
-      "review_edges": 0
+      "pct": 2.1,
+      "review_edges": 3
     },
     {
       "batches": 9,
@@ -212,44 +212,44 @@
       "batches": 3,
       "causal_batches": 0,
       "causal_done": 0,
-      "causal_edges": 0,
+      "causal_edges": 71,
       "claimed": 0,
-      "done": 0,
+      "done": 2,
       "n": 17,
       "name": "Mahāprasthānikaparvan",
       "needs_fix": 0,
-      "pct": 0.0,
-      "review_edges": 0
+      "pct": 66.7,
+      "review_edges": 3
     },
     {
       "batches": 5,
       "causal_batches": 1,
       "causal_done": 0,
-      "causal_edges": 0,
+      "causal_edges": 47,
       "claimed": 0,
-      "done": 0,
+      "done": 1,
       "n": 18,
       "name": "Svargārohaṇaparvan",
       "needs_fix": 0,
-      "pct": 0.0,
-      "review_edges": 0
+      "pct": 20.0,
+      "review_edges": 5
     }
   ],
   "epic": "mahabharata",
   "prompt_version": "itihasa-v1",
   "totals": {
     "batches": 2032,
-    "causal_edges": 2303,
-    "done": 61,
+    "causal_edges": 2651,
+    "done": 73,
     "mechanics": {
       "boon": 30,
-      "conflict": 19,
-      "curse": 16,
-      "prophecy": 10,
-      "vow": 35
+      "conflict": 24,
+      "curse": 17,
+      "prophecy": 11,
+      "vow": 38
     },
-    "pct": 3.0,
-    "review_edges": 260
+    "pct": 3.59,
+    "review_edges": 297
   },
   "updated": "2026-11-24"
 }
