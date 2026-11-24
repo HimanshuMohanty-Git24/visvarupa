@@ -1,108 +1,332 @@
 <div align="center">
 
-<img src="web/public/assets/visvarupa-emblem-160.webp" width="96" alt="" />
+<img src="web/public/assets/visvarupa-emblem-160.webp" width="88" alt="Viśvarūpa emblem" />
 
 # Viśvarūpa · विश्वरूप
 
-**The cosmic form of Indian knowledge: an open, verse-cited knowledge graph of six Sacred Texts.**
+**The cosmic form of Indian knowledge**
 
-`6 Sacred Texts` · `137,133 verses` · `4,296+ entities` · `164,778+ cited connections` · `234 cross-text hubs` · `117 Mahābhārata karma chains`
+An open-source knowledge graph of six Sacred Texts. Every connection cites the Sanskrit verse it comes from.
 
-**Authentic Indian sources only · zero hallucinations · strict verse provenance**
+[![Code licence: MIT](https://img.shields.io/badge/code-MIT-c9a45c?style=flat-square)](LICENSE)
+[![Data licence: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-c9a45c?style=flat-square)](DATA_LICENSE.md)
+[![Python 3.12](https://img.shields.io/badge/python-3.12-3776AB?style=flat-square&logo=python&logoColor=white)](pyproject.toml)
+[![React 19](https://img.shields.io/badge/react-19-149eca?style=flat-square&logo=react&logoColor=white)](web/package.json)
+[![TypeScript](https://img.shields.io/badge/typescript-5-3178c6?style=flat-square&logo=typescript&logoColor=white)](web/tsconfig.json)
+[![three.js](https://img.shields.io/badge/three.js-WebGL-000000?style=flat-square&logo=threedotjs&logoColor=white)](web/src/views/observatory)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-2f6b3a?style=flat-square)](CONTRIBUTING.md)
 
-<!-- screenshot: web/public/assets/hero-visvarupa.webp, or replace with a capture of the live site -->
-<img src="web/public/assets/hero-visvarupa-800.webp" width="760" alt="Viśvarūpa: six Sacred Texts as constellations around their shared ideas" />
+[Features](#features) · [Quickstart](#quickstart) · [How it works](#how-it-works) · [Contributing](#contributing) · [Architecture docs](docs/ARCHITECTURE.md)
+
+<br />
+
+<img src="docs/assets/readme/hero-dark.webp" width="100%" alt="The Viśvarūpa home page: Bhagavad Gītā 11.13 in Devanāgarī, IAST and Ganguli's English, above live counts of verses, entities and cited connections" />
 
 </div>
 
----
+<br />
 
-Viśvarūpa turns the **Mahābhārata, Vālmīki Rāmāyaṇa, Vedic Saṃhitās, Principal Upaniṣads, Bhagavad Gītā and Kashmir Śaivism** into one federated graph. In it, **every edge cites the verse it stands on**: Bhīṣma's vow, Kindama's curse on Pāṇḍu, Gāndhārī's curse on Kṛṣṇa, the Rāmopākhyāna retelling the Rāmāyaṇa inside the Mahābhārata, and the 234 ideas, figures and places the texts share.
+## Overview
 
-- **Read**: a verse reader with speaker frames ("who speaks to whom"), public-domain English (K. M. Ganguli, M. N. Dutt), and every entity and edge each verse carries.
-- **Explore**: a full 2D study graph per Sacred Text (every entity, layouts computed at compile time), a WebGL **3D Cosmos** of all six galaxies, and **Karma Chains** that trace curses, boons and vows from cause to consequence, hop by hop, verse by verse.
-- **Verify**: click any badge such as `mbh:6.33.13` and see the verbatim Sanskrit quote, the speaker frame and the source behind the claim.
+Viśvarūpa brings six Sacred Texts into one federated graph:
+
+- the Mahābhārata
+- the Vālmīki Rāmāyaṇa
+- the Vedic Saṃhitās
+- the Principal Upaniṣads
+- the Bhagavad Gītā
+- Kashmir Śaivism (Trika)
+
+You can read any verse and see who speaks it, to whom, and every figure and idea it names. You can also trace a curse, boon or vow across hundreds of chapters, or find the same idea, such as Māyā, Prāṇa or Dharma, in all six traditions at once.
+
+What sets it apart is **provenance**. Every edge in the graph names at least one verse address, such as `mbh:5.188.2`. Click it to see the verbatim Sanskrit that supports the claim. Eleven automated gates (G0–G10) reject anything that cannot be traced to its source. That covers invented loci, paraphrased "quotes" and unlicensed text.
+
+| Sacred Texts | Verses indexed | Entities | Cited connections | Cross-text hubs | Verse-to-verse links | Karma chains |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **6** | **137,133** | **4,610** | **167,383** | **245** | **1,154** | **268** |
+
+<sub>Figures are from <code>uv run visvarupa stats packs</code> and the compiled site index, November 2026. The live site computes them from the data on every build.</sub>
+
+## Features
+
+### 3D Cosmos: the whole canon at once
+
+All six Sacred Texts appear as galaxies around a golden core of the ideas, figures and places they share. Gold arcs carry each entity to its hub, and ribbons join texts that retell one another. You can orbit, zoom, fly to a single text, or click any star to study it.
+
+<img src="docs/assets/readme/cosmos-3d.webp" width="100%" alt="The 3D Cosmos: six coloured galaxies (Mahābhārata, Rāmāyaṇa, Vedas, Gītā, Upaniṣads, Trika) around a golden core of shared hubs" />
+
+### Study graph: every entity of a text, every edge cited
+
+Each text has an interactive 2D graph of all its entities. The layout is computed once at compile time. Filter by layer (causal, structural, co-cited) or by kind (person, event, vow, curse, boon…). Select a figure to see its connections, its first citation, the causal chains that pass through it, and **Cross-Text Connections**: verified identities in other Sacred Texts.
+
+<img src="docs/assets/readme/studio-graph.webp" width="100%" alt="The Mahābhārata study graph centred on Bhīṣma, with the inspector showing his verified identity in the Bhagavad Gītā and 2,090 cited edges" />
+
+### Verse reader: Sanskrit first, provenance always
+
+You get Devanāgarī and IAST from fetched sources (never retyped), with speaker frames ("who speaks to whom") and every entity and edge each verse carries. The *Across the Canon* panel shows where a verse sits inside other texts and where its parallels appear. For example, Bhagavad Gītā 2.47 is Mahābhārata 6.24.47, and Gītā chapter 2 shares verses with the Kaṭha Upaniṣad.
+
+<img src="docs/assets/readme/verse-reader.webp" width="100%" alt="The verse reader on Bhagavad Gītā 2.47: Devanāgarī, IAST, tagged concepts, and parallels in the Mahābhārata and the Kaṭha Upaniṣad" />
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="docs/assets/readme/karma-chain.webp" alt="Karma Chain tracer: Bhīṣma's rejection of Ambā through to the death of Śikhaṇḍin, six hops, each citing a verse" />
+<p><b>Karma Chains</b>: 268 chains of curses, boons, vows and dharma conflicts, traced hop by hop from cause to consequence. Each hop cites a verse and quotes the Sanskrit. Explicit and implied causation are marked apart.</p>
+</td>
+<td width="50%" valign="top">
+<img src="docs/assets/readme/cross-text-hub.webp" alt="The canon map with the Māyā hub selected, linking a verse in each of the six Sacred Texts" />
+<p><b>Cross-text hubs</b>: 245 shared ideas, figures and places, from Ātman and Dharma to Gaṅgā and Kurukṣetra, each linked to the exact verse in each text. Identities across texts stay in review until they are verified.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="docs/assets/readme/comparator.webp" alt="The Comparator: Maryādā (Rāmāyaṇa) and Dharma-saṅkaṭa (Mahābhārata), with network metrics computed from both epics" />
+<p><b>The Comparator</b>: the two epics read side by side as networks. <i>Maryādā</i> (the ordered ideal) meets <i>dharma-saṅkaṭa</i> (dharma under strain), with centralisation, density and modularity computed from the graph, not asserted.</p>
+</td>
+<td width="50%" valign="top">
+<img src="docs/assets/readme/open-renaissance.webp" alt="The Open Renaissance page: live coverage of the three layers and the contributor studio" />
+<p><b>Open Renaissance</b>: live coverage of the canon's three layers and a contributor studio. Pick a scripture, choose your AI coding tool, and copy a ready-made prompt that adds it to the graph.</p>
+</td>
+</tr>
+</table>
+
+### Built for every screen
+
+The design is responsive from 390 px phones to wide desktops. It has ink (dark) and parchment (light) themes, plus ⌘K search across entities, texts and pages.
+
+<img src="docs/assets/readme/mobile.webp" width="100%" alt="Viśvarūpa on a phone: the home page, the 3D Cosmos and the Karma Chain tracer" />
+
+### Also included
+
+- **Shelf and books**: the full verse structure of each text, with coverage per book. Examples: 18 parvans, 7 kāṇḍas, the Ṛgveda maṇḍalas.
+- **Scholar** (optional): a reading companion you run with your own key. Your Groq or OpenRouter key stays in your browser's local storage and is never proxied or stored. The Scholar only reads; it never writes to the graph.
+- **Fast by construction**: a static SPA with content-hashed, budget-checked data shards. Layouts are computed at compile time, and the browser never runs a force simulation. three.js loads only when you open the 3D Cosmos.
 
 ## Principles
 
-| | |
-|---|---|
-| **Provenance or it doesn't ship** | Every stored edge names ≥ 1 verse of the corpus spine (gate G5). Quotes are verbatim (G6). Loci are never invented or approximated. |
-| **Authentic Indian sources** | Sanskrit primary texts; English only from Indian public-domain translators (Ganguli, Dutt). Western translations are rejected by gate G10. |
-| **Licences are data** | Each source carries `licence`, `sha256` and `redistribute`. The BORI Critical Edition (© BORI) is used locally for extraction and grounding; the repo ships only addresses and short quotes. |
-| **Deterministic first** | Structure, speakers, mentions, alignments and 0-LLM-token expansion are code. Language models are used only through gated, resumable workqueues, run *inside* contributors' coding agents. No API keys anywhere in the pipeline. |
-| **Ambiguity is never silently merged** | Shared names stay flagged; cross-text identities stay in review until verified. |
+| Principle | What it means in practice |
+| --- | --- |
+| **Provenance or it doesn't ship** | Every stored edge names ≥ 1 verse in the corpus spine (gate G5). Quotes are verbatim (G6). Loci are never invented or approximated. |
+| **Authentic Indian sources** | Sanskrit primary texts. English only from Indian public-domain translators: K. M. Ganguli and M. N. Dutt. Western translations are rejected by gate G10. |
+| **Never retype scripture** | Sanskrit, IAST and Devanāgarī come from fetched sources through deterministic transliteration. |
+| **Licences are data** | Every source records `licence`, `sha256` and `redistribute`. Text that may not be redistributed is cited by address and short quotation only. |
+| **Deterministic first** | Code produces structure, speakers, mentions, alignments, parallels and hubs, using no language model. A model is used only through gated, resumable workqueues run *inside* a contributor's own coding agent. The pipeline has no API keys. |
+| **Ambiguity is never silently merged** | Shared names stay flagged `ambiguous`. Uncertain claims go to `review`, not into the graph as fact. |
 
-## 5-minute quickstart
+## The six Sacred Texts
+
+| Sacred Text | Pack | Verses | Entities | Cited edges | Sanskrit source | English |
+| --- | :---: | ---: | ---: | ---: | --- | --- |
+| Mahābhārata | `mbh` | 73,816 | 1,750 | 68,344 | BORI Critical Edition (local only; packs ship loci and short quotes) | K. M. Ganguli, M. N. Dutt |
+| Vālmīki Rāmāyaṇa | `ram` | 42,222 | 463 | 12,082 | IIT Kanpur vulgate (local only); Baroda CE via the Digital Corpus of Sanskrit (CC BY 4.0, shipped) | M. N. Dutt |
+| Vedic Saṃhitās | `veda` | 18,366 | 1,833 | 80,923 | Ṛgveda (Aufrecht), Atharvaveda (Śaunaka), Śukla Yajurveda (Mādhyandina), with the Anukramaṇīs | n/a |
+| Bhagavad Gītā | `gita` | 701 | 156 | 3,902 | The Gita Initiative (Unlicense) | n/a (Ganguli at Mbh 6.23–40) |
+| Principal Upaniṣads | `upan` | 1,706 | 161 | 1,367 | upanishads.org.in, Sanskrit Wikisource | n/a |
+| Kashmir Śaivism (Trika) | `trika` | 322 | 247 | 765 | Śiva Sūtras, Spanda Kārikās, Pratyabhijñāhṛdayam, Vijñāna Bhairava, Bhairava Stava | n/a |
+
+Each pack's `manifest.json → sources[]` records the full licence, checksum and redistribution flag of every source.
+
+## Quickstart
+
+**Prerequisites:** [uv](https://docs.astral.sh/uv/) (it installs Python 3.12). For the web app you also need Node.js 20+ and [pnpm](https://pnpm.io/). You don't need Docker, a database server or any paid service.
 
 ```bash
-git clone https://github.com/HimanshuMohanty-Git24/visvarupa.git && cd visvarupa
-uv sync                                   # Python 3.12 + deps (https://docs.astral.sh/uv/)
-export PYTHONUTF8=1                       # PowerShell: $env:PYTHONUTF8 = "1"
-uv run visvarupa compile                  # committed packs/ + bridges/ → web/public/data (≈ 4 min, budget-checked)
-cd web && pnpm install && pnpm dev        # http://localhost:5173
+git clone https://github.com/HimanshuMohanty-Git24/visvarupa.git
+cd visvarupa
+uv sync                                  # Python 3.12 + dependencies
+export PYTHONUTF8=1                      # PowerShell: $env:PYTHONUTF8 = "1"
+
+uv run visvarupa compile                 # packs/ + bridges/ → web/public/data (budget-checked, ≈ 4 min)
+cd web && pnpm install && pnpm dev       # → http://localhost:5173
 ```
 
-`pnpm build && pnpm preview` serves the production build at http://localhost:4173. The site is a static SPA (Vite + React + TypeScript). The browser never runs a force simulation, and three.js loads only when you open the 3D Cosmos.
+Run `pnpm build && pnpm preview` to serve the production build at <http://localhost:4173>.
 
-## Contribute with Claude Code · Cursor · Codex · OpenCode
+**Check your setup** (no network needed):
 
-The graph grows batch by batch. A batch is one Mahābhārata adhyāya or one Rāmāyaṇa sarga, and your own coding agent is the extractor. **There is no API bill, and your agent never sends the source text anywhere.** Each batch takes three steps:
+```bash
+uv run pytest -q
+uv run visvarupa validate packs bridges  # exit 0 = clean · 2 = review items only · 1 = errors
+```
+
+> [!NOTE]
+> The steps above use only the committed graph. The extraction workqueues also need the source texts locally. `uv run visvarupa fetch` downloads them into the git-ignored `data/raw/`. Then run `stage`, `align`, `tag` and `queue build` to prepare the batches. See [`docs/DATA_ACQUISITION_PLAN.md`](docs/DATA_ACQUISITION_PLAN.md).
+
+## How it works
+
+```mermaid
+flowchart LR
+    subgraph D["1 · Deterministic (0 LLM tokens)"]
+        direction TB
+        S["Sanskrit e-texts + public-domain English<br/>(local, git-ignored)"] --> F["fetch · stage<br/>DuckDB + verse spines"]
+        F --> T["align · tag · expand<br/>speakers · aliases · mentions"]
+        T --> B["build-bridges · find-parallels<br/>cross-text hubs"]
+    end
+    subgraph A["2 · Deep reading (in your agent)"]
+        direction TB
+        Q["queue claim<br/>one batch per chapter"] -- "your coding agent<br/>no API keys" --> X["queue complete<br/>schema · loci · verbatim quotes"]
+        X --> P["promote<br/>into the pack"]
+    end
+    subgraph V["3 · Verify and ship"]
+        direction TB
+        K[("packs/ + bridges/<br/>JSONL in git")] --> G{"validate<br/>gates G0–G10"}
+        G --> C["compile<br/>budgeted shards + layouts"]
+        C --> W["web/<br/>static SPA"]
+    end
+    D --> A --> V
+```
+
+1. **Deterministic layers (0 LLM tokens).** Code builds the verse spines, speaker frames, alias registry, mentions, cross-edition alignments, verse parallels and cross-text hubs straight from the Sanskrit.
+2. **Deep reading (in-agent).** The causal layer of curses, boons, vows and conflicts is extracted one chapter at a time. A contributor's own coding agent does it, working from a local batch file under [`workqueue/EXTRACTION_SPEC.md`](workqueue/EXTRACTION_SPEC.md). `queue complete` then checks every locus and quotation against the source before anything is accepted.
+3. **Gates.** `validate` runs eleven gates on every pack: contract, schema, identity, integrity, ontology, provenance, grounding, aliases, logic, budgets and sources. It exits non-zero on any error, and every pull request must pass it.
+4. **Compile.** Packs and bridges become small, content-hashed JSON shards and precomputed layouts, within enforced size budgets. The result is a static site that any CDN can host.
+
+<details>
+<summary><b>The eleven gates</b></summary>
+
+| Gate | Checks |
+| --- | --- |
+| G0 Contract | The manifest parses, the contract version is supported, and required files are present |
+| G1 Schema | Every node, edge, alias, segment and passage validates, with no unknown keys |
+| G2 Identity | Id and locus grammar, uniqueness, and namespaces |
+| G3 Integrity | No dangling endpoints, orphans, self-loops or duplicate `(s, p, t)` |
+| G4 Ontology | Kinds are known and `(kind(s), p, kind(t))` is allowed |
+| G5 Provenance | Every edge cites ≥ 1 locus that exists in the spine |
+| G6 Grounding | Quotes match the source: exact, normalised, or fuzzy (fuzzy goes to review); anything else is rejected |
+| G7 Aliases | Aliases resolve, and ambiguous aliases are flagged and annotated |
+| G8 Logic | Functional and symmetric predicates hold, there are no causal cycles, and implied causation is never `auto` |
+| G9 Budgets | Every compiled file is within its size budget |
+| G10 Sources | Every source has a licence and checksum, nothing marked `redistribute: false` is committed, and the authenticity rule holds |
+
+</details>
+
+<details>
+<summary><b>CLI reference</b></summary>
+
+| Command | Purpose |
+| --- | --- |
+| `visvarupa validate packs [bridges]` | Run gates G0–G10 (`--human` for a readable report) |
+| `visvarupa stats packs` | Counts per pack (the only source for published numbers) |
+| `visvarupa compile` | Packs + bridges → `web/public/data/` (budget-enforced) |
+| `visvarupa fetch` · `stage` · `align` · `tag` | Fetch sources (sha256-recorded), stage to DuckDB, align editions, tag speakers and mentions |
+| `visvarupa queue build\|status\|claim\|complete <epic>` | Resumable extraction workqueues (`claim --priority causal`, `--book N`, `--ids a,b`) |
+| `visvarupa promote` · `expand-itihasa` | Publish gated batches into packs; deterministic scale-up (0 LLM tokens) |
+| `visvarupa build-bridges` · `find-parallels` | Cross-text hubs and textual bridges; verse ↔ verse parallels from the Sanskrit |
+| `visvarupa new-text <slug> --from-text <file\|url>` | Scaffold and ingest a new Sacred Text in one step |
+| `visvarupa new-pack <slug>` | Scaffold an empty pack that validates from day one |
+
+Run `uv run visvarupa --help` for the full list.
+
+</details>
+
+### Repository layout
+
+```text
+packs/<slug>/         one self-contained Tradition Pack per Sacred Text: manifest, ontology, verse spine,
+                      nodes, edges, aliases (JSON/JSONL, reviewable line by line in git)
+bridges/              alignment tables, cross-text hubs, textual bridges and verse parallels
+pipeline/visvarupa/   contract · ids · translit · gates · compile · adapters · itihāsa pipeline
+web/                  the static explorer (Vite + React + TypeScript; three.js loaded lazily)
+schemas/              JSON Schemas generated from the contract (never edited by hand)
+skills/               agent skills, e.g. add-sacred-text
+workqueue/            the extraction spec and claims schema (batches themselves are git-ignored)
+docs/                 architecture, data acquisition plan, repo audit, bounty board
+```
+
+## Contributing
+
+The graph is designed to grow through pull requests, and every contribution must pass the same gates. Your own AI coding agent does the work: Claude Code, Cursor, Codex or OpenCode all work. There is no API bill, and the source text never leaves your machine.
+
+**Deepen an epic chapter.** Each batch is one Mahābhārata adhyāya or one Rāmāyaṇa sarga:
 
 ```bash
 uv run visvarupa queue claim mahabharata --n 1 --agent <you> --priority causal   # 1. claim a batch
-#    2. let your agent extract it, following CLAUDE.md / AGENTS.md and workqueue/EXTRACTION_SPEC.md
-uv run visvarupa queue complete mahabharata <batch>                               # 3. gate it (loci + verbatim quotes)
+#    2. your agent extracts it, following CLAUDE.md and workqueue/EXTRACTION_SPEC.md
+uv run visvarupa queue complete mahabharata <batch>                               # 3. gate it
 ```
 
-Then publish and open a PR:
-
-```bash
-uv run visvarupa promote mahabharata && uv run visvarupa expand-itihasa mahabharata
-uv run visvarupa build-bridges && uv run visvarupa validate packs bridges && uv run pytest -q
-```
-
-### Add any Hindu text in one prompt
-
-Open the repo in Claude Code, Cursor, Codex or OpenCode and type:
+**Add a new Sacred Text in one prompt.** Open the repo in your coding agent and type:
 
 > Use `skills/add-sacred-text/SKILL.md` to add **[Text Name]** to Viśvarūpa, bridge it into the existing Sacred Texts, validate all gates, and verify it in the browser.
 
-The [skill](skills/add-sacred-text/SKILL.md) drives one command that does the deterministic part (0 LLM tokens):
+The [skill](skills/add-sacred-text/SKILL.md) runs `visvarupa new-text`. That command builds the verse spine from the source's own numbering, records the licence and checksum, and links the new text into the shared hubs. Your agent then adds the text's own figures and teachings through the same gates.
 
-```bash
-uv run visvarupa new-text yoga-sutra --id yogas --title "Patañjali's Yoga Sūtras" \
-  --from-text yogasutra.txt --levels pada,sutra --licence "<as the source states it>"
-```
+**Start here:**
 
-It scaffolds `packs/yoga-sutra/`, builds the verse spine from the source's own numbering (`॥ 1.2 ॥`, `// 1.2 //`, `.tsv`, `.jsonl`), records the source and its sha256, commits the Sanskrit only if `--redistribute` and the licence allow it, and tags every figure and idea the text shares with the canon. `build-bridges` then links the new text into the shared hubs (Viṣṇu, Dharma, Prāṇa, Gaṅgā …). Your agent then adds the text's own figures and teachings through the same gates. See **[CONTRIBUTING.md](CONTRIBUTING.md)** and the claimable **[Open Renaissance Bounty Board](docs/BOUNTY_BOARD.md)**.
+- [CONTRIBUTING.md](CONTRIBUTING.md): ground rules, setup, and every contribution path.
+- [docs/BOUNTY_BOARD.md](docs/BOUNTY_BOARD.md): claimable chapters, by book.
+- [CLAUDE.md](CLAUDE.md) / [AGENTS.md](AGENTS.md): the binding guide for coding agents.
+- The site's **Open Renaissance** page: copy-ready prompts for each scripture and each tool.
 
-> The workqueues need the source texts locally. `uv run visvarupa fetch` downloads them into the git-ignored `data/raw/`, and `stage` / `align` / `tag` / `queue build` prepare the batches. See [`docs/DATA_ACQUISITION_PLAN.md`](docs/DATA_ACQUISITION_PLAN.md).
+## Project status
 
-### Companion: KumoKG
-
-**[KumoKG](https://github.com/HimanshuMohanty-Git24/kumokg)** (`KG_Skill`) is the companion workbench for verified, quote-grounded knowledge graphs. It provides multimodal extraction, human-in-the-loop review and cited GraphRAG, packaged as an agent skill. Viśvarūpa's gates (provenance, quote grounding, ambiguity) descend from it, so contributors can use it to prototype extraction for a new Sacred Text before turning it into a pack. KumoKG has its own licence.
-
-## How it fits together
-
-```
-packs/<slug>/        one self-contained Tradition Pack per Sacred Text: spine, nodes, edges, aliases (JSON/JSONL, reviewable in git)
-bridges/             cross-text hubs + textual bridges (Gītā ⊂ Bhīṣmaparvan, Rāmopākhyāna → Rāmāyaṇa, Upaniṣad parallels)
-pipeline/visvarupa/  contract · gates G0–G10 · adapters · itihāsa (fetch, stage, align, tag, workqueue, promote, expand) · compile
-web/                 the static explorer (Viśvarūpa · 3D Cosmos · Sacred Texts · Open Renaissance)
-```
-
-Design and decisions are in [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md); the agent and contributor guide is [`CLAUDE.md`](CLAUDE.md) (and [`AGENTS.md`](AGENTS.md)).
+| Layer | Status |
+| --- | --- |
+| 1 · Canonical verse spine | ✅ Complete for all six texts |
+| 2 · Entities, mentions and cross-text atlas | ✅ Complete: 245 multi-text hubs, 1,154 verse-to-verse links |
+| 3 · Deep causal reading | 🟡 Every book covered (18 of 18 parvans, 7 of 7 kāṇḍas). 99 of 2,691 epic chapters deep-read so far, and the rest are open to contributors. |
 
 ## Deploy
 
-The build is static and needs no server and no `data/raw`:
+The site is static. It needs no server, no database and no `data/raw/`.
 
-- **Cloudflare Pages:** build command `bash web/scripts/build.sh`, output directory `web/dist`.
-- **Vercel:** `vercel.json` is already configured.
+- **Vercel:** [`vercel.json`](vercel.json) is ready to use: build command `bash web/scripts/build.sh`, output directory `web/dist`, plus cache headers.
+- **Cloudflare Pages:** use the same build command, with `web/dist` as the output directory.
 
-The build script compiles the committed packs, installs the web dependencies and builds. Routing uses the URL hash, so no rewrites are needed.
+The build script compiles the committed packs, installs the web dependencies and builds the app. Routing uses the URL hash, so no rewrites are needed.
 
-## Licence
+## Related projects
 
-Code: **MIT** ([LICENSE](LICENSE)). Graph data: **CC BY 4.0** ([DATA_LICENSE.md](DATA_LICENSE.md)). Source texts keep their own licences, recorded per source in each pack's `manifest.json`.
+Viśvarūpa unifies a series of standalone Sacred Text graphs by the same author:
+
+| Project | What it is |
+| --- | --- |
+| [VedAnvaya](https://vedanvaya.vercel.app/) | Knowledge graph of the Vedic Saṃhitās |
+| [GitaViśva](https://gitaviswa.vercel.app/) | Verse-cited knowledge graph of the Bhagavad Gītā |
+| [Upasarathi](https://upasarathi.vercel.app/) | The Principal Upaniṣads and AI alignment: śreyas vs. preyas |
+| [Trikakosh](https://trikakosh.pages.dev/) | Kashmir Śaivism: the 36 tattvas, Spanda and the Śiva Sūtras |
+| [KumoKG](https://himanshumohanty-git24.github.io/kumokg/) | Companion open-source workbench for extraction and provenance checking. Viśvarūpa's gates descend from its ideas. It has its own licence. |
+
+## Citation
+
+If you use Viśvarūpa in research or teaching, please cite it:
+
+```bibtex
+@software{visvarupa_2026,
+  author  = {Mohanty, Himanshu and {The Viśvarūpa contributors}},
+  title   = {Viśvarūpa: An Open, Verse-Cited Knowledge Graph of Classical Indian Texts},
+  year    = {2026},
+  version = {0.1.0},
+  url     = {https://github.com/HimanshuMohanty-Git24/visvarupa}
+}
+```
+
+## License
+
+- **Code:** [MIT](LICENSE).
+- **Graph data** in `packs/` and `bridges/`: [CC BY 4.0](DATA_LICENSE.md).
+- **Source texts** keep their own licences, recorded per source in each pack's `manifest.json`. The BORI Critical Edition e-text (© BORI) is used only locally for extraction and grounding. The repository ships verse addresses and short quotations from it, never the text.
+
+## Acknowledgements
+
+This project stands on the work of the editors, translators and digitisers who made these texts available:
+
+- the **Bhandarkar Oriental Research Institute** (Mahābhārata Critical Edition);
+- **Kisari Mohan Ganguli** and **Manmatha Nath Dutt**, whose public-domain English translations are the project's glosses;
+- Oliver Hellwig's **Digital Corpus of Sanskrit**;
+- **GRETIL**;
+- **The Gita Initiative**;
+- the Brodbeck–Black CE ↔ Ganguli concordance;
+- **IIT Kanpur's** Vālmīki Rāmāyaṇa;
+- **Sanskrit Wikisource**;
+- **upanishads.org.in**;
+- the digitised Ṛgveda Sarvānukramaṇī.
+
+<div align="center">
+<br />
+
+Created by **Himanshu Mohanty** · [himabuilds.in](https://himabuilds.in/)
+
+<sub>सर्वं खल्विदं ब्रह्म</sub>
+
+</div>
