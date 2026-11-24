@@ -10,8 +10,8 @@ a pull request that passes `visvarupa validate packs bridges` and `pytest`. See 
 **Highest value:** the *causal-priority* batches, where the deterministic tagger found curse / boon / vow / conflict cues.
 Claim them with `--priority causal`. Each finished batch can add a karma chain to the site.
 
-- **Mahābhārata:** **causal** 495 open / 11 done, **normal** 1483 open / 3 done, **pilot** 0 open / 40 done
-- **Rāmāyaṇa:** **causal** 163 open / 0 done, **normal** 485 open / 0 done, **pilot** 0 open / 11 done
+- **Mahābhārata:** **causal** 492 open / 14 done, **normal** 1479 open / 7 done, **pilot** 0 open / 40 done
+- **Rāmāyaṇa:** **causal** 154 open / 9 done, **normal** 479 open / 6 done, **pilot** 0 open / 11 done
 
 ### Mahābhārata (2,000+ batches, one per adhyāya)
 
@@ -21,18 +21,18 @@ Claim them with `--priority causal`. Each finished batch can add a karma chain t
 | 2 | Sabhāparvan | 72 | 3 | 69 | 4.2% |
 | 3 | Āraṇyakaparvan | 305 | 19 | 286 | 6.2% |
 | 4 | Virāṭaparvan | 67 | 0 | 67 | 0.0% |
-| 5 | Udyogaparvan | 197 | 3 | 194 | 1.5% |
+| 5 | Udyogaparvan | 197 | 4 | 193 | 2.0% |
 | 6 | Bhīṣmaparvan | 119 | 18 | 101 | 15.1% |
-| 7 | Droṇaparvan | 176 | 0 | 176 | 0.0% |
+| 7 | Droṇaparvan | 176 | 3 | 173 | 1.7% |
 | 8 | Karṇaparvan | 72 | 2 | 70 | 2.8% |
 | 9 | Śalyaparvan | 64 | 0 | 64 | 0.0% |
-| 10 | Sauptikaparvan | 19 | 0 | 19 | 0.0% |
+| 10 | Sauptikaparvan | 19 | 1 | 18 | 5.3% |
 | 11 | Strīparvan | 27 | 1 | 26 | 3.7% |
 | 12 | Śāntiparvan | 361 | 0 | 361 | 0.0% |
 | 13 | Anuśāsanaparvan | 161 | 0 | 161 | 0.0% |
 | 14 | Āśvamedhikaparvan | 96 | 0 | 96 | 0.0% |
 | 15 | Āśramavāsikaparvan | 47 | 0 | 47 | 0.0% |
-| 16 | Mausalaparvan | 9 | 0 | 9 | 0.0% |
+| 16 | Mausalaparvan | 9 | 2 | 7 | 22.2% |
 | 17 | Mahāprasthānikaparvan | 3 | 0 | 3 | 0.0% |
 | 18 | Svargārohaṇaparvan | 5 | 0 | 5 | 0.0% |
 
@@ -40,13 +40,13 @@ Claim them with `--priority causal`. Each finished batch can add a karma chain t
 
 | # | Book | Batches | Done | Open | Progress |
 |---|---|---|---|---|---|
-| 1 | Bālakāṇḍa | 77 | 5 | 72 | 6.5% |
+| 1 | Bālakāṇḍa | 77 | 8 | 69 | 10.4% |
 | 2 | Ayodhyākāṇḍa | 119 | 6 | 113 | 5.0% |
-| 3 | Araṇyakāṇḍa | 75 | 0 | 75 | 0.0% |
-| 4 | Kiṣkindhākāṇḍa | 68 | 0 | 68 | 0.0% |
-| 5 | Sundarakāṇḍa | 72 | 0 | 72 | 0.0% |
-| 6 | Yuddhakāṇḍa | 137 | 0 | 137 | 0.0% |
-| 7 | Uttarakāṇḍa | 111 | 0 | 111 | 0.0% |
+| 3 | Araṇyakāṇḍa | 75 | 3 | 72 | 4.0% |
+| 4 | Kiṣkindhākāṇḍa | 68 | 2 | 66 | 2.9% |
+| 5 | Sundarakāṇḍa | 72 | 2 | 70 | 2.8% |
+| 6 | Yuddhakāṇḍa | 137 | 3 | 134 | 2.2% |
+| 7 | Uttarakāṇḍa | 111 | 2 | 109 | 1.8% |
 
 **Suggested episode sprints.** Claim them with `queue claim mahabharata --ids …` and pass shared slugs so the chapters
 merge into one chain:

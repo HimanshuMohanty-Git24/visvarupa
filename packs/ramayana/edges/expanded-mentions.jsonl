@@ -4293,6 +4293,7 @@
 {"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"concept-lexicon"},"prov":[{"by":"expand-itihasa","locus":"vr:3.46.16","quote":"kīrtiḥ"}],"s":"vr:3.46.16","status":"auto","t":"ram:concept/kirti"}
 {"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"name-discovery"},"prov":[{"by":"expand-itihasa","locus":"vr:3.46.22","quote":"kinnarī"}],"s":"vr:3.46.22","status":"auto","t":"ram:person/kinnari"}
 {"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"registry"},"prov":[{"by":"expand-itihasa","locus":"vr:3.46.27","quote":"rudrāṇāṃ"}],"s":"vr:3.46.27","status":"auto","t":"ram:person/shiva"}
+{"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"name-discovery"},"prov":[{"by":"expand-itihasa","locus":"vr:3.46.27","quote":"marutāṃ"}],"s":"vr:3.46.27","status":"auto","t":"ram:person/vayu"}
 {"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"name-discovery"},"prov":[{"by":"expand-itihasa","locus":"vr:3.46.28","quote":"gandharvā"}],"s":"vr:3.46.28","status":"auto","t":"ram:person/gamdharva"}
 {"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"registry"},"prov":[{"by":"expand-itihasa","locus":"vr:3.46.31","quote":"daṇḍakān"}],"s":"vr:3.46.31","status":"auto","t":"ram:place/dandaka"}
 {"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"registry"},"prov":[{"by":"expand-itihasa","locus":"vr:3.46.32","quote":"rāvaṇena"}],"s":"vr:3.46.32","status":"auto","t":"ram:person/ravana"}
@@ -5436,6 +5437,7 @@
 {"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"concept-lexicon"},"prov":[{"by":"expand-itihasa","locus":"vr:4.20.14","quote":"kālo"}],"s":"vr:4.20.14","status":"auto","t":"ram:concept/kala"}
 {"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"registry"},"prov":[{"by":"expand-itihasa","locus":"vr:4.20.19","quote":"rāmeṇa"}],"s":"vr:4.20.19","status":"auto","t":"ram:person/rama"}
 {"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"registry"},"prov":[{"by":"expand-itihasa","locus":"vr:4.20.19","quote":"sugrīvasya"}],"s":"vr:4.20.19","status":"auto","t":"ram:person/sugriva"}
+{"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"name-discovery"},"prov":[{"by":"expand-itihasa","locus":"vr:4.20.20","quote":"rumāṃ"}],"s":"vr:4.20.20","status":"auto","t":"ram:person/ruma"}
 {"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"registry"},"prov":[{"by":"expand-itihasa","locus":"vr:4.20.20","quote":"sugrīva"}],"s":"vr:4.20.20","status":"auto","t":"ram:person/sugriva"}
 {"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"registry"},"prov":[{"by":"expand-itihasa","locus":"vr:4.20.26","quote":"vālī"}],"s":"vr:4.20.26","status":"auto","t":"ram:person/valin"}
 {"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"concept-lexicon"},"prov":[{"by":"expand-itihasa","locus":"vr:4.21.10","quote":"kālasya"}],"s":"vr:4.21.10","status":"auto","t":"ram:concept/kala"}
@@ -5488,6 +5490,7 @@
 {"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"registry"},"prov":[{"by":"expand-itihasa","locus":"vr:4.25.12","quote":"sugrīvaṃ"}],"s":"vr:4.25.12","status":"auto","t":"ram:person/sugriva"}
 {"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"registry"},"prov":[{"by":"expand-itihasa","locus":"vr:4.25.13","quote":"sugrīva"}],"s":"vr:4.25.13","status":"auto","t":"ram:person/sugriva"}
 {"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"registry"},"prov":[{"by":"expand-itihasa","locus":"vr:4.25.13","quote":"vālino"}],"s":"vr:4.25.13","status":"auto","t":"ram:person/valin"}
+{"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"name-discovery"},"prov":[{"by":"expand-itihasa","locus":"vr:4.25.17","quote":"tāra"}],"s":"vr:4.25.17","status":"auto","t":"ram:person/tara"}
 {"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"registry"},"prov":[{"by":"expand-itihasa","locus":"vr:4.25.18","quote":"vālinam"}],"s":"vr:4.25.18","status":"auto","t":"ram:person/valin"}
 {"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"registry"},"prov":[{"by":"expand-itihasa","locus":"vr:4.25.19","quote":"lakṣmaṇaḥ"}],"s":"vr:4.25.19","status":"auto","t":"ram:person/lakshmana"}
 {"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"registry"},"prov":[{"by":"expand-itihasa","locus":"vr:4.25.19","quote":"sugrīvaṃ"}],"s":"vr:4.25.19","status":"auto","t":"ram:person/sugriva"}
@@ -5522,6 +5525,7 @@
 {"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"registry"},"prov":[{"by":"expand-itihasa","locus":"vr:4.26.40","quote":"rāmaṃ"}],"s":"vr:4.26.40","status":"auto","t":"ram:person/rama"}
 {"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"registry"},"prov":[{"by":"expand-itihasa","locus":"vr:4.26.41","quote":"kiṣkindhā"}],"s":"vr:4.26.41","status":"auto","t":"ram:place/kishkindha"}
 {"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"registry"},"prov":[{"by":"expand-itihasa","locus":"vr:4.26.42","quote":"rāmāya"}],"s":"vr:4.26.42","status":"auto","t":"ram:person/rama"}
+{"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"name-discovery"},"prov":[{"by":"expand-itihasa","locus":"vr:4.26.42","quote":"rumāṃ"}],"s":"vr:4.26.42","status":"auto","t":"ram:person/ruma"}
 {"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"registry"},"prov":[{"by":"expand-itihasa","locus":"vr:4.27.1","quote":"rāmaḥ"}],"s":"vr:4.27.1","status":"auto","t":"ram:person/rama"}
 {"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"registry"},"prov":[{"by":"expand-itihasa","locus":"vr:4.27.1","quote":"sugrīve"}],"s":"vr:4.27.1","status":"auto","t":"ram:person/sugriva"}
 {"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"name-discovery"},"prov":[{"by":"expand-itihasa","locus":"vr:4.27.1","quote":"prasravaṇaṃ"}],"s":"vr:4.27.1","status":"auto","t":"ram:place/prasravana"}
@@ -5804,6 +5808,7 @@
 {"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"registry"},"prov":[{"by":"expand-itihasa","locus":"vr:4.40.51","quote":"vānarāḥ"}],"s":"vr:4.40.51","status":"auto","t":"ram:group/vanaras"}
 {"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"registry"},"prov":[{"by":"expand-itihasa","locus":"vr:4.40.52","quote":"triśirāḥ"}],"s":"vr:4.40.52","status":"auto","t":"ram:person/trishiras"}
 {"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"name-discovery"},"prov":[{"by":"expand-itihasa","locus":"vr:4.40.57","quote":"saumanasaṃ"}],"s":"vr:4.40.57","status":"auto","t":"ram:place/saumanasa"}
+{"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"name-discovery"},"prov":[{"by":"expand-itihasa","locus":"vr:4.40.58","quote":"ttareṇa"}],"s":"vr:4.40.58","status":"auto","t":"ram:person/tara"}
 {"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"name-discovery"},"prov":[{"by":"expand-itihasa","locus":"vr:4.40.58","quote":"jambūdvīpaṃ"}],"s":"vr:4.40.58","status":"auto","t":"ram:place/jambudvipa"}
 {"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"registry"},"prov":[{"by":"expand-itihasa","locus":"vr:4.40.62","quote":"vaidehyā"}],"s":"vr:4.40.62","status":"auto","t":"ram:person/sita"}
 {"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"concept-lexicon"},"prov":[{"by":"expand-itihasa","locus":"vr:4.40.63","quote":"tejasā"}],"s":"vr:4.40.63","status":"auto","t":"ram:concept/tejas"}

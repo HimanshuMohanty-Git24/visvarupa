@@ -120,6 +120,19 @@
       ]
     },
     {
+      "id": "canon:concept/anrita",
+      "keys": [
+        "Anṛta"
+      ],
+      "kind": "concept",
+      "label": "Anṛta",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "upan"
+      ]
+    },
+    {
       "id": "canon:concept/anugraha",
       "keys": [
         "Anugraha"
@@ -171,6 +184,7 @@
       "packs": [
         "gita",
         "mbh",
+        "ram",
         "upan",
         "veda"
       ]
@@ -636,6 +650,19 @@
       ]
     },
     {
+      "id": "canon:concept/prayashchitta",
+      "keys": [
+        "Prāyaścitta"
+      ],
+      "kind": "concept",
+      "label": "Prāyaścitta",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
       "id": "canon:concept/prithivi",
       "keys": [
         "Pṛthivī"
@@ -704,6 +731,19 @@
       ]
     },
     {
+      "id": "canon:concept/rajadharma",
+      "keys": [
+        "Rājadharma"
+      ],
+      "kind": "concept",
+      "label": "Rājadharma",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
       "id": "canon:concept/rajas",
       "keys": [
         "Rajas"
@@ -716,6 +756,33 @@
         "mbh",
         "ram",
         "trika"
+      ]
+    },
+    {
+      "id": "canon:concept/rita",
+      "keys": [
+        "ṛta",
+        "ṛta, dharma"
+      ],
+      "kind": "concept",
+      "label": "Ṛta",
+      "origin": "curated",
+      "packs": [
+        "upan",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:concept/sakhya",
+      "keys": [
+        "Sakhya"
+      ],
+      "kind": "concept",
+      "label": "Sakhya",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ram",
+        "veda"
       ]
     },
     {
@@ -823,6 +890,19 @@
       "origin": "auto-cross-text",
       "packs": [
         "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:concept/sharanagati",
+      "keys": [
+        "Śaraṇāgati"
+      ],
+      "kind": "concept",
+      "label": "Śaraṇāgati",
+      "origin": "auto-cross-text",
+      "packs": [
+        "gita",
         "ram"
       ]
     },
@@ -1216,9 +1296,11 @@
       "origin": "auto-cross-text",
       "packs": [
         "gita",
-        "mbh",
-        "ram"
-      ]
+        "mbh"
+      ],
+      "split": {
+        "ram:person/arjuna": "the Rāmāyaṇa's Arjuna is Kārtavīrya Arjuna (Uttara), not the Pāṇḍava"
+      }
     },
     {
       "id": "canon:person/asamamja",
@@ -1908,6 +1990,19 @@
       ]
     },
     {
+      "id": "canon:person/matali",
+      "keys": [
+        "Mātali"
+      ],
+      "kind": "person",
+      "label": "Mātali",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
       "id": "canon:person/mudgala",
       "keys": [
         "Mudgala"
@@ -1947,6 +2042,19 @@
       ]
     },
     {
+      "id": "canon:person/nalakubara",
+      "keys": [
+        "Nalakūbara"
+      ],
+      "kind": "person",
+      "label": "Nalakūbara",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
       "id": "canon:person/narada",
       "keys": [
         "nārada"
@@ -1967,6 +2075,19 @@
       ],
       "kind": "person",
       "label": "Nikuṃbha",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/nishada",
+      "keys": [
+        "Niṣāda"
+      ],
+      "kind": "person",
+      "label": "Niṣāda",
       "origin": "auto-epics",
       "packs": [
         "mbh",
@@ -2302,6 +2423,7 @@
         "mbh",
         "ram",
         "trika",
+        "upan",
         "veda"
       ]
     },
@@ -2351,12 +2473,14 @@
       ],
       "kind": "person",
       "label": "Sītā",
-      "origin": "auto-cross-text",
+      "origin": "auto-epics",
       "packs": [
         "mbh",
-        "ram",
-        "veda"
-      ]
+        "ram"
+      ],
+      "split": {
+        "veda:person/sita": "the Vedic Sītā is the Furrow, a goddess of the ploughed field"
+      }
     },
     {
       "id": "canon:person/skamda",
@@ -2451,6 +2575,19 @@
       ]
     },
     {
+      "id": "canon:person/tara",
+      "keys": [
+        "Tārā"
+      ],
+      "kind": "person",
+      "label": "Tārā",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
       "id": "canon:person/tarkshya",
       "keys": [
         "Tārkṣya"
@@ -2490,6 +2627,19 @@
       ]
     },
     {
+      "id": "canon:person/tvashtri",
+      "keys": [
+        "Tvāṣṭrī"
+      ],
+      "kind": "person",
+      "label": "Tvāṣṭrī",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "veda"
+      ]
+    },
+    {
       "id": "canon:person/uddalaka",
       "keys": [
         "Uddālaka"
@@ -2509,6 +2659,19 @@
       ],
       "kind": "person",
       "label": "Vālin",
+      "origin": "auto-epics",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/valmiki",
+      "keys": [
+        "Vālmīki"
+      ],
+      "kind": "person",
+      "label": "Vālmīki",
       "origin": "auto-epics",
       "packs": [
         "mbh",
@@ -2539,6 +2702,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "mbh",
+        "ram",
         "veda"
       ]
     },
@@ -2597,11 +2761,11 @@
     {
       "id": "canon:person/vishnu",
       "keys": [
-        "Viṣṇu"
+        "viṣṇu"
       ],
       "kind": "person",
       "label": "Viṣṇu",
-      "origin": "auto-cross-text",
+      "origin": "curated",
       "packs": [
         "mbh",
         "ram",
@@ -2763,6 +2927,19 @@
       ],
       "kind": "place",
       "label": "Daṇḍakāraṇya",
+      "origin": "curated",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:place/ganga",
+      "keys": [
+        "gaṅgā"
+      ],
+      "kind": "place",
+      "label": "Gaṅgā",
       "origin": "curated",
       "packs": [
         "mbh",

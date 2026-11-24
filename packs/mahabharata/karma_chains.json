@@ -778,10 +778,328 @@
     },
     {
       "books": [
+        "5"
+      ],
+      "explicit_ratio": 0.67,
+      "id": "chain-006",
+      "length": 6,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "locus": "mbh:5.188.2",
+          "p": "TRIGGERED_BY",
+          "quote": "nirākṛtāsmi bhīṣmeṇa bhraṃśitā patidharmataḥ vadhārthaṃ tasya dīkṣā me",
+          "status": "auto",
+          "to": "mbh:event/bhishma-rejects-amba"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "locus": "mbh:5.187.31",
+          "p": "MOTIVATES",
+          "quote": "bhīṣmavināśāya tapas tapsye",
+          "status": "auto",
+          "to": "mbh:event/amba-austerities"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:boon/shiva-amba-slay-bhishma",
+          "locus": "mbh:5.188.8",
+          "p": "EARNED_BY",
+          "quote": "chandyamānā vareṇātha sā vavre",
+          "status": "review",
+          "to": "mbh:event/amba-austerities"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:boon/shiva-amba-slay-bhishma",
+          "locus": "mbh:5.188.14",
+          "p": "FULFILLED_IN",
+          "quote": "bhaviṣyasi pumān paścāt kasmāc cit kālaparyayāt",
+          "status": "review",
+          "to": "mbh:event/shikhandin-becomes-a-man"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:curse/kubera-curse-on-sthunakarna",
+          "locus": "mbh:5.193.42",
+          "p": "TRIGGERED_BY",
+          "quote": "yasmād adās tv avamanyeha yakṣān śikhaṇḍine lakṣaṇaṃ pāpabuddhe",
+          "status": "auto",
+          "to": "mbh:event/shikhandin-becomes-a-man"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:curse/kubera-curse-on-sthunakarna",
+          "locus": "mbh:5.193.46",
+          "p": "RELEASED_BY",
+          "quote": "hate śikhaṇḍini raṇe svarūpaṃ pratipatsyate",
+          "status": "auto",
+          "to": "mbh:event/death-of-shikhandin"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "mbh:event/bhishma-rejects-amba",
+          "kind": "event",
+          "label": "Bhīṣma's rejection of Ambā",
+          "locus": "mbh:5.188.2"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "VOW_OF"
+            },
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "kind": "vow",
+          "label": "Ambā's vow to destroy Bhīṣma",
+          "locus": "mbh:5.187.9"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/amba-austerities",
+          "kind": "event",
+          "label": "Ambā's austerities",
+          "locus": "mbh:5.187.10"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/shiva",
+              "label": "Śiva",
+              "role": "GRANTED_BY"
+            },
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "GRANTED_TO"
+            },
+            {
+              "id": "mbh:person/bhishma",
+              "label": "Bhīṣma",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:boon/shiva-amba-slay-bhishma",
+          "kind": "boon",
+          "label": "Śiva's boon to Ambā: she will slay Bhīṣma",
+          "locus": "mbh:5.188.8"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/shikhandin-becomes-a-man",
+          "kind": "event",
+          "label": "Śikhaṇḍin's change of sex",
+          "locus": "mbh:1.57.104"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/kubera",
+              "label": "Kubera",
+              "role": "UTTERED_BY"
+            },
+            {
+              "id": "mbh:person/sthuna",
+              "label": "Sthūṇa",
+              "role": "CURSE_ON"
+            },
+            {
+              "id": "mbh:person/shikhandin",
+              "label": "Śikhaṇḍin",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:curse/kubera-curse-on-sthunakarna",
+          "kind": "curse",
+          "label": "Kubera's curse on Sthūṇa",
+          "locus": "mbh:5.193.35"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/death-of-shikhandin",
+          "kind": "event",
+          "label": "Death of Śikhaṇḍin",
+          "locus": "mbh:5.193.46"
+        }
+      ],
+      "title": "Bhīṣma's rejection of Ambā → Ambā's vow to destroy Bhīṣma → Ambā's austerities → Śiva's boon to Ambā: she will slay Bhīṣma → Śikhaṇḍin's change of sex → Kubera's curse on Sthūṇa → Death of Śikhaṇḍin"
+    },
+    {
+      "books": [
+        "5"
+      ],
+      "explicit_ratio": 0.67,
+      "id": "chain-007",
+      "length": 6,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "mbh:event/duel-of-bhishma-and-parashurama",
+          "locus": "mbh:5.187.30",
+          "p": "MOTIVATES",
+          "quote": "bhīṣmo rāmeṇa samare na jitaś",
+          "status": "auto",
+          "to": "mbh:vow/amba-vow-to-destroy-bhishma"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "locus": "mbh:5.187.31",
+          "p": "MOTIVATES",
+          "quote": "bhīṣmavināśāya tapas tapsye",
+          "status": "auto",
+          "to": "mbh:event/amba-austerities"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:boon/shiva-amba-slay-bhishma",
+          "locus": "mbh:5.188.8",
+          "p": "EARNED_BY",
+          "quote": "chandyamānā vareṇātha sā vavre",
+          "status": "review",
+          "to": "mbh:event/amba-austerities"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:boon/shiva-amba-slay-bhishma",
+          "locus": "mbh:5.188.14",
+          "p": "FULFILLED_IN",
+          "quote": "bhaviṣyasi pumān paścāt kasmāc cit kālaparyayāt",
+          "status": "review",
+          "to": "mbh:event/shikhandin-becomes-a-man"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:curse/kubera-curse-on-sthunakarna",
+          "locus": "mbh:5.193.42",
+          "p": "TRIGGERED_BY",
+          "quote": "yasmād adās tv avamanyeha yakṣān śikhaṇḍine lakṣaṇaṃ pāpabuddhe",
+          "status": "auto",
+          "to": "mbh:event/shikhandin-becomes-a-man"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:curse/kubera-curse-on-sthunakarna",
+          "locus": "mbh:5.193.46",
+          "p": "RELEASED_BY",
+          "quote": "hate śikhaṇḍini raṇe svarūpaṃ pratipatsyate",
+          "status": "auto",
+          "to": "mbh:event/death-of-shikhandin"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "mbh:event/duel-of-bhishma-and-parashurama",
+          "kind": "event",
+          "label": "Duel of Bhīṣma and Paraśurāma",
+          "locus": "mbh:5.186.10"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "VOW_OF"
+            },
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "kind": "vow",
+          "label": "Ambā's vow to destroy Bhīṣma",
+          "locus": "mbh:5.187.9"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/amba-austerities",
+          "kind": "event",
+          "label": "Ambā's austerities",
+          "locus": "mbh:5.187.10"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/shiva",
+              "label": "Śiva",
+              "role": "GRANTED_BY"
+            },
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "GRANTED_TO"
+            },
+            {
+              "id": "mbh:person/bhishma",
+              "label": "Bhīṣma",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:boon/shiva-amba-slay-bhishma",
+          "kind": "boon",
+          "label": "Śiva's boon to Ambā: she will slay Bhīṣma",
+          "locus": "mbh:5.188.8"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/shikhandin-becomes-a-man",
+          "kind": "event",
+          "label": "Śikhaṇḍin's change of sex",
+          "locus": "mbh:1.57.104"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/kubera",
+              "label": "Kubera",
+              "role": "UTTERED_BY"
+            },
+            {
+              "id": "mbh:person/sthuna",
+              "label": "Sthūṇa",
+              "role": "CURSE_ON"
+            },
+            {
+              "id": "mbh:person/shikhandin",
+              "label": "Śikhaṇḍin",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:curse/kubera-curse-on-sthunakarna",
+          "kind": "curse",
+          "label": "Kubera's curse on Sthūṇa",
+          "locus": "mbh:5.193.35"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/death-of-shikhandin",
+          "kind": "event",
+          "label": "Death of Śikhaṇḍin",
+          "locus": "mbh:5.193.46"
+        }
+      ],
+      "title": "Duel of Bhīṣma and Paraśurāma → Ambā's vow to destroy Bhīṣma → Ambā's austerities → Śiva's boon to Ambā: she will slay Bhīṣma → Śikhaṇḍin's change of sex → Kubera's curse on Sthūṇa → Death of Śikhaṇḍin"
+    },
+    {
+      "books": [
         "3"
       ],
       "explicit_ratio": 0.5,
-      "id": "chain-006",
+      "id": "chain-008",
       "length": 6,
       "links": [
         {
@@ -903,7 +1221,7 @@
         "3"
       ],
       "explicit_ratio": 0.5,
-      "id": "chain-007",
+      "id": "chain-009",
       "length": 6,
       "links": [
         {
@@ -1025,7 +1343,7 @@
         "3"
       ],
       "explicit_ratio": 0.5,
-      "id": "chain-008",
+      "id": "chain-010",
       "length": 6,
       "links": [
         {
@@ -1147,7 +1465,7 @@
         "3"
       ],
       "explicit_ratio": 0.33,
-      "id": "chain-009",
+      "id": "chain-011",
       "length": 6,
       "links": [
         {
@@ -1269,7 +1587,7 @@
         "3"
       ],
       "explicit_ratio": 0.33,
-      "id": "chain-010",
+      "id": "chain-012",
       "length": 6,
       "links": [
         {
@@ -1394,10 +1712,804 @@
     },
     {
       "books": [
+        "5"
+      ],
+      "explicit_ratio": 0.6,
+      "id": "chain-013",
+      "length": 5,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "locus": "mbh:5.188.2",
+          "p": "TRIGGERED_BY",
+          "quote": "nirākṛtāsmi bhīṣmeṇa bhraṃśitā patidharmataḥ vadhārthaṃ tasya dīkṣā me",
+          "status": "auto",
+          "to": "mbh:event/bhishma-rejects-amba"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "locus": "mbh:5.188.10",
+          "p": "MOTIVATES",
+          "quote": "yathā hanyāṃ samāgamya bhīṣmaṃ śāṃtanavaṃ yudhi",
+          "status": "review",
+          "to": "mbh:boon/shiva-amba-slay-bhishma"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:boon/shiva-amba-slay-bhishma",
+          "locus": "mbh:5.188.14",
+          "p": "FULFILLED_IN",
+          "quote": "bhaviṣyasi pumān paścāt kasmāc cit kālaparyayāt",
+          "status": "review",
+          "to": "mbh:event/shikhandin-becomes-a-man"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:curse/kubera-curse-on-sthunakarna",
+          "locus": "mbh:5.193.42",
+          "p": "TRIGGERED_BY",
+          "quote": "yasmād adās tv avamanyeha yakṣān śikhaṇḍine lakṣaṇaṃ pāpabuddhe",
+          "status": "auto",
+          "to": "mbh:event/shikhandin-becomes-a-man"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:curse/kubera-curse-on-sthunakarna",
+          "locus": "mbh:5.193.46",
+          "p": "RELEASED_BY",
+          "quote": "hate śikhaṇḍini raṇe svarūpaṃ pratipatsyate",
+          "status": "auto",
+          "to": "mbh:event/death-of-shikhandin"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "mbh:event/bhishma-rejects-amba",
+          "kind": "event",
+          "label": "Bhīṣma's rejection of Ambā",
+          "locus": "mbh:5.188.2"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "VOW_OF"
+            },
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "kind": "vow",
+          "label": "Ambā's vow to destroy Bhīṣma",
+          "locus": "mbh:5.187.9"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/shiva",
+              "label": "Śiva",
+              "role": "GRANTED_BY"
+            },
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "GRANTED_TO"
+            },
+            {
+              "id": "mbh:person/bhishma",
+              "label": "Bhīṣma",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:boon/shiva-amba-slay-bhishma",
+          "kind": "boon",
+          "label": "Śiva's boon to Ambā: she will slay Bhīṣma",
+          "locus": "mbh:5.188.8"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/shikhandin-becomes-a-man",
+          "kind": "event",
+          "label": "Śikhaṇḍin's change of sex",
+          "locus": "mbh:1.57.104"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/kubera",
+              "label": "Kubera",
+              "role": "UTTERED_BY"
+            },
+            {
+              "id": "mbh:person/sthuna",
+              "label": "Sthūṇa",
+              "role": "CURSE_ON"
+            },
+            {
+              "id": "mbh:person/shikhandin",
+              "label": "Śikhaṇḍin",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:curse/kubera-curse-on-sthunakarna",
+          "kind": "curse",
+          "label": "Kubera's curse on Sthūṇa",
+          "locus": "mbh:5.193.35"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/death-of-shikhandin",
+          "kind": "event",
+          "label": "Death of Śikhaṇḍin",
+          "locus": "mbh:5.193.46"
+        }
+      ],
+      "title": "Bhīṣma's rejection of Ambā → Ambā's vow to destroy Bhīṣma → Śiva's boon to Ambā: she will slay Bhīṣma → Śikhaṇḍin's change of sex → Kubera's curse on Sthūṇa → Death of Śikhaṇḍin"
+    },
+    {
+      "books": [
+        "5"
+      ],
+      "explicit_ratio": 0.6,
+      "id": "chain-014",
+      "length": 5,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "mbh:event/duel-of-bhishma-and-parashurama",
+          "locus": "mbh:5.187.30",
+          "p": "MOTIVATES",
+          "quote": "bhīṣmo rāmeṇa samare na jitaś",
+          "status": "auto",
+          "to": "mbh:vow/amba-vow-to-destroy-bhishma"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "locus": "mbh:5.188.10",
+          "p": "MOTIVATES",
+          "quote": "yathā hanyāṃ samāgamya bhīṣmaṃ śāṃtanavaṃ yudhi",
+          "status": "review",
+          "to": "mbh:boon/shiva-amba-slay-bhishma"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:boon/shiva-amba-slay-bhishma",
+          "locus": "mbh:5.188.14",
+          "p": "FULFILLED_IN",
+          "quote": "bhaviṣyasi pumān paścāt kasmāc cit kālaparyayāt",
+          "status": "review",
+          "to": "mbh:event/shikhandin-becomes-a-man"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:curse/kubera-curse-on-sthunakarna",
+          "locus": "mbh:5.193.42",
+          "p": "TRIGGERED_BY",
+          "quote": "yasmād adās tv avamanyeha yakṣān śikhaṇḍine lakṣaṇaṃ pāpabuddhe",
+          "status": "auto",
+          "to": "mbh:event/shikhandin-becomes-a-man"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:curse/kubera-curse-on-sthunakarna",
+          "locus": "mbh:5.193.46",
+          "p": "RELEASED_BY",
+          "quote": "hate śikhaṇḍini raṇe svarūpaṃ pratipatsyate",
+          "status": "auto",
+          "to": "mbh:event/death-of-shikhandin"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "mbh:event/duel-of-bhishma-and-parashurama",
+          "kind": "event",
+          "label": "Duel of Bhīṣma and Paraśurāma",
+          "locus": "mbh:5.186.10"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "VOW_OF"
+            },
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "kind": "vow",
+          "label": "Ambā's vow to destroy Bhīṣma",
+          "locus": "mbh:5.187.9"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/shiva",
+              "label": "Śiva",
+              "role": "GRANTED_BY"
+            },
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "GRANTED_TO"
+            },
+            {
+              "id": "mbh:person/bhishma",
+              "label": "Bhīṣma",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:boon/shiva-amba-slay-bhishma",
+          "kind": "boon",
+          "label": "Śiva's boon to Ambā: she will slay Bhīṣma",
+          "locus": "mbh:5.188.8"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/shikhandin-becomes-a-man",
+          "kind": "event",
+          "label": "Śikhaṇḍin's change of sex",
+          "locus": "mbh:1.57.104"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/kubera",
+              "label": "Kubera",
+              "role": "UTTERED_BY"
+            },
+            {
+              "id": "mbh:person/sthuna",
+              "label": "Sthūṇa",
+              "role": "CURSE_ON"
+            },
+            {
+              "id": "mbh:person/shikhandin",
+              "label": "Śikhaṇḍin",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:curse/kubera-curse-on-sthunakarna",
+          "kind": "curse",
+          "label": "Kubera's curse on Sthūṇa",
+          "locus": "mbh:5.193.35"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/death-of-shikhandin",
+          "kind": "event",
+          "label": "Death of Śikhaṇḍin",
+          "locus": "mbh:5.193.46"
+        }
+      ],
+      "title": "Duel of Bhīṣma and Paraśurāma → Ambā's vow to destroy Bhīṣma → Śiva's boon to Ambā: she will slay Bhīṣma → Śikhaṇḍin's change of sex → Kubera's curse on Sthūṇa → Death of Śikhaṇḍin"
+    },
+    {
+      "books": [
+        "5"
+      ],
+      "explicit_ratio": 0.4,
+      "id": "chain-015",
+      "length": 5,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "locus": "mbh:5.188.2",
+          "p": "TRIGGERED_BY",
+          "quote": "nirākṛtāsmi bhīṣmeṇa bhraṃśitā patidharmataḥ vadhārthaṃ tasya dīkṣā me",
+          "status": "auto",
+          "to": "mbh:event/bhishma-rejects-amba"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "locus": "mbh:5.187.31",
+          "p": "MOTIVATES",
+          "quote": "bhīṣmavināśāya tapas tapsye",
+          "status": "auto",
+          "to": "mbh:event/amba-austerities"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:boon/shiva-amba-slay-bhishma",
+          "locus": "mbh:5.188.8",
+          "p": "EARNED_BY",
+          "quote": "chandyamānā vareṇātha sā vavre",
+          "status": "review",
+          "to": "mbh:event/amba-austerities"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:boon/shiva-amba-slay-bhishma",
+          "locus": "mbh:5.188.16",
+          "p": "MOTIVATES",
+          "quote": "samāhṛtya vanāt tasmāt kāṣṭhāni",
+          "status": "review",
+          "to": "mbh:event/amba-self-immolation"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:event/amba-self-immolation",
+          "locus": "mbh:5.188.18",
+          "p": "CAUSES",
+          "quote": "bhīṣmavadhāyeti praviveśa hutāśanam",
+          "status": "review",
+          "to": "mbh:event/birth-of-shikhandin"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "mbh:event/bhishma-rejects-amba",
+          "kind": "event",
+          "label": "Bhīṣma's rejection of Ambā",
+          "locus": "mbh:5.188.2"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "VOW_OF"
+            },
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "kind": "vow",
+          "label": "Ambā's vow to destroy Bhīṣma",
+          "locus": "mbh:5.187.9"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/amba-austerities",
+          "kind": "event",
+          "label": "Ambā's austerities",
+          "locus": "mbh:5.187.10"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/shiva",
+              "label": "Śiva",
+              "role": "GRANTED_BY"
+            },
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "GRANTED_TO"
+            },
+            {
+              "id": "mbh:person/bhishma",
+              "label": "Bhīṣma",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:boon/shiva-amba-slay-bhishma",
+          "kind": "boon",
+          "label": "Śiva's boon to Ambā: she will slay Bhīṣma",
+          "locus": "mbh:5.188.8"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/amba-self-immolation",
+          "kind": "event",
+          "label": "Ambā's self-immolation",
+          "locus": "mbh:5.188.12"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/birth-of-shikhandin",
+          "kind": "event",
+          "label": "Birth of Śikhaṇḍin",
+          "locus": "mbh:5.188.12"
+        }
+      ],
+      "title": "Bhīṣma's rejection of Ambā → Ambā's vow to destroy Bhīṣma → Ambā's austerities → Śiva's boon to Ambā: she will slay Bhīṣma → Ambā's self-immolation → Birth of Śikhaṇḍin"
+    },
+    {
+      "books": [
+        "5"
+      ],
+      "explicit_ratio": 0.4,
+      "id": "chain-016",
+      "length": 5,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "locus": "mbh:5.188.2",
+          "p": "TRIGGERED_BY",
+          "quote": "nirākṛtāsmi bhīṣmeṇa bhraṃśitā patidharmataḥ vadhārthaṃ tasya dīkṣā me",
+          "status": "auto",
+          "to": "mbh:event/bhishma-rejects-amba"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "locus": "mbh:5.187.31",
+          "p": "MOTIVATES",
+          "quote": "bhīṣmavināśāya tapas tapsye",
+          "status": "auto",
+          "to": "mbh:event/amba-austerities"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:boon/shiva-amba-slay-bhishma",
+          "locus": "mbh:5.188.8",
+          "p": "EARNED_BY",
+          "quote": "chandyamānā vareṇātha sā vavre",
+          "status": "review",
+          "to": "mbh:event/amba-austerities"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:boon/shiva-amba-slay-bhishma",
+          "locus": "mbh:5.188.14",
+          "p": "FULFILLED_IN",
+          "quote": "bhaviṣyasi pumān paścāt kasmāc cit kālaparyayāt",
+          "status": "review",
+          "to": "mbh:event/shikhandin-becomes-a-man"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:event/shikhandin-becomes-a-man",
+          "locus": "mbh:5.193.26",
+          "p": "ENABLES",
+          "quote": "śikhaṇḍinaṃ puruṣaṃ kauravendra",
+          "status": "review",
+          "to": "mbh:event/shikhandin-proven-a-man"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "mbh:event/bhishma-rejects-amba",
+          "kind": "event",
+          "label": "Bhīṣma's rejection of Ambā",
+          "locus": "mbh:5.188.2"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "VOW_OF"
+            },
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "kind": "vow",
+          "label": "Ambā's vow to destroy Bhīṣma",
+          "locus": "mbh:5.187.9"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/amba-austerities",
+          "kind": "event",
+          "label": "Ambā's austerities",
+          "locus": "mbh:5.187.10"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/shiva",
+              "label": "Śiva",
+              "role": "GRANTED_BY"
+            },
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "GRANTED_TO"
+            },
+            {
+              "id": "mbh:person/bhishma",
+              "label": "Bhīṣma",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:boon/shiva-amba-slay-bhishma",
+          "kind": "boon",
+          "label": "Śiva's boon to Ambā: she will slay Bhīṣma",
+          "locus": "mbh:5.188.8"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/shikhandin-becomes-a-man",
+          "kind": "event",
+          "label": "Śikhaṇḍin's change of sex",
+          "locus": "mbh:1.57.104"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/shikhandin-proven-a-man",
+          "kind": "event",
+          "label": "Śikhaṇḍin proven a man",
+          "locus": "mbh:5.193.25"
+        }
+      ],
+      "title": "Bhīṣma's rejection of Ambā → Ambā's vow to destroy Bhīṣma → Ambā's austerities → Śiva's boon to Ambā: she will slay Bhīṣma → Śikhaṇḍin's change of sex → Śikhaṇḍin proven a man"
+    },
+    {
+      "books": [
+        "5"
+      ],
+      "explicit_ratio": 0.4,
+      "id": "chain-017",
+      "length": 5,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "mbh:event/duel-of-bhishma-and-parashurama",
+          "locus": "mbh:5.187.30",
+          "p": "MOTIVATES",
+          "quote": "bhīṣmo rāmeṇa samare na jitaś",
+          "status": "auto",
+          "to": "mbh:vow/amba-vow-to-destroy-bhishma"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "locus": "mbh:5.187.31",
+          "p": "MOTIVATES",
+          "quote": "bhīṣmavināśāya tapas tapsye",
+          "status": "auto",
+          "to": "mbh:event/amba-austerities"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:boon/shiva-amba-slay-bhishma",
+          "locus": "mbh:5.188.8",
+          "p": "EARNED_BY",
+          "quote": "chandyamānā vareṇātha sā vavre",
+          "status": "review",
+          "to": "mbh:event/amba-austerities"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:boon/shiva-amba-slay-bhishma",
+          "locus": "mbh:5.188.16",
+          "p": "MOTIVATES",
+          "quote": "samāhṛtya vanāt tasmāt kāṣṭhāni",
+          "status": "review",
+          "to": "mbh:event/amba-self-immolation"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:event/amba-self-immolation",
+          "locus": "mbh:5.188.18",
+          "p": "CAUSES",
+          "quote": "bhīṣmavadhāyeti praviveśa hutāśanam",
+          "status": "review",
+          "to": "mbh:event/birth-of-shikhandin"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "mbh:event/duel-of-bhishma-and-parashurama",
+          "kind": "event",
+          "label": "Duel of Bhīṣma and Paraśurāma",
+          "locus": "mbh:5.186.10"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "VOW_OF"
+            },
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "kind": "vow",
+          "label": "Ambā's vow to destroy Bhīṣma",
+          "locus": "mbh:5.187.9"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/amba-austerities",
+          "kind": "event",
+          "label": "Ambā's austerities",
+          "locus": "mbh:5.187.10"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/shiva",
+              "label": "Śiva",
+              "role": "GRANTED_BY"
+            },
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "GRANTED_TO"
+            },
+            {
+              "id": "mbh:person/bhishma",
+              "label": "Bhīṣma",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:boon/shiva-amba-slay-bhishma",
+          "kind": "boon",
+          "label": "Śiva's boon to Ambā: she will slay Bhīṣma",
+          "locus": "mbh:5.188.8"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/amba-self-immolation",
+          "kind": "event",
+          "label": "Ambā's self-immolation",
+          "locus": "mbh:5.188.12"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/birth-of-shikhandin",
+          "kind": "event",
+          "label": "Birth of Śikhaṇḍin",
+          "locus": "mbh:5.188.12"
+        }
+      ],
+      "title": "Duel of Bhīṣma and Paraśurāma → Ambā's vow to destroy Bhīṣma → Ambā's austerities → Śiva's boon to Ambā: she will slay Bhīṣma → Ambā's self-immolation → Birth of Śikhaṇḍin"
+    },
+    {
+      "books": [
+        "5"
+      ],
+      "explicit_ratio": 0.4,
+      "id": "chain-018",
+      "length": 5,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "mbh:event/duel-of-bhishma-and-parashurama",
+          "locus": "mbh:5.187.30",
+          "p": "MOTIVATES",
+          "quote": "bhīṣmo rāmeṇa samare na jitaś",
+          "status": "auto",
+          "to": "mbh:vow/amba-vow-to-destroy-bhishma"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "locus": "mbh:5.187.31",
+          "p": "MOTIVATES",
+          "quote": "bhīṣmavināśāya tapas tapsye",
+          "status": "auto",
+          "to": "mbh:event/amba-austerities"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:boon/shiva-amba-slay-bhishma",
+          "locus": "mbh:5.188.8",
+          "p": "EARNED_BY",
+          "quote": "chandyamānā vareṇātha sā vavre",
+          "status": "review",
+          "to": "mbh:event/amba-austerities"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:boon/shiva-amba-slay-bhishma",
+          "locus": "mbh:5.188.14",
+          "p": "FULFILLED_IN",
+          "quote": "bhaviṣyasi pumān paścāt kasmāc cit kālaparyayāt",
+          "status": "review",
+          "to": "mbh:event/shikhandin-becomes-a-man"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:event/shikhandin-becomes-a-man",
+          "locus": "mbh:5.193.26",
+          "p": "ENABLES",
+          "quote": "śikhaṇḍinaṃ puruṣaṃ kauravendra",
+          "status": "review",
+          "to": "mbh:event/shikhandin-proven-a-man"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "mbh:event/duel-of-bhishma-and-parashurama",
+          "kind": "event",
+          "label": "Duel of Bhīṣma and Paraśurāma",
+          "locus": "mbh:5.186.10"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "VOW_OF"
+            },
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "kind": "vow",
+          "label": "Ambā's vow to destroy Bhīṣma",
+          "locus": "mbh:5.187.9"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/amba-austerities",
+          "kind": "event",
+          "label": "Ambā's austerities",
+          "locus": "mbh:5.187.10"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/shiva",
+              "label": "Śiva",
+              "role": "GRANTED_BY"
+            },
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "GRANTED_TO"
+            },
+            {
+              "id": "mbh:person/bhishma",
+              "label": "Bhīṣma",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:boon/shiva-amba-slay-bhishma",
+          "kind": "boon",
+          "label": "Śiva's boon to Ambā: she will slay Bhīṣma",
+          "locus": "mbh:5.188.8"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/shikhandin-becomes-a-man",
+          "kind": "event",
+          "label": "Śikhaṇḍin's change of sex",
+          "locus": "mbh:1.57.104"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/shikhandin-proven-a-man",
+          "kind": "event",
+          "label": "Śikhaṇḍin proven a man",
+          "locus": "mbh:5.193.25"
+        }
+      ],
+      "title": "Duel of Bhīṣma and Paraśurāma → Ambā's vow to destroy Bhīṣma → Ambā's austerities → Śiva's boon to Ambā: she will slay Bhīṣma → Śikhaṇḍin's change of sex → Śikhaṇḍin proven a man"
+    },
+    {
+      "books": [
         "1"
       ],
       "explicit_ratio": 0.4,
-      "id": "chain-011",
+      "id": "chain-019",
       "length": 5,
       "links": [
         {
@@ -1524,7 +2636,7 @@
         "3"
       ],
       "explicit_ratio": 0.4,
-      "id": "chain-012",
+      "id": "chain-020",
       "length": 5,
       "links": [
         {
@@ -1633,10 +2745,189 @@
     },
     {
       "books": [
+        "7"
+      ],
+      "explicit_ratio": 1.0,
+      "id": "chain-021",
+      "length": 4,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "mbh:boon/shiva-jayadratha",
+          "locus": "mbh:7.51.9",
+          "p": "INVOKED_IN",
+          "quote": "varadānena rudrasya sarvān naḥ samavārayat",
+          "status": "auto",
+          "to": "mbh:event/jayadratha-holds-back-pandavas"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:event/jayadratha-holds-back-pandavas",
+          "locus": "mbh:7.51.22",
+          "p": "ENABLES",
+          "quote": "pāpaṃ bālavadhe hetuṃ",
+          "status": "auto",
+          "to": "mbh:event/death-of-abhimanyu"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:event/death-of-abhimanyu",
+          "locus": "mbh:7.48.32",
+          "p": "CAUSES",
+          "quote": "saṃprādravac camūḥ sarvā dharmarājasya paśyataḥ",
+          "status": "auto",
+          "to": "mbh:event/pandava-army-flees-after-abhimanyu"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:event/pandava-army-flees-after-abhimanyu",
+          "locus": "mbh:7.48.33",
+          "p": "MOTIVATES",
+          "quote": "dīryamāṇaṃ balaṃ dṛṣṭvā saubhadre vinipātite",
+          "status": "auto",
+          "to": "mbh:event/yudhishthira-rallies-army"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [
+            {
+              "id": "mbh:person/shiva",
+              "label": "Śiva",
+              "role": "GRANTED_BY"
+            },
+            {
+              "id": "mbh:person/jayadratha",
+              "label": "Jayadratha",
+              "role": "GRANTED_TO"
+            }
+          ],
+          "id": "mbh:boon/shiva-jayadratha",
+          "kind": "boon",
+          "label": "Rudra's boon to Jayadratha",
+          "locus": "mbh:7.51.9"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/jayadratha-holds-back-pandavas",
+          "kind": "event",
+          "label": "Jayadratha holds back the Pāṇḍavas",
+          "locus": "mbh:7.51.8"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/death-of-abhimanyu",
+          "kind": "event",
+          "label": "Death of Abhimanyu",
+          "locus": "mbh:7.48.12"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/pandava-army-flees-after-abhimanyu",
+          "kind": "event",
+          "label": "Flight of the Pāṇḍava army after Abhimanyu's fall",
+          "locus": "mbh:7.48.32"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/yudhishthira-rallies-army",
+          "kind": "event",
+          "label": "Yudhiṣṭhira rallies the army",
+          "locus": "mbh:7.48.33"
+        }
+      ],
+      "title": "Rudra's boon to Jayadratha → Jayadratha holds back the Pāṇḍavas → Death of Abhimanyu → Flight of the Pāṇḍava army after Abhimanyu's fall → Yudhiṣṭhira rallies the army"
+    },
+    {
+      "books": [
+        "7"
+      ],
+      "explicit_ratio": 0.75,
+      "id": "chain-022",
+      "length": 4,
+      "links": [
+        {
+          "causal": "implied",
+          "from": "mbh:conflict/kauravas-many-against-abhimanyu",
+          "locus": "mbh:7.48.13",
+          "p": "TRIGGERED_BY",
+          "quote": "eko bahubhir āhave",
+          "status": "review",
+          "to": "mbh:event/chakravyuha-battle"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:conflict/kauravas-many-against-abhimanyu",
+          "locus": "mbh:7.48.13",
+          "p": "CAUSES",
+          "quote": "evaṃ vinihato rājann eko bahubhir āhave",
+          "status": "auto",
+          "to": "mbh:event/death-of-abhimanyu"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:event/death-of-abhimanyu",
+          "locus": "mbh:7.48.32",
+          "p": "CAUSES",
+          "quote": "saṃprādravac camūḥ sarvā dharmarājasya paśyataḥ",
+          "status": "auto",
+          "to": "mbh:event/pandava-army-flees-after-abhimanyu"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:event/pandava-army-flees-after-abhimanyu",
+          "locus": "mbh:7.48.33",
+          "p": "MOTIVATES",
+          "quote": "dīryamāṇaṃ balaṃ dṛṣṭvā saubhadre vinipātite",
+          "status": "auto",
+          "to": "mbh:event/yudhishthira-rallies-army"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "mbh:event/chakravyuha-battle",
+          "kind": "event",
+          "label": "Cakravyūha battle",
+          "locus": "mbh:7.48.4"
+        },
+        {
+          "cast": [],
+          "id": "mbh:conflict/kauravas-many-against-abhimanyu",
+          "kind": "conflict",
+          "label": "Many against one: the Kaurava mahārathas and the lone Abhimanyu",
+          "locus": "mbh:7.48.13"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/death-of-abhimanyu",
+          "kind": "event",
+          "label": "Death of Abhimanyu",
+          "locus": "mbh:7.48.12"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/pandava-army-flees-after-abhimanyu",
+          "kind": "event",
+          "label": "Flight of the Pāṇḍava army after Abhimanyu's fall",
+          "locus": "mbh:7.48.32"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/yudhishthira-rallies-army",
+          "kind": "event",
+          "label": "Yudhiṣṭhira rallies the army",
+          "locus": "mbh:7.48.33"
+        }
+      ],
+      "title": "Cakravyūha battle → Many against one: the Kaurava mahārathas and the lone Abhimanyu → Death of Abhimanyu → Flight of the Pāṇḍava army after Abhimanyu's fall → Yudhiṣṭhira rallies the army"
+    },
+    {
+      "books": [
         "1"
       ],
       "explicit_ratio": 0.75,
-      "id": "chain-013",
+      "id": "chain-023",
       "length": 4,
       "links": [
         {
@@ -1733,10 +3024,200 @@
     },
     {
       "books": [
+        "7"
+      ],
+      "explicit_ratio": 0.75,
+      "id": "chain-024",
+      "length": 4,
+      "links": [
+        {
+          "causal": "implied",
+          "from": "mbh:conflict/yudhishthira-truth-vs-victory",
+          "locus": "mbh:7.164.99",
+          "p": "TRIGGERED_BY",
+          "quote": "sa bhavāṃs trātu no droṇāt",
+          "status": "review",
+          "to": "mbh:event/krishna-counsels-untruth"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:conflict/yudhishthira-truth-vs-victory",
+          "locus": "mbh:7.164.106",
+          "p": "RESOLVED_BY",
+          "quote": "avyaktam abravīd rājan hataḥ kuñjara ity uta",
+          "status": "auto",
+          "to": "mbh:event/yudhishthira-half-truth"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:event/yudhishthira-half-truth",
+          "locus": "mbh:7.164.108",
+          "p": "CAUSES",
+          "quote": "yudhiṣṭhirāt tu tad vākyaṃ śrutvā droṇo mahārathaḥ",
+          "status": "auto",
+          "to": "mbh:event/drona-despair"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:event/drona-despair",
+          "locus": "mbh:7.164.120",
+          "p": "CAUSES",
+          "quote": "sa śarakṣayam āsādya putraśokena cārditaḥ",
+          "status": "auto",
+          "to": "mbh:event/drona-wishes-to-lay-down-arms"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "mbh:event/krishna-counsels-untruth",
+          "kind": "event",
+          "label": "Kṛṣṇa counsels untruth to save the army",
+          "locus": "mbh:7.164.97"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/yudhishthira",
+              "label": "Yudhiṣṭhira",
+              "role": "FACES"
+            },
+            {
+              "id": "mbh:person/krishna",
+              "label": "Kṛṣṇa",
+              "role": "ADJUDICATED_BY"
+            }
+          ],
+          "id": "mbh:conflict/yudhishthira-truth-vs-victory",
+          "kind": "conflict",
+          "label": "Yudhiṣṭhira's dilemma: satya vs jaya",
+          "locus": "mbh:7.164.99"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/yudhishthira-half-truth",
+          "kind": "event",
+          "label": "Yudhiṣṭhira's half-truth: hataḥ kuñjara",
+          "locus": "mbh:7.164.96"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/drona-despair",
+          "kind": "event",
+          "label": "Droṇa's despair at his son's reported death",
+          "locus": "mbh:7.164.108"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/drona-wishes-to-lay-down-arms",
+          "kind": "event",
+          "label": "Droṇa's wish to lay down his weapons",
+          "locus": "mbh:7.164.120"
+        }
+      ],
+      "title": "Kṛṣṇa counsels untruth to save the army → Yudhiṣṭhira's dilemma: satya vs jaya → Yudhiṣṭhira's half-truth: hataḥ kuñjara → Droṇa's despair at his son's reported death → Droṇa's wish to lay down his weapons"
+    },
+    {
+      "books": [
+        "7"
+      ],
+      "explicit_ratio": 0.75,
+      "id": "chain-025",
+      "length": 4,
+      "links": [
+        {
+          "causal": "implied",
+          "from": "mbh:conflict/yudhishthira-truth-vs-victory",
+          "locus": "mbh:7.164.99",
+          "p": "TRIGGERED_BY",
+          "quote": "sa bhavāṃs trātu no droṇāt",
+          "status": "review",
+          "to": "mbh:event/krishna-counsels-untruth"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:conflict/yudhishthira-truth-vs-victory",
+          "locus": "mbh:7.164.106",
+          "p": "RESOLVED_BY",
+          "quote": "avyaktam abravīd rājan hataḥ kuñjara ity uta",
+          "status": "auto",
+          "to": "mbh:event/yudhishthira-half-truth"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:event/yudhishthira-half-truth",
+          "locus": "mbh:7.164.108",
+          "p": "CAUSES",
+          "quote": "yudhiṣṭhirāt tu tad vākyaṃ śrutvā droṇo mahārathaḥ",
+          "status": "auto",
+          "to": "mbh:event/drona-despair"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:event/drona-despair",
+          "locus": "mbh:7.164.111",
+          "p": "MOTIVATES",
+          "quote": "taṃ dṛṣṭvā paramodvignaṃ śokopahatacetasam",
+          "status": "auto",
+          "to": "mbh:event/duel-drona-dhrishtadyumna"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "mbh:event/krishna-counsels-untruth",
+          "kind": "event",
+          "label": "Kṛṣṇa counsels untruth to save the army",
+          "locus": "mbh:7.164.97"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/yudhishthira",
+              "label": "Yudhiṣṭhira",
+              "role": "FACES"
+            },
+            {
+              "id": "mbh:person/krishna",
+              "label": "Kṛṣṇa",
+              "role": "ADJUDICATED_BY"
+            }
+          ],
+          "id": "mbh:conflict/yudhishthira-truth-vs-victory",
+          "kind": "conflict",
+          "label": "Yudhiṣṭhira's dilemma: satya vs jaya",
+          "locus": "mbh:7.164.99"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/yudhishthira-half-truth",
+          "kind": "event",
+          "label": "Yudhiṣṭhira's half-truth: hataḥ kuñjara",
+          "locus": "mbh:7.164.96"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/drona-despair",
+          "kind": "event",
+          "label": "Droṇa's despair at his son's reported death",
+          "locus": "mbh:7.164.108"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/duel-drona-dhrishtadyumna",
+          "kind": "event",
+          "label": "Duel of Droṇa and Dhṛṣṭadyumna",
+          "locus": "mbh:7.164.111"
+        }
+      ],
+      "title": "Kṛṣṇa counsels untruth to save the army → Yudhiṣṭhira's dilemma: satya vs jaya → Yudhiṣṭhira's half-truth: hataḥ kuñjara → Droṇa's despair at his son's reported death → Duel of Droṇa and Dhṛṣṭadyumna"
+    },
+    {
+      "books": [
         "3"
       ],
       "explicit_ratio": 0.75,
-      "id": "chain-014",
+      "id": "chain-026",
       "length": 4,
       "links": [
         {
@@ -1837,7 +3318,7 @@
         "3"
       ],
       "explicit_ratio": 0.75,
-      "id": "chain-015",
+      "id": "chain-027",
       "length": 4,
       "links": [
         {
@@ -1929,10 +3410,454 @@
     },
     {
       "books": [
+        "5"
+      ],
+      "explicit_ratio": 0.5,
+      "id": "chain-028",
+      "length": 4,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "locus": "mbh:5.188.2",
+          "p": "TRIGGERED_BY",
+          "quote": "nirākṛtāsmi bhīṣmeṇa bhraṃśitā patidharmataḥ vadhārthaṃ tasya dīkṣā me",
+          "status": "auto",
+          "to": "mbh:event/bhishma-rejects-amba"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "locus": "mbh:5.187.31",
+          "p": "MOTIVATES",
+          "quote": "bhīṣmavināśāya tapas tapsye",
+          "status": "auto",
+          "to": "mbh:event/amba-austerities"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:boon/shiva-amba-slay-bhishma",
+          "locus": "mbh:5.188.8",
+          "p": "EARNED_BY",
+          "quote": "chandyamānā vareṇātha sā vavre",
+          "status": "review",
+          "to": "mbh:event/amba-austerities"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:boon/shiva-amba-slay-bhishma",
+          "locus": "mbh:5.188.13",
+          "p": "FULFILLED_IN",
+          "quote": "drupadasya kule jātā bhaviṣyasi mahārathaḥ",
+          "status": "review",
+          "to": "mbh:event/birth-of-shikhandin"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "mbh:event/bhishma-rejects-amba",
+          "kind": "event",
+          "label": "Bhīṣma's rejection of Ambā",
+          "locus": "mbh:5.188.2"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "VOW_OF"
+            },
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "kind": "vow",
+          "label": "Ambā's vow to destroy Bhīṣma",
+          "locus": "mbh:5.187.9"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/amba-austerities",
+          "kind": "event",
+          "label": "Ambā's austerities",
+          "locus": "mbh:5.187.10"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/shiva",
+              "label": "Śiva",
+              "role": "GRANTED_BY"
+            },
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "GRANTED_TO"
+            },
+            {
+              "id": "mbh:person/bhishma",
+              "label": "Bhīṣma",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:boon/shiva-amba-slay-bhishma",
+          "kind": "boon",
+          "label": "Śiva's boon to Ambā: she will slay Bhīṣma",
+          "locus": "mbh:5.188.8"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/birth-of-shikhandin",
+          "kind": "event",
+          "label": "Birth of Śikhaṇḍin",
+          "locus": "mbh:5.188.12"
+        }
+      ],
+      "title": "Bhīṣma's rejection of Ambā → Ambā's vow to destroy Bhīṣma → Ambā's austerities → Śiva's boon to Ambā: she will slay Bhīṣma → Birth of Śikhaṇḍin"
+    },
+    {
+      "books": [
+        "5"
+      ],
+      "explicit_ratio": 0.5,
+      "id": "chain-029",
+      "length": 4,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "locus": "mbh:5.188.2",
+          "p": "TRIGGERED_BY",
+          "quote": "nirākṛtāsmi bhīṣmeṇa bhraṃśitā patidharmataḥ vadhārthaṃ tasya dīkṣā me",
+          "status": "auto",
+          "to": "mbh:event/bhishma-rejects-amba"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "locus": "mbh:5.187.31",
+          "p": "MOTIVATES",
+          "quote": "bhīṣmavināśāya tapas tapsye",
+          "status": "auto",
+          "to": "mbh:event/amba-austerities"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:boon/shiva-amba-slay-bhishma",
+          "locus": "mbh:5.188.8",
+          "p": "EARNED_BY",
+          "quote": "chandyamānā vareṇātha sā vavre",
+          "status": "review",
+          "to": "mbh:event/amba-austerities"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:boon/shiva-amba-slay-bhishma",
+          "locus": "mbh:5.188.12",
+          "p": "FULFILLED_IN",
+          "quote": "vadhiṣyasi raṇe bhīṣmaṃ puruṣatvaṃ ca lapsyase",
+          "status": "review",
+          "to": "mbh:event/death-of-bhishma"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "mbh:event/bhishma-rejects-amba",
+          "kind": "event",
+          "label": "Bhīṣma's rejection of Ambā",
+          "locus": "mbh:5.188.2"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "VOW_OF"
+            },
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "kind": "vow",
+          "label": "Ambā's vow to destroy Bhīṣma",
+          "locus": "mbh:5.187.9"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/amba-austerities",
+          "kind": "event",
+          "label": "Ambā's austerities",
+          "locus": "mbh:5.187.10"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/shiva",
+              "label": "Śiva",
+              "role": "GRANTED_BY"
+            },
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "GRANTED_TO"
+            },
+            {
+              "id": "mbh:person/bhishma",
+              "label": "Bhīṣma",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:boon/shiva-amba-slay-bhishma",
+          "kind": "boon",
+          "label": "Śiva's boon to Ambā: she will slay Bhīṣma",
+          "locus": "mbh:5.188.8"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/death-of-bhishma",
+          "kind": "event",
+          "label": "Death of Bhīṣma",
+          "locus": "mbh:5.186.20"
+        }
+      ],
+      "title": "Bhīṣma's rejection of Ambā → Ambā's vow to destroy Bhīṣma → Ambā's austerities → Śiva's boon to Ambā: she will slay Bhīṣma → Death of Bhīṣma"
+    },
+    {
+      "books": [
+        "5"
+      ],
+      "explicit_ratio": 0.5,
+      "id": "chain-030",
+      "length": 4,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "mbh:event/duel-of-bhishma-and-parashurama",
+          "locus": "mbh:5.187.30",
+          "p": "MOTIVATES",
+          "quote": "bhīṣmo rāmeṇa samare na jitaś",
+          "status": "auto",
+          "to": "mbh:vow/amba-vow-to-destroy-bhishma"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "locus": "mbh:5.187.31",
+          "p": "MOTIVATES",
+          "quote": "bhīṣmavināśāya tapas tapsye",
+          "status": "auto",
+          "to": "mbh:event/amba-austerities"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:boon/shiva-amba-slay-bhishma",
+          "locus": "mbh:5.188.8",
+          "p": "EARNED_BY",
+          "quote": "chandyamānā vareṇātha sā vavre",
+          "status": "review",
+          "to": "mbh:event/amba-austerities"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:boon/shiva-amba-slay-bhishma",
+          "locus": "mbh:5.188.13",
+          "p": "FULFILLED_IN",
+          "quote": "drupadasya kule jātā bhaviṣyasi mahārathaḥ",
+          "status": "review",
+          "to": "mbh:event/birth-of-shikhandin"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "mbh:event/duel-of-bhishma-and-parashurama",
+          "kind": "event",
+          "label": "Duel of Bhīṣma and Paraśurāma",
+          "locus": "mbh:5.186.10"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "VOW_OF"
+            },
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "kind": "vow",
+          "label": "Ambā's vow to destroy Bhīṣma",
+          "locus": "mbh:5.187.9"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/amba-austerities",
+          "kind": "event",
+          "label": "Ambā's austerities",
+          "locus": "mbh:5.187.10"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/shiva",
+              "label": "Śiva",
+              "role": "GRANTED_BY"
+            },
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "GRANTED_TO"
+            },
+            {
+              "id": "mbh:person/bhishma",
+              "label": "Bhīṣma",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:boon/shiva-amba-slay-bhishma",
+          "kind": "boon",
+          "label": "Śiva's boon to Ambā: she will slay Bhīṣma",
+          "locus": "mbh:5.188.8"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/birth-of-shikhandin",
+          "kind": "event",
+          "label": "Birth of Śikhaṇḍin",
+          "locus": "mbh:5.188.12"
+        }
+      ],
+      "title": "Duel of Bhīṣma and Paraśurāma → Ambā's vow to destroy Bhīṣma → Ambā's austerities → Śiva's boon to Ambā: she will slay Bhīṣma → Birth of Śikhaṇḍin"
+    },
+    {
+      "books": [
+        "5"
+      ],
+      "explicit_ratio": 0.5,
+      "id": "chain-031",
+      "length": 4,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "mbh:event/duel-of-bhishma-and-parashurama",
+          "locus": "mbh:5.187.30",
+          "p": "MOTIVATES",
+          "quote": "bhīṣmo rāmeṇa samare na jitaś",
+          "status": "auto",
+          "to": "mbh:vow/amba-vow-to-destroy-bhishma"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "locus": "mbh:5.187.31",
+          "p": "MOTIVATES",
+          "quote": "bhīṣmavināśāya tapas tapsye",
+          "status": "auto",
+          "to": "mbh:event/amba-austerities"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:boon/shiva-amba-slay-bhishma",
+          "locus": "mbh:5.188.8",
+          "p": "EARNED_BY",
+          "quote": "chandyamānā vareṇātha sā vavre",
+          "status": "review",
+          "to": "mbh:event/amba-austerities"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:boon/shiva-amba-slay-bhishma",
+          "locus": "mbh:5.188.12",
+          "p": "FULFILLED_IN",
+          "quote": "vadhiṣyasi raṇe bhīṣmaṃ puruṣatvaṃ ca lapsyase",
+          "status": "review",
+          "to": "mbh:event/death-of-bhishma"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "mbh:event/duel-of-bhishma-and-parashurama",
+          "kind": "event",
+          "label": "Duel of Bhīṣma and Paraśurāma",
+          "locus": "mbh:5.186.10"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "VOW_OF"
+            },
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "kind": "vow",
+          "label": "Ambā's vow to destroy Bhīṣma",
+          "locus": "mbh:5.187.9"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/amba-austerities",
+          "kind": "event",
+          "label": "Ambā's austerities",
+          "locus": "mbh:5.187.10"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/shiva",
+              "label": "Śiva",
+              "role": "GRANTED_BY"
+            },
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "GRANTED_TO"
+            },
+            {
+              "id": "mbh:person/bhishma",
+              "label": "Bhīṣma",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:boon/shiva-amba-slay-bhishma",
+          "kind": "boon",
+          "label": "Śiva's boon to Ambā: she will slay Bhīṣma",
+          "locus": "mbh:5.188.8"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/death-of-bhishma",
+          "kind": "event",
+          "label": "Death of Bhīṣma",
+          "locus": "mbh:5.186.20"
+        }
+      ],
+      "title": "Duel of Bhīṣma and Paraśurāma → Ambā's vow to destroy Bhīṣma → Ambā's austerities → Śiva's boon to Ambā: she will slay Bhīṣma → Death of Bhīṣma"
+    },
+    {
+      "books": [
         "3"
       ],
       "explicit_ratio": 0.5,
-      "id": "chain-016",
+      "id": "chain-032",
       "length": 4,
       "links": [
         {
@@ -2022,7 +3947,7 @@
         "3"
       ],
       "explicit_ratio": 0.5,
-      "id": "chain-017",
+      "id": "chain-033",
       "length": 4,
       "links": [
         {
@@ -2109,10 +4034,232 @@
     },
     {
       "books": [
+        "5"
+      ],
+      "explicit_ratio": 0.25,
+      "id": "chain-034",
+      "length": 4,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "locus": "mbh:5.188.2",
+          "p": "TRIGGERED_BY",
+          "quote": "nirākṛtāsmi bhīṣmeṇa bhraṃśitā patidharmataḥ vadhārthaṃ tasya dīkṣā me",
+          "status": "auto",
+          "to": "mbh:event/bhishma-rejects-amba"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "locus": "mbh:5.188.10",
+          "p": "MOTIVATES",
+          "quote": "yathā hanyāṃ samāgamya bhīṣmaṃ śāṃtanavaṃ yudhi",
+          "status": "review",
+          "to": "mbh:boon/shiva-amba-slay-bhishma"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:boon/shiva-amba-slay-bhishma",
+          "locus": "mbh:5.188.16",
+          "p": "MOTIVATES",
+          "quote": "samāhṛtya vanāt tasmāt kāṣṭhāni",
+          "status": "review",
+          "to": "mbh:event/amba-self-immolation"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:event/amba-self-immolation",
+          "locus": "mbh:5.188.18",
+          "p": "CAUSES",
+          "quote": "bhīṣmavadhāyeti praviveśa hutāśanam",
+          "status": "review",
+          "to": "mbh:event/birth-of-shikhandin"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "mbh:event/bhishma-rejects-amba",
+          "kind": "event",
+          "label": "Bhīṣma's rejection of Ambā",
+          "locus": "mbh:5.188.2"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "VOW_OF"
+            },
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "kind": "vow",
+          "label": "Ambā's vow to destroy Bhīṣma",
+          "locus": "mbh:5.187.9"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/shiva",
+              "label": "Śiva",
+              "role": "GRANTED_BY"
+            },
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "GRANTED_TO"
+            },
+            {
+              "id": "mbh:person/bhishma",
+              "label": "Bhīṣma",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:boon/shiva-amba-slay-bhishma",
+          "kind": "boon",
+          "label": "Śiva's boon to Ambā: she will slay Bhīṣma",
+          "locus": "mbh:5.188.8"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/amba-self-immolation",
+          "kind": "event",
+          "label": "Ambā's self-immolation",
+          "locus": "mbh:5.188.12"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/birth-of-shikhandin",
+          "kind": "event",
+          "label": "Birth of Śikhaṇḍin",
+          "locus": "mbh:5.188.12"
+        }
+      ],
+      "title": "Bhīṣma's rejection of Ambā → Ambā's vow to destroy Bhīṣma → Śiva's boon to Ambā: she will slay Bhīṣma → Ambā's self-immolation → Birth of Śikhaṇḍin"
+    },
+    {
+      "books": [
+        "5"
+      ],
+      "explicit_ratio": 0.25,
+      "id": "chain-035",
+      "length": 4,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "locus": "mbh:5.188.2",
+          "p": "TRIGGERED_BY",
+          "quote": "nirākṛtāsmi bhīṣmeṇa bhraṃśitā patidharmataḥ vadhārthaṃ tasya dīkṣā me",
+          "status": "auto",
+          "to": "mbh:event/bhishma-rejects-amba"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "locus": "mbh:5.188.10",
+          "p": "MOTIVATES",
+          "quote": "yathā hanyāṃ samāgamya bhīṣmaṃ śāṃtanavaṃ yudhi",
+          "status": "review",
+          "to": "mbh:boon/shiva-amba-slay-bhishma"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:boon/shiva-amba-slay-bhishma",
+          "locus": "mbh:5.188.14",
+          "p": "FULFILLED_IN",
+          "quote": "bhaviṣyasi pumān paścāt kasmāc cit kālaparyayāt",
+          "status": "review",
+          "to": "mbh:event/shikhandin-becomes-a-man"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:event/shikhandin-becomes-a-man",
+          "locus": "mbh:5.193.26",
+          "p": "ENABLES",
+          "quote": "śikhaṇḍinaṃ puruṣaṃ kauravendra",
+          "status": "review",
+          "to": "mbh:event/shikhandin-proven-a-man"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "mbh:event/bhishma-rejects-amba",
+          "kind": "event",
+          "label": "Bhīṣma's rejection of Ambā",
+          "locus": "mbh:5.188.2"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "VOW_OF"
+            },
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "kind": "vow",
+          "label": "Ambā's vow to destroy Bhīṣma",
+          "locus": "mbh:5.187.9"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/shiva",
+              "label": "Śiva",
+              "role": "GRANTED_BY"
+            },
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "GRANTED_TO"
+            },
+            {
+              "id": "mbh:person/bhishma",
+              "label": "Bhīṣma",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:boon/shiva-amba-slay-bhishma",
+          "kind": "boon",
+          "label": "Śiva's boon to Ambā: she will slay Bhīṣma",
+          "locus": "mbh:5.188.8"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/shikhandin-becomes-a-man",
+          "kind": "event",
+          "label": "Śikhaṇḍin's change of sex",
+          "locus": "mbh:1.57.104"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/shikhandin-proven-a-man",
+          "kind": "event",
+          "label": "Śikhaṇḍin proven a man",
+          "locus": "mbh:5.193.25"
+        }
+      ],
+      "title": "Bhīṣma's rejection of Ambā → Ambā's vow to destroy Bhīṣma → Śiva's boon to Ambā: she will slay Bhīṣma → Śikhaṇḍin's change of sex → Śikhaṇḍin proven a man"
+    },
+    {
+      "books": [
         "3"
       ],
       "explicit_ratio": 0.25,
-      "id": "chain-018",
+      "id": "chain-036",
       "length": 4,
       "links": [
         {
@@ -2219,10 +4366,322 @@
     },
     {
       "books": [
+        "5"
+      ],
+      "explicit_ratio": 0.25,
+      "id": "chain-037",
+      "length": 4,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "mbh:event/duel-of-bhishma-and-parashurama",
+          "locus": "mbh:5.187.30",
+          "p": "MOTIVATES",
+          "quote": "bhīṣmo rāmeṇa samare na jitaś",
+          "status": "auto",
+          "to": "mbh:vow/amba-vow-to-destroy-bhishma"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "locus": "mbh:5.188.10",
+          "p": "MOTIVATES",
+          "quote": "yathā hanyāṃ samāgamya bhīṣmaṃ śāṃtanavaṃ yudhi",
+          "status": "review",
+          "to": "mbh:boon/shiva-amba-slay-bhishma"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:boon/shiva-amba-slay-bhishma",
+          "locus": "mbh:5.188.16",
+          "p": "MOTIVATES",
+          "quote": "samāhṛtya vanāt tasmāt kāṣṭhāni",
+          "status": "review",
+          "to": "mbh:event/amba-self-immolation"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:event/amba-self-immolation",
+          "locus": "mbh:5.188.18",
+          "p": "CAUSES",
+          "quote": "bhīṣmavadhāyeti praviveśa hutāśanam",
+          "status": "review",
+          "to": "mbh:event/birth-of-shikhandin"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "mbh:event/duel-of-bhishma-and-parashurama",
+          "kind": "event",
+          "label": "Duel of Bhīṣma and Paraśurāma",
+          "locus": "mbh:5.186.10"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "VOW_OF"
+            },
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "kind": "vow",
+          "label": "Ambā's vow to destroy Bhīṣma",
+          "locus": "mbh:5.187.9"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/shiva",
+              "label": "Śiva",
+              "role": "GRANTED_BY"
+            },
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "GRANTED_TO"
+            },
+            {
+              "id": "mbh:person/bhishma",
+              "label": "Bhīṣma",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:boon/shiva-amba-slay-bhishma",
+          "kind": "boon",
+          "label": "Śiva's boon to Ambā: she will slay Bhīṣma",
+          "locus": "mbh:5.188.8"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/amba-self-immolation",
+          "kind": "event",
+          "label": "Ambā's self-immolation",
+          "locus": "mbh:5.188.12"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/birth-of-shikhandin",
+          "kind": "event",
+          "label": "Birth of Śikhaṇḍin",
+          "locus": "mbh:5.188.12"
+        }
+      ],
+      "title": "Duel of Bhīṣma and Paraśurāma → Ambā's vow to destroy Bhīṣma → Śiva's boon to Ambā: she will slay Bhīṣma → Ambā's self-immolation → Birth of Śikhaṇḍin"
+    },
+    {
+      "books": [
+        "5"
+      ],
+      "explicit_ratio": 0.25,
+      "id": "chain-038",
+      "length": 4,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "mbh:event/duel-of-bhishma-and-parashurama",
+          "locus": "mbh:5.187.30",
+          "p": "MOTIVATES",
+          "quote": "bhīṣmo rāmeṇa samare na jitaś",
+          "status": "auto",
+          "to": "mbh:vow/amba-vow-to-destroy-bhishma"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "locus": "mbh:5.188.10",
+          "p": "MOTIVATES",
+          "quote": "yathā hanyāṃ samāgamya bhīṣmaṃ śāṃtanavaṃ yudhi",
+          "status": "review",
+          "to": "mbh:boon/shiva-amba-slay-bhishma"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:boon/shiva-amba-slay-bhishma",
+          "locus": "mbh:5.188.14",
+          "p": "FULFILLED_IN",
+          "quote": "bhaviṣyasi pumān paścāt kasmāc cit kālaparyayāt",
+          "status": "review",
+          "to": "mbh:event/shikhandin-becomes-a-man"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:event/shikhandin-becomes-a-man",
+          "locus": "mbh:5.193.26",
+          "p": "ENABLES",
+          "quote": "śikhaṇḍinaṃ puruṣaṃ kauravendra",
+          "status": "review",
+          "to": "mbh:event/shikhandin-proven-a-man"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "mbh:event/duel-of-bhishma-and-parashurama",
+          "kind": "event",
+          "label": "Duel of Bhīṣma and Paraśurāma",
+          "locus": "mbh:5.186.10"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "VOW_OF"
+            },
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "kind": "vow",
+          "label": "Ambā's vow to destroy Bhīṣma",
+          "locus": "mbh:5.187.9"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/shiva",
+              "label": "Śiva",
+              "role": "GRANTED_BY"
+            },
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "GRANTED_TO"
+            },
+            {
+              "id": "mbh:person/bhishma",
+              "label": "Bhīṣma",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:boon/shiva-amba-slay-bhishma",
+          "kind": "boon",
+          "label": "Śiva's boon to Ambā: she will slay Bhīṣma",
+          "locus": "mbh:5.188.8"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/shikhandin-becomes-a-man",
+          "kind": "event",
+          "label": "Śikhaṇḍin's change of sex",
+          "locus": "mbh:1.57.104"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/shikhandin-proven-a-man",
+          "kind": "event",
+          "label": "Śikhaṇḍin proven a man",
+          "locus": "mbh:5.193.25"
+        }
+      ],
+      "title": "Duel of Bhīṣma and Paraśurāma → Ambā's vow to destroy Bhīṣma → Śiva's boon to Ambā: she will slay Bhīṣma → Śikhaṇḍin's change of sex → Śikhaṇḍin proven a man"
+    },
+    {
+      "books": [
+        "16"
+      ],
+      "explicit_ratio": 0.25,
+      "id": "chain-039",
+      "length": 4,
+      "links": [
+        {
+          "causal": "implied",
+          "from": "mbh:event/drinking-bout-at-prabhasa",
+          "locus": "mbh:16.4.16",
+          "p": "CAUSES",
+          "quote": "yuyudhāno madotkaṭaḥ abravīt kṛtavarmāṇam",
+          "status": "review",
+          "to": "mbh:event/quarrel-at-prabhasa"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:vow/satyaki-kill-kritavarman",
+          "locus": "mbh:16.4.24",
+          "p": "TRIGGERED_BY",
+          "quote": "tata utthāya sakrodhaḥ sātyakir vākyam abravīt",
+          "status": "review",
+          "to": "mbh:event/quarrel-at-prabhasa"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:vow/satyaki-kill-kritavarman",
+          "locus": "mbh:16.4.27",
+          "p": "KEPT_IN",
+          "quote": "itīdam uktvā khaḍgena keśavasya samīpataḥ",
+          "status": "auto",
+          "to": "mbh:event/death-of-kritavarman"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:event/death-of-kritavarman",
+          "locus": "mbh:16.4.29",
+          "p": "CAUSES",
+          "quote": "ekībhūtās tataḥ sarve kālaparyāyacoditāḥ bhojāndhakā mahārāja śaineyaṃ paryavārayan",
+          "status": "review",
+          "to": "mbh:event/destruction-of-the-yadavas"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "mbh:event/drinking-bout-at-prabhasa",
+          "kind": "event",
+          "label": "Great drinking bout at Prabhāsa",
+          "locus": "mbh:16.4.14"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/quarrel-at-prabhasa",
+          "kind": "event",
+          "label": "Quarrel at Prabhāsa",
+          "locus": "mbh:16.4.14"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/satyaki",
+              "label": "Sātyaki",
+              "role": "VOW_OF"
+            }
+          ],
+          "id": "mbh:vow/satyaki-kill-kritavarman",
+          "kind": "vow",
+          "label": "Sātyaki's oath to slay Kṛtavarman",
+          "locus": "mbh:16.4.24"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/death-of-kritavarman",
+          "kind": "event",
+          "label": "Death of Kṛtavarman",
+          "locus": "mbh:16.4.27"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/destruction-of-the-yadavas",
+          "kind": "event",
+          "label": "Destruction of the Yādavas",
+          "locus": "mbh:11.25.40"
+        }
+      ],
+      "title": "Great drinking bout at Prabhāsa → Quarrel at Prabhāsa → Sātyaki's oath to slay Kṛtavarman → Death of Kṛtavarman → Destruction of the Yādavas"
+    },
+    {
+      "books": [
         "1"
       ],
       "explicit_ratio": 0.25,
-      "id": "chain-019",
+      "id": "chain-040",
       "length": 4,
       "links": [
         {
@@ -2327,7 +4786,7 @@
         "1"
       ],
       "explicit_ratio": 0.25,
-      "id": "chain-020",
+      "id": "chain-041",
       "length": 4,
       "links": [
         {
@@ -2435,10 +4894,100 @@
     },
     {
       "books": [
+        "16"
+      ],
+      "explicit_ratio": 0.25,
+      "id": "chain-042",
+      "length": 4,
+      "links": [
+        {
+          "causal": "implied",
+          "from": "mbh:event/sauptika-massacre",
+          "locus": "mbh:16.4.17",
+          "p": "MOTIVATES",
+          "quote": "na tan mṛṣyanti hārdikya yādavā yat tvayā kṛtam",
+          "status": "review",
+          "to": "mbh:event/quarrel-at-prabhasa"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:vow/satyaki-kill-kritavarman",
+          "locus": "mbh:16.4.24",
+          "p": "TRIGGERED_BY",
+          "quote": "tata utthāya sakrodhaḥ sātyakir vākyam abravīt",
+          "status": "review",
+          "to": "mbh:event/quarrel-at-prabhasa"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:vow/satyaki-kill-kritavarman",
+          "locus": "mbh:16.4.27",
+          "p": "KEPT_IN",
+          "quote": "itīdam uktvā khaḍgena keśavasya samīpataḥ",
+          "status": "auto",
+          "to": "mbh:event/death-of-kritavarman"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:event/death-of-kritavarman",
+          "locus": "mbh:16.4.29",
+          "p": "CAUSES",
+          "quote": "ekībhūtās tataḥ sarve kālaparyāyacoditāḥ bhojāndhakā mahārāja śaineyaṃ paryavārayan",
+          "status": "review",
+          "to": "mbh:event/destruction-of-the-yadavas"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "mbh:event/sauptika-massacre",
+          "kind": "event",
+          "label": "Sauptika massacre",
+          "locus": "mbh:16.4.17"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/quarrel-at-prabhasa",
+          "kind": "event",
+          "label": "Quarrel at Prabhāsa",
+          "locus": "mbh:16.4.14"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/satyaki",
+              "label": "Sātyaki",
+              "role": "VOW_OF"
+            }
+          ],
+          "id": "mbh:vow/satyaki-kill-kritavarman",
+          "kind": "vow",
+          "label": "Sātyaki's oath to slay Kṛtavarman",
+          "locus": "mbh:16.4.24"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/death-of-kritavarman",
+          "kind": "event",
+          "label": "Death of Kṛtavarman",
+          "locus": "mbh:16.4.27"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/destruction-of-the-yadavas",
+          "kind": "event",
+          "label": "Destruction of the Yādavas",
+          "locus": "mbh:11.25.40"
+        }
+      ],
+      "title": "Sauptika massacre → Quarrel at Prabhāsa → Sātyaki's oath to slay Kṛtavarman → Death of Kṛtavarman → Destruction of the Yādavas"
+    },
+    {
+      "books": [
         "3"
       ],
       "explicit_ratio": 0.0,
-      "id": "chain-021",
+      "id": "chain-043",
       "length": 4,
       "links": [
         {
@@ -2554,7 +5103,7 @@
         "11"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-022",
+      "id": "chain-044",
       "length": 3,
       "links": [
         {
@@ -2654,7 +5203,7 @@
         "11"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-023",
+      "id": "chain-045",
       "length": 3,
       "links": [
         {
@@ -2754,7 +5303,86 @@
         "5"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-024",
+      "id": "chain-046",
+      "length": 3,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "locus": "mbh:5.188.2",
+          "p": "TRIGGERED_BY",
+          "quote": "nirākṛtāsmi bhīṣmeṇa bhraṃśitā patidharmataḥ vadhārthaṃ tasya dīkṣā me",
+          "status": "auto",
+          "to": "mbh:event/bhishma-rejects-amba"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "locus": "mbh:5.187.31",
+          "p": "MOTIVATES",
+          "quote": "bhīṣmavināśāya tapas tapsye",
+          "status": "auto",
+          "to": "mbh:event/amba-austerities"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:event/amba-austerities",
+          "locus": "mbh:5.187.40",
+          "p": "CAUSES",
+          "quote": "sā kanyā tapasā tena bhāgārdhena vyajāyata",
+          "status": "auto",
+          "to": "mbh:event/amba-becomes-river"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "mbh:event/bhishma-rejects-amba",
+          "kind": "event",
+          "label": "Bhīṣma's rejection of Ambā",
+          "locus": "mbh:5.188.2"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "VOW_OF"
+            },
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "kind": "vow",
+          "label": "Ambā's vow to destroy Bhīṣma",
+          "locus": "mbh:5.187.9"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/amba-austerities",
+          "kind": "event",
+          "label": "Ambā's austerities",
+          "locus": "mbh:5.187.10"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/amba-becomes-river",
+          "kind": "event",
+          "label": "Ambā becomes a river",
+          "locus": "mbh:5.187.39"
+        }
+      ],
+      "title": "Bhīṣma's rejection of Ambā → Ambā's vow to destroy Bhīṣma → Ambā's austerities → Ambā becomes a river"
+    },
+    {
+      "books": [
+        "5"
+      ],
+      "explicit_ratio": 1.0,
+      "id": "chain-047",
       "length": 3,
       "links": [
         {
@@ -2799,6 +5427,11 @@
               "id": "mbh:person/amba",
               "label": "Ambā",
               "role": "VOW_OF"
+            },
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "CONSTRAINS"
             }
           ],
           "id": "mbh:vow/amba-vow-to-destroy-bhishma",
@@ -2825,10 +5458,110 @@
     },
     {
       "books": [
+        "7"
+      ],
+      "explicit_ratio": 1.0,
+      "id": "chain-048",
+      "length": 3,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "mbh:boon/shiva-jayadratha",
+          "locus": "mbh:7.51.9",
+          "p": "INVOKED_IN",
+          "quote": "varadānena rudrasya sarvān naḥ samavārayat",
+          "status": "auto",
+          "to": "mbh:event/jayadratha-holds-back-pandavas"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:event/jayadratha-holds-back-pandavas",
+          "locus": "mbh:7.51.22",
+          "p": "ENABLES",
+          "quote": "pāpaṃ bālavadhe hetuṃ",
+          "status": "auto",
+          "to": "mbh:event/death-of-abhimanyu"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:vow/arjuna-vow-to-slay-jayadratha",
+          "locus": "mbh:7.51.22",
+          "p": "TRIGGERED_BY",
+          "quote": "pāpaṃ bālavadhe hetuṃ śvo ’smi hantā jayadratham",
+          "status": "auto",
+          "to": "mbh:event/death-of-abhimanyu"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [
+            {
+              "id": "mbh:person/shiva",
+              "label": "Śiva",
+              "role": "GRANTED_BY"
+            },
+            {
+              "id": "mbh:person/jayadratha",
+              "label": "Jayadratha",
+              "role": "GRANTED_TO"
+            }
+          ],
+          "id": "mbh:boon/shiva-jayadratha",
+          "kind": "boon",
+          "label": "Rudra's boon to Jayadratha",
+          "locus": "mbh:7.51.9"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/jayadratha-holds-back-pandavas",
+          "kind": "event",
+          "label": "Jayadratha holds back the Pāṇḍavas",
+          "locus": "mbh:7.51.8"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/death-of-abhimanyu",
+          "kind": "event",
+          "label": "Death of Abhimanyu",
+          "locus": "mbh:7.48.12"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/arjuna",
+              "label": "Arjuna",
+              "role": "VOW_OF"
+            },
+            {
+              "id": "mbh:event/death-of-jayadratha",
+              "label": "Death of Jayadratha",
+              "role": "CONSTRAINS"
+            },
+            {
+              "id": "mbh:person/arjuna",
+              "label": "Arjuna",
+              "role": "CONSTRAINS"
+            },
+            {
+              "id": "mbh:person/jayadratha",
+              "label": "Jayadratha",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:vow/arjuna-vow-to-slay-jayadratha",
+          "kind": "vow",
+          "label": "Arjuna's pratijñā to slay Jayadratha",
+          "locus": "mbh:7.51.16"
+        }
+      ],
+      "title": "Rudra's boon to Jayadratha → Jayadratha holds back the Pāṇḍavas → Death of Abhimanyu → Arjuna's pratijñā to slay Jayadratha"
+    },
+    {
+      "books": [
         "5"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-025",
+      "id": "chain-049",
       "length": 3,
       "links": [
         {
@@ -2920,10 +5653,104 @@
     },
     {
       "books": [
+        "16"
+      ],
+      "explicit_ratio": 1.0,
+      "id": "chain-050",
+      "length": 3,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "mbh:curse/sages-curse-on-yadavas",
+          "locus": "mbh:16.2.11",
+          "p": "TRIGGERED_BY",
+          "quote": "pralabdhās tair durātmabhiḥ munayaḥ krodharaktākṣāḥ",
+          "status": "auto",
+          "to": "mbh:event/samba-disguised-mocks-the-sages"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:curse/sages-curse-on-yadavas",
+          "locus": "mbh:16.2.16",
+          "p": "FULFILLED_IN",
+          "quote": "prasūtaṃ śāpajaṃ ghoraṃ",
+          "status": "auto",
+          "to": "mbh:event/birth-of-the-iron-pestle"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:event/birth-of-the-iron-pestle",
+          "locus": "mbh:16.2.15",
+          "p": "CAUSES",
+          "quote": "vṛṣṇyandhakavināśāya kiṃkarapratimaṃ mahat",
+          "status": "auto",
+          "to": "mbh:event/destruction-of-the-yadavas"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "mbh:event/samba-disguised-mocks-the-sages",
+          "kind": "event",
+          "label": "Sāmba disguised as a woman mocks the sages",
+          "locus": "mbh:16.2.4"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/vishvamitra",
+              "label": "Viśvāmitra",
+              "role": "UTTERED_BY"
+            },
+            {
+              "id": "mbh:person/kanva",
+              "label": "Kaṇva",
+              "role": "UTTERED_BY"
+            },
+            {
+              "id": "mbh:person/narada",
+              "label": "Nārada",
+              "role": "UTTERED_BY"
+            },
+            {
+              "id": "mbh:person/samba",
+              "label": "Sāmba",
+              "role": "CURSE_ON"
+            },
+            {
+              "id": "mbh:group/yadavas",
+              "label": "Yādavas",
+              "role": "CURSE_ON"
+            }
+          ],
+          "id": "mbh:curse/sages-curse-on-yadavas",
+          "kind": "curse",
+          "label": "Curse of the sages on the Vṛṣṇis and Andhakas",
+          "locus": "mbh:16.2.7"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/birth-of-the-iron-pestle",
+          "kind": "event",
+          "label": "Sāmba brings forth the iron pestle",
+          "locus": "mbh:16.2.15"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/destruction-of-the-yadavas",
+          "kind": "event",
+          "label": "Destruction of the Yādavas",
+          "locus": "mbh:11.25.40"
+        }
+      ],
+      "title": "Sāmba disguised as a woman mocks the sages → Curse of the sages on the Vṛṣṇis and Andhakas → Sāmba brings forth the iron pestle → Destruction of the Yādavas"
+    },
+    {
+      "books": [
         "3"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-026",
+      "id": "chain-051",
       "length": 3,
       "links": [
         {
@@ -3003,7 +5830,7 @@
         "11"
       ],
       "explicit_ratio": 0.67,
-      "id": "chain-027",
+      "id": "chain-052",
       "length": 3,
       "links": [
         {
@@ -3105,7 +5932,7 @@
         "11"
       ],
       "explicit_ratio": 0.67,
-      "id": "chain-028",
+      "id": "chain-053",
       "length": 3,
       "links": [
         {
@@ -3200,7 +6027,502 @@
         "5"
       ],
       "explicit_ratio": 0.67,
-      "id": "chain-029",
+      "id": "chain-054",
+      "length": 3,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "locus": "mbh:5.188.2",
+          "p": "TRIGGERED_BY",
+          "quote": "nirākṛtāsmi bhīṣmeṇa bhraṃśitā patidharmataḥ vadhārthaṃ tasya dīkṣā me",
+          "status": "auto",
+          "to": "mbh:event/bhishma-rejects-amba"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "locus": "mbh:5.187.31",
+          "p": "MOTIVATES",
+          "quote": "bhīṣmavināśāya tapas tapsye",
+          "status": "auto",
+          "to": "mbh:event/amba-austerities"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:event/amba-austerities",
+          "locus": "mbh:5.188.7",
+          "p": "CAUSES",
+          "quote": "tāṃ devo darśayām āsa",
+          "status": "review",
+          "to": "mbh:event/shiva-appears-to-amba"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "mbh:event/bhishma-rejects-amba",
+          "kind": "event",
+          "label": "Bhīṣma's rejection of Ambā",
+          "locus": "mbh:5.188.2"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "VOW_OF"
+            },
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "kind": "vow",
+          "label": "Ambā's vow to destroy Bhīṣma",
+          "locus": "mbh:5.187.9"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/amba-austerities",
+          "kind": "event",
+          "label": "Ambā's austerities",
+          "locus": "mbh:5.187.10"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/shiva-appears-to-amba",
+          "kind": "event",
+          "label": "Śiva appears to Ambā",
+          "locus": "mbh:5.188.7"
+        }
+      ],
+      "title": "Bhīṣma's rejection of Ambā → Ambā's vow to destroy Bhīṣma → Ambā's austerities → Śiva appears to Ambā"
+    },
+    {
+      "books": [
+        "5"
+      ],
+      "explicit_ratio": 0.67,
+      "id": "chain-055",
+      "length": 3,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "locus": "mbh:5.188.2",
+          "p": "TRIGGERED_BY",
+          "quote": "nirākṛtāsmi bhīṣmeṇa bhraṃśitā patidharmataḥ vadhārthaṃ tasya dīkṣā me",
+          "status": "auto",
+          "to": "mbh:event/bhishma-rejects-amba"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "locus": "mbh:5.188.18",
+          "p": "MOTIVATES",
+          "quote": "uktvā bhīṣmavadhāyeti praviveśa hutāśanam",
+          "status": "auto",
+          "to": "mbh:event/amba-self-immolation"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:event/amba-self-immolation",
+          "locus": "mbh:5.188.18",
+          "p": "CAUSES",
+          "quote": "bhīṣmavadhāyeti praviveśa hutāśanam",
+          "status": "review",
+          "to": "mbh:event/birth-of-shikhandin"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "mbh:event/bhishma-rejects-amba",
+          "kind": "event",
+          "label": "Bhīṣma's rejection of Ambā",
+          "locus": "mbh:5.188.2"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "VOW_OF"
+            },
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "kind": "vow",
+          "label": "Ambā's vow to destroy Bhīṣma",
+          "locus": "mbh:5.187.9"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/amba-self-immolation",
+          "kind": "event",
+          "label": "Ambā's self-immolation",
+          "locus": "mbh:5.188.12"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/birth-of-shikhandin",
+          "kind": "event",
+          "label": "Birth of Śikhaṇḍin",
+          "locus": "mbh:5.188.12"
+        }
+      ],
+      "title": "Bhīṣma's rejection of Ambā → Ambā's vow to destroy Bhīṣma → Ambā's self-immolation → Birth of Śikhaṇḍin"
+    },
+    {
+      "books": [
+        "5"
+      ],
+      "explicit_ratio": 0.67,
+      "id": "chain-056",
+      "length": 3,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "locus": "mbh:5.188.2",
+          "p": "TRIGGERED_BY",
+          "quote": "nirākṛtāsmi bhīṣmeṇa bhraṃśitā patidharmataḥ vadhārthaṃ tasya dīkṣā me",
+          "status": "auto",
+          "to": "mbh:event/bhishma-rejects-amba"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "locus": "mbh:5.187.34",
+          "p": "CAUSES",
+          "quote": "yadi bhīṣmavināśāya kāśye carasi vai vratam",
+          "status": "auto",
+          "to": "mbh:curse/ganga-curse-on-amba"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:curse/ganga-curse-on-amba",
+          "locus": "mbh:5.187.39",
+          "p": "FULFILLED_IN",
+          "quote": "vārṣikī grāhabahulā dustīrthā kuṭilā",
+          "status": "review",
+          "to": "mbh:event/amba-becomes-river"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "mbh:event/bhishma-rejects-amba",
+          "kind": "event",
+          "label": "Bhīṣma's rejection of Ambā",
+          "locus": "mbh:5.188.2"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "VOW_OF"
+            },
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "kind": "vow",
+          "label": "Ambā's vow to destroy Bhīṣma",
+          "locus": "mbh:5.187.9"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/ganga",
+              "label": "Gaṅgā",
+              "role": "UTTERED_BY"
+            },
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "CURSE_ON"
+            }
+          ],
+          "id": "mbh:curse/ganga-curse-on-amba",
+          "kind": "curse",
+          "label": "Gaṅgā's curse on Ambā",
+          "locus": "mbh:5.187.33"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/amba-becomes-river",
+          "kind": "event",
+          "label": "Ambā becomes a river",
+          "locus": "mbh:5.187.39"
+        }
+      ],
+      "title": "Bhīṣma's rejection of Ambā → Ambā's vow to destroy Bhīṣma → Gaṅgā's curse on Ambā → Ambā becomes a river"
+    },
+    {
+      "books": [
+        "7"
+      ],
+      "explicit_ratio": 0.67,
+      "id": "chain-057",
+      "length": 3,
+      "links": [
+        {
+          "causal": "implied",
+          "from": "mbh:conflict/kauravas-many-against-abhimanyu",
+          "locus": "mbh:7.48.13",
+          "p": "TRIGGERED_BY",
+          "quote": "eko bahubhir āhave",
+          "status": "review",
+          "to": "mbh:event/chakravyuha-battle"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:conflict/kauravas-many-against-abhimanyu",
+          "locus": "mbh:7.48.13",
+          "p": "CAUSES",
+          "quote": "evaṃ vinihato rājann eko bahubhir āhave",
+          "status": "auto",
+          "to": "mbh:event/death-of-abhimanyu"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:vow/arjuna-vow-to-slay-jayadratha",
+          "locus": "mbh:7.51.22",
+          "p": "TRIGGERED_BY",
+          "quote": "pāpaṃ bālavadhe hetuṃ śvo ’smi hantā jayadratham",
+          "status": "auto",
+          "to": "mbh:event/death-of-abhimanyu"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "mbh:event/chakravyuha-battle",
+          "kind": "event",
+          "label": "Cakravyūha battle",
+          "locus": "mbh:7.48.4"
+        },
+        {
+          "cast": [],
+          "id": "mbh:conflict/kauravas-many-against-abhimanyu",
+          "kind": "conflict",
+          "label": "Many against one: the Kaurava mahārathas and the lone Abhimanyu",
+          "locus": "mbh:7.48.13"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/death-of-abhimanyu",
+          "kind": "event",
+          "label": "Death of Abhimanyu",
+          "locus": "mbh:7.48.12"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/arjuna",
+              "label": "Arjuna",
+              "role": "VOW_OF"
+            },
+            {
+              "id": "mbh:event/death-of-jayadratha",
+              "label": "Death of Jayadratha",
+              "role": "CONSTRAINS"
+            },
+            {
+              "id": "mbh:person/arjuna",
+              "label": "Arjuna",
+              "role": "CONSTRAINS"
+            },
+            {
+              "id": "mbh:person/jayadratha",
+              "label": "Jayadratha",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:vow/arjuna-vow-to-slay-jayadratha",
+          "kind": "vow",
+          "label": "Arjuna's pratijñā to slay Jayadratha",
+          "locus": "mbh:7.51.16"
+        }
+      ],
+      "title": "Cakravyūha battle → Many against one: the Kaurava mahārathas and the lone Abhimanyu → Death of Abhimanyu → Arjuna's pratijñā to slay Jayadratha"
+    },
+    {
+      "books": [
+        "5"
+      ],
+      "explicit_ratio": 0.67,
+      "id": "chain-058",
+      "length": 3,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "mbh:event/duel-of-bhishma-and-parashurama",
+          "locus": "mbh:5.187.30",
+          "p": "MOTIVATES",
+          "quote": "bhīṣmo rāmeṇa samare na jitaś",
+          "status": "auto",
+          "to": "mbh:vow/amba-vow-to-destroy-bhishma"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "locus": "mbh:5.187.31",
+          "p": "MOTIVATES",
+          "quote": "bhīṣmavināśāya tapas tapsye",
+          "status": "auto",
+          "to": "mbh:event/amba-austerities"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:event/amba-austerities",
+          "locus": "mbh:5.188.7",
+          "p": "CAUSES",
+          "quote": "tāṃ devo darśayām āsa",
+          "status": "review",
+          "to": "mbh:event/shiva-appears-to-amba"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "mbh:event/duel-of-bhishma-and-parashurama",
+          "kind": "event",
+          "label": "Duel of Bhīṣma and Paraśurāma",
+          "locus": "mbh:5.186.10"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "VOW_OF"
+            },
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "kind": "vow",
+          "label": "Ambā's vow to destroy Bhīṣma",
+          "locus": "mbh:5.187.9"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/amba-austerities",
+          "kind": "event",
+          "label": "Ambā's austerities",
+          "locus": "mbh:5.187.10"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/shiva-appears-to-amba",
+          "kind": "event",
+          "label": "Śiva appears to Ambā",
+          "locus": "mbh:5.188.7"
+        }
+      ],
+      "title": "Duel of Bhīṣma and Paraśurāma → Ambā's vow to destroy Bhīṣma → Ambā's austerities → Śiva appears to Ambā"
+    },
+    {
+      "books": [
+        "5"
+      ],
+      "explicit_ratio": 0.67,
+      "id": "chain-059",
+      "length": 3,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "mbh:event/duel-of-bhishma-and-parashurama",
+          "locus": "mbh:5.187.30",
+          "p": "MOTIVATES",
+          "quote": "bhīṣmo rāmeṇa samare na jitaś",
+          "status": "auto",
+          "to": "mbh:vow/amba-vow-to-destroy-bhishma"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "locus": "mbh:5.188.18",
+          "p": "MOTIVATES",
+          "quote": "uktvā bhīṣmavadhāyeti praviveśa hutāśanam",
+          "status": "auto",
+          "to": "mbh:event/amba-self-immolation"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:event/amba-self-immolation",
+          "locus": "mbh:5.188.18",
+          "p": "CAUSES",
+          "quote": "bhīṣmavadhāyeti praviveśa hutāśanam",
+          "status": "review",
+          "to": "mbh:event/birth-of-shikhandin"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "mbh:event/duel-of-bhishma-and-parashurama",
+          "kind": "event",
+          "label": "Duel of Bhīṣma and Paraśurāma",
+          "locus": "mbh:5.186.10"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "VOW_OF"
+            },
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "kind": "vow",
+          "label": "Ambā's vow to destroy Bhīṣma",
+          "locus": "mbh:5.187.9"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/amba-self-immolation",
+          "kind": "event",
+          "label": "Ambā's self-immolation",
+          "locus": "mbh:5.188.12"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/birth-of-shikhandin",
+          "kind": "event",
+          "label": "Birth of Śikhaṇḍin",
+          "locus": "mbh:5.188.12"
+        }
+      ],
+      "title": "Duel of Bhīṣma and Paraśurāma → Ambā's vow to destroy Bhīṣma → Ambā's self-immolation → Birth of Śikhaṇḍin"
+    },
+    {
+      "books": [
+        "5"
+      ],
+      "explicit_ratio": 0.67,
+      "id": "chain-060",
       "length": 3,
       "links": [
         {
@@ -3245,6 +6567,11 @@
               "id": "mbh:person/amba",
               "label": "Ambā",
               "role": "VOW_OF"
+            },
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "CONSTRAINS"
             }
           ],
           "id": "mbh:vow/amba-vow-to-destroy-bhishma",
@@ -3285,7 +6612,7 @@
         "1"
       ],
       "explicit_ratio": 0.67,
-      "id": "chain-030",
+      "id": "chain-061",
       "length": 3,
       "links": [
         {
@@ -3375,7 +6702,7 @@
         "5"
       ],
       "explicit_ratio": 0.67,
-      "id": "chain-031",
+      "id": "chain-062",
       "length": 3,
       "links": [
         {
@@ -3459,7 +6786,7 @@
         "1"
       ],
       "explicit_ratio": 0.67,
-      "id": "chain-032",
+      "id": "chain-063",
       "length": 3,
       "links": [
         {
@@ -3543,7 +6870,7 @@
         "3"
       ],
       "explicit_ratio": 0.67,
-      "id": "chain-033",
+      "id": "chain-064",
       "length": 3,
       "links": [
         {
@@ -3623,7 +6950,7 @@
               "role": "FACES"
             },
             {
-              "id": "mbh:person/avimdhya",
+              "id": "mbh:person/avimdhya-avindhya",
               "label": "Avindhya",
               "role": "ADJUDICATED_BY"
             }
@@ -3648,7 +6975,7 @@
         "11"
       ],
       "explicit_ratio": 0.67,
-      "id": "chain-034",
+      "id": "chain-065",
       "length": 3,
       "links": [
         {
@@ -3685,7 +7012,7 @@
           "id": "mbh:event/krishna-peace-embassy",
           "kind": "event",
           "label": "Kṛṣṇa's peace embassy",
-          "locus": "mbh:11.25.31"
+          "locus": "mbh:10.16.27"
         },
         {
           "cast": [],
@@ -3732,7 +7059,7 @@
         "11"
       ],
       "explicit_ratio": 0.67,
-      "id": "chain-035",
+      "id": "chain-066",
       "length": 3,
       "links": [
         {
@@ -3769,7 +7096,7 @@
           "id": "mbh:event/krishna-peace-embassy",
           "kind": "event",
           "label": "Kṛṣṇa's peace embassy",
-          "locus": "mbh:11.25.31"
+          "locus": "mbh:10.16.27"
         },
         {
           "cast": [],
@@ -3816,7 +7143,7 @@
         "5"
       ],
       "explicit_ratio": 0.67,
-      "id": "chain-036",
+      "id": "chain-067",
       "length": 3,
       "links": [
         {
@@ -3911,7 +7238,7 @@
         "1"
       ],
       "explicit_ratio": 0.67,
-      "id": "chain-037",
+      "id": "chain-068",
       "length": 3,
       "links": [
         {
@@ -3992,10 +7319,272 @@
     },
     {
       "books": [
+        "16"
+      ],
+      "explicit_ratio": 0.67,
+      "id": "chain-069",
+      "length": 3,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "mbh:event/sauptika-massacre",
+          "locus": "mbh:16.4.25",
+          "p": "MOTIVATES",
+          "quote": "sauptike ye ca nihatāḥ suptānena durātmanā",
+          "status": "auto",
+          "to": "mbh:vow/satyaki-kill-kritavarman"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:vow/satyaki-kill-kritavarman",
+          "locus": "mbh:16.4.27",
+          "p": "KEPT_IN",
+          "quote": "itīdam uktvā khaḍgena keśavasya samīpataḥ",
+          "status": "auto",
+          "to": "mbh:event/death-of-kritavarman"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:event/death-of-kritavarman",
+          "locus": "mbh:16.4.29",
+          "p": "CAUSES",
+          "quote": "ekībhūtās tataḥ sarve kālaparyāyacoditāḥ bhojāndhakā mahārāja śaineyaṃ paryavārayan",
+          "status": "review",
+          "to": "mbh:event/destruction-of-the-yadavas"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "mbh:event/sauptika-massacre",
+          "kind": "event",
+          "label": "Sauptika massacre",
+          "locus": "mbh:16.4.17"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/satyaki",
+              "label": "Sātyaki",
+              "role": "VOW_OF"
+            }
+          ],
+          "id": "mbh:vow/satyaki-kill-kritavarman",
+          "kind": "vow",
+          "label": "Sātyaki's oath to slay Kṛtavarman",
+          "locus": "mbh:16.4.24"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/death-of-kritavarman",
+          "kind": "event",
+          "label": "Death of Kṛtavarman",
+          "locus": "mbh:16.4.27"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/destruction-of-the-yadavas",
+          "kind": "event",
+          "label": "Destruction of the Yādavas",
+          "locus": "mbh:11.25.40"
+        }
+      ],
+      "title": "Sauptika massacre → Sātyaki's oath to slay Kṛtavarman → Death of Kṛtavarman → Destruction of the Yādavas"
+    },
+    {
+      "books": [
+        "16"
+      ],
+      "explicit_ratio": 0.67,
+      "id": "chain-070",
+      "length": 3,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "mbh:curse/sages-curse-on-yadavas",
+          "locus": "mbh:16.2.11",
+          "p": "TRIGGERED_BY",
+          "quote": "pralabdhās tair durātmabhiḥ munayaḥ krodharaktākṣāḥ",
+          "status": "auto",
+          "to": "mbh:event/samba-disguised-mocks-the-sages"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:curse/sages-curse-on-yadavas",
+          "locus": "mbh:16.4.38",
+          "p": "FULFILLED_IN",
+          "quote": "tṛṇaṃ ca musalībhūtam api tatra vyadṛśyata brahmadaṇḍakṛtaṃ sarvam",
+          "status": "auto",
+          "to": "mbh:event/eraka-reeds-become-iron-clubs"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:event/eraka-reeds-become-iron-clubs",
+          "locus": "mbh:16.4.36",
+          "p": "ENABLES",
+          "quote": "jaghnur anyonyam ākrande musalaiḥ kālacoditāḥ",
+          "status": "review",
+          "to": "mbh:event/destruction-of-the-yadavas"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "mbh:event/samba-disguised-mocks-the-sages",
+          "kind": "event",
+          "label": "Sāmba disguised as a woman mocks the sages",
+          "locus": "mbh:16.2.4"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/vishvamitra",
+              "label": "Viśvāmitra",
+              "role": "UTTERED_BY"
+            },
+            {
+              "id": "mbh:person/kanva",
+              "label": "Kaṇva",
+              "role": "UTTERED_BY"
+            },
+            {
+              "id": "mbh:person/narada",
+              "label": "Nārada",
+              "role": "UTTERED_BY"
+            },
+            {
+              "id": "mbh:person/samba",
+              "label": "Sāmba",
+              "role": "CURSE_ON"
+            },
+            {
+              "id": "mbh:group/yadavas",
+              "label": "Yādavas",
+              "role": "CURSE_ON"
+            }
+          ],
+          "id": "mbh:curse/sages-curse-on-yadavas",
+          "kind": "curse",
+          "label": "Curse of the sages on the Vṛṣṇis and Andhakas",
+          "locus": "mbh:16.2.7"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/eraka-reeds-become-iron-clubs",
+          "kind": "event",
+          "label": "Erakā reeds become iron clubs",
+          "locus": "mbh:16.4.34"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/destruction-of-the-yadavas",
+          "kind": "event",
+          "label": "Destruction of the Yādavas",
+          "locus": "mbh:11.25.40"
+        }
+      ],
+      "title": "Sāmba disguised as a woman mocks the sages → Curse of the sages on the Vṛṣṇis and Andhakas → Erakā reeds become iron clubs → Destruction of the Yādavas"
+    },
+    {
+      "books": [
+        "16"
+      ],
+      "explicit_ratio": 0.67,
+      "id": "chain-071",
+      "length": 3,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "mbh:curse/sages-curse-on-yadavas",
+          "locus": "mbh:16.2.11",
+          "p": "TRIGGERED_BY",
+          "quote": "pralabdhās tair durātmabhiḥ munayaḥ krodharaktākṣāḥ",
+          "status": "auto",
+          "to": "mbh:event/samba-disguised-mocks-the-sages"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:curse/sages-curse-on-yadavas",
+          "locus": "mbh:16.2.16",
+          "p": "FULFILLED_IN",
+          "quote": "prasūtaṃ śāpajaṃ ghoraṃ",
+          "status": "auto",
+          "to": "mbh:event/birth-of-the-iron-pestle"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:event/birth-of-the-iron-pestle",
+          "locus": "mbh:16.2.16",
+          "p": "MOTIVATES",
+          "quote": "viṣaṇṇarūpas tad rājā sūkṣmaṃ cūrṇam akārayat",
+          "status": "review",
+          "to": "mbh:event/pestle-ground-to-powder"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "mbh:event/samba-disguised-mocks-the-sages",
+          "kind": "event",
+          "label": "Sāmba disguised as a woman mocks the sages",
+          "locus": "mbh:16.2.4"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/vishvamitra",
+              "label": "Viśvāmitra",
+              "role": "UTTERED_BY"
+            },
+            {
+              "id": "mbh:person/kanva",
+              "label": "Kaṇva",
+              "role": "UTTERED_BY"
+            },
+            {
+              "id": "mbh:person/narada",
+              "label": "Nārada",
+              "role": "UTTERED_BY"
+            },
+            {
+              "id": "mbh:person/samba",
+              "label": "Sāmba",
+              "role": "CURSE_ON"
+            },
+            {
+              "id": "mbh:group/yadavas",
+              "label": "Yādavas",
+              "role": "CURSE_ON"
+            }
+          ],
+          "id": "mbh:curse/sages-curse-on-yadavas",
+          "kind": "curse",
+          "label": "Curse of the sages on the Vṛṣṇis and Andhakas",
+          "locus": "mbh:16.2.7"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/birth-of-the-iron-pestle",
+          "kind": "event",
+          "label": "Sāmba brings forth the iron pestle",
+          "locus": "mbh:16.2.15"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/pestle-ground-to-powder",
+          "kind": "event",
+          "label": "The iron pestle is ground to powder and cast into the sea",
+          "locus": "mbh:16.2.16"
+        }
+      ],
+      "title": "Sāmba disguised as a woman mocks the sages → Curse of the sages on the Vṛṣṇis and Andhakas → Sāmba brings forth the iron pestle → The iron pestle is ground to powder and cast into the sea"
+    },
+    {
+      "books": [
         "3"
       ],
       "explicit_ratio": 0.67,
-      "id": "chain-038",
+      "id": "chain-072",
       "length": 3,
       "links": [
         {
@@ -4074,7 +7663,7 @@
         "3"
       ],
       "explicit_ratio": 0.33,
-      "id": "chain-039",
+      "id": "chain-073",
       "length": 3,
       "links": [
         {
@@ -4145,10 +7734,200 @@
     },
     {
       "books": [
+        "5"
+      ],
+      "explicit_ratio": 0.33,
+      "id": "chain-074",
+      "length": 3,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "locus": "mbh:5.188.2",
+          "p": "TRIGGERED_BY",
+          "quote": "nirākṛtāsmi bhīṣmeṇa bhraṃśitā patidharmataḥ vadhārthaṃ tasya dīkṣā me",
+          "status": "auto",
+          "to": "mbh:event/bhishma-rejects-amba"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "locus": "mbh:5.188.10",
+          "p": "MOTIVATES",
+          "quote": "yathā hanyāṃ samāgamya bhīṣmaṃ śāṃtanavaṃ yudhi",
+          "status": "review",
+          "to": "mbh:boon/shiva-amba-slay-bhishma"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:boon/shiva-amba-slay-bhishma",
+          "locus": "mbh:5.188.13",
+          "p": "FULFILLED_IN",
+          "quote": "drupadasya kule jātā bhaviṣyasi mahārathaḥ",
+          "status": "review",
+          "to": "mbh:event/birth-of-shikhandin"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "mbh:event/bhishma-rejects-amba",
+          "kind": "event",
+          "label": "Bhīṣma's rejection of Ambā",
+          "locus": "mbh:5.188.2"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "VOW_OF"
+            },
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "kind": "vow",
+          "label": "Ambā's vow to destroy Bhīṣma",
+          "locus": "mbh:5.187.9"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/shiva",
+              "label": "Śiva",
+              "role": "GRANTED_BY"
+            },
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "GRANTED_TO"
+            },
+            {
+              "id": "mbh:person/bhishma",
+              "label": "Bhīṣma",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:boon/shiva-amba-slay-bhishma",
+          "kind": "boon",
+          "label": "Śiva's boon to Ambā: she will slay Bhīṣma",
+          "locus": "mbh:5.188.8"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/birth-of-shikhandin",
+          "kind": "event",
+          "label": "Birth of Śikhaṇḍin",
+          "locus": "mbh:5.188.12"
+        }
+      ],
+      "title": "Bhīṣma's rejection of Ambā → Ambā's vow to destroy Bhīṣma → Śiva's boon to Ambā: she will slay Bhīṣma → Birth of Śikhaṇḍin"
+    },
+    {
+      "books": [
+        "5"
+      ],
+      "explicit_ratio": 0.33,
+      "id": "chain-075",
+      "length": 3,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "locus": "mbh:5.188.2",
+          "p": "TRIGGERED_BY",
+          "quote": "nirākṛtāsmi bhīṣmeṇa bhraṃśitā patidharmataḥ vadhārthaṃ tasya dīkṣā me",
+          "status": "auto",
+          "to": "mbh:event/bhishma-rejects-amba"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "locus": "mbh:5.188.10",
+          "p": "MOTIVATES",
+          "quote": "yathā hanyāṃ samāgamya bhīṣmaṃ śāṃtanavaṃ yudhi",
+          "status": "review",
+          "to": "mbh:boon/shiva-amba-slay-bhishma"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:boon/shiva-amba-slay-bhishma",
+          "locus": "mbh:5.188.12",
+          "p": "FULFILLED_IN",
+          "quote": "vadhiṣyasi raṇe bhīṣmaṃ puruṣatvaṃ ca lapsyase",
+          "status": "review",
+          "to": "mbh:event/death-of-bhishma"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "mbh:event/bhishma-rejects-amba",
+          "kind": "event",
+          "label": "Bhīṣma's rejection of Ambā",
+          "locus": "mbh:5.188.2"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "VOW_OF"
+            },
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "kind": "vow",
+          "label": "Ambā's vow to destroy Bhīṣma",
+          "locus": "mbh:5.187.9"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/shiva",
+              "label": "Śiva",
+              "role": "GRANTED_BY"
+            },
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "GRANTED_TO"
+            },
+            {
+              "id": "mbh:person/bhishma",
+              "label": "Bhīṣma",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:boon/shiva-amba-slay-bhishma",
+          "kind": "boon",
+          "label": "Śiva's boon to Ambā: she will slay Bhīṣma",
+          "locus": "mbh:5.188.8"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/death-of-bhishma",
+          "kind": "event",
+          "label": "Death of Bhīṣma",
+          "locus": "mbh:5.186.20"
+        }
+      ],
+      "title": "Bhīṣma's rejection of Ambā → Ambā's vow to destroy Bhīṣma → Śiva's boon to Ambā: she will slay Bhīṣma → Death of Bhīṣma"
+    },
+    {
+      "books": [
         "3"
       ],
       "explicit_ratio": 0.33,
-      "id": "chain-040",
+      "id": "chain-076",
       "length": 3,
       "links": [
         {
@@ -4233,7 +8012,7 @@
         "3"
       ],
       "explicit_ratio": 0.33,
-      "id": "chain-041",
+      "id": "chain-077",
       "length": 3,
       "links": [
         {
@@ -4304,10 +8083,200 @@
     },
     {
       "books": [
+        "5"
+      ],
+      "explicit_ratio": 0.33,
+      "id": "chain-078",
+      "length": 3,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "mbh:event/duel-of-bhishma-and-parashurama",
+          "locus": "mbh:5.187.30",
+          "p": "MOTIVATES",
+          "quote": "bhīṣmo rāmeṇa samare na jitaś",
+          "status": "auto",
+          "to": "mbh:vow/amba-vow-to-destroy-bhishma"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "locus": "mbh:5.188.10",
+          "p": "MOTIVATES",
+          "quote": "yathā hanyāṃ samāgamya bhīṣmaṃ śāṃtanavaṃ yudhi",
+          "status": "review",
+          "to": "mbh:boon/shiva-amba-slay-bhishma"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:boon/shiva-amba-slay-bhishma",
+          "locus": "mbh:5.188.13",
+          "p": "FULFILLED_IN",
+          "quote": "drupadasya kule jātā bhaviṣyasi mahārathaḥ",
+          "status": "review",
+          "to": "mbh:event/birth-of-shikhandin"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "mbh:event/duel-of-bhishma-and-parashurama",
+          "kind": "event",
+          "label": "Duel of Bhīṣma and Paraśurāma",
+          "locus": "mbh:5.186.10"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "VOW_OF"
+            },
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "kind": "vow",
+          "label": "Ambā's vow to destroy Bhīṣma",
+          "locus": "mbh:5.187.9"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/shiva",
+              "label": "Śiva",
+              "role": "GRANTED_BY"
+            },
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "GRANTED_TO"
+            },
+            {
+              "id": "mbh:person/bhishma",
+              "label": "Bhīṣma",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:boon/shiva-amba-slay-bhishma",
+          "kind": "boon",
+          "label": "Śiva's boon to Ambā: she will slay Bhīṣma",
+          "locus": "mbh:5.188.8"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/birth-of-shikhandin",
+          "kind": "event",
+          "label": "Birth of Śikhaṇḍin",
+          "locus": "mbh:5.188.12"
+        }
+      ],
+      "title": "Duel of Bhīṣma and Paraśurāma → Ambā's vow to destroy Bhīṣma → Śiva's boon to Ambā: she will slay Bhīṣma → Birth of Śikhaṇḍin"
+    },
+    {
+      "books": [
+        "5"
+      ],
+      "explicit_ratio": 0.33,
+      "id": "chain-079",
+      "length": 3,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "mbh:event/duel-of-bhishma-and-parashurama",
+          "locus": "mbh:5.187.30",
+          "p": "MOTIVATES",
+          "quote": "bhīṣmo rāmeṇa samare na jitaś",
+          "status": "auto",
+          "to": "mbh:vow/amba-vow-to-destroy-bhishma"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "locus": "mbh:5.188.10",
+          "p": "MOTIVATES",
+          "quote": "yathā hanyāṃ samāgamya bhīṣmaṃ śāṃtanavaṃ yudhi",
+          "status": "review",
+          "to": "mbh:boon/shiva-amba-slay-bhishma"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:boon/shiva-amba-slay-bhishma",
+          "locus": "mbh:5.188.12",
+          "p": "FULFILLED_IN",
+          "quote": "vadhiṣyasi raṇe bhīṣmaṃ puruṣatvaṃ ca lapsyase",
+          "status": "review",
+          "to": "mbh:event/death-of-bhishma"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "mbh:event/duel-of-bhishma-and-parashurama",
+          "kind": "event",
+          "label": "Duel of Bhīṣma and Paraśurāma",
+          "locus": "mbh:5.186.10"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "VOW_OF"
+            },
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "kind": "vow",
+          "label": "Ambā's vow to destroy Bhīṣma",
+          "locus": "mbh:5.187.9"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/shiva",
+              "label": "Śiva",
+              "role": "GRANTED_BY"
+            },
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "GRANTED_TO"
+            },
+            {
+              "id": "mbh:person/bhishma",
+              "label": "Bhīṣma",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:boon/shiva-amba-slay-bhishma",
+          "kind": "boon",
+          "label": "Śiva's boon to Ambā: she will slay Bhīṣma",
+          "locus": "mbh:5.188.8"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/death-of-bhishma",
+          "kind": "event",
+          "label": "Death of Bhīṣma",
+          "locus": "mbh:5.186.20"
+        }
+      ],
+      "title": "Duel of Bhīṣma and Paraśurāma → Ambā's vow to destroy Bhīṣma → Śiva's boon to Ambā: she will slay Bhīṣma → Death of Bhīṣma"
+    },
+    {
+      "books": [
         "1"
       ],
       "explicit_ratio": 0.33,
-      "id": "chain-042",
+      "id": "chain-080",
       "length": 3,
       "links": [
         {
@@ -4386,7 +8355,7 @@
         "1"
       ],
       "explicit_ratio": 0.33,
-      "id": "chain-043",
+      "id": "chain-081",
       "length": 3,
       "links": [
         {
@@ -4471,7 +8440,7 @@
         "8"
       ],
       "explicit_ratio": 0.33,
-      "id": "chain-044",
+      "id": "chain-082",
       "length": 3,
       "links": [
         {
@@ -4550,7 +8519,7 @@
         "1"
       ],
       "explicit_ratio": 0.33,
-      "id": "chain-045",
+      "id": "chain-083",
       "length": 3,
       "links": [
         {
@@ -4636,11 +8605,90 @@
     },
     {
       "books": [
+        "7"
+      ],
+      "explicit_ratio": 0.33,
+      "id": "chain-084",
+      "length": 3,
+      "links": [
+        {
+          "causal": "implied",
+          "from": "mbh:conflict/yudhishthira-truth-vs-victory",
+          "locus": "mbh:7.164.99",
+          "p": "TRIGGERED_BY",
+          "quote": "sa bhavāṃs trātu no droṇāt",
+          "status": "review",
+          "to": "mbh:event/krishna-counsels-untruth"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:conflict/yudhishthira-truth-vs-victory",
+          "locus": "mbh:7.164.106",
+          "p": "RESOLVED_BY",
+          "quote": "avyaktam abravīd rājan hataḥ kuñjara ity uta",
+          "status": "auto",
+          "to": "mbh:event/yudhishthira-half-truth"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:event/yudhishthira-half-truth",
+          "locus": "mbh:7.164.107",
+          "p": "CAUSES",
+          "quote": "babhūvaivaṃ tu tenokte tasya vāhāspṛśan mahīm",
+          "status": "review",
+          "to": "mbh:event/yudhishthira-chariot-touches-earth"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "mbh:event/krishna-counsels-untruth",
+          "kind": "event",
+          "label": "Kṛṣṇa counsels untruth to save the army",
+          "locus": "mbh:7.164.97"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/yudhishthira",
+              "label": "Yudhiṣṭhira",
+              "role": "FACES"
+            },
+            {
+              "id": "mbh:person/krishna",
+              "label": "Kṛṣṇa",
+              "role": "ADJUDICATED_BY"
+            }
+          ],
+          "id": "mbh:conflict/yudhishthira-truth-vs-victory",
+          "kind": "conflict",
+          "label": "Yudhiṣṭhira's dilemma: satya vs jaya",
+          "locus": "mbh:7.164.99"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/yudhishthira-half-truth",
+          "kind": "event",
+          "label": "Yudhiṣṭhira's half-truth: hataḥ kuñjara",
+          "locus": "mbh:7.164.96"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/yudhishthira-chariot-touches-earth",
+          "kind": "event",
+          "label": "Yudhiṣṭhira's chariot touches the earth",
+          "locus": "mbh:7.164.107"
+        }
+      ],
+      "title": "Kṛṣṇa counsels untruth to save the army → Yudhiṣṭhira's dilemma: satya vs jaya → Yudhiṣṭhira's half-truth: hataḥ kuñjara → Yudhiṣṭhira's chariot touches the earth"
+    },
+    {
+      "books": [
         "6",
         "11"
       ],
       "explicit_ratio": 0.33,
-      "id": "chain-046",
+      "id": "chain-085",
       "length": 3,
       "links": [
         {
@@ -4677,7 +8725,7 @@
           "id": "mbh:event/krishna-peace-embassy",
           "kind": "event",
           "label": "Kṛṣṇa's peace embassy",
-          "locus": "mbh:11.25.31"
+          "locus": "mbh:10.16.27"
         },
         {
           "cast": [],
@@ -4726,7 +8774,7 @@
         "11"
       ],
       "explicit_ratio": 0.33,
-      "id": "chain-047",
+      "id": "chain-086",
       "length": 3,
       "links": [
         {
@@ -4763,7 +8811,7 @@
           "id": "mbh:event/krishna-peace-embassy",
           "kind": "event",
           "label": "Kṛṣṇa's peace embassy",
-          "locus": "mbh:11.25.31"
+          "locus": "mbh:10.16.27"
         },
         {
           "cast": [],
@@ -4805,7 +8853,7 @@
         "1"
       ],
       "explicit_ratio": 0.33,
-      "id": "chain-048",
+      "id": "chain-087",
       "length": 3,
       "links": [
         {
@@ -4884,7 +8932,7 @@
         "3"
       ],
       "explicit_ratio": 0.33,
-      "id": "chain-049",
+      "id": "chain-088",
       "length": 3,
       "links": [
         {
@@ -4958,7 +9006,7 @@
         "3"
       ],
       "explicit_ratio": 0.33,
-      "id": "chain-050",
+      "id": "chain-089",
       "length": 3,
       "links": [
         {
@@ -5032,7 +9080,7 @@
         "3"
       ],
       "explicit_ratio": 0.33,
-      "id": "chain-051",
+      "id": "chain-090",
       "length": 3,
       "links": [
         {
@@ -5106,7 +9154,7 @@
         "3"
       ],
       "explicit_ratio": 0.0,
-      "id": "chain-052",
+      "id": "chain-091",
       "length": 3,
       "links": [
         {
@@ -5180,7 +9228,7 @@
         "8"
       ],
       "explicit_ratio": 0.0,
-      "id": "chain-053",
+      "id": "chain-092",
       "length": 3,
       "links": [
         {
@@ -5259,7 +9307,7 @@
         "3"
       ],
       "explicit_ratio": 0.0,
-      "id": "chain-054",
+      "id": "chain-093",
       "length": 3,
       "links": [
         {
@@ -5333,7 +9381,7 @@
         "3"
       ],
       "explicit_ratio": 0.0,
-      "id": "chain-055",
+      "id": "chain-094",
       "length": 3,
       "links": [
         {
@@ -5413,7 +9461,7 @@
         "1"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-056",
+      "id": "chain-095",
       "length": 2,
       "links": [
         {
@@ -5476,7 +9524,7 @@
         "3"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-057",
+      "id": "chain-096",
       "length": 2,
       "links": [
         {
@@ -5539,7 +9587,7 @@
         "3"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-058",
+      "id": "chain-097",
       "length": 2,
       "links": [
         {
@@ -5602,7 +9650,7 @@
         "11"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-059",
+      "id": "chain-098",
       "length": 2,
       "links": [
         {
@@ -5670,7 +9718,7 @@
         "11"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-060",
+      "id": "chain-099",
       "length": 2,
       "links": [
         {
@@ -5738,7 +9786,7 @@
         "1"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-061",
+      "id": "chain-100",
       "length": 2,
       "links": [
         {
@@ -5801,7 +9849,7 @@
         "1"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-062",
+      "id": "chain-101",
       "length": 2,
       "links": [
         {
@@ -5866,10 +9914,172 @@
     },
     {
       "books": [
+        "7"
+      ],
+      "explicit_ratio": 1.0,
+      "id": "chain-102",
+      "length": 2,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "mbh:boon/shiva-jayadratha",
+          "locus": "mbh:7.51.9",
+          "p": "INVOKED_IN",
+          "quote": "varadānena rudrasya sarvān naḥ samavārayat",
+          "status": "auto",
+          "to": "mbh:event/jayadratha-holds-back-pandavas"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:event/jayadratha-holds-back-pandavas",
+          "locus": "mbh:7.51.22",
+          "p": "MOTIVATES",
+          "quote": "dhārtarāṣṭrapriyakaraṃ mayi vismṛtasauhṛdam pāpaṃ bālavadhe hetuṃ",
+          "status": "auto",
+          "to": "mbh:vow/arjuna-vow-to-slay-jayadratha"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [
+            {
+              "id": "mbh:person/shiva",
+              "label": "Śiva",
+              "role": "GRANTED_BY"
+            },
+            {
+              "id": "mbh:person/jayadratha",
+              "label": "Jayadratha",
+              "role": "GRANTED_TO"
+            }
+          ],
+          "id": "mbh:boon/shiva-jayadratha",
+          "kind": "boon",
+          "label": "Rudra's boon to Jayadratha",
+          "locus": "mbh:7.51.9"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/jayadratha-holds-back-pandavas",
+          "kind": "event",
+          "label": "Jayadratha holds back the Pāṇḍavas",
+          "locus": "mbh:7.51.8"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/arjuna",
+              "label": "Arjuna",
+              "role": "VOW_OF"
+            },
+            {
+              "id": "mbh:event/death-of-jayadratha",
+              "label": "Death of Jayadratha",
+              "role": "CONSTRAINS"
+            },
+            {
+              "id": "mbh:person/arjuna",
+              "label": "Arjuna",
+              "role": "CONSTRAINS"
+            },
+            {
+              "id": "mbh:person/jayadratha",
+              "label": "Jayadratha",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:vow/arjuna-vow-to-slay-jayadratha",
+          "kind": "vow",
+          "label": "Arjuna's pratijñā to slay Jayadratha",
+          "locus": "mbh:7.51.16"
+        }
+      ],
+      "title": "Rudra's boon to Jayadratha → Jayadratha holds back the Pāṇḍavas → Arjuna's pratijñā to slay Jayadratha"
+    },
+    {
+      "books": [
+        "16"
+      ],
+      "explicit_ratio": 1.0,
+      "id": "chain-103",
+      "length": 2,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "mbh:curse/sages-curse-on-yadavas",
+          "locus": "mbh:16.2.11",
+          "p": "TRIGGERED_BY",
+          "quote": "pralabdhās tair durātmabhiḥ munayaḥ krodharaktākṣāḥ",
+          "status": "auto",
+          "to": "mbh:event/samba-disguised-mocks-the-sages"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:curse/sages-curse-on-yadavas",
+          "locus": "mbh:16.2.3",
+          "p": "FULFILLED_IN",
+          "quote": "kenānuśaptās te vīrāḥ kṣayaṃ vṛṣṇyandhakā yayuḥ",
+          "status": "auto",
+          "to": "mbh:event/destruction-of-the-yadavas"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "mbh:event/samba-disguised-mocks-the-sages",
+          "kind": "event",
+          "label": "Sāmba disguised as a woman mocks the sages",
+          "locus": "mbh:16.2.4"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/vishvamitra",
+              "label": "Viśvāmitra",
+              "role": "UTTERED_BY"
+            },
+            {
+              "id": "mbh:person/kanva",
+              "label": "Kaṇva",
+              "role": "UTTERED_BY"
+            },
+            {
+              "id": "mbh:person/narada",
+              "label": "Nārada",
+              "role": "UTTERED_BY"
+            },
+            {
+              "id": "mbh:person/samba",
+              "label": "Sāmba",
+              "role": "CURSE_ON"
+            },
+            {
+              "id": "mbh:group/yadavas",
+              "label": "Yādavas",
+              "role": "CURSE_ON"
+            }
+          ],
+          "id": "mbh:curse/sages-curse-on-yadavas",
+          "kind": "curse",
+          "label": "Curse of the sages on the Vṛṣṇis and Andhakas",
+          "locus": "mbh:16.2.7"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/destruction-of-the-yadavas",
+          "kind": "event",
+          "label": "Destruction of the Yādavas",
+          "locus": "mbh:11.25.40"
+        }
+      ],
+      "title": "Sāmba disguised as a woman mocks the sages → Curse of the sages on the Vṛṣṇis and Andhakas → Destruction of the Yādavas"
+    },
+    {
+      "books": [
         "1"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-063",
+      "id": "chain-104",
       "length": 2,
       "links": [
         {
@@ -5948,7 +10158,7 @@
         "3"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-064",
+      "id": "chain-105",
       "length": 2,
       "links": [
         {
@@ -6011,7 +10221,7 @@
         "3"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-065",
+      "id": "chain-106",
       "length": 2,
       "links": [
         {
@@ -6081,10 +10291,142 @@
     },
     {
       "books": [
+        "10"
+      ],
+      "explicit_ratio": 0.5,
+      "id": "chain-107",
+      "length": 2,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "mbh:curse/krishna-curse-on-ashvatthaman",
+          "locus": "mbh:10.16.10",
+          "p": "TRIGGERED_BY",
+          "quote": "asya pāpasya karmaṇaḥ phalam āpnuhi",
+          "status": "auto",
+          "to": "mbh:event/ashvatthaman-weapon-on-the-wombs"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:curse/krishna-curse-on-ashvatthaman",
+          "locus": "mbh:10.16.19",
+          "p": "FULFILLED_IN",
+          "quote": "jagāma vimanās teṣāṃ sarveṣāṃ paśyatāṃ vanam",
+          "status": "review",
+          "to": "mbh:event/ashvatthaman-departs-to-the-forest"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "mbh:event/ashvatthaman-weapon-on-the-wombs",
+          "kind": "event",
+          "label": "Aśvatthāman's weapon on the wombs",
+          "locus": "mbh:10.16.7"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/krishna",
+              "label": "Kṛṣṇa",
+              "role": "UTTERED_BY"
+            },
+            {
+              "id": "mbh:person/ashvatthaman",
+              "label": "Aśvatthāman",
+              "role": "CURSE_ON"
+            },
+            {
+              "id": "mbh:person/ashvatthaman",
+              "label": "Aśvatthāman",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:curse/krishna-curse-on-ashvatthaman",
+          "kind": "curse",
+          "label": "Kṛṣṇa's curse on Aśvatthāman",
+          "locus": "mbh:10.16.10"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/ashvatthaman-departs-to-the-forest",
+          "kind": "event",
+          "label": "Aśvatthāman departs to the forest",
+          "locus": "mbh:10.16.19"
+        }
+      ],
+      "title": "Aśvatthāman's weapon on the wombs → Kṛṣṇa's curse on Aśvatthāman → Aśvatthāman departs to the forest"
+    },
+    {
+      "books": [
+        "1",
+        "10"
+      ],
+      "explicit_ratio": 0.5,
+      "id": "chain-108",
+      "length": 2,
+      "links": [
+        {
+          "causal": "implied",
+          "from": "mbh:vow/krishna-revive-parikshit",
+          "locus": "mbh:10.16.8",
+          "p": "TRIGGERED_BY",
+          "quote": "amoghaḥ paramāstrasya pātas tasya bhaviṣyati",
+          "status": "review",
+          "to": "mbh:event/ashvatthaman-weapon-on-the-wombs"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:vow/krishna-revive-parikshit",
+          "locus": "mbh:1.90.92",
+          "p": "KEPT_IN",
+          "quote": "saṃjīvayitvā cainam uvāca",
+          "status": "auto",
+          "to": "mbh:event/revival-of-parikshit"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "mbh:event/ashvatthaman-weapon-on-the-wombs",
+          "kind": "event",
+          "label": "Aśvatthāman's weapon on the wombs",
+          "locus": "mbh:10.16.7"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/krishna",
+              "label": "Kṛṣṇa",
+              "role": "VOW_OF"
+            },
+            {
+              "id": "mbh:person/parikshit",
+              "label": "Parikṣit",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:vow/krishna-revive-parikshit",
+          "kind": "vow",
+          "label": "Vāsudeva's pledge to revive the stillborn Parikṣit",
+          "locus": "mbh:1.90.91"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/revival-of-parikshit",
+          "kind": "event",
+          "label": "Revival and naming of Parikṣit",
+          "locus": "mbh:1.90.91"
+        }
+      ],
+      "title": "Aśvatthāman's weapon on the wombs → Vāsudeva's pledge to revive the stillborn Parikṣit → Revival and naming of Parikṣit"
+    },
+    {
+      "books": [
         "5"
       ],
       "explicit_ratio": 0.5,
-      "id": "chain-066",
+      "id": "chain-109",
       "length": 2,
       "links": [
         {
@@ -6142,7 +10484,7 @@
         "3"
       ],
       "explicit_ratio": 0.5,
-      "id": "chain-067",
+      "id": "chain-110",
       "length": 2,
       "links": [
         {
@@ -6200,7 +10542,7 @@
         "2"
       ],
       "explicit_ratio": 0.5,
-      "id": "chain-068",
+      "id": "chain-111",
       "length": 2,
       "links": [
         {
@@ -6271,10 +10613,69 @@
     },
     {
       "books": [
+        "2",
+        "10"
+      ],
+      "explicit_ratio": 0.5,
+      "id": "chain-112",
+      "length": 2,
+      "links": [
+        {
+          "causal": "implied",
+          "from": "mbh:event/duhshasana-taunts-the-pandavas",
+          "locus": "mbh:2.68.20",
+          "p": "MOTIVATES",
+          "quote": "nṛśaṃsaṃ paruṣaṃ krūraṃ śakyaṃ duḥśāsana tvayā",
+          "status": "review",
+          "to": "mbh:vow/bhima-vow-to-drink-duhshasana-blood"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:vow/bhima-vow-to-drink-duhshasana-blood",
+          "locus": "mbh:10.16.30",
+          "p": "KEPT_IN",
+          "quote": "duḥśāsanasya rudhiraṃ pītaṃ visphurato mayā",
+          "status": "auto",
+          "to": "mbh:event/death-of-duhshasana"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "mbh:event/duhshasana-taunts-the-pandavas",
+          "kind": "event",
+          "label": "Duḥśāsana taunts the Pāṇḍavas",
+          "locus": "mbh:2.68.2"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/bhima",
+              "label": "Bhīma",
+              "role": "VOW_OF"
+            }
+          ],
+          "id": "mbh:vow/bhima-vow-to-drink-duhshasana-blood",
+          "kind": "vow",
+          "label": "Bhīma's vow to drink Duḥśāsana's blood",
+          "locus": "mbh:2.68.20"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/death-of-duhshasana",
+          "kind": "event",
+          "label": "Death of Duḥśāsana",
+          "locus": "mbh:10.16.30"
+        }
+      ],
+      "title": "Duḥśāsana taunts the Pāṇḍavas → Bhīma's vow to drink Duḥśāsana's blood → Death of Duḥśāsana"
+    },
+    {
+      "books": [
         "1"
       ],
       "explicit_ratio": 0.5,
-      "id": "chain-069",
+      "id": "chain-113",
       "length": 2,
       "links": [
         {
@@ -6348,7 +10749,7 @@
         "1"
       ],
       "explicit_ratio": 0.5,
-      "id": "chain-070",
+      "id": "chain-114",
       "length": 2,
       "links": [
         {
@@ -6411,7 +10812,7 @@
         "1"
       ],
       "explicit_ratio": 0.5,
-      "id": "chain-071",
+      "id": "chain-115",
       "length": 2,
       "links": [
         {
@@ -6444,7 +10845,7 @@
         {
           "cast": [
             {
-              "id": "mbh:person/animamdavya",
+              "id": "mbh:person/animamdavya-animandavya",
               "label": "Aṇīmāṇḍavya",
               "role": "UTTERED_BY"
             },
@@ -6474,7 +10875,7 @@
         "1"
       ],
       "explicit_ratio": 0.5,
-      "id": "chain-072",
+      "id": "chain-116",
       "length": 2,
       "links": [
         {
@@ -6537,7 +10938,7 @@
         "5"
       ],
       "explicit_ratio": 0.5,
-      "id": "chain-073",
+      "id": "chain-117",
       "length": 2,
       "links": [
         {
@@ -6605,7 +11006,7 @@
         "3"
       ],
       "explicit_ratio": 0.5,
-      "id": "chain-074",
+      "id": "chain-118",
       "length": 2,
       "links": [
         {
@@ -6683,7 +11084,7 @@
         "1"
       ],
       "explicit_ratio": 0.5,
-      "id": "chain-075",
+      "id": "chain-119",
       "length": 2,
       "links": [
         {
@@ -6756,7 +11157,7 @@
         "1"
       ],
       "explicit_ratio": 0.5,
-      "id": "chain-076",
+      "id": "chain-120",
       "length": 2,
       "links": [
         {
@@ -6819,7 +11220,7 @@
         "3"
       ],
       "explicit_ratio": 0.5,
-      "id": "chain-077",
+      "id": "chain-121",
       "length": 2,
       "links": [
         {
@@ -6877,7 +11278,7 @@
         "5"
       ],
       "explicit_ratio": 0.5,
-      "id": "chain-078",
+      "id": "chain-122",
       "length": 2,
       "links": [
         {
@@ -6940,7 +11341,7 @@
         "3"
       ],
       "explicit_ratio": 0.5,
-      "id": "chain-079",
+      "id": "chain-123",
       "length": 2,
       "links": [
         {
@@ -7004,7 +11405,7 @@
         "3"
       ],
       "explicit_ratio": 0.5,
-      "id": "chain-080",
+      "id": "chain-124",
       "length": 2,
       "links": [
         {
@@ -7067,7 +11468,7 @@
         "6"
       ],
       "explicit_ratio": 0.5,
-      "id": "chain-081",
+      "id": "chain-125",
       "length": 2,
       "links": [
         {
@@ -7125,7 +11526,7 @@
         "1"
       ],
       "explicit_ratio": 0.0,
-      "id": "chain-082",
+      "id": "chain-126",
       "length": 2,
       "links": [
         {
@@ -7188,7 +11589,7 @@
         "2"
       ],
       "explicit_ratio": 0.0,
-      "id": "chain-083",
+      "id": "chain-127",
       "length": 2,
       "links": [
         {
@@ -7251,7 +11652,7 @@
         "8"
       ],
       "explicit_ratio": 0.0,
-      "id": "chain-084",
+      "id": "chain-128",
       "length": 2,
       "links": [
         {
@@ -7314,7 +11715,7 @@
         "1"
       ],
       "explicit_ratio": 0.0,
-      "id": "chain-085",
+      "id": "chain-129",
       "length": 2,
       "links": [
         {
@@ -7393,7 +11794,7 @@
         "1"
       ],
       "explicit_ratio": 0.0,
-      "id": "chain-086",
+      "id": "chain-130",
       "length": 2,
       "links": [
         {
@@ -7451,7 +11852,7 @@
         "5"
       ],
       "explicit_ratio": 0.0,
-      "id": "chain-087",
+      "id": "chain-131",
       "length": 2,
       "links": [
         {
@@ -7514,7 +11915,7 @@
         "1"
       ],
       "explicit_ratio": 0.0,
-      "id": "chain-088",
+      "id": "chain-132",
       "length": 2,
       "links": [
         {
@@ -7574,10 +11975,136 @@
     },
     {
       "books": [
+        "10"
+      ],
+      "explicit_ratio": 0.0,
+      "id": "chain-133",
+      "length": 2,
+      "links": [
+        {
+          "causal": "implied",
+          "from": "mbh:event/sauptika-night-raid",
+          "locus": "mbh:10.16.26",
+          "p": "MOTIVATES",
+          "quote": "ayaṃ bhadre tava maṇiḥ putrahantā jitaḥ sa te",
+          "status": "review",
+          "to": "mbh:vow/draupadi-fast-unto-death"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:vow/draupadi-fast-unto-death",
+          "locus": "mbh:10.16.21",
+          "p": "FULFILLED_IN",
+          "quote": "maṇim ādāya satvarāḥ draupadīm abhyadhāvanta prāyopetāṃ",
+          "status": "review",
+          "to": "mbh:event/ashvatthaman-surrenders-gem"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "mbh:event/sauptika-night-raid",
+          "kind": "event",
+          "label": "Sauptika night raid",
+          "locus": "mbh:10.16.9"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/draupadi",
+              "label": "Draupadī",
+              "role": "VOW_OF"
+            }
+          ],
+          "id": "mbh:vow/draupadi-fast-unto-death",
+          "kind": "vow",
+          "label": "Draupadī's prāya (fast unto death)",
+          "locus": "mbh:10.16.21"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/ashvatthaman-surrenders-gem",
+          "kind": "event",
+          "label": "Aśvatthāman surrenders his maṇi",
+          "locus": "mbh:10.16.19"
+        }
+      ],
+      "title": "Sauptika night raid → Draupadī's prāya (fast unto death) → Aśvatthāman surrenders his maṇi"
+    },
+    {
+      "books": [
+        "10"
+      ],
+      "explicit_ratio": 0.0,
+      "id": "chain-134",
+      "length": 2,
+      "links": [
+        {
+          "causal": "implied",
+          "from": "mbh:curse/krishna-curse-on-ashvatthaman",
+          "locus": "mbh:10.16.9",
+          "p": "TRIGGERED_BY",
+          "quote": "asakṛtpāpakarmāṇaṃ bālajīvitaghātakam",
+          "status": "review",
+          "to": "mbh:event/sauptika-night-raid"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:curse/krishna-curse-on-ashvatthaman",
+          "locus": "mbh:10.16.19",
+          "p": "FULFILLED_IN",
+          "quote": "jagāma vimanās teṣāṃ sarveṣāṃ paśyatāṃ vanam",
+          "status": "review",
+          "to": "mbh:event/ashvatthaman-departs-to-the-forest"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "mbh:event/sauptika-night-raid",
+          "kind": "event",
+          "label": "Sauptika night raid",
+          "locus": "mbh:10.16.9"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/krishna",
+              "label": "Kṛṣṇa",
+              "role": "UTTERED_BY"
+            },
+            {
+              "id": "mbh:person/ashvatthaman",
+              "label": "Aśvatthāman",
+              "role": "CURSE_ON"
+            },
+            {
+              "id": "mbh:person/ashvatthaman",
+              "label": "Aśvatthāman",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:curse/krishna-curse-on-ashvatthaman",
+          "kind": "curse",
+          "label": "Kṛṣṇa's curse on Aśvatthāman",
+          "locus": "mbh:10.16.10"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/ashvatthaman-departs-to-the-forest",
+          "kind": "event",
+          "label": "Aśvatthāman departs to the forest",
+          "locus": "mbh:10.16.19"
+        }
+      ],
+      "title": "Sauptika night raid → Kṛṣṇa's curse on Aśvatthāman → Aśvatthāman departs to the forest"
+    },
+    {
+      "books": [
         "2"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-089",
+      "id": "chain-135",
       "length": 1,
       "links": [
         {
@@ -7640,7 +12167,7 @@
         "2"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-090",
+      "id": "chain-136",
       "length": 1,
       "links": [
         {
@@ -7703,7 +12230,7 @@
         "5"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-091",
+      "id": "chain-137",
       "length": 1,
       "links": [
         {
@@ -7745,7 +12272,7 @@
         "1"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-092",
+      "id": "chain-138",
       "length": 1,
       "links": [
         {
@@ -7787,7 +12314,7 @@
         "3"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-093",
+      "id": "chain-139",
       "length": 1,
       "links": [
         {
@@ -7834,7 +12361,7 @@
         "5"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-094",
+      "id": "chain-140",
       "length": 1,
       "links": [
         {
@@ -7886,7 +12413,7 @@
         "6"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-095",
+      "id": "chain-141",
       "length": 1,
       "links": [
         {
@@ -7933,7 +12460,7 @@
         "2"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-096",
+      "id": "chain-142",
       "length": 1,
       "links": [
         {
@@ -7975,7 +12502,7 @@
         "1"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-097",
+      "id": "chain-143",
       "length": 1,
       "links": [
         {
@@ -8022,7 +12549,7 @@
         "1"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-098",
+      "id": "chain-144",
       "length": 1,
       "links": [
         {
@@ -8074,7 +12601,7 @@
         "3"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-099",
+      "id": "chain-145",
       "length": 1,
       "links": [
         {
@@ -8116,7 +12643,7 @@
         "5"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-100",
+      "id": "chain-146",
       "length": 1,
       "links": [
         {
@@ -8163,7 +12690,7 @@
         "3"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-101",
+      "id": "chain-147",
       "length": 1,
       "links": [
         {
@@ -8215,7 +12742,7 @@
         "3"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-102",
+      "id": "chain-148",
       "length": 1,
       "links": [
         {
@@ -8272,7 +12799,7 @@
         "3"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-103",
+      "id": "chain-149",
       "length": 1,
       "links": [
         {
@@ -8330,49 +12857,7 @@
         "1"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-104",
-      "length": 1,
-      "links": [
-        {
-          "causal": "explicit",
-          "from": "mbh:vow/krishna-revive-parikshit",
-          "locus": "mbh:1.90.92",
-          "p": "KEPT_IN",
-          "quote": "saṃjīvayitvā cainam uvāca",
-          "status": "auto",
-          "to": "mbh:event/revival-of-parikshit"
-        }
-      ],
-      "steps": [
-        {
-          "cast": [
-            {
-              "id": "mbh:person/krishna",
-              "label": "Kṛṣṇa",
-              "role": "VOW_OF"
-            }
-          ],
-          "id": "mbh:vow/krishna-revive-parikshit",
-          "kind": "vow",
-          "label": "Vāsudeva's pledge to revive the stillborn Parikṣit",
-          "locus": "mbh:1.90.91"
-        },
-        {
-          "cast": [],
-          "id": "mbh:event/revival-of-parikshit",
-          "kind": "event",
-          "label": "Revival and naming of Parikṣit",
-          "locus": "mbh:1.90.91"
-        }
-      ],
-      "title": "Vāsudeva's pledge to revive the stillborn Parikṣit → Revival and naming of Parikṣit"
-    },
-    {
-      "books": [
-        "1"
-      ],
-      "explicit_ratio": 1.0,
-      "id": "chain-105",
+      "id": "chain-150",
       "length": 1,
       "links": [
         {
@@ -8414,7 +12899,7 @@
         "3"
       ],
       "explicit_ratio": 0.0,
-      "id": "chain-106",
+      "id": "chain-151",
       "length": 1,
       "links": [
         {
@@ -8456,7 +12941,7 @@
         "3"
       ],
       "explicit_ratio": 0.0,
-      "id": "chain-107",
+      "id": "chain-152",
       "length": 1,
       "links": [
         {
@@ -8498,7 +12983,7 @@
         "3"
       ],
       "explicit_ratio": 0.0,
-      "id": "chain-108",
+      "id": "chain-153",
       "length": 1,
       "links": [
         {
@@ -8545,49 +13030,7 @@
         "2"
       ],
       "explicit_ratio": 0.0,
-      "id": "chain-109",
-      "length": 1,
-      "links": [
-        {
-          "causal": "implied",
-          "from": "mbh:event/duhshasana-taunts-the-pandavas",
-          "locus": "mbh:2.68.20",
-          "p": "MOTIVATES",
-          "quote": "nṛśaṃsaṃ paruṣaṃ krūraṃ śakyaṃ duḥśāsana tvayā",
-          "status": "review",
-          "to": "mbh:vow/bhima-vow-to-drink-duhshasana-blood"
-        }
-      ],
-      "steps": [
-        {
-          "cast": [],
-          "id": "mbh:event/duhshasana-taunts-the-pandavas",
-          "kind": "event",
-          "label": "Duḥśāsana taunts the Pāṇḍavas",
-          "locus": "mbh:2.68.2"
-        },
-        {
-          "cast": [
-            {
-              "id": "mbh:person/bhima",
-              "label": "Bhīma",
-              "role": "VOW_OF"
-            }
-          ],
-          "id": "mbh:vow/bhima-vow-to-drink-duhshasana-blood",
-          "kind": "vow",
-          "label": "Bhīma's vow to drink Duḥśāsana's blood",
-          "locus": "mbh:2.68.20"
-        }
-      ],
-      "title": "Duḥśāsana taunts the Pāṇḍavas → Bhīma's vow to drink Duḥśāsana's blood"
-    },
-    {
-      "books": [
-        "2"
-      ],
-      "explicit_ratio": 0.0,
-      "id": "chain-110",
+      "id": "chain-154",
       "length": 1,
       "links": [
         {
@@ -8631,10 +13074,57 @@
     },
     {
       "books": [
+        "10"
+      ],
+      "explicit_ratio": 0.0,
+      "id": "chain-155",
+      "length": 1,
+      "links": [
+        {
+          "causal": "implied",
+          "from": "mbh:conflict/pandavas-requital-vs-guru-son",
+          "locus": "mbh:10.16.32",
+          "p": "RESOLVED_BY",
+          "quote": "viyojitaś ca maṇinā nyāsitaś cāyudhaṃ bhuvi",
+          "status": "review",
+          "to": "mbh:event/ashvatthaman-surrenders-gem"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [
+            {
+              "id": "mbh:person/bhima",
+              "label": "Bhīma",
+              "role": "FACES"
+            },
+            {
+              "id": "mbh:person/draupadi",
+              "label": "Draupadī",
+              "role": "FACES"
+            }
+          ],
+          "id": "mbh:conflict/pandavas-requital-vs-guru-son",
+          "kind": "conflict",
+          "label": "Requital vs. reverence for the guru's son",
+          "locus": "mbh:10.16.31"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/ashvatthaman-surrenders-gem",
+          "kind": "event",
+          "label": "Aśvatthāman surrenders his maṇi",
+          "locus": "mbh:10.16.19"
+        }
+      ],
+      "title": "Requital vs. reverence for the guru's son → Aśvatthāman surrenders his maṇi"
+    },
+    {
+      "books": [
         "3"
       ],
       "explicit_ratio": 0.0,
-      "id": "chain-111",
+      "id": "chain-156",
       "length": 1,
       "links": [
         {
@@ -8676,7 +13166,7 @@
         "5"
       ],
       "explicit_ratio": 0.0,
-      "id": "chain-112",
+      "id": "chain-157",
       "length": 1,
       "links": [
         {
@@ -8718,7 +13208,7 @@
         "3"
       ],
       "explicit_ratio": 0.0,
-      "id": "chain-113",
+      "id": "chain-158",
       "length": 1,
       "links": [
         {
@@ -8760,7 +13250,7 @@
         "3"
       ],
       "explicit_ratio": 0.0,
-      "id": "chain-114",
+      "id": "chain-159",
       "length": 1,
       "links": [
         {
@@ -8807,7 +13297,7 @@
         "1"
       ],
       "explicit_ratio": 0.0,
-      "id": "chain-115",
+      "id": "chain-160",
       "length": 1,
       "links": [
         {
@@ -8849,7 +13339,7 @@
         "2"
       ],
       "explicit_ratio": 0.0,
-      "id": "chain-116",
+      "id": "chain-161",
       "length": 1,
       "links": [
         {
@@ -8906,7 +13396,7 @@
         "2"
       ],
       "explicit_ratio": 0.0,
-      "id": "chain-117",
+      "id": "chain-162",
       "length": 1,
       "links": [
         {
@@ -8944,5 +13434,5 @@
       "title": "dyūta (the dice game) → Nakula's vow to rid the earth of the Dhārtarāṣṭras"
     }
   ],
-  "count": 117
+  "count": 162
 }

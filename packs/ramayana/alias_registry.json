@@ -1415,15 +1415,6 @@
       "label": "Rāma"
     },
     {
-      "aliases": [],
-      "class": "human",
-      "id": "ram:person/rambha",
-      "kind": "person",
-      "label": "Raṃbha",
-      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
-      "sa": "रंभ"
-    },
-    {
       "aliases": [
         {
           "a": "Daśagrīva",
@@ -1550,21 +1541,6 @@
       "id": "ram:person/sarama",
       "kind": "person",
       "label": "Saramā"
-    },
-    {
-      "aliases": [
-        {
-          "a": "Saraswati",
-          "lang": "en",
-          "t": "gloss-name"
-        }
-      ],
-      "class": "deva",
-      "id": "ram:person/sarasvati",
-      "kind": "person",
-      "label": "Sarasvatī",
-      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
-      "sa": "सरस्वती"
     },
     {
       "aliases": [
@@ -1826,15 +1802,6 @@
       "id": "ram:person/sumantra",
       "kind": "person",
       "label": "Sumantra"
-    },
-    {
-      "aliases": [],
-      "class": "human",
-      "id": "ram:person/sumati",
-      "kind": "person",
-      "label": "Sumati",
-      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
-      "sa": "सुमति"
     },
     {
       "aliases": [
@@ -2298,15 +2265,6 @@
       "label": "Gomatī",
       "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
       "sa": "गोमती"
-    },
-    {
-      "aliases": [],
-      "class": "mountain",
-      "id": "ram:place/himavan",
-      "kind": "place",
-      "label": "Himavān",
-      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
-      "sa": "हिमवान्"
     },
     {
       "aliases": [

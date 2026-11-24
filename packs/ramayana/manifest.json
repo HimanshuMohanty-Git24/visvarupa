@@ -24,8 +24,10 @@
         "sarga",
         "shloka"
       ],
+      "passages": "corpus/vr-ce",
       "sources": [
-        "src:dcs-ram"
+        "src:dcs-ram",
+        "src:mnd-ram-en"
       ],
       "structure": "corpus/vr-ce.structure.json",
       "title": "Vālmīki Rāmāyaṇa (Baroda Critical Edition)"
@@ -75,10 +77,10 @@
       "commit": "8aeed5a1343d0e48b64eb32af8c00e8c6eb29359",
       "id": "src:dcs-ram",
       "lang": "sa",
-      "licence": "CC BY 4.0",
+      "licence": "CC BY 4.0 (dcs/data/conllu/readme.md). Cite: Oliver Hellwig, Digital Corpus of Sanskrit (DCS), 2010–2024. Devanāgarī derived by deterministic transliteration of the DCS IAST",
       "redistribute": true,
       "retrieved": "2026-11-23",
-      "role": "lexical",
+      "role": "primary-text",
       "title": "Digital Corpus of Sanskrit – Rāmāyaṇa (Baroda CE), CoNLL-U",
       "url": "https://github.com/OliverHellwig/sanskrit"
     }

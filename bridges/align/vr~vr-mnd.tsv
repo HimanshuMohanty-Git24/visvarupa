@@ -64,7 +64,7 @@ vr-mnd:1.64	vr:1.64	section-number	0.167
 vr-mnd:1.65	vr:1.65	section-number	0.6
 vr-mnd:1.66	vr:1.66	section-number	0.25
 vr-mnd:1.67	vr:1.67	section-number	0.3
-vr-mnd:1.68	vr:1.68	section-number	0.273
+vr-mnd:1.68	vr:1.68	section-number	0.25
 vr-mnd:1.69	vr:1.69	section-number	0.667
 vr-mnd:1.70	vr:1.70	section-number	0.526
 vr-mnd:1.71	vr:1.71	section-number	0.25
@@ -93,7 +93,7 @@ vr-mnd:2.16	vr:2.16	section-number	0.556
 vr-mnd:2.17	vr:2.17	section-number	0.0
 vr-mnd:2.18	vr:2.18	section-number	0.333
 vr-mnd:2.19	vr:2.19	section-number	0.3
-vr-mnd:2.20	vr:2.20	section-number	0.417
+vr-mnd:2.20	vr:2.20	section-number	0.385
 vr-mnd:2.21	vr:2.21	section-number	0.231
 vr-mnd:2.22	vr:2.22	section-number	0.6
 vr-mnd:2.23	vr:2.23	section-number	0.2
@@ -148,7 +148,7 @@ vr-mnd:2.71	vr:2.71	section-number	0.2
 vr-mnd:2.72	vr:2.72	section-number	0.4
 vr-mnd:2.73	vr:2.73	section-number	0.25
 vr-mnd:2.74	vr:2.74	section-number	0.231
-vr-mnd:2.75	vr:2.75	section-number	0.231
+vr-mnd:2.75	vr:2.75	section-number	0.214
 vr-mnd:2.76	vr:2.76	section-number	0.375
 vr-mnd:2.77	vr:2.77	section-number	0.667
 vr-mnd:2.78	vr:2.78	section-number	0.5
@@ -199,7 +199,7 @@ vr-mnd:3.4	vr:3.4	section-number	0.214
 vr-mnd:3.6	vr:3.6	section-number	0.625
 vr-mnd:3.7	vr:3.7	section-number	0.545
 vr-mnd:3.9	vr:3.9	section-number	0.5
-vr-mnd:3.11	vr:3.11	section-number	0.353
+vr-mnd:3.11	vr:3.11	section-number	0.333
 vr-mnd:3.12	vr:3.12	section-number	0.588
 vr-mnd:3.13	vr:3.13	section-number	0.545
 vr-mnd:3.14	vr:3.14	section-number	0.4
@@ -218,7 +218,7 @@ vr-mnd:3.30	vr:3.30	section-number	0.533
 vr-mnd:3.31	vr:3.31	section-number	0.471
 vr-mnd:3.32	vr:3.32	section-number	0.25
 vr-mnd:3.33	vr:3.33	section-number	0.3
-vr-mnd:3.35	vr:3.35	section-number	0.263
+vr-mnd:3.35	vr:3.35	section-number	0.25
 vr-mnd:3.40	vr:3.40	section-number	0.7
 vr-mnd:3.41	vr:3.41	section-number	0.444
 vr-mnd:3.44	vr:3.44	section-number	0.667
@@ -230,7 +230,7 @@ vr-mnd:3.50	vr:3.50	section-number	0.417
 vr-mnd:3.51	vr:3.51	section-number	0.364
 vr-mnd:3.52	vr:3.52	section-number	0.455
 vr-mnd:3.54	vr:3.54	section-number	0.857
-vr-mnd:3.55	vr:3.55	section-number	0.375
+vr-mnd:3.55	vr:3.55	section-number	0.333
 vr-mnd:3.56	vr:3.56	section-number	0.533
 vr-mnd:3.59	vr:3.59	section-number	0.714
 vr-mnd:3.60	vr:3.60	section-number	0.357
@@ -245,7 +245,7 @@ vr-mnd:4.5	vr:4.5	section-number	0.357
 vr-mnd:4.6	vr:4.6	section-number	0.583
 vr-mnd:4.8	vr:4.8	section-number	0.375
 vr-mnd:4.9	vr:4.9	section-number	0.333
-vr-mnd:4.10	vr:4.10	section-number	0.25
+vr-mnd:4.10	vr:4.10	section-number	0.222
 vr-mnd:4.12	vr:4.12	section-number	0.455
 vr-mnd:4.13	vr:4.13	section-number	0.364
 vr-mnd:4.14	vr:4.14	section-number	0.429
@@ -261,7 +261,7 @@ vr-mnd:4.24	vr:4.24	section-number	0.357
 vr-mnd:4.25	vr:4.25	section-number	0.6
 vr-mnd:4.26	vr:4.26	section-number	0.286
 vr-mnd:4.27	vr:4.27	section-number	0.417
-vr-mnd:4.30	vr:4.30	section-number	0.357
+vr-mnd:4.30	vr:4.30	section-number	0.333
 vr-mnd:4.31	vr:4.31	section-number	0.333
 vr-mnd:4.33	vr:4.33	section-number	0.417
 vr-mnd:4.40	vr:4.40	section-number	0.333
@@ -305,7 +305,7 @@ vr-mnd:5.54	vr:5.54	section-number	0.353
 vr-mnd:5.55	vr:5.55	section-number	0.417
 vr-mnd:5.56	vr:5.56	section-number	0.222
 vr-mnd:5.57	vr:5.57	section-number	0.25
-vr-mnd:5.59	vr:5.59	section-number	0.467
+vr-mnd:5.59	vr:5.59	section-number	0.438
 vr-mnd:5.60	vr:5.60	section-number	0.111
 vr-mnd:5.62	vr:5.62	section-number	0.308
 vr-mnd:6.1	vr:6.1	section-number	0.6
@@ -314,7 +314,7 @@ vr-mnd:6.3	vr:6.3	section-number	0.583
 vr-mnd:6.4	vr:6.4	section-number	0.409
 vr-mnd:6.5	vr:6.5	section-number	0.444
 vr-mnd:6.6	vr:6.6	section-number	0.333
-vr-mnd:6.7	vr:6.7	section-number	0.222
+vr-mnd:6.7	vr:6.7	section-number	0.211
 vr-mnd:6.9	vr:6.9	section-number	0.571
 vr-mnd:6.10	vr:6.10	section-number	0.235
 vr-mnd:6.14	vr:6.14	section-number	0.333
@@ -393,7 +393,7 @@ vr-mnd:7.31	vr:7.31	section-number	0.167
 vr-mnd:7.32	vr:7.32	section-number	0.25
 vr-mnd:7.33	vr:7.33	section-number	0.182
 vr-mnd:7.34	vr:7.34	section-number	0.071
-vr-mnd:7.35	vr:7.35	section-number	0.304
+vr-mnd:7.35	vr:7.35	section-number	0.292
 vr-mnd:7.38	vr:7.38	section-number	0.143
 vr-mnd:7.39	vr:7.39	section-number	0.261
 vr-mnd:7.44	vr:7.44	section-number	0.25

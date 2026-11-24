@@ -14,7 +14,432 @@
     "sarga",
     "shloka"
   ],
-  "sections": [],
+  "sections": [
+    {
+      "from": "vr:1.1.1",
+      "kind": "episode",
+      "name": "Nārada's tale and the birth of the śloka",
+      "note": "located deterministically (visvarupa align ram-episodes): 12 verses in sargas 1.1–1.3 name narada · valmiki",
+      "slug": "valmiki",
+      "to": "vr:1.3.38"
+    },
+    {
+      "from": "vr:1.9.1",
+      "kind": "episode",
+      "name": "Ṛṣyaśṛṅga comes to Ayodhyā",
+      "note": "located deterministically (visvarupa align ram-episodes): 9 verses in sargas 1.9–1.11 name rishyashringa · shanta",
+      "slug": "rishyashringa",
+      "to": "vr:1.11.30"
+    },
+    {
+      "from": "vr:1.15.1",
+      "kind": "episode",
+      "name": "Putrakāmeṣṭi: the rite for sons",
+      "note": "located deterministically (visvarupa align ram-episodes): 3 verses in sargas 1.15–1.16 name ‘putrīy-’ · ‘putrakām-’",
+      "slug": "putrakameshti",
+      "to": "vr:1.16.32"
+    },
+    {
+      "from": "vr:1.24.1",
+      "kind": "episode",
+      "name": "Tāṭakā slain",
+      "note": "located deterministically (visvarupa align ram-episodes): 10 verses in sargas 1.24–1.26 name tataka",
+      "slug": "tataka",
+      "to": "vr:1.26.36"
+    },
+    {
+      "from": "vr:1.38.1",
+      "kind": "episode",
+      "name": "Sagara's sons and the descent of the Gaṅgā",
+      "note": "located deterministically (visvarupa align ram-episodes): 29 verses in sargas 1.38–1.44 name bhagiratha · sagara",
+      "slug": "ganga",
+      "to": "vr:1.44.23"
+    },
+    {
+      "from": "vr:1.48.1",
+      "kind": "episode",
+      "name": "Ahalyā's curse and release",
+      "note": "located deterministically (visvarupa align ram-episodes): 13 verses in sargas 1.48–1.49 name ahalya · gautama",
+      "slug": "ahalya",
+      "to": "vr:1.49.22"
+    },
+    {
+      "from": "vr:1.51.1",
+      "kind": "episode",
+      "name": "Viśvāmitra and Vasiṣṭha: the wish-granting cow",
+      "note": "located deterministically (visvarupa align ram-episodes): 47 verses in sargas 1.51–1.57 name vasishtha",
+      "slug": "vasishtha",
+      "to": "vr:1.57.22"
+    },
+    {
+      "from": "vr:1.65.1",
+      "kind": "episode",
+      "name": "Śiva's bow and Sītā's marriage",
+      "note": "located deterministically (visvarupa align ram-episodes): 37 verses in sargas 1.65–1.73 name shiva-bow · janaka",
+      "slug": "bow",
+      "to": "vr:1.73.41"
+    },
+    {
+      "from": "vr:2.7.1",
+      "kind": "episode",
+      "name": "Mantharā's counsel and Kaikeyī's two boons",
+      "note": "located deterministically (visvarupa align ram-episodes): 106 verses in sargas 2.7–2.14 name manthara · kaikeyi",
+      "slug": "kaikeyi",
+      "to": "vr:2.14.68"
+    },
+    {
+      "from": "vr:2.50.1",
+      "kind": "episode",
+      "name": "Guha and the crossing of the Gaṅgā",
+      "note": "located deterministically (visvarupa align ram-episodes): 12 verses in sargas 2.50–2.52 name guha · shringaverapura",
+      "slug": "guha",
+      "to": "vr:2.52.102"
+    },
+    {
+      "from": "vr:2.54.1",
+      "kind": "episode",
+      "name": "Rāma settles at Citrakūṭa",
+      "note": "located deterministically (visvarupa align ram-episodes): 8 verses in sargas 2.54–2.56 name chitrakuta",
+      "slug": "chitrakuta",
+      "to": "vr:2.56.38"
+    },
+    {
+      "from": "vr:2.57.1",
+      "kind": "episode",
+      "name": "Daśaratha's death and the hermit's curse",
+      "note": "located deterministically (visvarupa align ram-episodes): 42 verses in sargas 2.57–2.66 name kausalya · dasharatha · ‘śaśāp-’ · ‘śāpa-’. Daśaratha recounts to Kausalyā the curse of the blind ascetic whose son he killed; the run must contain a curse cue",
+      "slug": "dasharatha",
+      "to": "vr:2.66.29"
+    },
+    {
+      "from": "vr:2.70.1",
+      "kind": "episode",
+      "name": "Bharata returns and refuses the throne",
+      "note": "located deterministically (visvarupa align ram-episodes): 70 verses in sargas 2.70–2.78 name bharata · kaikeyi",
+      "slug": "bharata-return",
+      "to": "vr:2.78.26"
+    },
+    {
+      "from": "vr:2.90.1",
+      "kind": "episode",
+      "name": "Bharadvāja's feast for Bharata's army",
+      "note": "located deterministically (visvarupa align ram-episodes): 19 verses in sargas 2.90–2.92 name bharadvaja",
+      "slug": "bharadvaja",
+      "to": "vr:2.92.39"
+    },
+    {
+      "from": "vr:2.93.1",
+      "kind": "episode",
+      "name": "Bharata's plea at Citrakūṭa",
+      "note": "located deterministically (visvarupa align ram-episodes): 93 verses in sargas 2.93–2.111 name bharata · chitrakuta",
+      "slug": "bharata-chitrakuta",
+      "to": "vr:2.111.32"
+    },
+    {
+      "from": "vr:2.112.1",
+      "kind": "episode",
+      "name": "Bharata takes the pādukās and rules from Nandigrāma",
+      "note": "located deterministically (visvarupa align ram-episodes): 50 verses in sargas 2.112–2.115 name bharata · ‘pāduk-’",
+      "slug": "paduka",
+      "to": "vr:2.115.27"
+    },
+    {
+      "from": "vr:2.117.1",
+      "kind": "episode",
+      "name": "Atri and Anasūyā",
+      "note": "located deterministically (visvarupa align ram-episodes): 4 verses in sargas 2.117–2.119 name atri · anasuya",
+      "slug": "anasuya",
+      "to": "vr:2.119.22"
+    },
+    {
+      "from": "vr:3.2.1",
+      "kind": "episode",
+      "name": "Virādha",
+      "note": "located deterministically (visvarupa align ram-episodes): 22 verses in sargas 3.2–3.4 name viradha",
+      "slug": "viradha",
+      "to": "vr:3.4.33"
+    },
+    {
+      "from": "vr:3.5.1",
+      "kind": "episode",
+      "name": "Śarabhaṅga, Sutīkṣṇa and Agastya",
+      "note": "located deterministically (visvarupa align ram-episodes): 30 verses in sargas 3.5–3.11 name sharabhanga · sutikshna · agastya",
+      "slug": "agastya",
+      "to": "vr:3.11.93"
+    },
+    {
+      "from": "vr:3.13.1",
+      "kind": "episode",
+      "name": "Pañcavaṭī and Jaṭāyu's friendship",
+      "note": "located deterministically (visvarupa align ram-episodes): 7 verses in sargas 3.13–3.15 name panchavati · jatayus",
+      "slug": "panchavati",
+      "to": "vr:3.15.31"
+    },
+    {
+      "from": "vr:3.17.1",
+      "kind": "episode",
+      "name": "Śūrpaṇakhā",
+      "note": "located deterministically (visvarupa align ram-episodes): 3 verses in sargas 3.17–3.18 name shurpanakha",
+      "slug": "shurpanakha",
+      "to": "vr:3.18.26"
+    },
+    {
+      "from": "vr:3.19.1",
+      "kind": "episode",
+      "name": "Khara, Dūṣaṇa and Triśiras",
+      "note": "located deterministically (visvarupa align ram-episodes): 57 verses in sargas 3.19–3.30 name khara · dushana · trishiras",
+      "slug": "khara",
+      "to": "vr:3.30.41"
+    },
+    {
+      "from": "vr:3.31.1",
+      "kind": "episode",
+      "name": "Mārīca and the golden deer",
+      "note": "located deterministically (visvarupa align ram-episodes): 28 verses in sargas 3.31–3.44 name maricha",
+      "slug": "maricha",
+      "to": "vr:3.44.27"
+    },
+    {
+      "from": "vr:3.46.1",
+      "kind": "episode",
+      "name": "Sītā-haraṇa: Rāvaṇa carries Sītā away",
+      "note": "located deterministically (visvarupa align ram-episodes): 206 verses in sargas 3.46–3.56 name ravana · sita",
+      "slug": "sita-harana",
+      "to": "vr:3.56.36"
+    },
+    {
+      "from": "vr:3.49.1",
+      "kind": "episode",
+      "name": "Jaṭāyu's stand against Rāvaṇa",
+      "note": "located deterministically (visvarupa align ram-episodes): 9 verses in sargas 3.49–3.51 name jatayus",
+      "slug": "jatayu",
+      "to": "vr:3.51.46"
+    },
+    {
+      "from": "vr:3.68.1",
+      "kind": "episode",
+      "name": "Jaṭāyu's death and last rites",
+      "note": "located deterministically (visvarupa align ram-episodes): 2 verses in sargas 3.68–3.68 name jatayus",
+      "slug": "jatayu-death",
+      "to": "vr:3.68.38"
+    },
+    {
+      "from": "vr:3.69.1",
+      "kind": "episode",
+      "name": "Kabandha and Śabarī",
+      "note": "located deterministically (visvarupa align ram-episodes): 26 verses in sargas 3.69–3.74 name kabandha · shabari",
+      "slug": "kabandha",
+      "to": "vr:3.74.35"
+    },
+    {
+      "from": "vr:4.2.1",
+      "kind": "episode",
+      "name": "Hanumān meets Rāma; the pact with Sugrīva",
+      "note": "located deterministically (visvarupa align ram-episodes): 72 verses in sargas 4.2–4.8 name hanumat · rishyamuka · sugriva",
+      "slug": "hanuman-meets",
+      "to": "vr:4.8.46"
+    },
+    {
+      "from": "vr:4.9.1",
+      "kind": "episode",
+      "name": "Sugrīva's feud with Vālin and the first duel",
+      "note": "located deterministically (visvarupa align ram-episodes): 42 verses in sargas 4.9–4.12 name valin",
+      "slug": "valin-feud",
+      "to": "vr:4.12.42"
+    },
+    {
+      "from": "vr:4.14.1",
+      "kind": "episode",
+      "name": "Vālin's fall and the dharma dispute",
+      "note": "located deterministically (visvarupa align ram-episodes): 39 verses in sargas 4.14–4.20 name valin",
+      "slug": "valin",
+      "to": "vr:4.20.26"
+    },
+    {
+      "from": "vr:4.22.1",
+      "kind": "episode",
+      "name": "Tārā's lament and Vālin's funeral",
+      "note": "located deterministically (visvarupa align ram-episodes): 14 verses in sargas 4.22–4.25 name valin",
+      "slug": "valin-funeral",
+      "to": "vr:4.25.54"
+    },
+    {
+      "from": "vr:4.56.1",
+      "kind": "episode",
+      "name": "Sampāti and the news of Sītā",
+      "note": "located deterministically (visvarupa align ram-episodes): 7 verses in sargas 4.56–4.60 name sampati",
+      "slug": "sampati",
+      "to": "vr:4.60.21"
+    },
+    {
+      "from": "vr:4.65.1",
+      "kind": "episode",
+      "name": "Jāmbavān rouses Hanumān",
+      "note": "located deterministically (visvarupa align ram-episodes): 9 verses in sargas 4.65–4.67 name jambavat · mahendra",
+      "slug": "jambavat",
+      "to": "vr:4.67.50"
+    },
+    {
+      "from": "vr:5.1.1",
+      "kind": "episode",
+      "name": "Hanumān's leap and entry into Laṅkā",
+      "note": "located deterministically (visvarupa align ram-episodes): 49 verses in sargas 5.1–5.6 name hanumat",
+      "slug": "leap",
+      "to": "vr:5.6.44"
+    },
+    {
+      "from": "vr:5.9.1",
+      "kind": "episode",
+      "name": "Hanumān's search and Sītā in the Aśoka grove",
+      "note": "located deterministically (visvarupa align ram-episodes): 224 verses in sargas 5.9–5.42 name sita",
+      "slug": "ashoka",
+      "to": "vr:5.42.43"
+    },
+    {
+      "from": "vr:5.53.1",
+      "kind": "episode",
+      "name": "Hanumān burns Laṅkā",
+      "note": "located deterministically (visvarupa align ram-episodes): 33 verses in sargas 5.53–5.55 name lanka · ‘lāṅgūl-’",
+      "slug": "lanka-fire",
+      "to": "vr:5.55.34"
+    },
+    {
+      "from": "vr:6.18.1",
+      "kind": "episode",
+      "name": "Vibhīṣaṇa's refuge",
+      "note": "located deterministically (visvarupa align ram-episodes): 8 verses in sargas 6.18–6.19 name vibhishana",
+      "slug": "vibhishana",
+      "to": "vr:6.19.42"
+    },
+    {
+      "from": "vr:6.21.1",
+      "kind": "episode",
+      "name": "Rāma and the Ocean; Nala builds the bridge",
+      "note": "located deterministically (visvarupa align ram-episodes): 16 verses in sargas 6.21–6.22 name samudra · nala-vanara · ‘setu-’",
+      "slug": "setu",
+      "to": "vr:6.22.87"
+    },
+    {
+      "from": "vr:6.60.1",
+      "kind": "episode",
+      "name": "Kumbhakarṇa's fall",
+      "note": "located deterministically (visvarupa align ram-episodes): 60 verses in sargas 6.60–6.68 name kumbhakarna",
+      "slug": "kumbhakarna",
+      "to": "vr:6.68.24"
+    },
+    {
+      "from": "vr:6.84.1",
+      "kind": "episode",
+      "name": "Lakṣmaṇa and Indrajit at Nikumbhilā",
+      "note": "located deterministically (visvarupa align ram-episodes): 31 verses in sargas 6.84–6.92 name lakshmana · indrajit",
+      "slug": "indrajit",
+      "to": "vr:6.92.28"
+    },
+    {
+      "from": "vr:6.96.1",
+      "kind": "episode",
+      "name": "Rāma and Rāvaṇa in battle",
+      "note": "located deterministically (visvarupa align ram-episodes): 14 verses in sargas 6.96–6.105 name ravana",
+      "slug": "ravana-duel",
+      "to": "vr:6.105.31"
+    },
+    {
+      "from": "vr:6.108.1",
+      "kind": "episode",
+      "name": "The last duel and Rāvaṇa's fall",
+      "note": "located deterministically (visvarupa align ram-episodes): 5 verses in sargas 6.108–6.111 name ravana · vibhishana. in this edition 6.108 opens the last duel (Mātali, the omens); the run closes on Vibhīṣaṇa's grief",
+      "slug": "ravana-fall",
+      "to": "vr:6.111.34"
+    },
+    {
+      "from": "vr:6.119.1",
+      "kind": "episode",
+      "name": "Agni restores Sītā: the ordeal by fire",
+      "note": "located deterministically (visvarupa align ram-episodes): 8 verses in sargas 6.119–6.119 name ‘hutāśan-’ · ‘pāvak-’ · ‘vahni-’ · ‘agni-’. the densest run of verses naming the fire-god after Rāvaṇa's fall",
+      "slug": "agni-pariksha",
+      "to": "vr:6.119.36"
+    },
+    {
+      "from": "vr:6.124.1",
+      "kind": "episode",
+      "name": "Return in the Puṣpaka and Rāma's coronation",
+      "note": "located deterministically (visvarupa align ram-episodes): 29 verses in sargas 6.124–6.131 name ayodhya · nandigrama · bharata · pushpaka",
+      "slug": "coronation",
+      "to": "vr:6.131.125"
+    },
+    {
+      "from": "vr:7.5.1",
+      "kind": "episode",
+      "name": "Origin of the Rākṣasas",
+      "note": "located deterministically (visvarupa align ram-episodes): 18 verses in sargas 7.5–7.8 name heti · sumalin · malyavat",
+      "slug": "rakshasas",
+      "to": "vr:7.8.29"
+    },
+    {
+      "from": "vr:7.9.1",
+      "kind": "episode",
+      "name": "Rāvaṇa's birth, tapas and Brahmā's boon",
+      "note": "located deterministically (visvarupa align ram-episodes): 20 verses in sargas 7.9–7.11 name vishravas · brahma",
+      "slug": "ravana-boon",
+      "to": "vr:7.11.52"
+    },
+    {
+      "from": "vr:7.12.1",
+      "kind": "episode",
+      "name": "Rāvaṇa's conquest of the worlds",
+      "note": "located deterministically (visvarupa align ram-episodes): 223 verses in sargas 7.12–7.34 name ravana",
+      "slug": "ravana-conquest",
+      "to": "vr:7.34.46"
+    },
+    {
+      "from": "vr:7.35.1",
+      "kind": "episode",
+      "name": "Hanumān's boyhood",
+      "note": "located deterministically (visvarupa align ram-episodes): 16 verses in sargas 7.35–7.36 name hanumat",
+      "slug": "hanuman-boyhood",
+      "to": "vr:7.36.63"
+    },
+    {
+      "from": "vr:7.45.1",
+      "kind": "episode",
+      "name": "Sītā's banishment and Vālmīki's refuge",
+      "note": "located deterministically (visvarupa align ram-episodes): 54 verses in sargas 7.45–7.52 name sita",
+      "slug": "sita-exile",
+      "to": "vr:7.52.19"
+    },
+    {
+      "from": "vr:7.62.1",
+      "kind": "episode",
+      "name": "Śatrughna slays Lavaṇa",
+      "note": "located deterministically (visvarupa align ram-episodes): 64 verses in sargas 7.62–7.72 name shatrughna",
+      "slug": "lavana",
+      "to": "vr:7.72.21"
+    },
+    {
+      "from": "vr:7.76.1",
+      "kind": "episode",
+      "name": "Śambūka",
+      "note": "located deterministically (visvarupa align ram-episodes): 1 verses in sargas 7.76–7.76 name shambuka",
+      "slug": "shambuka",
+      "to": "vr:7.76.52"
+    },
+    {
+      "from": "vr:7.95.1",
+      "kind": "episode",
+      "name": "Sītā returns to the Earth",
+      "note": "located deterministically (visvarupa align ram-episodes): 34 verses in sargas 7.95–7.99 name sita",
+      "slug": "sita-earth",
+      "to": "vr:7.99.20"
+    },
+    {
+      "from": "vr:7.102.1",
+      "kind": "episode",
+      "name": "Lakṣmaṇa's end and Rāma's departure",
+      "note": "located deterministically (visvarupa align ram-episodes): 41 verses in sargas 7.102–7.110 name lakshmana · sarayu",
+      "slug": "departure",
+      "to": "vr:7.110.28"
+    }
+  ],
   "units": [
     {
       "n": 100,

@@ -297,7 +297,7 @@
       "kind": "upaparvan",
       "name": "Markandeya Samasya (upaparvan)",
       "note": "derived from Ganguli section names via Brodbeck–Black concordance",
-      "to": "mbh:3.220.27"
+      "to": "mbh:3.221.80"
     },
     {
       "from": "mbh:3.222.1",
@@ -507,7 +507,14 @@
       "kind": "upaparvan",
       "name": "Samashaptaka vadha (upaparvan)",
       "note": "derived from Ganguli section names via Brodbeck–Black concordance",
-      "to": "mbh:7.22.63"
+      "to": "mbh:7.33.20"
+    },
+    {
+      "from": "mbh:7.34.1",
+      "kind": "upaparvan",
+      "name": "Abhimanyu Vadha (upaparvan)",
+      "note": "derived from Ganguli section names via Brodbeck–Black concordance",
+      "to": "mbh:7.49.21"
     },
     {
       "from": "mbh:7.50.1",
@@ -521,10 +528,17 @@
       "kind": "upaparvan",
       "name": "Jayadratha Vadha (upaparvan)",
       "note": "derived from Ganguli section names via Brodbeck–Black concordance",
-      "to": "mbh:7.63.33"
+      "to": "mbh:7.128.34"
     },
     {
-      "from": "mbh:7.164.1",
+      "from": "mbh:7.129.1",
+      "kind": "upaparvan",
+      "name": "Ghatotkacha Vadha (upaparvan)",
+      "note": "derived from Ganguli section names via Brodbeck–Black concordance",
+      "to": "mbh:7.159.50"
+    },
+    {
+      "from": "mbh:7.160.1",
       "kind": "upaparvan",
       "name": "Drona Vadha (upaparvan)",
       "note": "derived from Ganguli section names via Brodbeck–Black concordance",
@@ -591,7 +605,7 @@
       "kind": "upaparvan",
       "name": "Mokshadharma (upaparvan)",
       "note": "derived from Ganguli section names via Brodbeck–Black concordance",
-      "to": "mbh:12.352.10"
+      "to": "mbh:12.353.9"
     },
     {
       "from": "mbh:13.1.1",
@@ -660,7 +674,7 @@
       "from": "mbh:6.23.1",
       "kind": "embedded-text",
       "name": "Bhagavadgītā (embedded text)",
-      "note": "aligned to packs/bhagavad-gita: 636 exact, 64 fuzzy",
+      "note": "aligned to packs/bhagavad-gita: 642 exact, 58 fuzzy",
       "to": "mbh:6.40.78"
     },
     {

@@ -11,7 +11,7 @@
       "name": "Ādiparvan",
       "needs_fix": 0,
       "pct": 3.4,
-      "review_edges": 45
+      "review_edges": 44
     },
     {
       "batches": 72,
@@ -56,14 +56,14 @@
       "batches": 197,
       "causal_batches": 42,
       "causal_done": 3,
-      "causal_edges": 129,
+      "causal_edges": 153,
       "claimed": 0,
-      "done": 3,
+      "done": 4,
       "n": 5,
       "name": "Udyogaparvan",
       "needs_fix": 0,
-      "pct": 1.5,
-      "review_edges": 13
+      "pct": 2.0,
+      "review_edges": 21
     },
     {
       "batches": 119,
@@ -76,20 +76,20 @@
       "name": "Bhīṣmaparvan",
       "needs_fix": 0,
       "pct": 15.1,
-      "review_edges": 43
+      "review_edges": 42
     },
     {
       "batches": 176,
       "causal_batches": 58,
-      "causal_done": 0,
-      "causal_edges": 0,
+      "causal_done": 1,
+      "causal_edges": 122,
       "claimed": 0,
-      "done": 0,
+      "done": 3,
       "n": 7,
       "name": "Droṇaparvan",
       "needs_fix": 0,
-      "pct": 0.0,
-      "review_edges": 0
+      "pct": 1.7,
+      "review_edges": 8
     },
     {
       "batches": 72,
@@ -120,21 +120,21 @@
     {
       "batches": 19,
       "causal_batches": 2,
-      "causal_done": 0,
-      "causal_edges": 0,
+      "causal_done": 1,
+      "causal_edges": 46,
       "claimed": 0,
-      "done": 0,
+      "done": 1,
       "n": 10,
       "name": "Sauptikaparvan",
       "needs_fix": 0,
-      "pct": 0.0,
-      "review_edges": 0
+      "pct": 5.3,
+      "review_edges": 8
     },
     {
       "batches": 27,
       "causal_batches": 9,
       "causal_done": 1,
-      "causal_edges": 43,
+      "causal_edges": 41,
       "claimed": 0,
       "done": 1,
       "n": 11,
@@ -198,15 +198,15 @@
     {
       "batches": 9,
       "causal_batches": 3,
-      "causal_done": 0,
-      "causal_edges": 0,
+      "causal_done": 1,
+      "causal_edges": 108,
       "claimed": 0,
-      "done": 0,
+      "done": 2,
       "n": 16,
       "name": "Mausalaparvan",
       "needs_fix": 0,
-      "pct": 0.0,
-      "review_edges": 0
+      "pct": 22.2,
+      "review_edges": 8
     },
     {
       "batches": 3,
@@ -239,17 +239,17 @@
   "prompt_version": "itihasa-v1",
   "totals": {
     "batches": 2032,
-    "causal_edges": 2005,
-    "done": 54,
+    "causal_edges": 2303,
+    "done": 61,
     "mechanics": {
-      "boon": 28,
-      "conflict": 16,
-      "curse": 14,
-      "prophecy": 7,
-      "vow": 32
+      "boon": 30,
+      "conflict": 19,
+      "curse": 16,
+      "prophecy": 10,
+      "vow": 35
     },
-    "pct": 2.66,
-    "review_edges": 230
+    "pct": 3.0,
+    "review_edges": 260
   },
   "updated": "2026-11-24"
 }

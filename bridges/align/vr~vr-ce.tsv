@@ -96,7 +96,7 @@ vr:1.1.94		not-in-ce	0
 vr:1.1.95		not-in-ce	0
 vr:1.1.96	vr-ce:1.1.75	fuzzy	0.994
 vr:1.1.97	vr-ce:1.1.76	fuzzy	0.939
-vr:1.1.98	vr-ce:1.1.77	fuzzy	0.976
+vr:1.1.98	vr-ce:1.1.77	fuzzy	0.988
 vr:1.1.99	vr-ce:1.1.78	fuzzy	0.975
 vr:1.1.100	vr-ce:1.1.79	fuzzy	0.982
 vr:1.2.1	vr-ce:1.2.1	fuzzy	0.987
@@ -119,7 +119,7 @@ vr:1.2.17	vr-ce:1.2.16	fuzzy	0.994
 vr:1.2.18	vr-ce:1.2.17	fuzzy	0.994
 vr:1.2.19	vr-ce:1.2.18	fuzzy	0.994
 vr:1.2.20	vr-ce:1.2.19	fuzzy	0.988
-vr:1.2.21	vr-ce:1.2.20	fuzzy	0.922
+vr:1.2.21	vr-ce:1.2.20	fuzzy	0.935
 vr:1.2.22	vr-ce:1.2.21	fuzzy	0.988
 vr:1.2.23	vr-ce:1.2.22	fuzzy	0.994
 vr:1.2.24	vr-ce:1.2.23	fuzzy	0.982
@@ -143,7 +143,7 @@ vr:1.2.41	vr-ce:1.2.40	fuzzy	0.988
 vr:1.2.42	vr-ce:1.2.41	fuzzy	0.979
 vr:1.2.43		not-in-ce	0
 vr:1.3.1	vr-ce:1.3.1	fuzzy	0.994
-vr:1.3.2	vr-ce:1.3.2	fuzzy	0.957
+vr:1.3.2	vr-ce:1.3.2	fuzzy	0.969
 vr:1.3.3		not-in-ce	0
 vr:1.3.4		not-in-ce	0
 vr:1.3.5		not-in-ce	0
@@ -302,7 +302,7 @@ vr:1.8.15	vr-ce:1.11.15	exact	1.0
 vr:1.8.16	vr-ce:1.11.16	fuzzy	0.951
 vr:1.8.17	vr-ce:1.11.17	fuzzy	0.92
 vr:1.8.18	vr-ce:1.11.18	fuzzy	0.994
-vr:1.8.19	vr-ce:1.11.19	fuzzy	0.854
+vr:1.8.19	vr-ce:1.11.19	fuzzy	0.865
 vr:1.8.20		not-in-ce	0
 vr:1.8.21		not-in-ce	0
 vr:1.8.22		not-in-ce	0
@@ -391,7 +391,7 @@ vr:1.11.30	vr-ce:1.10.29	fuzzy	0.96
 vr:1.12.1	vr-ce:1.11.1	fuzzy	0.994
 vr:1.12.2	vr-ce:1.11.2	fuzzy	0.974
 vr:1.12.3	vr-ce:1.11.3	fuzzy	0.987
-vr:1.12.4	vr-ce:1.11.4	fuzzy	0.982
+vr:1.12.4	vr-ce:1.11.4	fuzzy	0.994
 vr:1.12.5	vr-ce:1.11.6	fuzzy	0.994
 vr:1.12.6	vr-ce:1.11.5	fuzzy	0.981
 vr:1.12.7	vr-ce:1.11.7	fuzzy	0.94
@@ -432,7 +432,7 @@ vr:1.13.20		not-in-ce	0
 vr:1.13.21		not-in-ce	0
 vr:1.13.22		not-in-ce	0
 vr:1.13.23	vr-ce:1.12.21	fuzzy	0.994
-vr:1.13.24	vr-ce:1.12.22	fuzzy	0.974
+vr:1.13.24	vr-ce:1.12.22	fuzzy	0.987
 vr:1.13.25	vr-ce:1.12.23	exact	1.0
 vr:1.13.26	vr-ce:1.12.24	fuzzy	0.994
 vr:1.13.27	vr-ce:1.12.25	exact	1.0
@@ -478,7 +478,7 @@ vr:1.14.29		not-in-ce	0
 vr:1.14.30		not-in-ce	0
 vr:1.14.31	vr-ce:1.13.26	fuzzy	0.987
 vr:1.14.32	vr-ce:1.13.27	fuzzy	0.987
-vr:1.14.33	vr-ce:1.13.28	fuzzy	0.877
+vr:1.14.33	vr-ce:1.13.28	fuzzy	0.89
 vr:1.14.34	vr-ce:1.13.29	fuzzy	0.981
 vr:1.14.35	vr-ce:1.13.30	fuzzy	0.988
 vr:1.14.36	vr-ce:1.13.31	fuzzy	0.957
@@ -586,14 +586,14 @@ vr:1.17.15		not-in-ce	0
 vr:1.17.16	vr-ce:1.16.9	fuzzy	0.944
 vr:1.17.17	vr-ce:1.16.10	fuzzy	0.899
 vr:1.17.18	vr-ce:1.16.11	fuzzy	0.987
-vr:1.17.19	vr-ce:1.16.12	fuzzy	0.952
+vr:1.17.19	vr-ce:1.16.12	fuzzy	0.966
 vr:1.17.20		not-in-ce	0
 vr:1.17.21		not-in-ce	0
 vr:1.17.22		not-in-ce	0
 vr:1.17.23		not-in-ce	0
 vr:1.17.24		not-in-ce	0
 vr:1.17.25		not-in-ce	0
-vr:1.17.26	vr-ce:1.16.15	fuzzy	0.975
+vr:1.17.26	vr-ce:1.16.15	fuzzy	0.988
 vr:1.17.27	vr-ce:1.16.16	fuzzy	0.993
 vr:1.17.28		not-in-ce	0
 vr:1.17.29		not-in-ce	0
@@ -730,7 +730,7 @@ vr:1.21.18	vr-ce:1.20.18	fuzzy	0.968
 vr:1.21.19	vr-ce:1.20.19	fuzzy	0.945
 vr:1.21.20		not-in-ce	0
 vr:1.21.21		not-in-ce	0
-vr:1.22.1	vr-ce:1.21.1	fuzzy	0.967
+vr:1.22.1	vr-ce:1.21.1	fuzzy	0.98
 vr:1.22.2	vr-ce:1.21.2	exact	1.0
 vr:1.22.3	vr-ce:1.21.3	fuzzy	0.994
 vr:1.22.4	vr-ce:1.21.4	fuzzy	0.896
@@ -814,11 +814,11 @@ vr:1.25.4	vr-ce:1.24.4	fuzzy	0.954
 vr:1.25.5	vr-ce:1.24.5	fuzzy	0.993
 vr:1.25.6	vr-ce:1.24.6	fuzzy	0.981
 vr:1.25.7	vr-ce:1.24.7	fuzzy	0.97
-vr:1.25.8	vr-ce:1.24.8	fuzzy	0.963
+vr:1.25.8	vr-ce:1.24.8	fuzzy	0.976
 vr:1.25.9	vr-ce:1.24.9	fuzzy	0.98
 vr:1.25.10		not-in-ce	0
 vr:1.25.11	vr-ce:1.24.10	fuzzy	0.987
-vr:1.25.12	vr-ce:1.24.11	fuzzy	0.926
+vr:1.25.12	vr-ce:1.24.11	fuzzy	0.941
 vr:1.25.13	vr-ce:1.24.12	exact	1.0
 vr:1.25.14	vr-ce:1.24.13	exact	1.0
 vr:1.25.15	vr-ce:1.24.14	fuzzy	0.994
@@ -868,7 +868,7 @@ vr:1.27.1	vr-ce:1.26.1	exact	1.0
 vr:1.27.2	vr-ce:1.26.2	exact	1.0
 vr:1.27.3	vr-ce:1.26.3	exact	1.0
 vr:1.27.4	vr-ce:1.26.4	exact	1.0
-vr:1.27.5	vr-ce:1.26.5	fuzzy	0.965
+vr:1.27.5	vr-ce:1.26.5	fuzzy	0.977
 vr:1.27.6	vr-ce:1.26.6	exact	1.0
 vr:1.27.7	vr-ce:1.26.7	exact	1.0
 vr:1.27.8	vr-ce:1.26.8	exact	1.0
@@ -996,7 +996,7 @@ vr:1.32.1		not-in-ce	0
 vr:1.32.2		not-in-ce	0
 vr:1.32.3		not-in-ce	0
 vr:1.32.4		not-in-ce	0
-vr:1.32.5	vr-ce:1.31.3	fuzzy	0.907
+vr:1.32.5	vr-ce:1.31.3	fuzzy	0.92
 vr:1.32.6	vr-ce:1.31.4	fuzzy	0.981
 vr:1.32.7	vr-ce:1.31.5	fuzzy	0.98
 vr:1.32.8	vr-ce:1.31.6	fuzzy	0.979
@@ -1128,7 +1128,7 @@ vr:1.37.7	vr-ce:1.36.7	fuzzy	0.993
 vr:1.37.8	vr-ce:1.36.8	fuzzy	0.981
 vr:1.37.9	vr-ce:1.36.9	fuzzy	0.987
 vr:1.37.10	vr-ce:1.36.10	fuzzy	0.987
-vr:1.37.11	vr-ce:1.36.11	fuzzy	0.967
+vr:1.37.11	vr-ce:1.36.11	fuzzy	0.98
 vr:1.37.12	vr-ce:1.36.12	fuzzy	0.994
 vr:1.37.13		not-in-ce	0
 vr:1.37.14	vr-ce:1.36.14	fuzzy	0.993
@@ -1245,7 +1245,7 @@ vr:1.41.13	vr-ce:1.40.13	fuzzy	0.981
 vr:1.41.14	vr-ce:1.40.14	fuzzy	0.967
 vr:1.41.15		not-in-ce	0
 vr:1.41.16	vr-ce:1.40.16	exact	1.0
-vr:1.41.17	vr-ce:1.40.17	fuzzy	0.955
+vr:1.41.17	vr-ce:1.40.17	fuzzy	0.968
 vr:1.41.18	vr-ce:1.40.18	fuzzy	0.993
 vr:1.41.19		not-in-ce	0
 vr:1.41.20		not-in-ce	0
@@ -1332,7 +1332,7 @@ vr:1.44.8	vr-ce:1.43.8	fuzzy	0.961
 vr:1.44.9	vr-ce:1.43.9	exact	1.0
 vr:1.44.10	vr-ce:1.43.10	exact	1.0
 vr:1.44.11	vr-ce:1.43.11	exact	1.0
-vr:1.44.12	vr-ce:1.43.12	fuzzy	0.954
+vr:1.44.12	vr-ce:1.43.12	fuzzy	0.967
 vr:1.44.13	vr-ce:1.43.13	exact	1.0
 vr:1.44.14	vr-ce:1.43.14	fuzzy	0.993
 vr:1.44.15	vr-ce:1.43.15	exact	1.0
@@ -1475,7 +1475,7 @@ vr:1.49.8	vr-ce:1.48.8	fuzzy	0.967
 vr:1.49.9	vr-ce:1.48.9	fuzzy	0.981
 vr:1.49.10	vr-ce:1.48.10	fuzzy	0.993
 vr:1.49.11	vr-ce:1.48.11	fuzzy	0.993
-vr:1.49.12	vr-ce:1.48.12	fuzzy	0.877
+vr:1.49.12	vr-ce:1.48.12	fuzzy	0.889
 vr:1.49.13	vr-ce:1.48.13	fuzzy	0.994
 vr:1.49.14		not-in-ce	0
 vr:1.49.15		not-in-ce	0
@@ -1618,7 +1618,7 @@ vr:1.55.5	vr-ce:1.54.5	fuzzy	0.975
 vr:1.55.6	vr-ce:1.54.6	fuzzy	0.904
 vr:1.55.7	vr-ce:1.54.7	exact	1.0
 vr:1.55.8	vr-ce:1.54.8	fuzzy	0.994
-vr:1.55.9	vr-ce:1.54.9	fuzzy	0.947
+vr:1.55.9	vr-ce:1.54.9	fuzzy	0.961
 vr:1.55.10	vr-ce:1.54.10	fuzzy	0.993
 vr:1.55.11	vr-ce:1.54.11	exact	1.0
 vr:1.55.12	vr-ce:1.54.12	fuzzy	0.98
@@ -1636,7 +1636,7 @@ vr:1.55.23	vr-ce:1.54.23	fuzzy	0.976
 vr:1.55.24	vr-ce:1.54.24	fuzzy	0.955
 vr:1.55.25	vr-ce:1.54.25	fuzzy	0.955
 vr:1.55.26	vr-ce:1.54.26	fuzzy	0.993
-vr:1.55.27	vr-ce:1.54.27	fuzzy	0.974
+vr:1.55.27	vr-ce:1.54.27	fuzzy	0.987
 vr:1.55.28	vr-ce:1.54.28	fuzzy	0.974
 vr:1.56.1	vr-ce:1.55.1	fuzzy	0.994
 vr:1.56.2		not-in-ce	0
@@ -1823,7 +1823,7 @@ vr:1.63.5	vr-ce:1.62.5	fuzzy	0.993
 vr:1.63.6		not-in-ce	0
 vr:1.63.7		not-in-ce	0
 vr:1.63.8	vr-ce:1.62.8	fuzzy	0.957
-vr:1.63.9	vr-ce:1.62.9	fuzzy	0.973
+vr:1.63.9	vr-ce:1.62.9	fuzzy	0.986
 vr:1.63.10	vr-ce:1.62.10	fuzzy	0.988
 vr:1.63.11	vr-ce:1.62.11	fuzzy	0.941
 vr:1.63.12		not-in-ce	0
@@ -1900,7 +1900,7 @@ vr:1.65.36		not-in-ce	0
 vr:1.65.37		not-in-ce	0
 vr:1.65.38		not-in-ce	0
 vr:1.65.39		not-in-ce	0
-vr:1.66.1	vr-ce:1.65.1	fuzzy	0.973
+vr:1.66.1	vr-ce:1.65.1	fuzzy	0.987
 vr:1.66.2	vr-ce:1.65.2	exact	1.0
 vr:1.66.3	vr-ce:1.65.3	exact	1.0
 vr:1.66.4	vr-ce:1.65.4	fuzzy	0.98
@@ -2194,7 +2194,7 @@ vr:1.76.10	vr-ce:1.75.10	fuzzy	0.982
 vr:1.76.11	vr-ce:1.75.11	fuzzy	0.986
 vr:1.76.12	vr-ce:1.75.12	fuzzy	0.981
 vr:1.76.13	vr-ce:1.75.13	exact	1.0
-vr:1.76.14	vr-ce:1.75.14	fuzzy	0.899
+vr:1.76.14	vr-ce:1.75.14	fuzzy	0.911
 vr:1.76.15	vr-ce:1.75.15	exact	1.0
 vr:1.76.16	vr-ce:1.75.16	fuzzy	0.993
 vr:1.76.17	vr-ce:1.75.17	exact	1.0
@@ -2309,7 +2309,7 @@ vr:2.2.19		not-in-ce	0
 vr:2.2.20		not-in-ce	0
 vr:2.2.21	vr-ce:2.2.15	fuzzy	0.987
 vr:2.2.22		not-in-ce	0
-vr:2.2.23	vr-ce:2.2.16	fuzzy	0.987
+vr:2.2.23	vr-ce:2.2.16	exact	1.0
 vr:2.2.24		not-in-ce	0
 vr:2.2.25	vr-ce:2.2.17	exact	1.0
 vr:2.2.26	vr-ce:2.2.18	fuzzy	0.987
@@ -2452,7 +2452,7 @@ vr:2.5.14	vr-ce:2.5.13	exact	1.0
 vr:2.5.15	vr-ce:2.5.14	fuzzy	0.988
 vr:2.5.16	vr-ce:2.5.15	fuzzy	0.963
 vr:2.5.17	vr-ce:2.5.16	fuzzy	0.987
-vr:2.5.18	vr-ce:2.5.17	fuzzy	0.987
+vr:2.5.18	vr-ce:2.5.17	exact	1.0
 vr:2.5.19	vr-ce:2.5.18	fuzzy	0.981
 vr:2.5.20	vr-ce:2.5.19	exact	1.0
 vr:2.5.21	vr-ce:2.5.20	fuzzy	0.988
@@ -2491,7 +2491,7 @@ vr:2.6.27	vr-ce:2.6.27	exact	1.0
 vr:2.6.28	vr-ce:2.6.28	fuzzy	0.983
 vr:2.7.1	vr-ce:2.7.1	exact	1.0
 vr:2.7.2	vr-ce:2.7.2	fuzzy	0.94
-vr:2.7.3	vr-ce:2.7.3	fuzzy	0.889
+vr:2.7.3	vr-ce:2.7.3	fuzzy	0.901
 vr:2.7.4		not-in-ce	0
 vr:2.7.5		not-in-ce	0
 vr:2.7.6		not-in-ce	0
@@ -2965,14 +2965,14 @@ vr:2.16.10	vr-ce:2.14.8	exact	1.0
 vr:2.16.11	vr-ce:2.14.9	fuzzy	0.947
 vr:2.16.12	vr-ce:2.14.10	fuzzy	0.961
 vr:2.16.13	vr-ce:2.14.11	fuzzy	0.932
-vr:2.16.14	vr-ce:2.14.12	fuzzy	0.972
+vr:2.16.14	vr-ce:2.14.12	fuzzy	0.986
 vr:2.16.15	vr-ce:2.14.13	fuzzy	0.98
 vr:2.16.16	vr-ce:2.14.14	fuzzy	0.968
 vr:2.16.17		not-in-ce	0
 vr:2.16.18		not-in-ce	0
 vr:2.16.19	vr-ce:2.14.15	exact	1.0
 vr:2.16.20	vr-ce:2.14.16	fuzzy	0.994
-vr:2.16.21	vr-ce:2.14.17	fuzzy	0.986
+vr:2.16.21	vr-ce:2.14.17	exact	1.0
 vr:2.16.22		not-in-ce	0
 vr:2.16.23		not-in-ce	0
 vr:2.16.24		not-in-ce	0
@@ -3249,7 +3249,7 @@ vr:2.22.26		not-in-ce	0
 vr:2.22.27		not-in-ce	0
 vr:2.22.28		not-in-ce	0
 vr:2.22.29		not-in-ce	0
-vr:2.22.30	vr-ce:2.19.22	fuzzy	0.936
+vr:2.22.30	vr-ce:2.19.22	fuzzy	0.945
 vr:2.23.1	vr-ce:2.20.1	fuzzy	0.974
 vr:2.23.2	vr-ce:2.20.2	fuzzy	0.988
 vr:2.23.3	vr-ce:2.20.3	fuzzy	0.994
@@ -3433,7 +3433,7 @@ vr:2.27.18		not-in-ce	0
 vr:2.27.19		not-in-ce	0
 vr:2.27.20	vr-ce:2.24.16	exact	1.0
 vr:2.27.21	vr-ce:2.24.17	fuzzy	0.991
-vr:2.27.22	vr-ce:2.24.18	fuzzy	0.991
+vr:2.27.22	vr-ce:2.24.18	exact	1.0
 vr:2.27.23	vr-ce:2.24.19	fuzzy	0.991
 vr:2.28.1		not-in-ce	0
 vr:2.28.2		not-in-ce	0
@@ -3560,7 +3560,7 @@ vr:2.31.26	vr-ce:2.28.11	exact	1.0
 vr:2.31.27	vr-ce:2.28.12	fuzzy	0.987
 vr:2.31.28	vr-ce:2.28.13	exact	1.0
 vr:2.31.29	vr-ce:2.28.14	fuzzy	0.987
-vr:2.31.30	vr-ce:2.28.15	fuzzy	0.961
+vr:2.31.30	vr-ce:2.28.15	fuzzy	0.974
 vr:2.31.31	vr-ce:2.28.16	fuzzy	0.975
 vr:2.31.32	vr-ce:2.28.17	fuzzy	0.994
 vr:2.31.33	vr-ce:2.28.18	exact	1.0
@@ -3645,7 +3645,7 @@ vr:2.33.31	vr-ce:2.30.24	fuzzy	0.987
 vr:2.34.1		not-in-ce	0
 vr:2.34.2	vr-ce:2.31.1	fuzzy	0.994
 vr:2.34.3		not-in-ce	0
-vr:2.34.4	vr-ce:2.31.2	fuzzy	0.986
+vr:2.34.4	vr-ce:2.31.2	exact	1.0
 vr:2.34.5		not-in-ce	0
 vr:2.34.6	vr-ce:2.31.3	fuzzy	0.982
 vr:2.34.8	vr-ce:2.31.5	fuzzy	0.987
@@ -3696,7 +3696,7 @@ vr:2.34.53		not-in-ce	0
 vr:2.34.54		not-in-ce	0
 vr:2.34.55	vr-ce:2.31.33	exact	1.0
 vr:2.34.56	vr-ce:2.31.34	fuzzy	0.978
-vr:2.34.57	vr-ce:2.31.35	fuzzy	0.991
+vr:2.34.57	vr-ce:2.31.35	exact	1.0
 vr:2.34.58	vr-ce:2.31.36	exact	1.0
 vr:2.34.59	vr-ce:2.31.37	fuzzy	0.992
 vr:2.34.60		not-in-ce	0
@@ -3821,7 +3821,7 @@ vr:2.38.12		not-in-ce	0
 vr:2.38.13		not-in-ce	0
 vr:2.38.14	vr-ce:2.33.16	fuzzy	0.968
 vr:2.38.15	vr-ce:2.33.17	fuzzy	0.967
-vr:2.38.16	vr-ce:2.33.18	fuzzy	0.974
+vr:2.38.16	vr-ce:2.33.18	fuzzy	0.987
 vr:2.38.17		not-in-ce	0
 vr:2.38.18	vr-ce:2.33.19	fuzzy	0.979
 vr:2.39.1	vr-ce:2.34.1	fuzzy	0.967
@@ -3866,7 +3866,7 @@ vr:2.39.39		not-in-ce	0
 vr:2.39.40	vr-ce:2.34.35	fuzzy	0.982
 vr:2.39.41	vr-ce:2.34.36	fuzzy	0.991
 vr:2.40.1	vr-ce:2.35.1	fuzzy	0.994
-vr:2.40.2	vr-ce:2.35.2	fuzzy	0.962
+vr:2.40.2	vr-ce:2.35.2	fuzzy	0.974
 vr:2.40.3	vr-ce:2.35.3	fuzzy	0.969
 vr:2.40.4	vr-ce:2.35.4	fuzzy	0.982
 vr:2.40.5	vr-ce:2.35.5	fuzzy	0.988
@@ -3881,7 +3881,7 @@ vr:2.40.13	vr-ce:2.35.12	exact	1.0
 vr:2.40.14		not-in-ce	0
 vr:2.40.15		not-in-ce	0
 vr:2.40.16	vr-ce:2.35.13	fuzzy	0.988
-vr:2.40.17	vr-ce:2.35.14	fuzzy	0.968
+vr:2.40.17	vr-ce:2.35.14	fuzzy	0.981
 vr:2.40.18	vr-ce:2.35.15	fuzzy	0.973
 vr:2.40.19	vr-ce:2.35.16	exact	1.0
 vr:2.40.20	vr-ce:2.35.17	fuzzy	0.966
@@ -4152,7 +4152,7 @@ vr:2.49.2	vr-ce:2.43.2	fuzzy	0.987
 vr:2.49.3	vr-ce:2.43.3	fuzzy	0.981
 vr:2.49.4	vr-ce:2.43.4	fuzzy	0.987
 vr:2.49.5	vr-ce:2.43.5	fuzzy	0.987
-vr:2.49.6	vr-ce:2.43.6	fuzzy	0.943
+vr:2.49.6	vr-ce:2.43.6	fuzzy	0.956
 vr:2.49.7		not-in-ce	0
 vr:2.49.8		not-in-ce	0
 vr:2.49.9	vr-ce:2.43.7	exact	1.0
@@ -4161,7 +4161,7 @@ vr:2.49.11	vr-ce:2.43.9	exact	1.0
 vr:2.49.12	vr-ce:2.43.10	exact	1.0
 vr:2.49.13	vr-ce:2.43.11	exact	1.0
 vr:2.49.15	vr-ce:2.43.13	fuzzy	0.993
-vr:2.49.16	vr-ce:2.43.14	fuzzy	0.987
+vr:2.49.16	vr-ce:2.43.14	exact	1.0
 vr:2.49.17		not-in-ce	0
 vr:2.49.18	vr-ce:2.43.15	fuzzy	0.988
 vr:2.50.1		not-in-ce	0
@@ -4452,7 +4452,7 @@ vr:2.55.30		not-in-ce	0
 vr:2.55.31		not-in-ce	0
 vr:2.55.32		not-in-ce	0
 vr:2.55.33	vr-ce:2.49.14	exact	1.0
-vr:2.55.34	vr-ce:2.49.15	fuzzy	0.953
+vr:2.55.34	vr-ce:2.49.15	fuzzy	0.963
 vr:2.56.1	vr-ce:2.50.1	exact	1.0
 vr:2.56.2	vr-ce:2.50.2	fuzzy	0.976
 vr:2.56.3	vr-ce:2.50.3	fuzzy	0.989
@@ -4579,7 +4579,7 @@ vr:2.59.14	vr-ce:2.53.8	fuzzy	0.988
 vr:2.59.15		not-in-ce	0
 vr:2.59.16	vr-ce:2.53.9	exact	1.0
 vr:2.59.17	vr-ce:2.53.10	exact	1.0
-vr:2.59.18	vr-ce:2.53.11	fuzzy	0.951
+vr:2.59.18	vr-ce:2.53.11	fuzzy	0.965
 vr:2.59.19	vr-ce:2.53.12	fuzzy	0.973
 vr:2.59.20	vr-ce:2.53.13	exact	1.0
 vr:2.59.21	vr-ce:2.53.14	exact	1.0
@@ -4590,7 +4590,7 @@ vr:2.59.25	vr-ce:2.53.18	fuzzy	0.963
 vr:2.59.26	vr-ce:2.53.19	exact	1.0
 vr:2.59.27	vr-ce:2.53.20	exact	1.0
 vr:2.59.28	vr-ce:2.53.21	fuzzy	0.951
-vr:2.59.29	vr-ce:2.53.22	fuzzy	0.953
+vr:2.59.29	vr-ce:2.53.22	fuzzy	0.966
 vr:2.59.30	vr-ce:2.53.23	fuzzy	0.987
 vr:2.59.31		not-in-ce	0
 vr:2.59.32		not-in-ce	0
@@ -4850,7 +4850,7 @@ vr:2.66.10	vr-ce:2.60.9	exact	1.0
 vr:2.66.11	vr-ce:2.60.10	exact	1.0
 vr:2.66.12		not-in-ce	0
 vr:2.66.13	vr-ce:2.60.11	fuzzy	0.952
-vr:2.66.14	vr-ce:2.60.12	fuzzy	0.971
+vr:2.66.14	vr-ce:2.60.12	fuzzy	0.982
 vr:2.66.15	vr-ce:2.60.13	fuzzy	0.988
 vr:2.66.16	vr-ce:2.60.14	fuzzy	0.988
 vr:2.66.17	vr-ce:2.60.15	fuzzy	0.982
@@ -5047,7 +5047,7 @@ vr:2.72.20		not-in-ce	0
 vr:2.72.21		not-in-ce	0
 vr:2.72.22		not-in-ce	0
 vr:2.72.23		not-in-ce	0
-vr:2.72.24	vr-ce:2.66.19	fuzzy	0.975
+vr:2.72.24	vr-ce:2.66.19	fuzzy	0.988
 vr:2.72.25		not-in-ce	0
 vr:2.72.26	vr-ce:2.66.20	exact	1.0
 vr:2.72.27	vr-ce:2.66.21	fuzzy	0.974
@@ -5120,7 +5120,7 @@ vr:2.74.11	vr-ce:2.68.11	exact	1.0
 vr:2.74.12	vr-ce:2.68.12	fuzzy	0.988
 vr:2.74.13	vr-ce:2.68.13	fuzzy	0.994
 vr:2.74.14	vr-ce:2.68.14	fuzzy	0.893
-vr:2.74.15	vr-ce:2.68.15	fuzzy	0.974
+vr:2.74.15	vr-ce:2.68.15	fuzzy	0.987
 vr:2.74.16	vr-ce:2.68.16	exact	1.0
 vr:2.74.17	vr-ce:2.68.17	fuzzy	0.988
 vr:2.74.18		not-in-ce	0
@@ -5205,7 +5205,7 @@ vr:2.75.60	vr-ce:2.69.30	fuzzy	0.988
 vr:2.75.61	vr-ce:2.69.31	fuzzy	0.973
 vr:2.75.62	vr-ce:2.69.32	fuzzy	0.962
 vr:2.75.63		not-in-ce	0
-vr:2.75.64	vr-ce:2.69.33	fuzzy	0.987
+vr:2.75.64	vr-ce:2.69.33	exact	1.0
 vr:2.75.65	vr-ce:2.69.34	fuzzy	0.95
 vr:2.76.1	vr-ce:2.70.1	fuzzy	0.969
 vr:2.76.2	vr-ce:2.70.2	fuzzy	0.987
@@ -5294,7 +5294,7 @@ vr:2.79.9	vr-ce:2.73.9	exact	1.0
 vr:2.79.10	vr-ce:2.73.10	fuzzy	0.987
 vr:2.79.11	vr-ce:2.73.11	fuzzy	0.994
 vr:2.79.12	vr-ce:2.73.12	exact	1.0
-vr:2.79.13	vr-ce:2.73.13	fuzzy	0.975
+vr:2.79.13	vr-ce:2.73.13	fuzzy	0.987
 vr:2.79.14	vr-ce:2.73.14	fuzzy	0.975
 vr:2.79.15	vr-ce:2.73.15	fuzzy	0.988
 vr:2.79.16	vr-ce:2.73.16	exact	1.0
@@ -5379,19 +5379,19 @@ vr:2.83.7	vr-ce:2.77.7	exact	1.0
 vr:2.83.8	vr-ce:2.77.8	fuzzy	0.988
 vr:2.83.9	vr-ce:2.77.9	fuzzy	0.974
 vr:2.83.10	vr-ce:2.77.10	fuzzy	0.952
-vr:2.83.11	vr-ce:2.77.11	fuzzy	0.955
+vr:2.83.11	vr-ce:2.77.11	fuzzy	0.968
 vr:2.83.12	vr-ce:2.77.12	exact	1.0
 vr:2.83.13	vr-ce:2.77.13	fuzzy	0.974
 vr:2.83.14	vr-ce:2.77.14	fuzzy	0.935
 vr:2.83.15	vr-ce:2.77.15	fuzzy	0.951
-vr:2.83.16	vr-ce:2.77.16	fuzzy	0.975
+vr:2.83.16	vr-ce:2.77.16	fuzzy	0.987
 vr:2.83.17	vr-ce:2.77.17	fuzzy	0.976
 vr:2.83.18		not-in-ce	0
 vr:2.83.19		not-in-ce	0
 vr:2.83.20		not-in-ce	0
 vr:2.83.21		not-in-ce	0
 vr:2.83.22	vr-ce:2.77.19	fuzzy	0.988
-vr:2.83.23	vr-ce:2.77.20	fuzzy	0.936
+vr:2.83.23	vr-ce:2.77.20	fuzzy	0.949
 vr:2.83.24	vr-ce:2.77.21	exact	1.0
 vr:2.83.25	vr-ce:2.77.22	fuzzy	0.994
 vr:2.83.26	vr-ce:2.77.23	exact	1.0
@@ -5440,7 +5440,7 @@ vr:2.86.2	vr-ce:2.80.2	fuzzy	0.936
 vr:2.86.3	vr-ce:2.80.3	exact	1.0
 vr:2.86.4	vr-ce:2.80.4	fuzzy	0.988
 vr:2.86.5	vr-ce:2.80.5	exact	1.0
-vr:2.86.6	vr-ce:2.45.5	fuzzy	0.917
+vr:2.86.6	vr-ce:2.45.5	fuzzy	0.93
 vr:2.86.7	vr-ce:2.80.7	fuzzy	0.964
 vr:2.86.8	vr-ce:2.80.8	fuzzy	0.987
 vr:2.86.9	vr-ce:2.80.9	exact	1.0
@@ -5456,7 +5456,7 @@ vr:2.86.18	vr-ce:2.80.18	exact	1.0
 vr:2.86.19	vr-ce:2.80.19	fuzzy	0.988
 vr:2.86.20	vr-ce:2.80.20	exact	1.0
 vr:2.86.21	vr-ce:2.80.21	exact	1.0
-vr:2.86.22	vr-ce:2.80.22	fuzzy	0.987
+vr:2.86.22	vr-ce:2.80.22	exact	1.0
 vr:2.86.23	vr-ce:2.80.23	exact	1.0
 vr:2.86.24	vr-ce:2.80.24	exact	1.0
 vr:2.86.25	vr-ce:2.80.25	fuzzy	0.991
@@ -5477,7 +5477,7 @@ vr:2.87.14	vr-ce:2.81.14	exact	1.0
 vr:2.87.15	vr-ce:2.81.15	fuzzy	0.965
 vr:2.87.16	vr-ce:2.81.16	exact	1.0
 vr:2.87.17	vr-ce:2.81.17	fuzzy	0.987
-vr:2.87.18	vr-ce:2.81.18	fuzzy	0.949
+vr:2.87.18	vr-ce:2.81.18	fuzzy	0.962
 vr:2.87.19	vr-ce:2.81.19	exact	1.0
 vr:2.87.20	vr-ce:2.81.20	fuzzy	0.987
 vr:2.87.21	vr-ce:2.81.21	exact	1.0
@@ -5512,7 +5512,7 @@ vr:2.88.26	vr-ce:2.82.23	exact	1.0
 vr:2.88.27	vr-ce:2.82.24	exact	1.0
 vr:2.88.28	vr-ce:2.82.25	fuzzy	0.982
 vr:2.88.29	vr-ce:2.82.26	exact	1.0
-vr:2.88.30	vr-ce:2.82.27	fuzzy	0.93
+vr:2.88.30	vr-ce:2.82.27	fuzzy	0.939
 vr:2.89.1	vr-ce:2.83.1	fuzzy	0.988
 vr:2.89.2	vr-ce:2.83.2	exact	1.0
 vr:2.89.3	vr-ce:2.83.3	fuzzy	0.951
@@ -5645,7 +5645,7 @@ vr:2.91.82	vr-ce:2.85.75	exact	1.0
 vr:2.91.83	vr-ce:2.85.76	exact	1.0
 vr:2.91.84	vr-ce:2.85.77	fuzzy	0.984
 vr:2.92.1	vr-ce:2.86.1	fuzzy	0.987
-vr:2.92.2	vr-ce:2.86.2	fuzzy	0.888
+vr:2.92.2	vr-ce:2.86.2	fuzzy	0.911
 vr:2.92.3	vr-ce:2.86.3	exact	1.0
 vr:2.92.4	vr-ce:2.86.4	exact	1.0
 vr:2.92.5	vr-ce:2.86.5	fuzzy	0.975
@@ -5693,7 +5693,7 @@ vr:2.93.7	vr-ce:2.87.7	exact	1.0
 vr:2.93.8	vr-ce:2.87.8	fuzzy	0.946
 vr:2.93.9	vr-ce:2.87.9	fuzzy	0.981
 vr:2.93.10	vr-ce:2.87.10	exact	1.0
-vr:2.93.11	vr-ce:2.87.11	fuzzy	0.9
+vr:2.93.11	vr-ce:2.87.11	fuzzy	0.912
 vr:2.93.12	vr-ce:2.87.12	fuzzy	0.987
 vr:2.93.13	vr-ce:2.87.13	fuzzy	0.988
 vr:2.93.14	vr-ce:2.87.14	exact	1.0
@@ -5706,7 +5706,7 @@ vr:2.93.20	vr-ce:2.87.20	fuzzy	0.982
 vr:2.93.21	vr-ce:2.87.21	fuzzy	0.975
 vr:2.93.22	vr-ce:2.87.22	exact	1.0
 vr:2.93.23	vr-ce:2.87.23	fuzzy	0.988
-vr:2.93.24	vr-ce:2.87.24	fuzzy	0.988
+vr:2.93.24	vr-ce:2.87.24	exact	1.0
 vr:2.93.25	vr-ce:2.87.25	exact	1.0
 vr:2.93.26	vr-ce:2.87.26	fuzzy	0.976
 vr:2.93.27	vr-ce:2.87.27	fuzzy	0.982
@@ -5727,7 +5727,7 @@ vr:2.94.14	vr-ce:2.88.14	exact	1.0
 vr:2.94.15	vr-ce:2.88.15	exact	1.0
 vr:2.94.16	vr-ce:2.88.16	exact	1.0
 vr:2.94.17	vr-ce:2.88.17	exact	1.0
-vr:2.94.18	vr-ce:2.88.18	fuzzy	0.974
+vr:2.94.18	vr-ce:2.88.18	fuzzy	0.987
 vr:2.94.19	vr-ce:2.88.19	fuzzy	0.98
 vr:2.94.20	vr-ce:2.88.20	fuzzy	0.975
 vr:2.94.21	vr-ce:2.88.21	fuzzy	0.988
@@ -5750,7 +5750,7 @@ vr:2.95.10	vr-ce:2.89.10	exact	1.0
 vr:2.95.11	vr-ce:2.89.11	fuzzy	0.987
 vr:2.95.12	vr-ce:2.89.12	fuzzy	0.974
 vr:2.95.13	vr-ce:2.89.13	fuzzy	0.987
-vr:2.95.14	vr-ce:2.89.14	fuzzy	0.94
+vr:2.95.14	vr-ce:2.89.14	fuzzy	0.953
 vr:2.95.15	vr-ce:2.89.15	exact	1.0
 vr:2.95.16	vr-ce:2.89.16	fuzzy	0.969
 vr:2.95.17	vr-ce:2.89.17	exact	1.0
@@ -5907,7 +5907,7 @@ vr:2.100.26	vr-ce:2.94.21	fuzzy	0.957
 vr:2.100.27		not-in-ce	0
 vr:2.100.28	vr-ce:2.94.22	exact	1.0
 vr:2.100.29	vr-ce:2.94.23	fuzzy	0.968
-vr:2.100.30	vr-ce:2.94.24	fuzzy	0.914
+vr:2.100.30	vr-ce:2.94.24	fuzzy	0.926
 vr:2.100.31	vr-ce:2.94.25	fuzzy	0.988
 vr:2.100.32	vr-ce:2.94.26	exact	1.0
 vr:2.100.33	vr-ce:2.94.27	fuzzy	0.935
@@ -5939,7 +5939,7 @@ vr:2.100.58	vr-ce:2.94.49	exact	1.0
 vr:2.100.59	vr-ce:2.94.50	fuzzy	0.958
 vr:2.100.60	vr-ce:2.94.51	fuzzy	0.988
 vr:2.100.61	vr-ce:2.94.52	fuzzy	0.989
-vr:2.100.62	vr-ce:2.94.53	fuzzy	0.931
+vr:2.100.62	vr-ce:2.94.53	fuzzy	0.943
 vr:2.100.63	vr-ce:2.94.54	fuzzy	0.955
 vr:2.100.64	vr-ce:2.94.55	fuzzy	0.976
 vr:2.100.65	vr-ce:2.94.56	exact	1.0
@@ -5957,7 +5957,7 @@ vr:2.100.76		not-in-ce	0
 vr:2.101.1	vr-ce:2.95.1	exact	1.0
 vr:2.101.2	vr-ce:2.95.2	fuzzy	0.965
 vr:2.101.3	vr-ce:2.95.3	exact	1.0
-vr:2.101.4	vr-ce:2.95.4	fuzzy	0.987
+vr:2.101.4	vr-ce:2.95.4	exact	1.0
 vr:2.101.5	vr-ce:2.95.5	fuzzy	0.979
 vr:2.101.6		not-in-ce	0
 vr:2.101.7	vr-ce:2.95.6	exact	1.0
@@ -6189,7 +6189,7 @@ vr:2.108.16	vr-ce:2.100.15	exact	1.0
 vr:2.108.17	vr-ce:2.100.16	exact	1.0
 vr:2.108.18	vr-ce:2.100.17	exact	1.0
 vr:2.109.1	vr-ce:2.101.1	fuzzy	0.943
-vr:2.109.2	vr-ce:2.101.2	fuzzy	0.976
+vr:2.109.2	vr-ce:2.101.2	fuzzy	0.988
 vr:2.109.3	vr-ce:2.101.3	exact	1.0
 vr:2.109.4	vr-ce:2.101.4	exact	1.0
 vr:2.109.5	vr-ce:2.101.5	fuzzy	0.944
@@ -6287,7 +6287,7 @@ vr:2.111.21	vr-ce:2.103.21	exact	1.0
 vr:2.111.22	vr-ce:2.103.22	exact	1.0
 vr:2.111.23	vr-ce:2.103.23	exact	1.0
 vr:2.111.24	vr-ce:2.103.24	fuzzy	0.97
-vr:2.111.25	vr-ce:2.103.25	fuzzy	0.933
+vr:2.111.25	vr-ce:2.103.25	fuzzy	0.947
 vr:2.111.26	vr-ce:2.103.26	fuzzy	0.942
 vr:2.111.27	vr-ce:2.103.27	fuzzy	0.988
 vr:2.111.28	vr-ce:2.103.28	exact	1.0
@@ -6311,7 +6311,7 @@ vr:2.112.13	vr-ce:2.104.13	exact	1.0
 vr:2.112.14	vr-ce:2.104.14	fuzzy	0.994
 vr:2.112.15	vr-ce:2.104.15	fuzzy	0.963
 vr:2.112.16	vr-ce:2.104.16	fuzzy	0.987
-vr:2.112.17	vr-ce:2.104.17	fuzzy	0.977
+vr:2.112.17	vr-ce:2.104.17	fuzzy	0.988
 vr:2.112.18	vr-ce:2.104.18	exact	1.0
 vr:2.112.19	vr-ce:2.104.19	exact	1.0
 vr:2.112.20	vr-ce:2.104.20	exact	1.0
@@ -6362,7 +6362,7 @@ vr:2.114.9	vr-ce:2.106.9	fuzzy	0.915
 vr:2.114.10	vr-ce:2.106.10	fuzzy	0.972
 vr:2.114.11	vr-ce:2.106.11	fuzzy	0.988
 vr:2.114.12	vr-ce:2.106.12	fuzzy	0.939
-vr:2.114.13	vr-ce:2.106.13	fuzzy	0.954
+vr:2.114.13	vr-ce:2.106.13	fuzzy	0.966
 vr:2.114.14	vr-ce:2.106.14	fuzzy	0.899
 vr:2.114.15	vr-ce:2.106.15	fuzzy	0.988
 vr:2.114.16	vr-ce:2.106.16	exact	1.0
@@ -6433,7 +6433,7 @@ vr:2.116.22	vr-ce:2.108.22	exact	1.0
 vr:2.116.23	vr-ce:2.108.23	fuzzy	0.952
 vr:2.116.24	vr-ce:2.108.24	fuzzy	0.988
 vr:2.116.25	vr-ce:2.108.25	fuzzy	0.981
-vr:2.116.26	vr-ce:2.108.26	fuzzy	0.981
+vr:2.116.26	vr-ce:2.108.26	fuzzy	0.991
 vr:2.117.1	vr-ce:2.109.1	fuzzy	0.981
 vr:2.117.2	vr-ce:2.109.2	exact	1.0
 vr:2.117.3	vr-ce:2.109.3	exact	1.0
@@ -6448,7 +6448,7 @@ vr:2.117.11	vr-ce:2.109.11	fuzzy	0.916
 vr:2.117.12	vr-ce:2.109.12	fuzzy	0.98
 vr:2.117.13		not-in-ce	0
 vr:2.117.14	vr-ce:2.109.14	exact	1.0
-vr:2.117.15	vr-ce:2.109.15	fuzzy	0.927
+vr:2.117.15	vr-ce:2.109.15	fuzzy	0.939
 vr:2.117.16	vr-ce:2.109.17	fuzzy	0.964
 vr:2.117.17	vr-ce:2.109.18	fuzzy	0.994
 vr:2.117.18	vr-ce:2.109.19	exact	1.0
@@ -6479,12 +6479,12 @@ vr:2.118.14	vr-ce:2.110.14	exact	1.0
 vr:2.118.15		not-in-ce	0
 vr:2.118.16		not-in-ce	0
 vr:2.118.17	vr-ce:2.110.16	exact	1.0
-vr:2.118.18	vr-ce:2.110.17	fuzzy	0.967
+vr:2.118.18	vr-ce:2.110.17	fuzzy	0.98
 vr:2.118.19	vr-ce:2.110.18	exact	1.0
 vr:2.118.20	vr-ce:2.110.19	fuzzy	0.975
 vr:2.118.21	vr-ce:2.110.20	exact	1.0
 vr:2.118.22	vr-ce:2.110.21	fuzzy	0.948
-vr:2.118.23	vr-ce:2.110.22	fuzzy	0.861
+vr:2.118.23	vr-ce:2.110.22	fuzzy	0.874
 vr:2.118.24	vr-ce:2.110.23	fuzzy	0.986
 vr:2.118.25	vr-ce:2.110.24	exact	1.0
 vr:2.118.26	vr-ce:2.110.25	exact	1.0
@@ -6493,7 +6493,7 @@ vr:2.118.28	vr-ce:2.110.27	fuzzy	0.969
 vr:2.118.29	vr-ce:2.110.28	fuzzy	0.901
 vr:2.118.30	vr-ce:2.110.29	exact	1.0
 vr:2.118.31	vr-ce:2.110.30	exact	1.0
-vr:2.118.32	vr-ce:2.110.31	fuzzy	0.969
+vr:2.118.32	vr-ce:2.110.31	fuzzy	0.981
 vr:2.118.33	vr-ce:2.110.32	exact	1.0
 vr:2.118.34	vr-ce:2.110.33	fuzzy	0.993
 vr:2.118.35	vr-ce:2.110.34	exact	1.0
@@ -6562,7 +6562,7 @@ vr:3.1.21	vr-ce:3.1.20	fuzzy	0.965
 vr:3.1.22	vr-ce:3.1.21	exact	1.0
 vr:3.1.23	vr-ce:3.1.22	fuzzy	0.988
 vr:3.2.1	vr-ce:3.2.1	fuzzy	0.981
-vr:3.2.2	vr-ce:3.2.2	fuzzy	0.935
+vr:3.2.2	vr-ce:3.2.2	fuzzy	0.948
 vr:3.2.3	vr-ce:3.2.3	exact	1.0
 vr:3.2.4	vr-ce:3.2.4	fuzzy	0.881
 vr:3.2.5	vr-ce:3.2.5	fuzzy	0.994
@@ -6592,7 +6592,7 @@ vr:3.3.3	vr-ce:3.3.2	exact	1.0
 vr:3.3.4	vr-ce:3.3.3	exact	1.0
 vr:3.3.5	vr-ce:3.3.4	exact	1.0
 vr:3.3.6	vr-ce:3.3.5	exact	1.0
-vr:3.3.7	vr-ce:3.3.6	fuzzy	0.95
+vr:3.3.7	vr-ce:3.3.6	fuzzy	0.963
 vr:3.3.8	vr-ce:3.3.7	fuzzy	0.973
 vr:3.3.9	vr-ce:3.3.8	exact	1.0
 vr:3.3.10	vr-ce:3.3.9	fuzzy	0.953
@@ -6639,7 +6639,7 @@ vr:3.4.23	vr-ce:3.3.25	fuzzy	0.975
 vr:3.4.24		not-in-ce	0
 vr:3.4.25		not-in-ce	0
 vr:3.4.26		not-in-ce	0
-vr:3.4.27	vr-ce:3.3.26	fuzzy	0.967
+vr:3.4.27	vr-ce:3.3.26	fuzzy	0.978
 vr:3.4.28		not-in-ce	0
 vr:3.4.29		not-in-ce	0
 vr:3.4.30		not-in-ce	0
@@ -6759,7 +6759,7 @@ vr:3.8.17	vr-ce:3.7.17	fuzzy	0.988
 vr:3.8.18	vr-ce:3.7.18	fuzzy	0.975
 vr:3.8.19	vr-ce:3.7.19	fuzzy	0.969
 vr:3.8.20		not-in-ce	0
-vr:3.9.1	vr-ce:3.8.1	fuzzy	0.918
+vr:3.9.1	vr-ce:3.8.1	fuzzy	0.929
 vr:3.9.2	vr-ce:3.8.2	fuzzy	0.962
 vr:3.9.3		not-in-ce	0
 vr:3.9.4		not-in-ce	0
@@ -7009,7 +7009,7 @@ vr:3.14.34		not-in-ce	0
 vr:3.14.35	vr-ce:3.13.36	fuzzy	0.987
 vr:3.15.1	vr-ce:3.14.1	fuzzy	0.903
 vr:3.15.2	vr-ce:3.14.2	fuzzy	0.948
-vr:3.15.3	vr-ce:3.14.3	fuzzy	0.987
+vr:3.15.3	vr-ce:3.14.3	exact	1.0
 vr:3.15.4	vr-ce:3.14.4	fuzzy	0.974
 vr:3.15.5	vr-ce:3.14.5	fuzzy	0.963
 vr:3.15.6	vr-ce:3.14.6	fuzzy	0.994
@@ -7053,7 +7053,7 @@ vr:3.16.13	vr-ce:3.15.13	fuzzy	0.969
 vr:3.16.14	vr-ce:3.15.14	fuzzy	0.987
 vr:3.16.15	vr-ce:3.15.15	exact	1.0
 vr:3.16.16	vr-ce:3.15.16	fuzzy	0.982
-vr:3.16.17	vr-ce:3.15.17	fuzzy	0.94
+vr:3.16.17	vr-ce:3.15.17	fuzzy	0.952
 vr:3.16.18	vr-ce:3.15.18	fuzzy	0.975
 vr:3.16.19	vr-ce:3.15.19	fuzzy	0.977
 vr:3.16.20	vr-ce:3.15.20	exact	1.0
@@ -7142,7 +7142,7 @@ vr:3.19.3		not-in-ce	0
 vr:3.19.4		not-in-ce	0
 vr:3.19.5	vr-ce:3.18.2	exact	1.0
 vr:3.19.6		not-in-ce	0
-vr:3.19.7	vr-ce:3.18.4	fuzzy	0.955
+vr:3.19.7	vr-ce:3.18.4	fuzzy	0.968
 vr:3.19.8	vr-ce:3.18.5	exact	1.0
 vr:3.19.9	vr-ce:3.18.6	exact	1.0
 vr:3.19.10	vr-ce:3.18.7	fuzzy	0.994
@@ -7189,7 +7189,7 @@ vr:3.20.24		not-in-ce	0
 vr:3.20.25		not-in-ce	0
 vr:3.21.1	vr-ce:3.20.1	exact	1.0
 vr:3.21.2	vr-ce:3.20.2	exact	1.0
-vr:3.21.3	vr-ce:3.20.3	fuzzy	0.861
+vr:3.21.3	vr-ce:3.20.3	fuzzy	0.873
 vr:3.21.4	vr-ce:3.20.4	fuzzy	0.938
 vr:3.21.5	vr-ce:3.20.5	fuzzy	0.94
 vr:3.21.6	vr-ce:3.20.6	exact	1.0
@@ -7223,7 +7223,7 @@ vr:3.22.11	vr-ce:3.21.11	fuzzy	0.949
 vr:3.22.12	vr-ce:3.21.12	exact	1.0
 vr:3.22.13	vr-ce:3.21.13	fuzzy	0.988
 vr:3.22.14	vr-ce:3.21.14	exact	1.0
-vr:3.22.15	vr-ce:3.21.15	fuzzy	0.928
+vr:3.22.15	vr-ce:3.21.15	fuzzy	0.938
 vr:3.22.16	vr-ce:3.21.16	fuzzy	0.89
 vr:3.22.17	vr-ce:3.21.17	fuzzy	0.939
 vr:3.22.18	vr-ce:3.21.18	fuzzy	0.977
@@ -7271,7 +7271,7 @@ vr:3.23.33	vr-ce:3.22.32	fuzzy	0.988
 vr:3.23.34	vr-ce:3.22.33	fuzzy	0.925
 vr:3.23.35	vr-ce:3.22.34	fuzzy	0.941
 vr:3.24.1	vr-ce:3.23.1	fuzzy	0.987
-vr:3.24.2	vr-ce:3.23.2	fuzzy	0.938
+vr:3.24.2	vr-ce:3.23.2	fuzzy	0.951
 vr:3.24.3	vr-ce:3.23.3	exact	1.0
 vr:3.24.4	vr-ce:3.23.4	fuzzy	0.987
 vr:3.24.5	vr-ce:3.23.5	fuzzy	0.975
@@ -7297,7 +7297,7 @@ vr:3.24.24		not-in-ce	0
 vr:3.24.25		not-in-ce	0
 vr:3.24.26		not-in-ce	0
 vr:3.24.27	vr-ce:3.23.19	exact	1.0
-vr:3.24.28	vr-ce:3.23.20	fuzzy	0.969
+vr:3.24.28	vr-ce:3.23.20	fuzzy	0.982
 vr:3.24.29	vr-ce:3.23.21	fuzzy	0.982
 vr:3.24.30	vr-ce:3.23.22	fuzzy	0.962
 vr:3.24.31	vr-ce:3.23.23	fuzzy	0.968
@@ -7712,7 +7712,7 @@ vr:3.37.5	vr-ce:3.35.5	fuzzy	0.979
 vr:3.37.6	vr-ce:3.35.6	exact	1.0
 vr:3.37.7	vr-ce:3.35.7	fuzzy	0.988
 vr:3.37.8	vr-ce:3.35.8	fuzzy	0.987
-vr:3.37.9	vr-ce:3.35.9	fuzzy	0.933
+vr:3.37.9	vr-ce:3.35.9	fuzzy	0.945
 vr:3.37.10	vr-ce:3.35.10	fuzzy	0.981
 vr:3.37.11	vr-ce:3.35.11	exact	1.0
 vr:3.37.12	vr-ce:3.35.12	fuzzy	0.969
@@ -7757,7 +7757,7 @@ vr:3.38.25	vr-ce:3.36.21	exact	1.0
 vr:3.38.26	vr-ce:3.36.22	exact	1.0
 vr:3.38.27	vr-ce:3.36.23	exact	1.0
 vr:3.38.28	vr-ce:3.36.24	exact	1.0
-vr:3.38.29	vr-ce:3.36.25	fuzzy	0.97
+vr:3.38.29	vr-ce:3.36.25	fuzzy	0.982
 vr:3.38.30		not-in-ce	0
 vr:3.38.31		not-in-ce	0
 vr:3.38.32		not-in-ce	0
@@ -7767,7 +7767,7 @@ vr:3.39.2	vr-ce:3.37.2	exact	1.0
 vr:3.39.3	vr-ce:3.37.3	fuzzy	0.951
 vr:3.39.4	vr-ce:3.37.4	fuzzy	0.981
 vr:3.39.5	vr-ce:3.37.5	exact	1.0
-vr:3.39.6	vr-ce:3.37.6	fuzzy	0.865
+vr:3.39.6	vr-ce:3.37.6	fuzzy	0.877
 vr:3.39.7		not-in-ce	0
 vr:3.39.8		not-in-ce	0
 vr:3.39.9		not-in-ce	0
@@ -8046,7 +8046,7 @@ vr:3.47.20		not-in-ce	0
 vr:3.47.21		not-in-ce	0
 vr:3.47.22		not-in-ce	0
 vr:3.47.23		not-in-ce	0
-vr:3.47.24	vr-ce:3.45.20	fuzzy	0.981
+vr:3.47.24	vr-ce:3.45.20	fuzzy	0.994
 vr:3.47.25	vr-ce:3.45.21	fuzzy	0.975
 vr:3.47.26	vr-ce:3.45.22	fuzzy	0.958
 vr:3.47.27	vr-ce:3.45.23	exact	1.0
@@ -8063,7 +8063,7 @@ vr:3.47.37	vr-ce:3.45.32	fuzzy	0.966
 vr:3.47.38	vr-ce:3.45.33	fuzzy	0.988
 vr:3.47.39	vr-ce:3.45.34	fuzzy	0.917
 vr:3.47.40	vr-ce:3.45.35	exact	1.0
-vr:3.47.41	vr-ce:3.45.36	fuzzy	0.97
+vr:3.47.41	vr-ce:3.45.36	fuzzy	0.982
 vr:3.47.42		not-in-ce	0
 vr:3.47.43		not-in-ce	0
 vr:3.47.44		not-in-ce	0
@@ -8246,7 +8246,7 @@ vr:3.52.31	vr-ce:3.50.29	fuzzy	0.986
 vr:3.52.32	vr-ce:3.50.30	exact	1.0
 vr:3.52.33	vr-ce:3.50.31	fuzzy	0.988
 vr:3.52.34	vr-ce:3.50.32	exact	1.0
-vr:3.52.35	vr-ce:3.50.33	fuzzy	0.882
+vr:3.52.35	vr-ce:3.50.33	fuzzy	0.894
 vr:3.52.36	vr-ce:3.50.34	fuzzy	0.994
 vr:3.52.37	vr-ce:3.50.35	fuzzy	0.945
 vr:3.52.38	vr-ce:3.50.36	fuzzy	0.964
@@ -8378,7 +8378,7 @@ vr:3.56.26	vr-ce:3.54.23	fuzzy	0.988
 vr:3.56.27	vr-ce:3.54.24	fuzzy	0.994
 vr:3.56.28	vr-ce:3.54.25	fuzzy	0.859
 vr:3.56.29	vr-ce:3.54.26	exact	1.0
-vr:3.56.30	vr-ce:3.54.27	fuzzy	0.955
+vr:3.56.30	vr-ce:3.54.27	fuzzy	0.968
 vr:3.56.31	vr-ce:3.54.28	fuzzy	0.989
 vr:3.56.32	vr-ce:3.54.29	fuzzy	0.98
 vr:3.56.33	vr-ce:3.54.30	fuzzy	0.976
@@ -8493,7 +8493,7 @@ vr:3.60.34		not-in-ce	0
 vr:3.60.35		not-in-ce	0
 vr:3.60.36		not-in-ce	0
 vr:3.60.37		not-in-ce	0
-vr:3.60.38		not-in-ce	0
+vr:3.60.38	vr-ce:3.58.35	fuzzy	0.852
 vr:3.61.1	vr-ce:3.59.1	exact	1.0
 vr:3.61.2	vr-ce:3.59.2	fuzzy	0.988
 vr:3.61.3	vr-ce:3.59.3	exact	1.0
@@ -8716,7 +8716,7 @@ vr:3.68.6	vr-ce:3.64.6	exact	1.0
 vr:3.68.7	vr-ce:3.64.7	exact	1.0
 vr:3.68.8	vr-ce:3.64.8	exact	1.0
 vr:3.68.9	vr-ce:3.64.9	fuzzy	0.973
-vr:3.68.10	vr-ce:3.64.10	fuzzy	0.861
+vr:3.68.10	vr-ce:3.64.10	fuzzy	0.873
 vr:3.68.11	vr-ce:3.64.11	exact	1.0
 vr:3.68.12	vr-ce:3.64.12	exact	1.0
 vr:3.68.13		not-in-ce	0
@@ -8920,14 +8920,14 @@ vr:3.73.44	vr-ce:3.69.35	fuzzy	0.959
 vr:3.73.45	vr-ce:3.69.36	fuzzy	0.991
 vr:3.74.1	vr-ce:3.70.1	fuzzy	0.976
 vr:3.74.2	vr-ce:3.70.2	fuzzy	0.978
-vr:3.74.3	vr-ce:3.70.3	fuzzy	0.915
+vr:3.74.3	vr-ce:3.70.3	fuzzy	0.927
 vr:3.74.4	vr-ce:3.70.4	exact	1.0
 vr:3.74.5	vr-ce:3.70.5	fuzzy	0.988
 vr:3.74.6	vr-ce:3.70.6	fuzzy	0.889
 vr:3.74.7		not-in-ce	0
 vr:3.74.8		not-in-ce	0
 vr:3.74.9		not-in-ce	0
-vr:3.74.10	vr-ce:3.70.9	fuzzy	0.987
+vr:3.74.10	vr-ce:3.70.9	exact	1.0
 vr:3.74.11		not-in-ce	0
 vr:3.74.12		not-in-ce	0
 vr:3.74.13		not-in-ce	0
@@ -9302,7 +9302,7 @@ vr:4.7.23	vr-ce:4.7.22	fuzzy	0.951
 vr:4.7.24		not-in-ce	0
 vr:4.7.25	vr-ce:4.7.23	fuzzy	0.981
 vr:4.8.1	vr-ce:4.8.1	fuzzy	0.968
-vr:4.8.2	vr-ce:4.8.2	fuzzy	0.967
+vr:4.8.2	vr-ce:4.8.2	fuzzy	0.98
 vr:4.8.3	vr-ce:4.8.3	fuzzy	0.988
 vr:4.8.4	vr-ce:4.8.4	exact	1.0
 vr:4.8.5	vr-ce:4.8.5	exact	1.0
@@ -9348,7 +9348,7 @@ vr:4.8.44	vr-ce:4.8.43	fuzzy	0.987
 vr:4.8.45	vr-ce:4.8.44	fuzzy	0.988
 vr:4.8.46	vr-ce:4.8.45	fuzzy	0.988
 vr:4.9.1	vr-ce:4.9.1	fuzzy	0.961
-vr:4.9.2	vr-ce:4.9.2	fuzzy	0.987
+vr:4.9.2	vr-ce:4.9.2	exact	1.0
 vr:4.9.3	vr-ce:4.9.3	exact	1.0
 vr:4.9.4	vr-ce:4.9.4	fuzzy	0.994
 vr:4.9.5	vr-ce:4.9.5	fuzzy	0.988
@@ -9373,7 +9373,7 @@ vr:4.9.23	vr-ce:4.9.23	fuzzy	0.982
 vr:4.9.24		not-in-ce	0
 vr:4.9.25	vr-ce:4.9.24	exact	1.0
 vr:4.9.26		not-in-ce	0
-vr:4.10.1	vr-ce:4.10.1	fuzzy	0.988
+vr:4.10.1	vr-ce:4.10.1	exact	1.0
 vr:4.10.2	vr-ce:4.10.2	exact	1.0
 vr:4.10.3	vr-ce:4.10.3	fuzzy	0.957
 vr:4.10.4		not-in-ce	0
@@ -9405,7 +9405,7 @@ vr:4.10.29	vr-ce:4.10.24	exact	1.0
 vr:4.10.30	vr-ce:4.10.25	fuzzy	0.987
 vr:4.10.31	vr-ce:4.10.26	fuzzy	0.988
 vr:4.10.32	vr-ce:4.10.27	fuzzy	0.883
-vr:4.10.33	vr-ce:4.10.28	fuzzy	0.934
+vr:4.10.33	vr-ce:4.10.28	fuzzy	0.947
 vr:4.10.34	vr-ce:4.10.29	exact	1.0
 vr:4.10.35		not-in-ce	0
 vr:4.11.1	vr-ce:4.11.1	exact	1.0
@@ -9418,7 +9418,7 @@ vr:4.11.7	vr-ce:4.11.7	exact	1.0
 vr:4.11.8	vr-ce:4.11.8	fuzzy	0.973
 vr:4.11.9	vr-ce:4.11.9	fuzzy	0.957
 vr:4.11.10	vr-ce:4.11.10	fuzzy	0.987
-vr:4.11.11	vr-ce:4.11.11	fuzzy	0.97
+vr:4.11.11	vr-ce:4.11.11	fuzzy	0.982
 vr:4.11.12	vr-ce:4.11.12	exact	1.0
 vr:4.11.13	vr-ce:4.11.13	fuzzy	0.98
 vr:4.11.14	vr-ce:4.11.14	fuzzy	0.994
@@ -9603,7 +9603,7 @@ vr:4.15.5	vr-ce:4.15.5	exact	1.0
 vr:4.15.6	vr-ce:4.15.6	fuzzy	0.994
 vr:4.15.7	vr-ce:4.15.7	exact	1.0
 vr:4.15.8		not-in-ce	0
-vr:4.15.9	vr-ce:4.15.8	fuzzy	0.967
+vr:4.15.9	vr-ce:4.15.8	fuzzy	0.98
 vr:4.15.10	vr-ce:4.15.9	exact	1.0
 vr:4.15.11	vr-ce:4.15.10	exact	1.0
 vr:4.15.12	vr-ce:4.15.11	fuzzy	0.95
@@ -9629,10 +9629,10 @@ vr:4.15.31		not-in-ce	0
 vr:4.16.1	vr-ce:4.16.1	exact	1.0
 vr:4.16.2	vr-ce:4.16.2	fuzzy	0.938
 vr:4.16.3	vr-ce:4.16.3	exact	1.0
-vr:4.16.4	vr-ce:4.16.4	fuzzy	0.988
+vr:4.16.4	vr-ce:4.16.4	exact	1.0
 vr:4.16.5	vr-ce:4.16.5	exact	1.0
 vr:4.16.6	vr-ce:4.16.6	fuzzy	0.994
-vr:4.16.7	vr-ce:4.16.7	fuzzy	0.953
+vr:4.16.7	vr-ce:4.16.7	fuzzy	0.965
 vr:4.16.8		not-in-ce	0
 vr:4.16.9		not-in-ce	0
 vr:4.16.10	vr-ce:4.16.8	fuzzy	0.974
@@ -9684,10 +9684,10 @@ vr:4.17.16		not-in-ce	0
 vr:4.17.17		not-in-ce	0
 vr:4.17.18		not-in-ce	0
 vr:4.17.19	vr-ce:4.17.16	fuzzy	0.951
-vr:4.17.20	vr-ce:4.17.17	fuzzy	0.963
+vr:4.17.20	vr-ce:4.17.17	fuzzy	0.975
 vr:4.17.21	vr-ce:4.17.18	exact	1.0
 vr:4.17.22	vr-ce:4.17.19	exact	1.0
-vr:4.17.23	vr-ce:4.17.20	fuzzy	0.909
+vr:4.17.23	vr-ce:4.17.20	fuzzy	0.922
 vr:4.17.24	vr-ce:4.17.21	exact	1.0
 vr:4.17.25	vr-ce:4.17.22	fuzzy	0.988
 vr:4.17.26	vr-ce:4.17.23	fuzzy	0.964
@@ -9722,7 +9722,7 @@ vr:4.18.1	vr-ce:4.18.1	exact	1.0
 vr:4.18.2	vr-ce:4.18.2	exact	1.0
 vr:4.18.3	vr-ce:4.18.3	exact	1.0
 vr:4.18.4	vr-ce:4.18.4	exact	1.0
-vr:4.18.5	vr-ce:4.18.5	fuzzy	0.952
+vr:4.18.5	vr-ce:4.18.5	fuzzy	0.964
 vr:4.18.6	vr-ce:4.18.6	fuzzy	0.94
 vr:4.18.7	vr-ce:4.18.7	fuzzy	0.988
 vr:4.18.8	vr-ce:4.18.8	fuzzy	0.988
@@ -10128,7 +10128,7 @@ vr:4.28.19	vr-ce:4.27.19	fuzzy	0.991
 vr:4.28.20	vr-ce:4.27.20	fuzzy	0.968
 vr:4.28.21		not-in-ce	0
 vr:4.28.22		not-in-ce	0
-vr:4.28.23	vr-ce:4.27.21	fuzzy	0.99
+vr:4.28.23	vr-ce:4.27.21	exact	1.0
 vr:4.28.24		not-in-ce	0
 vr:4.28.25	vr-ce:4.27.22	exact	1.0
 vr:4.28.26	vr-ce:4.27.23	fuzzy	0.975
@@ -10217,7 +10217,7 @@ vr:4.30.8	vr-ce:4.29.8	exact	1.0
 vr:4.30.9	vr-ce:4.29.9	fuzzy	0.994
 vr:4.30.10	vr-ce:4.29.10	fuzzy	0.98
 vr:4.30.11	vr-ce:4.29.11	fuzzy	0.986
-vr:4.30.12	vr-ce:4.29.12	fuzzy	0.942
+vr:4.30.12	vr-ce:4.29.12	fuzzy	0.955
 vr:4.30.13	vr-ce:4.29.13	fuzzy	0.986
 vr:4.30.14	vr-ce:4.29.14	fuzzy	0.982
 vr:4.30.15	vr-ce:4.29.15	fuzzy	0.991
@@ -10332,7 +10332,7 @@ vr:4.31.38		not-in-ce	0
 vr:4.31.39		not-in-ce	0
 vr:4.31.40	vr-ce:4.30.35	exact	1.0
 vr:4.31.41	vr-ce:4.30.36	exact	1.0
-vr:4.31.42	vr-ce:4.30.37	fuzzy	0.949
+vr:4.31.42	vr-ce:4.30.37	fuzzy	0.962
 vr:4.31.43	vr-ce:4.30.38	exact	1.0
 vr:4.31.44	vr-ce:4.30.39	fuzzy	0.988
 vr:4.31.45	vr-ce:4.30.40	exact	1.0
@@ -10370,7 +10370,7 @@ vr:4.33.3	vr-ce:4.32.3	fuzzy	0.994
 vr:4.33.4	vr-ce:4.32.4	exact	1.0
 vr:4.33.5	vr-ce:4.32.5	exact	1.0
 vr:4.33.6	vr-ce:4.32.6	fuzzy	0.977
-vr:4.33.7	vr-ce:4.32.7	fuzzy	0.976
+vr:4.33.7	vr-ce:4.32.7	fuzzy	0.988
 vr:4.33.8	vr-ce:4.32.8	fuzzy	0.971
 vr:4.33.9	vr-ce:4.32.9	fuzzy	0.994
 vr:4.33.10	vr-ce:4.32.10	fuzzy	0.974
@@ -10594,7 +10594,7 @@ vr:4.39.28		not-in-ce	0
 vr:4.39.29	vr-ce:4.38.24	exact	1.0
 vr:4.39.30	vr-ce:4.38.25	fuzzy	0.987
 vr:4.39.31	vr-ce:4.38.26	exact	1.0
-vr:4.39.32	vr-ce:4.38.27	fuzzy	0.955
+vr:4.39.32	vr-ce:4.38.27	fuzzy	0.968
 vr:4.39.33	vr-ce:4.38.28	fuzzy	0.974
 vr:4.39.34	vr-ce:4.38.29	fuzzy	0.987
 vr:4.39.35	vr-ce:4.38.30	exact	1.0
@@ -10792,7 +10792,7 @@ vr:4.43.4	vr-ce:4.42.4	exact	1.0
 vr:4.43.5	vr-ce:4.42.5	fuzzy	0.994
 vr:4.43.6	vr-ce:4.42.6	exact	1.0
 vr:4.43.7		not-in-ce	0
-vr:4.43.8	vr-ce:4.42.7	fuzzy	0.958
+vr:4.43.8	vr-ce:4.42.7	fuzzy	0.97
 vr:4.43.9	vr-ce:4.42.8	exact	1.0
 vr:4.43.10	vr-ce:4.42.9	fuzzy	0.981
 vr:4.43.11	vr-ce:4.42.10	fuzzy	0.978
@@ -10938,7 +10938,7 @@ vr:4.48.14	vr-ce:4.47.12	exact	1.0
 vr:4.48.15	vr-ce:4.47.13	fuzzy	0.94
 vr:4.48.16	vr-ce:4.47.14	exact	1.0
 vr:4.48.17	vr-ce:4.47.15	fuzzy	0.968
-vr:4.48.18	vr-ce:4.47.16	fuzzy	0.94
+vr:4.48.18	vr-ce:4.47.16	fuzzy	0.952
 vr:4.48.19	vr-ce:4.47.17	fuzzy	0.971
 vr:4.48.20		not-in-ce	0
 vr:4.48.21		not-in-ce	0
@@ -11054,7 +11054,7 @@ vr:4.53.5	vr-ce:4.52.5	exact	1.0
 vr:4.53.6	vr-ce:4.52.6	exact	1.0
 vr:4.53.7	vr-ce:4.52.7	exact	1.0
 vr:4.53.8	vr-ce:4.52.8	exact	1.0
-vr:4.53.9	vr-ce:4.52.9	fuzzy	0.932
+vr:4.53.9	vr-ce:4.52.9	fuzzy	0.944
 vr:4.53.10	vr-ce:4.52.10	exact	1.0
 vr:4.53.11	vr-ce:4.52.11	fuzzy	0.988
 vr:4.53.12	vr-ce:4.52.12	fuzzy	0.936
@@ -11109,7 +11109,7 @@ vr:4.54.21	vr-ce:4.53.19	exact	1.0
 vr:4.54.22	vr-ce:4.53.20	fuzzy	0.976
 vr:4.54.23	vr-ce:4.53.21	exact	1.0
 vr:4.55.1	vr-ce:4.54.1	exact	1.0
-vr:4.55.2	vr-ce:4.54.2	fuzzy	0.93
+vr:4.55.2	vr-ce:4.54.2	fuzzy	0.942
 vr:4.55.3	vr-ce:4.54.3	fuzzy	0.988
 vr:4.55.4	vr-ce:4.54.4	fuzzy	0.963
 vr:4.55.5	vr-ce:4.54.5	fuzzy	0.987
@@ -11277,7 +11277,7 @@ vr:4.61.14	vr-ce:4.60.13	exact	1.0
 vr:4.61.15	vr-ce:4.60.14	fuzzy	0.976
 vr:4.61.16	vr-ce:4.60.15	exact	1.0
 vr:4.61.17	vr-ce:4.60.16	fuzzy	0.988
-vr:4.62.1	vr-ce:4.61.1	fuzzy	0.981
+vr:4.62.1	vr-ce:4.61.1	fuzzy	0.994
 vr:4.62.2	vr-ce:4.61.2	fuzzy	0.877
 vr:4.62.3	vr-ce:4.61.3	fuzzy	0.981
 vr:4.62.4	vr-ce:4.61.4	fuzzy	0.986
@@ -11367,7 +11367,7 @@ vr:4.65.33	vr-ce:4.64.33	exact	1.0
 vr:4.65.34	vr-ce:4.64.34	exact	1.0
 vr:4.65.35	vr-ce:4.64.35	fuzzy	0.977
 vr:4.66.1	vr-ce:4.65.1	fuzzy	0.987
-vr:4.66.2	vr-ce:4.65.2	fuzzy	0.896
+vr:4.66.2	vr-ce:4.65.2	fuzzy	0.909
 vr:4.66.3	vr-ce:4.65.3	fuzzy	0.986
 vr:4.66.4	vr-ce:4.65.4	fuzzy	0.94
 vr:4.66.5	vr-ce:4.65.5	fuzzy	0.993
@@ -11416,7 +11416,7 @@ vr:4.67.9	vr-ce:4.66.6	fuzzy	0.972
 vr:4.67.10	vr-ce:4.66.7	fuzzy	0.958
 vr:4.67.11	vr-ce:4.66.8	exact	1.0
 vr:4.67.12	vr-ce:4.66.9	exact	1.0
-vr:4.67.13	vr-ce:4.66.10	fuzzy	0.968
+vr:4.67.13	vr-ce:4.66.10	fuzzy	0.981
 vr:4.67.14	vr-ce:4.66.11	fuzzy	0.98
 vr:4.67.15	vr-ce:4.66.12	exact	1.0
 vr:4.67.16	vr-ce:4.66.13	exact	1.0
@@ -11567,7 +11567,7 @@ vr:5.1.110		not-in-ce	0
 vr:5.1.111		not-in-ce	0
 vr:5.1.112	vr-ce:5.1.98	exact	1.0
 vr:5.1.113	vr-ce:5.1.99	exact	1.0
-vr:5.1.114	vr-ce:5.1.100	fuzzy	0.982
+vr:5.1.114	vr-ce:5.1.100	fuzzy	0.994
 vr:5.1.115		not-in-ce	0
 vr:5.1.116		not-in-ce	0
 vr:5.1.117		not-in-ce	0
@@ -11681,7 +11681,7 @@ vr:5.2.14	vr-ce:5.2.14	fuzzy	0.982
 vr:5.2.15	vr-ce:5.2.15	exact	1.0
 vr:5.2.16		not-in-ce	0
 vr:5.2.17		not-in-ce	0
-vr:5.2.18	vr-ce:5.2.17	fuzzy	0.921
+vr:5.2.18	vr-ce:5.2.17	fuzzy	0.933
 vr:5.2.19	vr-ce:5.2.18	fuzzy	0.932
 vr:5.2.20	vr-ce:5.2.19	fuzzy	0.987
 vr:5.2.21	vr-ce:5.2.22	exact	1.0
@@ -11733,8 +11733,8 @@ vr:5.3.8	vr-ce:5.3.8	fuzzy	0.988
 vr:5.3.9	vr-ce:5.3.9	fuzzy	0.956
 vr:5.3.10	vr-ce:5.3.10	fuzzy	0.959
 vr:5.3.11	vr-ce:5.3.11	fuzzy	0.976
-vr:5.3.12	vr-ce:5.3.12	fuzzy	0.893
-vr:5.3.13	vr-ce:5.3.13	fuzzy	0.963
+vr:5.3.12	vr-ce:5.3.12	fuzzy	0.906
+vr:5.3.13	vr-ce:5.3.13	fuzzy	0.975
 vr:5.3.14	vr-ce:5.3.14	exact	1.0
 vr:5.3.15	vr-ce:5.3.15	exact	1.0
 vr:5.3.16	vr-ce:5.3.16	exact	1.0
@@ -11830,7 +11830,7 @@ vr:5.5.25	vr-ce:5.4.22	exact	1.0
 vr:5.5.26	vr-ce:5.4.23	fuzzy	0.955
 vr:5.5.27	vr-ce:5.4.24	exact	1.0
 vr:5.6.1	vr-ce:5.5.1	fuzzy	0.859
-vr:5.6.2	vr-ce:5.5.2	fuzzy	0.987
+vr:5.6.2	vr-ce:5.5.2	exact	1.0
 vr:5.6.3	vr-ce:5.5.3	fuzzy	0.963
 vr:5.6.4	vr-ce:5.5.4	exact	1.0
 vr:5.6.5	vr-ce:5.5.5	fuzzy	0.994
@@ -11916,7 +11916,7 @@ vr:5.9.16		not-in-ce	0
 vr:5.9.17		not-in-ce	0
 vr:5.9.18		not-in-ce	0
 vr:5.9.19		not-in-ce	0
-vr:5.9.20	vr-ce:5.7.16	fuzzy	0.966
+vr:5.9.20	vr-ce:5.7.16	fuzzy	0.978
 vr:5.9.21	vr-ce:5.7.17	fuzzy	0.988
 vr:5.9.22	vr-ce:5.7.18	fuzzy	0.988
 vr:5.9.23	vr-ce:5.7.19	fuzzy	0.952
@@ -12214,7 +12214,7 @@ vr:5.14.46	vr-ce:5.12.45	fuzzy	0.965
 vr:5.14.47	vr-ce:5.12.46	fuzzy	0.986
 vr:5.14.48	vr-ce:5.12.47	exact	1.0
 vr:5.14.49	vr-ce:5.12.48	fuzzy	0.969
-vr:5.14.50	vr-ce:5.12.49	fuzzy	0.974
+vr:5.14.50	vr-ce:5.12.49	fuzzy	0.987
 vr:5.14.51	vr-ce:5.12.50	exact	1.0
 vr:5.14.52	vr-ce:5.12.51	exact	1.0
 vr:5.15.1	vr-ce:5.13.1	exact	1.0
@@ -12283,7 +12283,7 @@ vr:5.16.8	vr-ce:5.14.8	exact	1.0
 vr:5.16.9	vr-ce:5.14.9	exact	1.0
 vr:5.16.10	vr-ce:5.14.10	fuzzy	0.993
 vr:5.16.11	vr-ce:5.14.11	fuzzy	0.981
-vr:5.16.12	vr-ce:5.14.12	fuzzy	0.928
+vr:5.16.12	vr-ce:5.14.12	fuzzy	0.941
 vr:5.16.13	vr-ce:5.14.13	exact	1.0
 vr:5.16.14	vr-ce:5.14.14	exact	1.0
 vr:5.16.15	vr-ce:5.14.15	exact	1.0
@@ -12376,7 +12376,7 @@ vr:5.19.5		not-in-ce	0
 vr:5.19.6		not-in-ce	0
 vr:5.19.7	vr-ce:5.17.6	fuzzy	0.988
 vr:5.19.8	vr-ce:5.17.7	exact	1.0
-vr:5.19.9	vr-ce:5.17.8	fuzzy	0.981
+vr:5.19.9	vr-ce:5.17.8	fuzzy	0.994
 vr:5.19.10	vr-ce:5.17.9	fuzzy	0.986
 vr:5.19.11		not-in-ce	0
 vr:5.19.12	vr-ce:5.17.10	fuzzy	0.973
@@ -12572,7 +12572,7 @@ vr:5.24.41	vr-ce:5.22.35	fuzzy	0.988
 vr:5.24.42	vr-ce:5.22.36	fuzzy	0.994
 vr:5.24.43	vr-ce:5.22.37	exact	1.0
 vr:5.24.44	vr-ce:5.22.38	fuzzy	0.943
-vr:5.24.45	vr-ce:5.22.39	fuzzy	0.886
+vr:5.24.45	vr-ce:5.22.39	fuzzy	0.899
 vr:5.24.46	vr-ce:5.22.40	exact	1.0
 vr:5.24.47	vr-ce:5.22.41	fuzzy	0.994
 vr:5.24.48	vr-ce:5.22.42	fuzzy	0.994
@@ -12940,7 +12940,7 @@ vr:5.35.62	vr-ce:5.33.57	fuzzy	0.981
 vr:5.35.63	vr-ce:5.33.58	exact	1.0
 vr:5.35.64	vr-ce:5.33.59	fuzzy	0.962
 vr:5.35.65	vr-ce:5.33.60	exact	1.0
-vr:5.35.66	vr-ce:5.33.61	fuzzy	0.903
+vr:5.35.66	vr-ce:5.33.61	fuzzy	0.916
 vr:5.35.67		not-in-ce	0
 vr:5.35.68		not-in-ce	0
 vr:5.35.69		not-in-ce	0
@@ -13066,7 +13066,7 @@ vr:5.37.52	vr-ce:5.35.54	exact	1.0
 vr:5.37.53	vr-ce:5.35.55	exact	1.0
 vr:5.37.54	vr-ce:5.35.56	exact	1.0
 vr:5.37.55	vr-ce:5.35.57	fuzzy	0.988
-vr:5.37.56	vr-ce:5.35.58	fuzzy	0.954
+vr:5.37.56	vr-ce:5.35.58	fuzzy	0.967
 vr:5.37.57	vr-ce:5.35.59	exact	1.0
 vr:5.37.58	vr-ce:5.35.60	fuzzy	0.98
 vr:5.37.59	vr-ce:5.35.61	fuzzy	0.982
@@ -13074,7 +13074,7 @@ vr:5.37.60		not-in-ce	0
 vr:5.37.61	vr-ce:5.35.63	fuzzy	0.946
 vr:5.37.62	vr-ce:5.35.64	fuzzy	0.935
 vr:5.37.63	vr-ce:5.35.65	exact	1.0
-vr:5.37.64	vr-ce:5.35.66	fuzzy	0.991
+vr:5.37.64	vr-ce:5.35.66	exact	1.0
 vr:5.37.65	vr-ce:5.35.67	exact	1.0
 vr:5.37.66	vr-ce:5.35.68	exact	1.0
 vr:5.38.1	vr-ce:5.36.1	fuzzy	0.935
@@ -13090,7 +13090,7 @@ vr:5.38.10	vr-ce:5.36.10	fuzzy	0.987
 vr:5.38.11	vr-ce:5.36.11	exact	1.0
 vr:5.38.12	vr-ce:5.36.12	fuzzy	0.963
 vr:5.38.13	vr-ce:5.36.13	fuzzy	0.981
-vr:5.38.14	vr-ce:5.36.14	fuzzy	0.933
+vr:5.38.14	vr-ce:5.36.14	fuzzy	0.947
 vr:5.38.15	vr-ce:5.36.16	exact	1.0
 vr:5.38.16	vr-ce:5.36.17	fuzzy	0.969
 vr:5.38.17	vr-ce:5.36.18	fuzzy	0.975
@@ -13226,7 +13226,7 @@ vr:5.40.19		not-in-ce	0
 vr:5.40.20		not-in-ce	0
 vr:5.40.21		not-in-ce	0
 vr:5.40.22	vr-ce:5.38.21	fuzzy	0.976
-vr:5.40.23	vr-ce:5.37.8	fuzzy	0.981
+vr:5.40.23	vr-ce:5.37.8	fuzzy	0.994
 vr:5.40.24	vr-ce:5.38.23	fuzzy	0.991
 vr:5.40.25	vr-ce:5.38.24	fuzzy	0.973
 vr:5.41.1	vr-ce:5.39.1	exact	1.0
@@ -13259,7 +13259,7 @@ vr:5.42.6	vr-ce:5.40.6	exact	1.0
 vr:5.42.7	vr-ce:5.40.7	exact	1.0
 vr:5.42.8		not-in-ce	0
 vr:5.42.9	vr-ce:5.40.9	fuzzy	0.944
-vr:5.42.10	vr-ce:5.40.10	fuzzy	0.987
+vr:5.42.10	vr-ce:5.40.10	exact	1.0
 vr:5.42.11	vr-ce:5.40.11	fuzzy	0.958
 vr:5.42.12	vr-ce:5.40.12	exact	1.0
 vr:5.42.13	vr-ce:5.40.13	exact	1.0
@@ -13346,7 +13346,7 @@ vr:5.45.5	vr-ce:5.43.5	fuzzy	0.958
 vr:5.45.6	vr-ce:5.43.6	fuzzy	0.988
 vr:5.45.7	vr-ce:5.43.7	fuzzy	0.924
 vr:5.45.8	vr-ce:5.43.8	fuzzy	0.975
-vr:5.45.9	vr-ce:5.43.9	fuzzy	0.925
+vr:5.45.9	vr-ce:5.43.9	fuzzy	0.939
 vr:5.45.10	vr-ce:5.43.10	exact	1.0
 vr:5.45.11	vr-ce:5.43.11	fuzzy	0.987
 vr:5.45.12	vr-ce:5.43.12	fuzzy	0.984
@@ -13403,11 +13403,11 @@ vr:5.47.6	vr-ce:5.45.6	fuzzy	0.991
 vr:5.47.7	vr-ce:5.45.7	fuzzy	0.975
 vr:5.47.8	vr-ce:5.45.8	fuzzy	0.991
 vr:5.47.9	vr-ce:5.45.9	fuzzy	0.983
-vr:5.47.10	vr-ce:5.45.10	fuzzy	0.959
+vr:5.47.10	vr-ce:5.45.10	fuzzy	0.967
 vr:5.47.11	vr-ce:5.45.11	fuzzy	0.983
 vr:5.47.12	vr-ce:5.45.12	fuzzy	0.973
 vr:5.47.13	vr-ce:5.45.13	fuzzy	0.974
-vr:5.47.14	vr-ce:5.45.14	fuzzy	0.967
+vr:5.47.14	vr-ce:5.45.14	fuzzy	0.975
 vr:5.47.15	vr-ce:5.45.15	fuzzy	0.983
 vr:5.47.16	vr-ce:5.45.16	fuzzy	0.992
 vr:5.47.17	vr-ce:5.45.17	fuzzy	0.982
@@ -13458,7 +13458,7 @@ vr:5.48.23	vr-ce:5.46.21	fuzzy	0.991
 vr:5.48.24	vr-ce:5.46.22	fuzzy	0.987
 vr:5.48.25	vr-ce:5.46.23	fuzzy	0.958
 vr:5.48.26	vr-ce:5.46.24	fuzzy	0.94
-vr:5.48.27	vr-ce:5.46.25	fuzzy	0.991
+vr:5.48.27	vr-ce:5.46.25	exact	1.0
 vr:5.48.28	vr-ce:5.46.26	fuzzy	0.972
 vr:5.48.29	vr-ce:5.46.27	fuzzy	0.963
 vr:5.48.30	vr-ce:5.46.28	fuzzy	0.951
@@ -13480,7 +13480,7 @@ vr:5.48.45	vr-ce:5.46.43	fuzzy	0.991
 vr:5.48.46	vr-ce:5.46.44	fuzzy	0.988
 vr:5.48.47	vr-ce:5.46.45	exact	1.0
 vr:5.48.48	vr-ce:5.46.46	exact	1.0
-vr:5.48.49	vr-ce:5.46.47	fuzzy	0.956
+vr:5.48.49	vr-ce:5.46.47	fuzzy	0.965
 vr:5.48.50	vr-ce:5.46.48	fuzzy	0.953
 vr:5.48.51	vr-ce:5.46.49	fuzzy	0.976
 vr:5.48.52	vr-ce:5.46.50	exact	1.0
@@ -13491,7 +13491,7 @@ vr:5.48.56	vr-ce:5.46.54	fuzzy	0.994
 vr:5.48.57	vr-ce:5.46.55	exact	1.0
 vr:5.48.58	vr-ce:5.46.56	exact	1.0
 vr:5.48.59	vr-ce:5.46.57	exact	1.0
-vr:5.48.60	vr-ce:5.46.58	fuzzy	0.982
+vr:5.48.60	vr-ce:5.46.58	fuzzy	0.991
 vr:5.48.61	vr-ce:5.46.59	fuzzy	0.953
 vr:5.49.1	vr-ce:5.47.1	fuzzy	0.987
 vr:5.49.2	vr-ce:5.47.2	fuzzy	0.986
@@ -13513,7 +13513,7 @@ vr:5.49.17	vr-ce:5.47.17	exact	1.0
 vr:5.49.18	vr-ce:5.47.18	exact	1.0
 vr:5.49.19		not-in-ce	0
 vr:5.49.20		not-in-ce	0
-vr:5.50.1	vr-ce:5.48.1	fuzzy	0.941
+vr:5.50.1	vr-ce:5.48.1	fuzzy	0.954
 vr:5.50.2		not-in-ce	0
 vr:5.50.3		not-in-ce	0
 vr:5.50.4	vr-ce:5.48.2	exact	1.0
@@ -13539,7 +13539,7 @@ vr:5.51.4	vr-ce:5.49.4	exact	1.0
 vr:5.51.5	vr-ce:5.49.5	exact	1.0
 vr:5.51.6	vr-ce:5.49.6	fuzzy	0.969
 vr:5.51.7	vr-ce:5.49.7	exact	1.0
-vr:5.51.8	vr-ce:5.49.8	fuzzy	0.961
+vr:5.51.8	vr-ce:5.49.8	fuzzy	0.974
 vr:5.51.9	vr-ce:5.49.9	exact	1.0
 vr:5.51.10	vr-ce:5.49.10	exact	1.0
 vr:5.51.11		not-in-ce	0
@@ -13878,7 +13878,7 @@ vr:5.58.57		not-in-ce	0
 vr:5.58.58		not-in-ce	0
 vr:5.58.59	vr-ce:5.57.12	fuzzy	0.944
 vr:5.58.60	vr-ce:5.57.13	fuzzy	0.855
-vr:5.58.61	vr-ce:5.56.53	fuzzy	0.896
+vr:5.58.61	vr-ce:5.56.53	fuzzy	0.908
 vr:5.58.62	vr-ce:5.56.54	exact	1.0
 vr:5.58.63	vr-ce:5.56.55	fuzzy	0.957
 vr:5.58.64	vr-ce:5.56.56	exact	1.0
@@ -13903,9 +13903,9 @@ vr:5.58.82		not-in-ce	0
 vr:5.58.83		not-in-ce	0
 vr:5.58.84		not-in-ce	0
 vr:5.58.85		not-in-ce	0
-vr:5.58.86	vr-ce:5.25.6	fuzzy	0.876
+vr:5.58.86	vr-ce:5.25.6	fuzzy	0.889
 vr:5.58.87		not-in-ce	0
-vr:5.58.88	vr-ce:5.25.29	fuzzy	0.86
+vr:5.58.88	vr-ce:5.25.29	fuzzy	0.872
 vr:5.58.89		not-in-ce	0
 vr:5.58.90		not-in-ce	0
 vr:5.58.91		not-in-ce	0
@@ -14115,7 +14115,7 @@ vr:5.63.23		not-in-ce	0
 vr:5.63.24		not-in-ce	0
 vr:5.63.25		not-in-ce	0
 vr:5.63.26		not-in-ce	0
-vr:5.63.27	vr-ce:5.61.26	fuzzy	0.959
+vr:5.63.27	vr-ce:5.61.26	fuzzy	0.971
 vr:5.63.28	vr-ce:5.61.27	exact	1.0
 vr:5.63.29		not-in-ce	0
 vr:5.64.1	vr-ce:5.62.1	exact	1.0
@@ -14328,7 +14328,7 @@ vr:6.3.15	vr-ce:6.3.14	fuzzy	0.947
 vr:6.3.16	vr-ce:6.3.15	fuzzy	0.935
 vr:6.3.17	vr-ce:6.3.16	fuzzy	0.988
 vr:6.3.18	vr-ce:6.3.17	fuzzy	0.977
-vr:6.3.19	vr-ce:6.3.18	fuzzy	0.961
+vr:6.3.19	vr-ce:6.3.18	fuzzy	0.974
 vr:6.3.20	vr-ce:6.3.19	fuzzy	0.968
 vr:6.3.21	vr-ce:6.3.20	fuzzy	0.937
 vr:6.3.22	vr-ce:6.3.21	fuzzy	0.952
@@ -14337,7 +14337,7 @@ vr:6.3.24	vr-ce:6.3.23	fuzzy	0.907
 vr:6.3.25	vr-ce:6.3.24	exact	1.0
 vr:6.3.26	vr-ce:6.3.25	fuzzy	0.91
 vr:6.3.27	vr-ce:6.3.26	fuzzy	0.943
-vr:6.3.28	vr-ce:6.3.27	fuzzy	0.859
+vr:6.3.28	vr-ce:6.3.27	fuzzy	0.871
 vr:6.3.29	vr-ce:6.3.28	exact	1.0
 vr:6.3.30		not-in-ce	0
 vr:6.3.31	vr-ce:6.3.30	fuzzy	0.966
@@ -14377,7 +14377,7 @@ vr:6.4.30	vr-ce:6.4.27	fuzzy	0.98
 vr:6.4.31	vr-ce:6.4.28	fuzzy	0.924
 vr:6.4.32	vr-ce:6.4.29	fuzzy	0.962
 vr:6.4.33	vr-ce:6.4.30	fuzzy	0.993
-vr:6.4.34	vr-ce:6.4.31	fuzzy	0.975
+vr:6.4.34	vr-ce:6.4.31	fuzzy	0.988
 vr:6.4.35	vr-ce:6.4.32	fuzzy	0.987
 vr:6.4.36	vr-ce:6.4.33	fuzzy	0.988
 vr:6.4.37	vr-ce:6.4.34	fuzzy	0.988
@@ -14509,7 +14509,7 @@ vr:6.6.15		not-in-ce	0
 vr:6.6.16		not-in-ce	0
 vr:6.6.17		not-in-ce	0
 vr:6.6.18		not-in-ce	0
-vr:6.6.19	vr-ce:6.6.18	fuzzy	0.963
+vr:6.6.19	vr-ce:6.6.18	fuzzy	0.975
 vr:6.7.1	vr-ce:6.7.1	exact	1.0
 vr:6.7.2		not-in-ce	0
 vr:6.7.3	vr-ce:6.7.1	exact	1.0
@@ -14580,7 +14580,7 @@ vr:6.9.16	vr-ce:6.9.16	fuzzy	0.969
 vr:6.9.17	vr-ce:6.9.17	exact	1.0
 vr:6.9.18	vr-ce:6.9.18	exact	1.0
 vr:6.9.19	vr-ce:6.9.19	fuzzy	0.974
-vr:6.9.20	vr-ce:6.9.20	fuzzy	0.951
+vr:6.9.20	vr-ce:6.9.20	fuzzy	0.963
 vr:6.9.21	vr-ce:6.9.21	fuzzy	0.975
 vr:6.9.22	vr-ce:6.9.22	fuzzy	0.992
 vr:6.9.23		not-in-ce	0
@@ -14784,7 +14784,7 @@ vr:6.17.14	vr-ce:6.11.12	exact	1.0
 vr:6.17.15	vr-ce:6.11.13	fuzzy	0.98
 vr:6.17.16	vr-ce:6.11.14	exact	1.0
 vr:6.17.17	vr-ce:6.11.15	exact	1.0
-vr:6.17.18	vr-ce:6.11.16	fuzzy	0.988
+vr:6.17.18	vr-ce:6.11.16	exact	1.0
 vr:6.17.19	vr-ce:6.11.17	fuzzy	0.988
 vr:6.17.20		not-in-ce	0
 vr:6.17.21		not-in-ce	0
@@ -14796,7 +14796,7 @@ vr:6.17.26	vr-ce:6.11.18	exact	1.0
 vr:6.17.27	vr-ce:6.11.19	fuzzy	0.958
 vr:6.17.28		not-in-ce	0
 vr:6.17.29	vr-ce:6.11.20	fuzzy	0.974
-vr:6.17.30	vr-ce:6.11.21	fuzzy	0.987
+vr:6.17.30	vr-ce:6.11.21	exact	1.0
 vr:6.17.31	vr-ce:6.11.22	fuzzy	0.95
 vr:6.17.32	vr-ce:6.11.23	fuzzy	0.988
 vr:6.17.33	vr-ce:6.11.24	fuzzy	0.916
@@ -15099,7 +15099,7 @@ vr:6.24.12		not-in-ce	0
 vr:6.24.13		not-in-ce	0
 vr:6.24.14		not-in-ce	0
 vr:6.24.15		not-in-ce	0
-vr:6.24.16	vr-ce:6.4.14	fuzzy	0.854
+vr:6.24.16	vr-ce:6.4.14	fuzzy	0.865
 vr:6.24.17		not-in-ce	0
 vr:6.24.18		not-in-ce	0
 vr:6.24.19		not-in-ce	0
@@ -15133,10 +15133,10 @@ vr:6.25.1	vr-ce:6.16.1	fuzzy	0.993
 vr:6.25.2	vr-ce:6.16.2	exact	1.0
 vr:6.25.3	vr-ce:6.16.3	fuzzy	0.994
 vr:6.25.4	vr-ce:6.16.4	fuzzy	0.994
-vr:6.25.5	vr-ce:6.16.5	fuzzy	0.981
+vr:6.25.5	vr-ce:6.16.5	fuzzy	0.994
 vr:6.25.6	vr-ce:6.16.6	fuzzy	0.961
 vr:6.25.7	vr-ce:6.16.7	fuzzy	0.975
-vr:6.25.8	vr-ce:6.16.8	fuzzy	0.945
+vr:6.25.8	vr-ce:6.16.8	fuzzy	0.958
 vr:6.25.9	vr-ce:6.16.9	exact	1.0
 vr:6.25.10	vr-ce:6.16.10	fuzzy	0.988
 vr:6.25.11	vr-ce:6.16.11	fuzzy	0.973
@@ -15225,7 +15225,7 @@ vr:6.27.11	vr-ce:6.18.12	fuzzy	0.974
 vr:6.27.12	vr-ce:6.18.13	exact	1.0
 vr:6.27.13	vr-ce:6.18.14	fuzzy	0.993
 vr:6.27.14	vr-ce:6.18.15	fuzzy	0.987
-vr:6.27.15	vr-ce:6.18.16	fuzzy	0.959
+vr:6.27.15	vr-ce:6.18.16	fuzzy	0.971
 vr:6.27.16	vr-ce:6.18.17	fuzzy	0.987
 vr:6.27.17	vr-ce:6.18.18	exact	1.0
 vr:6.27.18	vr-ce:6.18.19	fuzzy	0.967
@@ -15315,7 +15315,7 @@ vr:6.29.9	vr-ce:6.20.7	exact	1.0
 vr:6.29.10	vr-ce:6.20.8	fuzzy	0.969
 vr:6.29.11	vr-ce:6.20.9	fuzzy	0.964
 vr:6.29.12	vr-ce:6.20.10	fuzzy	0.994
-vr:6.29.13	vr-ce:6.20.11	fuzzy	0.938
+vr:6.29.13	vr-ce:6.20.11	fuzzy	0.951
 vr:6.29.14		not-in-ce	0
 vr:6.29.15		not-in-ce	0
 vr:6.29.16	vr-ce:6.20.14	fuzzy	0.961
@@ -15422,14 +15422,14 @@ vr:6.32.5	vr-ce:6.23.5	fuzzy	0.883
 vr:6.32.6	vr-ce:6.23.6	fuzzy	0.993
 vr:6.32.7	vr-ce:6.23.7	fuzzy	0.962
 vr:6.32.8	vr-ce:6.23.8	fuzzy	0.986
-vr:6.32.9	vr-ce:6.23.9	fuzzy	0.966
+vr:6.32.9	vr-ce:6.23.9	fuzzy	0.977
 vr:6.32.10	vr-ce:6.23.10	fuzzy	0.976
 vr:6.32.11	vr-ce:6.23.11	exact	1.0
 vr:6.32.12	vr-ce:6.23.12	fuzzy	0.98
 vr:6.32.13	vr-ce:6.23.13	fuzzy	0.988
 vr:6.32.14	vr-ce:6.23.14	exact	1.0
 vr:6.32.15	vr-ce:6.23.15	fuzzy	0.962
-vr:6.32.16	vr-ce:6.23.16	fuzzy	0.865
+vr:6.32.16	vr-ce:6.23.16	fuzzy	0.878
 vr:6.32.17	vr-ce:6.23.17	fuzzy	0.92
 vr:6.32.18	vr-ce:6.23.18	fuzzy	0.951
 vr:6.32.19	vr-ce:6.23.19	fuzzy	0.97
@@ -15628,7 +15628,7 @@ vr:6.38.4	vr-ce:6.29.4	exact	1.0
 vr:6.38.5	vr-ce:6.29.5	fuzzy	0.982
 vr:6.38.6	vr-ce:6.29.6	fuzzy	0.964
 vr:6.38.7	vr-ce:6.29.7	exact	1.0
-vr:6.38.8	vr-ce:6.29.8	fuzzy	0.961
+vr:6.38.8	vr-ce:6.29.8	fuzzy	0.987
 vr:6.38.9	vr-ce:6.29.9	fuzzy	0.988
 vr:6.38.10	vr-ce:6.29.10	fuzzy	0.925
 vr:6.38.11	vr-ce:6.29.11	fuzzy	0.987
@@ -15793,7 +15793,7 @@ vr:6.41.91	vr-ce:6.31.78	fuzzy	0.981
 vr:6.41.92		not-in-ce	0
 vr:6.41.93	vr-ce:6.31.79	fuzzy	0.988
 vr:6.41.94	vr-ce:6.31.80	fuzzy	0.994
-vr:6.41.95	vr-ce:6.31.81	fuzzy	0.987
+vr:6.41.95	vr-ce:6.31.81	exact	1.0
 vr:6.41.96	vr-ce:6.31.82	fuzzy	0.963
 vr:6.41.97	vr-ce:6.31.83	fuzzy	0.987
 vr:6.41.98	vr-ce:6.31.84	fuzzy	0.975
@@ -16112,7 +16112,7 @@ vr:6.50.11	vr-ce:6.40.11	fuzzy	0.939
 vr:6.50.12	vr-ce:6.40.12	fuzzy	0.982
 vr:6.50.13	vr-ce:6.40.13	fuzzy	0.924
 vr:6.50.14	vr-ce:6.40.14	exact	1.0
-vr:6.50.15	vr-ce:6.40.15	fuzzy	0.988
+vr:6.50.15	vr-ce:6.40.15	exact	1.0
 vr:6.50.16	vr-ce:6.40.16	fuzzy	0.975
 vr:6.50.17	vr-ce:6.40.17	exact	1.0
 vr:6.50.18	vr-ce:6.40.18	exact	1.0
@@ -16136,7 +16136,7 @@ vr:6.50.35	vr-ce:6.40.35	exact	1.0
 vr:6.50.36	vr-ce:6.40.36	fuzzy	0.987
 vr:6.50.37	vr-ce:6.40.37	fuzzy	0.97
 vr:6.50.38	vr-ce:6.40.38	fuzzy	0.927
-vr:6.50.39	vr-ce:6.40.39	fuzzy	0.988
+vr:6.50.39	vr-ce:6.40.39	exact	1.0
 vr:6.50.40	vr-ce:6.40.40	exact	1.0
 vr:6.50.41	vr-ce:6.40.41	fuzzy	0.914
 vr:6.50.42	vr-ce:6.40.42	fuzzy	0.933
@@ -16178,7 +16178,7 @@ vr:6.51.13	vr-ce:6.41.13	fuzzy	0.955
 vr:6.51.14	vr-ce:6.41.14	fuzzy	0.95
 vr:6.51.15	vr-ce:6.41.15	fuzzy	0.983
 vr:6.51.16	vr-ce:6.41.16	fuzzy	0.988
-vr:6.51.17	vr-ce:6.41.17	fuzzy	0.906
+vr:6.51.17	vr-ce:6.41.17	fuzzy	0.918
 vr:6.51.18	vr-ce:6.41.18	fuzzy	0.994
 vr:6.51.19	vr-ce:6.41.19	fuzzy	0.904
 vr:6.51.20	vr-ce:6.41.20	fuzzy	0.987
@@ -16355,7 +16355,7 @@ vr:6.56.13	vr-ce:6.44.13	fuzzy	0.987
 vr:6.56.14	vr-ce:6.44.14	exact	1.0
 vr:6.56.15	vr-ce:6.44.15	fuzzy	0.981
 vr:6.56.16	vr-ce:6.44.16	fuzzy	0.934
-vr:6.56.17	vr-ce:6.44.17	fuzzy	0.943
+vr:6.56.17	vr-ce:6.44.17	fuzzy	0.956
 vr:6.56.18	vr-ce:6.44.18	fuzzy	0.994
 vr:6.56.19	vr-ce:6.44.19	fuzzy	0.981
 vr:6.56.20	vr-ce:6.44.20	exact	1.0
@@ -16372,7 +16372,7 @@ vr:6.56.30	vr-ce:6.44.29	fuzzy	0.986
 vr:6.56.31	vr-ce:6.44.30	fuzzy	0.982
 vr:6.56.32	vr-ce:6.44.31	fuzzy	0.957
 vr:6.56.33	vr-ce:6.44.32	fuzzy	0.989
-vr:6.56.34	vr-ce:6.44.33	fuzzy	0.976
+vr:6.56.34	vr-ce:6.44.33	fuzzy	0.988
 vr:6.56.35	vr-ce:6.44.34	fuzzy	0.987
 vr:6.56.36	vr-ce:6.44.35	fuzzy	0.988
 vr:6.56.37	vr-ce:6.44.36	fuzzy	0.974
@@ -16597,7 +16597,7 @@ vr:6.59.109	vr-ce:6.47.103	exact	1.0
 vr:6.59.110		not-in-ce	0
 vr:6.59.111	vr-ce:6.47.106	fuzzy	0.994
 vr:6.59.112	vr-ce:6.47.104	fuzzy	0.95
-vr:6.59.113	vr-ce:6.47.105	fuzzy	0.982
+vr:6.59.113	vr-ce:6.47.105	fuzzy	0.994
 vr:6.59.114	vr-ce:6.47.108	exact	1.0
 vr:6.59.115	vr-ce:6.47.109	exact	1.0
 vr:6.59.116		not-in-ce	0
@@ -16700,7 +16700,7 @@ vr:6.60.66	vr-ce:6.48.57	fuzzy	0.919
 vr:6.60.67	vr-ce:6.48.58	exact	1.0
 vr:6.60.68	vr-ce:6.48.59	fuzzy	0.974
 vr:6.60.69	vr-ce:6.48.60	fuzzy	0.933
-vr:6.60.70	vr-ce:6.48.61	fuzzy	0.932
+vr:6.60.70	vr-ce:6.48.61	fuzzy	0.944
 vr:6.60.71		not-in-ce	0
 vr:6.60.72		not-in-ce	0
 vr:6.60.73	vr-ce:6.48.63	exact	1.0
@@ -16802,7 +16802,7 @@ vr:6.63.8	vr-ce:6.51.8	fuzzy	0.98
 vr:6.63.9	vr-ce:6.51.9	exact	1.0
 vr:6.63.10	vr-ce:6.51.10	exact	1.0
 vr:6.63.11	vr-ce:6.51.11	fuzzy	0.975
-vr:6.63.12	vr-ce:6.51.12	fuzzy	0.951
+vr:6.63.12	vr-ce:6.51.12	fuzzy	0.963
 vr:6.63.13	vr-ce:6.51.13	fuzzy	0.927
 vr:6.63.14	vr-ce:6.51.14	exact	1.0
 vr:6.63.15	vr-ce:6.51.15	fuzzy	0.982
@@ -16866,12 +16866,12 @@ vr:6.64.15	vr-ce:6.52.15	exact	1.0
 vr:6.64.16	vr-ce:6.52.16	fuzzy	0.947
 vr:6.64.17	vr-ce:6.52.17	fuzzy	0.969
 vr:6.64.18	vr-ce:6.52.18	exact	1.0
-vr:6.64.19	vr-ce:6.52.19	fuzzy	0.968
+vr:6.64.19	vr-ce:6.52.19	fuzzy	0.981
 vr:6.64.20	vr-ce:6.52.20	fuzzy	0.951
 vr:6.64.21	vr-ce:6.52.21	fuzzy	0.949
 vr:6.64.22	vr-ce:6.52.22	fuzzy	0.969
 vr:6.64.23	vr-ce:6.52.23	exact	1.0
-vr:6.64.24	vr-ce:6.52.24	fuzzy	0.935
+vr:6.64.24	vr-ce:6.52.24	fuzzy	0.948
 vr:6.64.25	vr-ce:6.52.25	fuzzy	0.969
 vr:6.64.26	vr-ce:6.52.26	exact	1.0
 vr:6.64.27	vr-ce:6.52.27	fuzzy	0.987
@@ -16881,7 +16881,7 @@ vr:6.64.30		not-in-ce	0
 vr:6.64.31		not-in-ce	0
 vr:6.64.32	vr-ce:6.52.31	fuzzy	0.966
 vr:6.64.33	vr-ce:6.52.32	fuzzy	0.988
-vr:6.64.34	vr-ce:6.52.33	fuzzy	0.952
+vr:6.64.34	vr-ce:6.52.33	fuzzy	0.964
 vr:6.64.35	vr-ce:6.52.34	fuzzy	0.977
 vr:6.64.36	vr-ce:6.52.35	fuzzy	0.933
 vr:6.65.1	vr-ce:6.53.1	exact	1.0
@@ -17028,8 +17028,8 @@ vr:6.67.50		not-in-ce	0
 vr:6.67.51		not-in-ce	0
 vr:6.67.52	vr-ce:6.55.35	fuzzy	0.987
 vr:6.67.53	vr-ce:6.55.36	fuzzy	0.962
-vr:6.67.54	vr-ce:6.55.37	fuzzy	0.989
-vr:6.67.55	vr-ce:6.55.38	fuzzy	0.908
+vr:6.67.54	vr-ce:6.55.37	exact	1.0
+vr:6.67.55	vr-ce:6.55.38	fuzzy	0.92
 vr:6.67.57	vr-ce:6.55.40	fuzzy	0.988
 vr:6.67.58	vr-ce:6.55.41	exact	1.0
 vr:6.67.59	vr-ce:6.55.42	fuzzy	0.959
@@ -17046,7 +17046,7 @@ vr:6.67.69	vr-ce:6.55.50	fuzzy	0.991
 vr:6.67.70	vr-ce:6.55.51	fuzzy	0.973
 vr:6.67.71	vr-ce:6.55.52	fuzzy	0.936
 vr:6.67.72	vr-ce:6.55.53	fuzzy	0.982
-vr:6.67.73	vr-ce:6.55.54	fuzzy	0.962
+vr:6.67.73	vr-ce:6.55.54	fuzzy	0.975
 vr:6.67.74	vr-ce:6.55.55	fuzzy	0.987
 vr:6.67.75	vr-ce:6.55.56	fuzzy	0.982
 vr:6.67.76	vr-ce:6.55.57	fuzzy	0.971
@@ -17144,13 +17144,13 @@ vr:6.67.169	vr-ce:6.55.122	fuzzy	0.938
 vr:6.67.170	vr-ce:6.55.123	fuzzy	0.983
 vr:6.67.171		not-in-ce	0
 vr:6.67.172	vr-ce:6.55.124	fuzzy	0.99
-vr:6.67.173	vr-ce:6.55.125	fuzzy	0.912
+vr:6.67.173	vr-ce:6.55.125	fuzzy	0.921
 vr:6.67.174	vr-ce:6.55.126	fuzzy	0.968
 vr:6.67.175	vr-ce:6.55.127	exact	1.0
 vr:6.67.176		not-in-ce	0
 vr:6.67.177		not-in-ce	0
 vr:6.67.178	vr-ce:6.55.128	fuzzy	0.948
-vr:6.67.179	vr-ce:6.55.129	fuzzy	0.918
+vr:6.67.179	vr-ce:6.55.129	fuzzy	0.927
 vr:6.68.1	vr-ce:6.56.1	fuzzy	0.994
 vr:6.68.2		not-in-ce	0
 vr:6.68.3		not-in-ce	0
@@ -17189,7 +17189,7 @@ vr:6.69.11	vr-ce:6.57.11	fuzzy	0.923
 vr:6.69.12	vr-ce:6.57.12	fuzzy	0.933
 vr:6.69.13		not-in-ce	0
 vr:6.69.14		not-in-ce	0
-vr:6.69.15	vr-ce:6.57.15	fuzzy	0.988
+vr:6.69.15	vr-ce:6.57.15	exact	1.0
 vr:6.69.16		not-in-ce	0
 vr:6.69.17	vr-ce:6.57.17	exact	1.0
 vr:6.69.18	vr-ce:6.57.18	fuzzy	0.994
@@ -17279,7 +17279,7 @@ vr:6.70.5	vr-ce:6.58.5	fuzzy	0.933
 vr:6.70.6	vr-ce:6.58.6	fuzzy	0.987
 vr:6.70.7	vr-ce:6.58.7	fuzzy	0.968
 vr:6.70.8	vr-ce:6.58.8	fuzzy	0.958
-vr:6.70.9	vr-ce:6.58.9	fuzzy	0.919
+vr:6.70.9	vr-ce:6.58.9	fuzzy	0.932
 vr:6.70.10	vr-ce:6.58.10	fuzzy	0.97
 vr:6.70.11	vr-ce:6.58.11	fuzzy	0.981
 vr:6.70.12	vr-ce:6.58.12	fuzzy	0.988
@@ -17366,7 +17366,7 @@ vr:6.71.25	vr-ce:6.59.24	fuzzy	0.981
 vr:6.71.26	vr-ce:6.59.25	fuzzy	0.986
 vr:6.71.27	vr-ce:6.59.26	exact	1.0
 vr:6.71.28	vr-ce:6.59.27	fuzzy	0.975
-vr:6.71.29	vr-ce:6.59.28	fuzzy	0.981
+vr:6.71.29	vr-ce:6.59.28	fuzzy	0.994
 vr:6.71.30	vr-ce:6.59.29	fuzzy	0.947
 vr:6.71.31	vr-ce:6.59.30	fuzzy	0.986
 vr:6.71.32	vr-ce:6.59.31	fuzzy	0.97
@@ -17780,7 +17780,7 @@ vr:6.76.85		not-in-ce	0
 vr:6.76.86	vr-ce:6.63.46	fuzzy	0.987
 vr:6.76.87	vr-ce:6.63.47	fuzzy	0.877
 vr:6.76.88	vr-ce:6.63.48	fuzzy	0.877
-vr:6.76.89	vr-ce:6.63.49	fuzzy	0.987
+vr:6.76.89	vr-ce:6.63.49	exact	1.0
 vr:6.76.90	vr-ce:6.63.50	fuzzy	0.981
 vr:6.76.91		not-in-ce	0
 vr:6.76.92	vr-ce:6.63.51	fuzzy	0.974
@@ -17909,7 +17909,7 @@ vr:6.80.35	vr-ce:6.67.34	fuzzy	0.958
 vr:6.80.36	vr-ce:6.67.35	exact	1.0
 vr:6.80.37	vr-ce:6.67.36	fuzzy	0.952
 vr:6.80.38	vr-ce:6.67.37	exact	1.0
-vr:6.80.39	vr-ce:6.67.38	fuzzy	0.904
+vr:6.80.39	vr-ce:6.67.38	fuzzy	0.916
 vr:6.80.40	vr-ce:6.67.39	fuzzy	0.952
 vr:6.80.41	vr-ce:6.67.40	fuzzy	0.994
 vr:6.80.42	vr-ce:6.67.41	fuzzy	0.981
@@ -17927,7 +17927,7 @@ vr:6.81.10	vr-ce:6.68.10	fuzzy	0.988
 vr:6.81.11		not-in-ce	0
 vr:6.81.12	vr-ce:6.68.12	fuzzy	0.918
 vr:6.81.13	vr-ce:6.68.13	fuzzy	0.988
-vr:6.81.14	vr-ce:6.68.14	fuzzy	0.924
+vr:6.81.14	vr-ce:6.68.14	fuzzy	0.936
 vr:6.81.15	vr-ce:6.68.15	fuzzy	0.993
 vr:6.81.16		not-in-ce	0
 vr:6.81.17		not-in-ce	0
@@ -17979,9 +17979,9 @@ vr:6.82.27	vr-ce:6.69.25	fuzzy	0.969
 vr:6.82.28	vr-ce:6.69.26	fuzzy	0.959
 vr:6.83.1	vr-ce:6.70.1	exact	1.0
 vr:6.83.2	vr-ce:6.70.2	fuzzy	0.949
-vr:6.83.3	vr-ce:6.70.3	fuzzy	0.976
-vr:6.83.4	vr-ce:6.70.4	fuzzy	0.9
-vr:6.83.5	vr-ce:6.70.5	fuzzy	0.97
+vr:6.83.3	vr-ce:6.70.3	fuzzy	0.988
+vr:6.83.4	vr-ce:6.70.4	fuzzy	0.912
+vr:6.83.5	vr-ce:6.70.5	fuzzy	0.982
 vr:6.83.6	vr-ce:6.70.6	fuzzy	0.981
 vr:6.83.7	vr-ce:6.70.7	fuzzy	0.962
 vr:6.83.8	vr-ce:6.70.8	fuzzy	0.962
@@ -17989,11 +17989,11 @@ vr:6.83.9	vr-ce:6.70.9	fuzzy	0.981
 vr:6.83.10	vr-ce:6.70.10	fuzzy	0.975
 vr:6.83.11	vr-ce:6.70.11	fuzzy	0.988
 vr:6.83.12	vr-ce:6.70.12	fuzzy	0.885
-vr:6.83.13	vr-ce:6.70.13	fuzzy	0.965
+vr:6.83.13	vr-ce:6.70.13	fuzzy	0.977
 vr:6.83.14	vr-ce:6.70.14	exact	1.0
 vr:6.83.15	vr-ce:6.70.15	fuzzy	0.988
 vr:6.83.16	vr-ce:6.70.16	fuzzy	0.989
-vr:6.83.17	vr-ce:6.70.17	fuzzy	0.988
+vr:6.83.17	vr-ce:6.70.17	exact	1.0
 vr:6.83.18		not-in-ce	0
 vr:6.83.19		not-in-ce	0
 vr:6.83.20	vr-ce:6.70.19	fuzzy	0.901
@@ -18008,7 +18008,7 @@ vr:6.83.28	vr-ce:6.70.27	fuzzy	0.994
 vr:6.83.29	vr-ce:6.70.28	exact	1.0
 vr:6.83.30	vr-ce:6.70.29	exact	1.0
 vr:6.83.31	vr-ce:6.70.30	fuzzy	0.994
-vr:6.83.32	vr-ce:6.70.31	fuzzy	0.928
+vr:6.83.32	vr-ce:6.70.31	fuzzy	0.939
 vr:6.83.33	vr-ce:6.70.32	fuzzy	0.932
 vr:6.83.34	vr-ce:6.70.33	fuzzy	0.982
 vr:6.83.35	vr-ce:6.70.34	fuzzy	0.95
@@ -18061,10 +18061,10 @@ vr:6.85.15		not-in-ce	0
 vr:6.85.16	vr-ce:6.72.14	fuzzy	0.981
 vr:6.85.17	vr-ce:6.72.15	fuzzy	0.981
 vr:6.85.18	vr-ce:6.72.16	fuzzy	0.994
-vr:6.85.19	vr-ce:6.72.17	fuzzy	0.918
+vr:6.85.19	vr-ce:6.72.17	fuzzy	0.931
 vr:6.85.20	vr-ce:6.72.18	exact	1.0
-vr:6.85.21	vr-ce:6.72.19	fuzzy	0.97
-vr:6.85.22	vr-ce:6.72.20	fuzzy	0.973
+vr:6.85.21	vr-ce:6.72.19	fuzzy	0.982
+vr:6.85.22	vr-ce:6.72.20	fuzzy	0.987
 vr:6.85.23	vr-ce:6.72.21	fuzzy	0.912
 vr:6.85.24	vr-ce:6.72.22	fuzzy	0.934
 vr:6.85.25	vr-ce:6.72.23	fuzzy	0.912
@@ -18103,7 +18103,7 @@ vr:6.86.21	vr-ce:6.73.20	fuzzy	0.871
 vr:6.86.22	vr-ce:6.73.21	exact	1.0
 vr:6.86.23	vr-ce:6.73.22	fuzzy	0.92
 vr:6.86.24	vr-ce:6.73.23	fuzzy	0.987
-vr:6.86.25	vr-ce:6.73.24	fuzzy	0.923
+vr:6.86.25	vr-ce:6.73.24	fuzzy	0.936
 vr:6.86.26	vr-ce:6.73.25	fuzzy	0.987
 vr:6.86.27	vr-ce:6.73.26	fuzzy	0.976
 vr:6.86.28	vr-ce:6.73.27	fuzzy	0.959
@@ -18124,10 +18124,10 @@ vr:6.87.7	vr-ce:6.74.7	fuzzy	0.989
 vr:6.87.8	vr-ce:6.74.8	fuzzy	0.988
 vr:6.87.9	vr-ce:6.74.9	fuzzy	0.988
 vr:6.87.10	vr-ce:6.74.10	fuzzy	0.993
-vr:6.87.11	vr-ce:6.74.11	fuzzy	0.988
+vr:6.87.11	vr-ce:6.74.11	exact	1.0
 vr:6.87.12	vr-ce:6.74.12	fuzzy	0.975
 vr:6.87.13	vr-ce:6.74.13	exact	1.0
-vr:6.87.14	vr-ce:6.74.14	fuzzy	0.952
+vr:6.87.14	vr-ce:6.74.14	fuzzy	0.964
 vr:6.87.15	vr-ce:6.74.15	exact	1.0
 vr:6.87.16		not-in-ce	0
 vr:6.87.17	vr-ce:6.74.16	fuzzy	0.993
@@ -18194,7 +18194,7 @@ vr:6.89.10	vr-ce:6.76.10	fuzzy	0.945
 vr:6.89.11	vr-ce:6.76.11	fuzzy	0.982
 vr:6.89.12	vr-ce:6.76.12	fuzzy	0.976
 vr:6.89.13	vr-ce:6.76.13	fuzzy	0.92
-vr:6.89.14	vr-ce:6.76.14	fuzzy	0.957
+vr:6.89.14	vr-ce:6.76.14	fuzzy	0.969
 vr:6.89.15	vr-ce:6.76.15	fuzzy	0.963
 vr:6.89.16	vr-ce:6.76.16	fuzzy	0.987
 vr:6.89.17	vr-ce:6.76.17	fuzzy	0.896
@@ -18228,7 +18228,7 @@ vr:6.90.2		not-in-ce	0
 vr:6.90.3	vr-ce:6.77.2	fuzzy	0.987
 vr:6.90.4	vr-ce:6.77.3	fuzzy	0.933
 vr:6.90.5	vr-ce:6.77.4	fuzzy	0.987
-vr:6.90.6	vr-ce:6.77.5	fuzzy	0.952
+vr:6.90.6	vr-ce:6.77.5	fuzzy	0.964
 vr:6.90.7	vr-ce:6.77.6	fuzzy	0.974
 vr:6.90.8	vr-ce:6.77.7	fuzzy	0.988
 vr:6.90.9	vr-ce:6.77.8	fuzzy	0.98
@@ -18353,7 +18353,7 @@ vr:6.91.74	vr-ce:6.78.33	fuzzy	0.867
 vr:6.91.75	vr-ce:6.78.34	fuzzy	0.988
 vr:6.91.76	vr-ce:6.78.35	fuzzy	0.902
 vr:6.91.77	vr-ce:6.78.36	exact	1.0
-vr:6.91.78	vr-ce:6.78.37	fuzzy	0.902
+vr:6.91.78	vr-ce:6.78.37	fuzzy	0.915
 vr:6.91.79	vr-ce:6.78.38	fuzzy	0.987
 vr:6.91.80	vr-ce:6.78.39	fuzzy	0.921
 vr:6.91.81	vr-ce:6.78.40	fuzzy	0.982
@@ -18403,7 +18403,7 @@ vr:6.92.27		not-in-ce	0
 vr:6.92.28	vr-ce:6.79.18	fuzzy	0.874
 vr:6.93.1	vr-ce:6.80.1	fuzzy	0.95
 vr:6.93.2	vr-ce:6.80.2	fuzzy	0.98
-vr:6.93.3	vr-ce:6.80.3	fuzzy	0.917
+vr:6.93.3	vr-ce:6.80.3	fuzzy	0.93
 vr:6.93.4		not-in-ce	0
 vr:6.93.5		not-in-ce	0
 vr:6.93.6		not-in-ce	0
@@ -18439,7 +18439,7 @@ vr:6.93.35		not-in-ce	0
 vr:6.93.36		not-in-ce	0
 vr:6.93.37		not-in-ce	0
 vr:6.93.38		not-in-ce	0
-vr:6.93.39	vr-ce:6.80.33	fuzzy	0.917
+vr:6.93.39	vr-ce:6.80.33	fuzzy	0.93
 vr:6.93.40	vr-ce:6.80.34	fuzzy	0.994
 vr:6.93.41	vr-ce:6.80.35	fuzzy	0.917
 vr:6.93.42		not-in-ce	0
@@ -18551,7 +18551,7 @@ vr:6.95.40		not-in-ce	0
 vr:6.95.41	vr-ce:6.82.39	fuzzy	0.856
 vr:6.96.1	vr-ce:6.83.1	fuzzy	0.974
 vr:6.96.2	vr-ce:6.83.2	fuzzy	0.994
-vr:6.96.3	vr-ce:6.83.3	fuzzy	0.988
+vr:6.96.3	vr-ce:6.83.3	exact	1.0
 vr:6.96.4	vr-ce:6.83.4	fuzzy	0.938
 vr:6.96.5	vr-ce:6.83.5	exact	1.0
 vr:6.96.6	vr-ce:6.83.6	exact	1.0
@@ -18560,7 +18560,7 @@ vr:6.96.8	vr-ce:6.83.8	exact	1.0
 vr:6.96.9	vr-ce:6.83.9	exact	1.0
 vr:6.96.10	vr-ce:6.83.10	fuzzy	0.971
 vr:6.96.11	vr-ce:6.83.11	fuzzy	0.994
-vr:6.96.12	vr-ce:6.83.12	fuzzy	0.929
+vr:6.96.12	vr-ce:6.83.12	fuzzy	0.942
 vr:6.96.13		not-in-ce	0
 vr:6.96.14		not-in-ce	0
 vr:6.96.15	vr-ce:6.83.14	fuzzy	0.98
@@ -18571,7 +18571,7 @@ vr:6.96.19	vr-ce:6.83.18	fuzzy	0.994
 vr:6.96.20	vr-ce:6.83.19	fuzzy	0.958
 vr:6.96.21	vr-ce:6.83.20	fuzzy	0.97
 vr:6.96.22	vr-ce:6.83.21	fuzzy	0.994
-vr:6.96.23	vr-ce:6.83.22	fuzzy	0.946
+vr:6.96.23	vr-ce:6.83.22	fuzzy	0.958
 vr:6.96.24	vr-ce:6.83.23	fuzzy	0.943
 vr:6.96.25	vr-ce:6.83.24	fuzzy	0.989
 vr:6.96.26	vr-ce:6.83.25	fuzzy	0.972
@@ -18709,7 +18709,7 @@ vr:6.100.14	vr-ce:6.87.11	exact	1.0
 vr:6.100.15	vr-ce:6.87.12	fuzzy	0.987
 vr:6.100.16	vr-ce:6.87.14	exact	1.0
 vr:6.100.17	vr-ce:6.87.13	fuzzy	0.954
-vr:6.100.18	vr-ce:6.87.15	fuzzy	0.976
+vr:6.100.18	vr-ce:6.87.15	fuzzy	0.988
 vr:6.100.19	vr-ce:6.87.16	exact	1.0
 vr:6.100.20	vr-ce:6.87.17	fuzzy	0.994
 vr:6.100.21	vr-ce:6.87.18	fuzzy	0.936
@@ -18726,7 +18726,7 @@ vr:6.100.31	vr-ce:6.87.28	fuzzy	0.866
 vr:6.100.32	vr-ce:6.87.29	fuzzy	0.908
 vr:6.100.33	vr-ce:6.87.30	exact	1.0
 vr:6.100.34	vr-ce:6.87.31	fuzzy	0.987
-vr:6.100.35	vr-ce:6.87.32	fuzzy	0.933
+vr:6.100.35	vr-ce:6.87.32	fuzzy	0.945
 vr:6.100.36	vr-ce:6.87.33	fuzzy	0.975
 vr:6.100.37		not-in-ce	0
 vr:6.100.38		not-in-ce	0
@@ -18780,7 +18780,7 @@ vr:6.101.34		not-in-ce	0
 vr:6.101.35	vr-ce:6.88.34	exact	1.0
 vr:6.101.36	vr-ce:6.88.35	fuzzy	0.98
 vr:6.101.37	vr-ce:6.88.36	exact	1.0
-vr:6.101.38		not-in-ce	0
+vr:6.101.38	vr-ce:6.88.37	fuzzy	0.855
 vr:6.101.39	vr-ce:6.88.38	exact	1.0
 vr:6.101.40		not-in-ce	0
 vr:6.101.41	vr-ce:6.88.40	fuzzy	0.983
@@ -18806,7 +18806,7 @@ vr:6.101.61		not-in-ce	0
 vr:6.101.62		not-in-ce	0
 vr:6.101.63		not-in-ce	0
 vr:6.102.1		not-in-ce	0
-vr:6.102.2	vr-ce:6.89.1	fuzzy	0.943
+vr:6.102.2	vr-ce:6.89.1	fuzzy	0.956
 vr:6.102.3		not-in-ce	0
 vr:6.102.4	vr-ce:6.89.3	fuzzy	0.969
 vr:6.102.5	vr-ce:6.89.4	exact	1.0
@@ -18898,7 +18898,7 @@ vr:6.104.2		not-in-ce	0
 vr:6.104.3	vr-ce:6.91.3	fuzzy	0.924
 vr:6.104.4	vr-ce:6.91.4	fuzzy	0.924
 vr:6.104.5	vr-ce:6.91.5	fuzzy	0.975
-vr:6.104.6	vr-ce:6.91.6	fuzzy	0.965
+vr:6.104.6	vr-ce:6.91.6	fuzzy	0.977
 vr:6.104.7	vr-ce:6.91.7	fuzzy	0.957
 vr:6.104.8	vr-ce:6.91.8	fuzzy	0.961
 vr:6.104.9	vr-ce:6.91.9	exact	1.0
@@ -18928,12 +18928,12 @@ vr:6.104.32	vr-ce:6.91.30	exact	1.0
 vr:6.105.1	vr-ce:6.92.1	fuzzy	0.935
 vr:6.105.2	vr-ce:6.92.2	fuzzy	0.968
 vr:6.105.3	vr-ce:6.92.3	fuzzy	0.933
-vr:6.105.4	vr-ce:6.92.4	fuzzy	0.987
+vr:6.105.4	vr-ce:6.92.4	exact	1.0
 vr:6.105.5	vr-ce:6.92.5	fuzzy	0.987
 vr:6.105.6	vr-ce:6.92.6	fuzzy	0.987
 vr:6.105.7	vr-ce:6.92.7	fuzzy	0.987
-vr:6.105.8	vr-ce:6.92.8	fuzzy	0.911
-vr:6.105.9	vr-ce:6.92.9	fuzzy	0.929
+vr:6.105.8	vr-ce:6.92.8	fuzzy	0.924
+vr:6.105.9	vr-ce:6.92.9	fuzzy	0.942
 vr:6.105.10	vr-ce:6.92.10	exact	1.0
 vr:6.105.11	vr-ce:6.92.11	exact	1.0
 vr:6.105.12	vr-ce:6.92.12	exact	1.0
@@ -18969,7 +18969,7 @@ vr:6.106.10	vr-ce:6.93.10	fuzzy	0.973
 vr:6.106.11	vr-ce:6.93.11	exact	1.0
 vr:6.106.12	vr-ce:6.93.12	fuzzy	0.946
 vr:6.106.13	vr-ce:6.93.13	exact	1.0
-vr:6.106.14	vr-ce:6.93.14	fuzzy	0.925
+vr:6.106.14	vr-ce:6.93.14	fuzzy	0.938
 vr:6.106.15	vr-ce:6.93.15	fuzzy	0.981
 vr:6.106.16	vr-ce:6.93.16	fuzzy	0.954
 vr:6.106.17	vr-ce:6.93.17	fuzzy	0.994
@@ -19068,7 +19068,7 @@ vr:6.109.18		not-in-ce	0
 vr:6.109.19		not-in-ce	0
 vr:6.109.20		not-in-ce	0
 vr:6.109.21		not-in-ce	0
-vr:6.109.22	vr-ce:6.95.21	fuzzy	0.864
+vr:6.109.22	vr-ce:6.95.21	fuzzy	0.876
 vr:6.109.23	vr-ce:6.95.22	fuzzy	0.925
 vr:6.109.24	vr-ce:6.95.23	fuzzy	0.976
 vr:6.109.25		not-in-ce	0
@@ -19109,7 +19109,7 @@ vr:6.110.30		not-in-ce	0
 vr:6.110.31		not-in-ce	0
 vr:6.110.32		not-in-ce	0
 vr:6.110.33	vr-ce:6.96.27	fuzzy	0.966
-vr:6.110.34	vr-ce:6.96.28	fuzzy	0.972
+vr:6.110.34	vr-ce:6.96.28	fuzzy	0.986
 vr:6.110.35	vr-ce:6.96.29	exact	1.0
 vr:6.110.36		not-in-ce	0
 vr:6.110.37	vr-ce:6.96.30	fuzzy	0.955
@@ -19118,12 +19118,12 @@ vr:6.110.39		not-in-ce	0
 vr:6.111.1	vr-ce:6.97.1	fuzzy	0.909
 vr:6.111.2	vr-ce:6.97.2	fuzzy	0.994
 vr:6.111.3	vr-ce:6.97.3	fuzzy	0.994
-vr:6.111.4	vr-ce:6.97.4	fuzzy	0.964
+vr:6.111.4	vr-ce:6.97.4	fuzzy	0.976
 vr:6.111.5	vr-ce:6.97.5	exact	1.0
 vr:6.111.6	vr-ce:6.97.6	exact	1.0
 vr:6.111.7	vr-ce:6.97.7	exact	1.0
-vr:6.111.8	vr-ce:6.97.8	fuzzy	0.873
-vr:6.111.9	vr-ce:6.97.9	fuzzy	0.924
+vr:6.111.8	vr-ce:6.97.8	fuzzy	0.886
+vr:6.111.9	vr-ce:6.97.9	fuzzy	0.937
 vr:6.111.10	vr-ce:6.97.10	fuzzy	0.987
 vr:6.111.11	vr-ce:6.97.11	fuzzy	0.975
 vr:6.111.12	vr-ce:6.97.12	exact	1.0
@@ -19206,7 +19206,7 @@ vr:6.114.3	vr-ce:6.99.3	exact	1.0
 vr:6.114.4	vr-ce:6.99.4	fuzzy	0.94
 vr:6.114.5	vr-ce:6.99.5	fuzzy	0.954
 vr:6.114.6	vr-ce:6.99.6	exact	1.0
-vr:6.114.7	vr-ce:6.99.7	fuzzy	0.986
+vr:6.114.7	vr-ce:6.99.7	exact	1.0
 vr:6.114.8	vr-ce:6.99.8	fuzzy	0.955
 vr:6.114.9	vr-ce:6.99.11	fuzzy	0.938
 vr:6.114.10	vr-ce:6.99.12	exact	1.0
@@ -19420,7 +19420,7 @@ vr:6.117.11	vr-ce:6.102.10	fuzzy	0.93
 vr:6.117.12	vr-ce:6.102.11	fuzzy	0.942
 vr:6.117.13	vr-ce:6.102.12	fuzzy	0.916
 vr:6.117.14		not-in-ce	0
-vr:6.117.15	vr-ce:6.102.14	fuzzy	0.92
+vr:6.117.15	vr-ce:6.102.14	fuzzy	0.933
 vr:6.117.16	vr-ce:6.102.15	fuzzy	0.966
 vr:6.117.17	vr-ce:6.102.16	exact	1.0
 vr:6.117.18	vr-ce:6.102.17	fuzzy	0.994
@@ -19476,7 +19476,7 @@ vr:6.119.6	vr-ce:6.104.6	fuzzy	0.968
 vr:6.119.7	vr-ce:6.104.7	fuzzy	0.963
 vr:6.119.8	vr-ce:6.104.8	fuzzy	0.962
 vr:6.119.9	vr-ce:6.104.9	fuzzy	0.987
-vr:6.119.10	vr-ce:6.104.10	fuzzy	0.908
+vr:6.119.10	vr-ce:6.104.10	fuzzy	0.921
 vr:6.119.11	vr-ce:6.104.11	fuzzy	0.926
 vr:6.119.12	vr-ce:6.104.12	fuzzy	0.947
 vr:6.119.13	vr-ce:6.104.13	fuzzy	0.962
@@ -19529,7 +19529,7 @@ vr:6.120.23	vr-ce:6.105.20	fuzzy	0.924
 vr:6.120.24	vr-ce:6.105.21	fuzzy	0.98
 vr:6.120.25		not-in-ce	0
 vr:6.120.26	vr-ce:6.105.23	fuzzy	0.964
-vr:6.120.27	vr-ce:6.105.24	fuzzy	0.93
+vr:6.120.27	vr-ce:6.105.24	fuzzy	0.942
 vr:6.120.28	vr-ce:6.105.25	fuzzy	0.947
 vr:6.120.29	vr-ce:6.105.26	fuzzy	0.916
 vr:6.120.30	vr-ce:6.105.27	fuzzy	0.884
@@ -19558,7 +19558,7 @@ vr:6.121.19	vr-ce:6.106.17	fuzzy	0.994
 vr:6.121.20	vr-ce:6.106.18	fuzzy	0.933
 vr:6.121.21	vr-ce:6.106.19	fuzzy	0.93
 vr:6.121.22	vr-ce:6.106.20	fuzzy	0.885
-vr:6.122.1	vr-ce:6.107.1	fuzzy	0.92
+vr:6.122.1	vr-ce:6.107.1	fuzzy	0.933
 vr:6.122.2	vr-ce:6.107.2	fuzzy	0.955
 vr:6.122.3	vr-ce:6.107.3	exact	1.0
 vr:6.122.4	vr-ce:6.107.4	fuzzy	0.994
@@ -19570,14 +19570,14 @@ vr:6.122.9		not-in-ce	0
 vr:6.122.10	vr-ce:6.107.10	fuzzy	0.976
 vr:6.122.11	vr-ce:6.107.11	fuzzy	0.981
 vr:6.122.12	vr-ce:6.107.12	fuzzy	0.968
-vr:6.122.13	vr-ce:6.107.13	fuzzy	0.955
+vr:6.122.13	vr-ce:6.107.13	fuzzy	0.968
 vr:6.122.14		not-in-ce	0
 vr:6.122.15	vr-ce:6.107.14	exact	1.0
 vr:6.122.16	vr-ce:6.107.15	fuzzy	0.994
 vr:6.122.17	vr-ce:6.107.16	fuzzy	0.934
 vr:6.122.18	vr-ce:6.107.17	fuzzy	0.994
 vr:6.122.19	vr-ce:6.107.18	fuzzy	0.994
-vr:6.122.20	vr-ce:6.107.19	fuzzy	0.889
+vr:6.122.20	vr-ce:6.107.19	fuzzy	0.901
 vr:6.122.21	vr-ce:6.107.20	exact	1.0
 vr:6.122.22	vr-ce:6.107.21	fuzzy	0.974
 vr:6.122.23	vr-ce:6.107.22	fuzzy	0.861
@@ -19611,7 +19611,7 @@ vr:6.123.11	vr-ce:6.108.9	fuzzy	0.939
 vr:6.123.12		not-in-ce	0
 vr:6.123.13		not-in-ce	0
 vr:6.123.14		not-in-ce	0
-vr:6.123.15	vr-ce:6.108.11	fuzzy	0.988
+vr:6.123.15	vr-ce:6.108.11	exact	1.0
 vr:6.123.16	vr-ce:6.108.12	exact	1.0
 vr:6.123.17		not-in-ce	0
 vr:6.123.18		not-in-ce	0
@@ -19627,7 +19627,7 @@ vr:6.124.3	vr-ce:6.109.3	fuzzy	0.988
 vr:6.124.4	vr-ce:6.109.4	fuzzy	0.994
 vr:6.124.5	vr-ce:6.109.5	fuzzy	0.947
 vr:6.124.6	vr-ce:6.109.6	fuzzy	0.988
-vr:6.124.7	vr-ce:6.109.7	fuzzy	0.877
+vr:6.124.7	vr-ce:6.109.7	fuzzy	0.889
 vr:6.124.8	vr-ce:6.109.8	exact	1.0
 vr:6.124.9	vr-ce:6.109.9	fuzzy	0.924
 vr:6.124.10		not-in-ce	0
@@ -19636,13 +19636,13 @@ vr:6.124.12	vr-ce:6.109.11	fuzzy	0.987
 vr:6.124.13	vr-ce:6.109.12	fuzzy	0.938
 vr:6.124.14		not-in-ce	0
 vr:6.124.15	vr-ce:6.109.14	fuzzy	0.961
-vr:6.124.16	vr-ce:6.109.15	fuzzy	0.954
-vr:6.124.17	vr-ce:6.109.16	fuzzy	0.867
+vr:6.124.16	vr-ce:6.109.15	fuzzy	0.967
+vr:6.124.17	vr-ce:6.109.16	fuzzy	0.88
 vr:6.124.18	vr-ce:6.109.17	exact	1.0
 vr:6.124.19	vr-ce:6.109.18	exact	1.0
 vr:6.124.20	vr-ce:6.109.19	fuzzy	0.889
 vr:6.124.21	vr-ce:6.109.21	fuzzy	0.896
-vr:6.124.22	vr-ce:6.109.20	fuzzy	0.904
+vr:6.124.22	vr-ce:6.109.20	fuzzy	0.917
 vr:6.124.23		not-in-ce	0
 vr:6.124.24	vr-ce:6.109.22	exact	1.0
 vr:6.124.25	vr-ce:6.109.23	fuzzy	0.983
@@ -19651,13 +19651,13 @@ vr:6.124.27	vr-ce:6.109.25	fuzzy	0.91
 vr:6.124.28	vr-ce:6.109.26	fuzzy	0.964
 vr:6.124.29	vr-ce:6.109.27	exact	1.0
 vr:6.124.30		not-in-ce	0
-vr:6.125.1	vr-ce:6.110.1	fuzzy	0.911
+vr:6.125.1	vr-ce:6.110.1	fuzzy	0.924
 vr:6.125.2	vr-ce:6.110.2	fuzzy	0.994
 vr:6.125.3	vr-ce:6.110.3	exact	1.0
 vr:6.125.4		not-in-ce	0
 vr:6.125.5	vr-ce:6.110.5	fuzzy	0.919
 vr:6.125.6		not-in-ce	0
-vr:6.125.7	vr-ce:6.110.6	fuzzy	0.947
+vr:6.125.7	vr-ce:6.110.6	fuzzy	0.96
 vr:6.125.8		not-in-ce	0
 vr:6.125.9		not-in-ce	0
 vr:6.125.10	vr-ce:6.110.8	fuzzy	0.956
@@ -19765,7 +19765,7 @@ vr:6.128.4	vr-ce:6.113.4	fuzzy	0.973
 vr:6.128.5	vr-ce:6.113.5	fuzzy	0.974
 vr:6.128.6	vr-ce:6.113.6	exact	1.0
 vr:6.128.7	vr-ce:6.113.7	exact	1.0
-vr:6.128.8	vr-ce:6.113.8	fuzzy	0.986
+vr:6.128.8	vr-ce:6.113.8	exact	1.0
 vr:6.128.9	vr-ce:6.113.9	exact	1.0
 vr:6.128.10	vr-ce:6.113.10	fuzzy	0.986
 vr:6.128.11	vr-ce:6.113.11	fuzzy	0.993
@@ -19920,8 +19920,8 @@ vr:6.130.61		not-in-ce	0
 vr:6.130.62		not-in-ce	0
 vr:6.131.1	vr-ce:6.116.1	fuzzy	0.963
 vr:6.131.2	vr-ce:6.116.2	exact	1.0
-vr:6.131.3	vr-ce:6.116.3	fuzzy	0.98
-vr:6.131.4	vr-ce:6.116.4	fuzzy	0.963
+vr:6.131.3	vr-ce:6.116.3	fuzzy	0.993
+vr:6.131.4	vr-ce:6.116.4	fuzzy	0.975
 vr:6.131.5	vr-ce:6.116.5	fuzzy	0.959
 vr:6.131.6	vr-ce:6.116.6	fuzzy	0.948
 vr:6.131.7	vr-ce:6.116.7	fuzzy	0.925
@@ -19937,7 +19937,7 @@ vr:6.131.16	vr-ce:6.116.16	fuzzy	0.994
 vr:6.131.17	vr-ce:6.116.17	fuzzy	0.987
 vr:6.131.18	vr-ce:6.116.18	fuzzy	0.955
 vr:6.131.19	vr-ce:6.116.19	fuzzy	0.988
-vr:6.131.20	vr-ce:6.116.20	fuzzy	0.893
+vr:6.131.20	vr-ce:6.116.20	fuzzy	0.906
 vr:6.131.21		not-in-ce	0
 vr:6.131.22		not-in-ce	0
 vr:6.131.23	vr-ce:6.116.21	fuzzy	0.974
@@ -20162,7 +20162,7 @@ vr:7.4.3		not-in-ce	0
 vr:7.4.4	vr-ce:7.4.4	exact	1.0
 vr:7.4.5	vr-ce:7.4.5	exact	1.0
 vr:7.4.6		not-in-ce	0
-vr:7.4.7	vr-ce:7.4.7	fuzzy	0.949
+vr:7.4.7	vr-ce:7.4.7	fuzzy	0.962
 vr:7.4.8	vr-ce:7.4.8	fuzzy	0.892
 vr:7.4.9	vr-ce:7.4.9	fuzzy	0.988
 vr:7.4.10	vr-ce:7.4.10	exact	1.0
@@ -20333,7 +20333,7 @@ vr:7.7.24	vr-ce:7.7.23	fuzzy	0.988
 vr:7.7.25	vr-ce:7.7.24	fuzzy	0.978
 vr:7.7.26		not-in-ce	0
 vr:7.7.27		not-in-ce	0
-vr:7.7.28	vr-ce:7.7.25	fuzzy	0.903
+vr:7.7.28	vr-ce:7.7.25	fuzzy	0.916
 vr:7.7.29	vr-ce:7.7.26	fuzzy	0.994
 vr:7.7.30	vr-ce:7.7.27	fuzzy	0.951
 vr:7.7.31		not-in-ce	0
@@ -20343,7 +20343,7 @@ vr:7.7.34	vr-ce:7.7.30	fuzzy	0.92
 vr:7.7.35	vr-ce:7.7.31	fuzzy	0.928
 vr:7.7.36		not-in-ce	0
 vr:7.7.37	vr-ce:7.7.33	exact	1.0
-vr:7.7.38	vr-ce:7.7.34	fuzzy	0.887
+vr:7.7.38	vr-ce:7.7.34	fuzzy	0.901
 vr:7.7.39	vr-ce:7.7.35	exact	1.0
 vr:7.7.40	vr-ce:7.7.36	fuzzy	0.953
 vr:7.7.41		not-in-ce	0
@@ -20351,7 +20351,7 @@ vr:7.7.42		not-in-ce	0
 vr:7.7.43	vr-ce:7.7.38	exact	1.0
 vr:7.7.44	vr-ce:7.7.39	fuzzy	0.987
 vr:7.7.45	vr-ce:7.7.40	fuzzy	0.969
-vr:7.7.46	vr-ce:7.7.41	fuzzy	0.942
+vr:7.7.46	vr-ce:7.7.41	fuzzy	0.955
 vr:7.7.47	vr-ce:7.7.42	fuzzy	0.921
 vr:7.7.48	vr-ce:7.7.48	exact	1.0
 vr:7.7.49	vr-ce:7.7.49	fuzzy	0.975
@@ -20362,7 +20362,7 @@ vr:7.7.53	vr-ce:7.7.46	fuzzy	0.913
 vr:7.7.54	vr-ce:7.7.47	fuzzy	0.916
 vr:7.7.55	vr-ce:7.7.50	fuzzy	0.918
 vr:7.8.1	vr-ce:7.8.1	fuzzy	0.942
-vr:7.8.2	vr-ce:7.8.2	fuzzy	0.93
+vr:7.8.2	vr-ce:7.8.2	fuzzy	0.943
 vr:7.8.3	vr-ce:7.8.3	fuzzy	0.897
 vr:7.8.4	vr-ce:7.8.4	fuzzy	0.957
 vr:7.8.5	vr-ce:7.8.5	exact	1.0
@@ -20378,7 +20378,7 @@ vr:7.8.14	vr-ce:7.8.13	fuzzy	0.988
 vr:7.8.15	vr-ce:7.8.14	fuzzy	0.965
 vr:7.8.16	vr-ce:7.8.15	exact	1.0
 vr:7.8.17	vr-ce:7.8.16	fuzzy	0.956
-vr:7.8.18	vr-ce:7.8.17	fuzzy	0.988
+vr:7.8.18	vr-ce:7.8.17	exact	1.0
 vr:7.8.19	vr-ce:7.8.18	exact	1.0
 vr:7.8.20	vr-ce:7.8.19	exact	1.0
 vr:7.8.21	vr-ce:7.8.20	fuzzy	0.958
@@ -20485,7 +20485,7 @@ vr:7.10.44	vr-ce:7.10.38	exact	1.0
 vr:7.10.45	vr-ce:7.10.39	exact	1.0
 vr:7.10.46		not-in-ce	0
 vr:7.10.47		not-in-ce	0
-vr:7.10.48	vr-ce:7.10.41	fuzzy	0.97
+vr:7.10.48	vr-ce:7.10.41	fuzzy	0.982
 vr:7.10.49		not-in-ce	0
 vr:7.11.1	vr-ce:7.11.1	fuzzy	0.963
 vr:7.11.2	vr-ce:7.11.2	exact	1.0
@@ -20526,9 +20526,9 @@ vr:7.11.36		not-in-ce	0
 vr:7.11.37	vr-ce:7.11.30	fuzzy	0.893
 vr:7.11.38	vr-ce:7.11.31	fuzzy	0.969
 vr:7.11.39	vr-ce:7.11.32	fuzzy	0.957
-vr:7.11.40	vr-ce:7.11.33	fuzzy	0.962
+vr:7.11.40	vr-ce:7.11.33	fuzzy	0.974
 vr:7.11.41	vr-ce:7.11.34	fuzzy	0.963
-vr:7.11.42	vr-ce:7.11.35	fuzzy	0.931
+vr:7.11.42	vr-ce:7.11.35	fuzzy	0.943
 vr:7.11.43		not-in-ce	0
 vr:7.11.44		not-in-ce	0
 vr:7.11.45	vr-ce:7.11.36	fuzzy	0.967
@@ -20545,7 +20545,7 @@ vr:7.12.3		not-in-ce	0
 vr:7.12.4		not-in-ce	0
 vr:7.12.5	vr-ce:7.12.5	fuzzy	0.994
 vr:7.12.6	vr-ce:7.12.6	exact	1.0
-vr:7.12.7		not-in-ce	0
+vr:7.12.7	vr-ce:7.12.7	fuzzy	0.857
 vr:7.12.8		not-in-ce	0
 vr:7.12.9		not-in-ce	0
 vr:7.12.10		not-in-ce	0
@@ -20585,11 +20585,11 @@ vr:7.13.11	vr-ce:7.13.11	exact	1.0
 vr:7.13.12	vr-ce:7.13.12	exact	1.0
 vr:7.13.13	vr-ce:7.13.13	exact	1.0
 vr:7.13.14	vr-ce:7.13.14	fuzzy	0.883
-vr:7.13.15		not-in-ce	0
+vr:7.13.15	vr-ce:7.13.15	fuzzy	0.852
 vr:7.13.16		not-in-ce	0
 vr:7.13.17	vr-ce:7.13.17	fuzzy	0.948
 vr:7.13.18	vr-ce:7.13.18	exact	1.0
-vr:7.13.19	vr-ce:7.13.19	fuzzy	0.901
+vr:7.13.19	vr-ce:7.13.19	fuzzy	0.914
 vr:7.13.20	vr-ce:7.13.20	fuzzy	0.981
 vr:7.13.21	vr-ce:7.13.21	fuzzy	0.994
 vr:7.13.22	vr-ce:7.13.22	fuzzy	0.957
@@ -20768,7 +20768,7 @@ vr:7.17.27		not-in-ce	0
 vr:7.17.28		not-in-ce	0
 vr:7.17.29		not-in-ce	0
 vr:7.17.30	vr-ce:7.17.24	fuzzy	0.907
-vr:7.17.31	vr-ce:7.17.25	fuzzy	0.85
+vr:7.17.31	vr-ce:7.17.25	fuzzy	0.862
 vr:7.17.32		not-in-ce	0
 vr:7.17.33	vr-ce:7.17.27	fuzzy	0.939
 vr:7.17.34	vr-ce:7.17.28	fuzzy	0.896
@@ -20803,7 +20803,7 @@ vr:7.18.19		not-in-ce	0
 vr:7.18.20	vr-ce:7.18.17	fuzzy	0.863
 vr:7.18.21	vr-ce:7.18.18	exact	1.0
 vr:7.18.22	vr-ce:7.18.19	fuzzy	0.963
-vr:7.18.23	vr-ce:7.18.20	fuzzy	0.857
+vr:7.18.23	vr-ce:7.18.20	fuzzy	0.87
 vr:7.18.24		not-in-ce	0
 vr:7.18.25	vr-ce:7.18.22	fuzzy	0.909
 vr:7.18.26	vr-ce:7.18.23	fuzzy	0.964
@@ -20957,13 +20957,13 @@ vr:7.22.27		not-in-ce	0
 vr:7.22.28		not-in-ce	0
 vr:7.22.29	vr-ce:7.22.24	fuzzy	0.91
 vr:7.22.30		not-in-ce	0
-vr:7.22.31		not-in-ce	0
+vr:7.22.31	vr-ce:7.22.26	fuzzy	0.852
 vr:7.22.32	vr-ce:7.22.27	fuzzy	0.981
 vr:7.22.33	vr-ce:7.22.28	fuzzy	0.909
 vr:7.22.34		not-in-ce	0
 vr:7.22.35		not-in-ce	0
 vr:7.22.36		not-in-ce	0
-vr:7.22.37	vr-ce:7.22.32	fuzzy	0.911
+vr:7.22.37	vr-ce:7.22.32	fuzzy	0.924
 vr:7.22.38		not-in-ce	0
 vr:7.22.39	vr-ce:7.22.34	fuzzy	0.875
 vr:7.22.40		not-in-ce	0
@@ -20988,7 +20988,7 @@ vr:7.23.8		not-in-ce	0
 vr:7.23.9	vr-ce:7.23.7	exact	1.0
 vr:7.23.10	vr-ce:7.23.8	exact	1.0
 vr:7.23.11	vr-ce:7.23.9	exact	1.0
-vr:7.23.12		not-in-ce	0
+vr:7.23.12	vr-ce:7.23.10	fuzzy	0.861
 vr:7.23.13	vr-ce:7.23.11	fuzzy	0.952
 vr:7.23.14	vr-ce:7.23.12	exact	1.0
 vr:7.23.15	vr-ce:7.23.13	fuzzy	0.892
@@ -21070,13 +21070,13 @@ vr:7.24.36	vr-ce:7.24.29	fuzzy	0.943
 vr:7.24.37		not-in-ce	0
 vr:7.24.38	vr-ce:7.24.31	fuzzy	0.976
 vr:7.24.39		not-in-ce	0
-vr:7.24.40	vr-ce:7.24.33	fuzzy	0.882
+vr:7.24.40	vr-ce:7.24.33	fuzzy	0.895
 vr:7.24.41		not-in-ce	0
 vr:7.24.42	vr-ce:7.24.35	fuzzy	0.947
 vr:7.25.1	vr-ce:7.25.1	fuzzy	0.976
 vr:7.25.2		not-in-ce	0
 vr:7.25.3	vr-ce:7.25.3	fuzzy	0.855
-vr:7.25.4	vr-ce:7.25.4	fuzzy	0.919
+vr:7.25.4	vr-ce:7.25.4	fuzzy	0.932
 vr:7.25.5		not-in-ce	0
 vr:7.25.6	vr-ce:7.25.6	fuzzy	0.933
 vr:7.25.7	vr-ce:7.25.7	fuzzy	0.949
@@ -21084,7 +21084,7 @@ vr:7.25.8	vr-ce:7.25.8	fuzzy	0.987
 vr:7.25.9	vr-ce:7.25.9	exact	1.0
 vr:7.25.10	vr-ce:7.25.10	exact	1.0
 vr:7.25.11	vr-ce:7.25.11	fuzzy	0.947
-vr:7.25.12	vr-ce:7.25.12	fuzzy	0.912
+vr:7.25.12	vr-ce:7.25.12	fuzzy	0.925
 vr:7.25.13	vr-ce:7.25.13	fuzzy	0.881
 vr:7.25.14	vr-ce:7.25.14	fuzzy	0.981
 vr:7.25.15		not-in-ce	0
@@ -21137,7 +21137,7 @@ vr:7.26.9	vr-ce:7.26.4	fuzzy	0.974
 vr:7.26.10	vr-ce:7.26.5	exact	1.0
 vr:7.26.11	vr-ce:7.26.6	exact	1.0
 vr:7.26.12	vr-ce:7.26.7	fuzzy	0.922
-vr:7.26.13	vr-ce:7.26.8	fuzzy	0.922
+vr:7.26.13	vr-ce:7.26.8	fuzzy	0.935
 vr:7.26.14		not-in-ce	0
 vr:7.26.15		not-in-ce	0
 vr:7.26.16		not-in-ce	0
@@ -21162,7 +21162,7 @@ vr:7.26.34	vr-ce:7.26.25	exact	1.0
 vr:7.26.35	vr-ce:7.26.26	fuzzy	0.974
 vr:7.26.36		not-in-ce	0
 vr:7.26.37		not-in-ce	0
-vr:7.26.38	vr-ce:7.26.28	fuzzy	0.888
+vr:7.26.38	vr-ce:7.26.28	fuzzy	0.899
 vr:7.26.39	vr-ce:7.26.29	fuzzy	0.922
 vr:7.26.40		not-in-ce	0
 vr:7.26.41		not-in-ce	0
@@ -21212,7 +21212,7 @@ vr:7.27.23	vr-ce:7.27.20	exact	1.0
 vr:7.27.24		not-in-ce	0
 vr:7.27.25		not-in-ce	0
 vr:7.27.26		not-in-ce	0
-vr:7.27.27	vr-ce:7.27.22	fuzzy	0.866
+vr:7.27.27	vr-ce:7.27.22	fuzzy	0.879
 vr:7.27.28	vr-ce:7.27.23	exact	1.0
 vr:7.27.29		not-in-ce	0
 vr:7.27.30		not-in-ce	0
@@ -21224,9 +21224,9 @@ vr:7.27.35		not-in-ce	0
 vr:7.27.36	vr-ce:7.27.28	fuzzy	0.952
 vr:7.27.37	vr-ce:7.27.29	fuzzy	0.905
 vr:7.27.38		not-in-ce	0
-vr:7.27.39	vr-ce:7.27.31	fuzzy	0.85
+vr:7.27.39	vr-ce:7.27.31	fuzzy	0.863
 vr:7.27.40		not-in-ce	0
-vr:7.27.41	vr-ce:7.27.33	fuzzy	0.873
+vr:7.27.41	vr-ce:7.27.33	fuzzy	0.885
 vr:7.27.42		not-in-ce	0
 vr:7.27.43	vr-ce:7.27.35	fuzzy	0.954
 vr:7.27.44		not-in-ce	0
@@ -21236,7 +21236,7 @@ vr:7.27.47		not-in-ce	0
 vr:7.27.48		not-in-ce	0
 vr:7.27.49		not-in-ce	0
 vr:7.27.50		not-in-ce	0
-vr:7.28.1		not-in-ce	0
+vr:7.28.1	vr-ce:7.28.1	fuzzy	0.852
 vr:7.28.2	vr-ce:7.28.2	fuzzy	0.883
 vr:7.28.3	vr-ce:7.28.3	fuzzy	0.987
 vr:7.28.4	vr-ce:7.28.4	fuzzy	0.861
@@ -21244,7 +21244,7 @@ vr:7.28.5		not-in-ce	0
 vr:7.28.6	vr-ce:7.28.6	fuzzy	0.909
 vr:7.28.7	vr-ce:7.28.7	fuzzy	0.941
 vr:7.28.8	vr-ce:7.28.8	fuzzy	0.904
-vr:7.28.9	vr-ce:7.28.9	fuzzy	0.883
+vr:7.28.9	vr-ce:7.28.9	fuzzy	0.896
 vr:7.28.10	vr-ce:7.28.10	fuzzy	0.966
 vr:7.28.11		not-in-ce	0
 vr:7.28.12		not-in-ce	0
@@ -21266,7 +21266,7 @@ vr:7.28.27	vr-ce:7.28.25	fuzzy	0.988
 vr:7.28.28	vr-ce:7.28.26	exact	1.0
 vr:7.28.29	vr-ce:7.28.27	exact	1.0
 vr:7.28.30	vr-ce:7.28.28	fuzzy	0.944
-vr:7.28.31	vr-ce:7.28.29	fuzzy	0.867
+vr:7.28.31	vr-ce:7.28.29	fuzzy	0.88
 vr:7.28.32	vr-ce:7.28.30	fuzzy	0.982
 vr:7.28.33	vr-ce:7.28.31	fuzzy	0.958
 vr:7.28.34	vr-ce:7.28.32	exact	1.0
@@ -21328,7 +21328,7 @@ vr:7.29.40	vr-ce:7.29.38	fuzzy	0.891
 vr:7.29.41		not-in-ce	0
 vr:7.29.42	vr-ce:7.29.40	fuzzy	0.892
 vr:7.30.1	vr-ce:7.30.1	fuzzy	0.954
-vr:7.30.2	vr-ce:7.30.2	fuzzy	0.932
+vr:7.30.2	vr-ce:7.30.2	fuzzy	0.944
 vr:7.30.3	vr-ce:7.30.3	fuzzy	0.947
 vr:7.30.4	vr-ce:7.30.4	exact	1.0
 vr:7.30.5		not-in-ce	0
@@ -21373,7 +21373,7 @@ vr:7.30.43		not-in-ce	0
 vr:7.30.44		not-in-ce	0
 vr:7.30.45		not-in-ce	0
 vr:7.30.46		not-in-ce	0
-vr:7.30.47	vr-ce:7.30.38	fuzzy	0.95
+vr:7.30.47	vr-ce:7.30.38	fuzzy	0.963
 vr:7.30.48	vr-ce:7.30.39	fuzzy	0.951
 vr:7.30.49	vr-ce:7.30.40	fuzzy	0.973
 vr:7.30.50	vr-ce:7.30.41	fuzzy	0.976
@@ -21415,7 +21415,7 @@ vr:7.31.30	vr-ce:7.31.27	fuzzy	0.957
 vr:7.31.31	vr-ce:7.31.28	exact	1.0
 vr:7.31.32		not-in-ce	0
 vr:7.31.33	vr-ce:7.31.31	fuzzy	0.892
-vr:7.31.34	vr-ce:7.31.32	fuzzy	0.898
+vr:7.31.34	vr-ce:7.31.32	fuzzy	0.912
 vr:7.31.35	vr-ce:7.31.33	fuzzy	0.969
 vr:7.31.36	vr-ce:7.31.34	fuzzy	0.927
 vr:7.31.37	vr-ce:7.31.35	fuzzy	0.912
@@ -21434,13 +21434,13 @@ vr:7.32.6	vr-ce:7.32.6	exact	1.0
 vr:7.32.7	vr-ce:7.32.7	fuzzy	0.947
 vr:7.32.8	vr-ce:7.32.8	fuzzy	0.981
 vr:7.32.9	vr-ce:7.32.9	fuzzy	0.988
-vr:7.32.10	vr-ce:7.32.10	fuzzy	0.925
+vr:7.32.10	vr-ce:7.32.10	fuzzy	0.938
 vr:7.32.11	vr-ce:7.32.11	fuzzy	0.987
 vr:7.32.12	vr-ce:7.32.12	fuzzy	0.958
 vr:7.32.13	vr-ce:7.32.13	fuzzy	0.935
 vr:7.32.14	vr-ce:7.32.14	fuzzy	0.908
 vr:7.32.15	vr-ce:7.32.15	exact	1.0
-vr:7.32.16	vr-ce:7.32.16	fuzzy	0.946
+vr:7.32.16	vr-ce:7.32.16	fuzzy	0.959
 vr:7.32.17	vr-ce:7.32.17	fuzzy	0.987
 vr:7.32.18	vr-ce:7.32.18	exact	1.0
 vr:7.32.19	vr-ce:7.32.19	fuzzy	0.986
@@ -21490,7 +21490,7 @@ vr:7.32.62	vr-ce:7.32.61	exact	1.0
 vr:7.32.63	vr-ce:7.32.62	fuzzy	0.955
 vr:7.32.64	vr-ce:7.32.63	fuzzy	0.98
 vr:7.32.65	vr-ce:7.32.64	exact	1.0
-vr:7.32.66	vr-ce:7.32.65	fuzzy	0.913
+vr:7.32.66	vr-ce:7.32.65	fuzzy	0.926
 vr:7.32.67	vr-ce:7.32.66	fuzzy	0.971
 vr:7.32.68	vr-ce:7.32.67	fuzzy	0.859
 vr:7.32.69	vr-ce:7.32.68	fuzzy	0.948
@@ -21498,7 +21498,7 @@ vr:7.32.70	vr-ce:7.32.69	fuzzy	0.948
 vr:7.32.71	vr-ce:7.32.70	exact	1.0
 vr:7.32.72	vr-ce:7.32.71	fuzzy	0.987
 vr:7.32.73	vr-ce:7.32.72	fuzzy	0.992
-vr:7.33.1	vr-ce:7.33.1	fuzzy	0.932
+vr:7.33.1	vr-ce:7.33.1	fuzzy	0.944
 vr:7.33.2	vr-ce:7.33.2	fuzzy	0.974
 vr:7.33.3	vr-ce:7.33.3	fuzzy	0.975
 vr:7.33.4	vr-ce:7.33.4	fuzzy	0.961
@@ -21511,7 +21511,7 @@ vr:7.33.10	vr-ce:7.33.10	fuzzy	0.904
 vr:7.33.11		not-in-ce	0
 vr:7.33.12	vr-ce:7.33.12	fuzzy	0.987
 vr:7.33.13	vr-ce:7.33.13	fuzzy	0.922
-vr:7.33.14	vr-ce:7.33.14	fuzzy	0.903
+vr:7.33.14	vr-ce:7.33.14	fuzzy	0.916
 vr:7.33.15	vr-ce:7.33.15	fuzzy	0.898
 vr:7.33.16	vr-ce:7.33.16	fuzzy	0.944
 vr:7.33.17	vr-ce:7.33.17	fuzzy	0.894
@@ -21551,7 +21551,7 @@ vr:7.34.27	vr-ce:7.34.26	fuzzy	0.981
 vr:7.34.28	vr-ce:7.34.27	fuzzy	0.906
 vr:7.34.29	vr-ce:7.34.28	fuzzy	0.956
 vr:7.34.30		not-in-ce	0
-vr:7.34.31	vr-ce:7.34.29	fuzzy	0.899
+vr:7.34.31	vr-ce:7.34.29	fuzzy	0.913
 vr:7.34.32	vr-ce:7.34.30	fuzzy	0.957
 vr:7.34.33	vr-ce:7.34.31	exact	1.0
 vr:7.34.34	vr-ce:7.34.32	fuzzy	0.935
@@ -21606,8 +21606,8 @@ vr:7.35.36	vr-ce:7.35.36	fuzzy	0.963
 vr:7.35.37	vr-ce:7.35.37	fuzzy	0.982
 vr:7.35.38	vr-ce:7.35.38	exact	1.0
 vr:7.35.39	vr-ce:7.35.39	fuzzy	0.947
-vr:7.35.40	vr-ce:7.35.40	fuzzy	0.949
-vr:7.35.41		not-in-ce	0
+vr:7.35.40	vr-ce:7.35.40	fuzzy	0.962
+vr:7.35.41	vr-ce:7.35.41	fuzzy	0.861
 vr:7.35.42	vr-ce:7.35.42	fuzzy	0.987
 vr:7.35.43	vr-ce:7.35.43	fuzzy	0.894
 vr:7.35.44	vr-ce:7.35.44	fuzzy	0.947
@@ -21641,7 +21641,7 @@ vr:7.36.6	vr-ce:7.36.6	fuzzy	0.899
 vr:7.36.7	vr-ce:7.36.7	fuzzy	0.981
 vr:7.36.8		not-in-ce	0
 vr:7.36.9	vr-ce:7.36.9	fuzzy	0.885
-vr:7.36.10	vr-ce:7.36.10	fuzzy	0.924
+vr:7.36.10	vr-ce:7.36.10	fuzzy	0.937
 vr:7.36.11	vr-ce:7.36.11	fuzzy	0.954
 vr:7.36.12	vr-ce:7.36.12	fuzzy	0.896
 vr:7.36.13	vr-ce:7.36.13	fuzzy	0.987
@@ -21789,7 +21789,7 @@ vr:7.40.4	vr-ce:7.39.4	fuzzy	0.943
 vr:7.40.5		not-in-ce	0
 vr:7.40.6		not-in-ce	0
 vr:7.40.7		not-in-ce	0
-vr:7.40.8		not-in-ce	0
+vr:7.40.8	vr-ce:7.39.8	fuzzy	0.857
 vr:7.40.9		not-in-ce	0
 vr:7.40.10	vr-ce:7.39.10	exact	1.0
 vr:7.40.11	vr-ce:7.39.11	exact	1.0
@@ -21808,7 +21808,7 @@ vr:7.40.23	vr-ce:7.39.20	fuzzy	0.88
 vr:7.40.24	vr-ce:7.39.21	fuzzy	0.974
 vr:7.40.25	vr-ce:7.39.22	fuzzy	0.975
 vr:7.40.26		not-in-ce	0
-vr:7.40.27	vr-ce:7.39.24	fuzzy	0.961
+vr:7.40.27	vr-ce:7.39.24	fuzzy	0.974
 vr:7.40.28		not-in-ce	0
 vr:7.40.29		not-in-ce	0
 vr:7.40.30		not-in-ce	0
@@ -21894,7 +21894,7 @@ vr:7.43.21		not-in-ce	0
 vr:7.43.22	vr-ce:7.42.22	exact	1.0
 vr:7.43.23	vr-ce:7.42.23	fuzzy	0.883
 vr:7.44.1	vr-ce:7.43.1	exact	1.0
-vr:7.44.2	vr-ce:7.43.2	fuzzy	0.94
+vr:7.44.2	vr-ce:7.43.2	fuzzy	0.952
 vr:7.44.3	vr-ce:7.43.3	fuzzy	0.935
 vr:7.44.4	vr-ce:7.43.4	fuzzy	0.9
 vr:7.44.5	vr-ce:7.43.5	exact	1.0
@@ -21931,7 +21931,7 @@ vr:7.45.14	vr-ce:7.44.13	fuzzy	0.988
 vr:7.45.15	vr-ce:7.44.14	fuzzy	0.976
 vr:7.45.16	vr-ce:7.44.15	exact	1.0
 vr:7.45.17	vr-ce:7.44.16	fuzzy	0.987
-vr:7.45.18	vr-ce:7.44.17	fuzzy	0.886
+vr:7.45.18	vr-ce:7.44.17	fuzzy	0.899
 vr:7.45.19		not-in-ce	0
 vr:7.45.20		not-in-ce	0
 vr:7.45.21		not-in-ce	0
@@ -21967,7 +21967,7 @@ vr:7.46.25	vr-ce:7.45.22	fuzzy	0.987
 vr:7.46.26	vr-ce:7.45.23	exact	1.0
 vr:7.46.27	vr-ce:7.45.24	fuzzy	0.955
 vr:7.46.28	vr-ce:7.45.25	fuzzy	0.972
-vr:7.46.29		not-in-ce	0
+vr:7.46.29	vr-ce:7.45.26	fuzzy	0.863
 vr:7.46.30	vr-ce:7.45.27	exact	1.0
 vr:7.46.31		not-in-ce	0
 vr:7.46.32		not-in-ce	0
@@ -22013,13 +22013,13 @@ vr:7.48.19	vr-ce:7.47.13	fuzzy	0.93
 vr:7.48.20		not-in-ce	0
 vr:7.48.21		not-in-ce	0
 vr:7.48.22		not-in-ce	0
-vr:7.48.23	vr-ce:7.47.15	fuzzy	0.95
+vr:7.48.23	vr-ce:7.47.15	fuzzy	0.963
 vr:7.48.24	vr-ce:7.47.16	fuzzy	0.957
-vr:7.48.25	vr-ce:7.47.17	fuzzy	0.957
+vr:7.48.25	vr-ce:7.47.17	fuzzy	0.969
 vr:7.48.26	vr-ce:7.47.18	fuzzy	0.972
 vr:7.49.1	vr-ce:7.48.1	fuzzy	0.969
 vr:7.49.2	vr-ce:7.48.2	fuzzy	0.98
-vr:7.49.3	vr-ce:7.48.3	fuzzy	0.941
+vr:7.49.3	vr-ce:7.48.3	fuzzy	0.954
 vr:7.49.4		not-in-ce	0
 vr:7.49.5		not-in-ce	0
 vr:7.49.6		not-in-ce	0
@@ -22349,7 +22349,7 @@ vr:7.63.7		not-in-ce	0
 vr:7.63.8		not-in-ce	0
 vr:7.63.9	vr-ce:7.55.3	fuzzy	0.895
 vr:7.63.10	vr-ce:7.55.4	fuzzy	0.95
-vr:7.63.11	vr-ce:7.55.5	fuzzy	0.928
+vr:7.63.11	vr-ce:7.55.5	fuzzy	0.94
 vr:7.63.12	vr-ce:7.55.6	fuzzy	0.873
 vr:7.63.13	vr-ce:7.55.7	fuzzy	0.994
 vr:7.63.14		not-in-ce	0
@@ -22405,7 +22405,7 @@ vr:7.65.14	vr-ce:7.57.14	fuzzy	0.955
 vr:7.65.15	vr-ce:7.57.15	fuzzy	0.988
 vr:7.65.16	vr-ce:7.57.16	fuzzy	0.994
 vr:7.65.17	vr-ce:7.57.17	fuzzy	0.974
-vr:7.65.18	vr-ce:7.57.18	fuzzy	0.981
+vr:7.65.18	vr-ce:7.57.18	fuzzy	0.994
 vr:7.65.19	vr-ce:7.57.19	fuzzy	0.974
 vr:7.65.20	vr-ce:7.57.20	exact	1.0
 vr:7.65.21	vr-ce:7.57.21	fuzzy	0.882
@@ -22437,7 +22437,7 @@ vr:7.66.7	vr-ce:7.58.5	fuzzy	0.92
 vr:7.66.8	vr-ce:7.58.6	fuzzy	0.917
 vr:7.66.9	vr-ce:7.58.7	exact	1.0
 vr:7.66.10	vr-ce:7.58.8	fuzzy	0.968
-vr:7.66.11	vr-ce:7.58.9	fuzzy	0.859
+vr:7.66.11	vr-ce:7.58.9	fuzzy	0.871
 vr:7.66.12	vr-ce:7.58.10	fuzzy	0.892
 vr:7.66.13	vr-ce:7.58.11	fuzzy	0.982
 vr:7.66.14	vr-ce:7.58.12	fuzzy	0.891
@@ -22502,7 +22502,7 @@ vr:7.69.9	vr-ce:7.61.9	fuzzy	0.969
 vr:7.69.10	vr-ce:7.61.10	fuzzy	0.994
 vr:7.69.11	vr-ce:7.61.11	fuzzy	0.988
 vr:7.69.12	vr-ce:7.61.12	fuzzy	0.902
-vr:7.69.13	vr-ce:7.61.13	fuzzy	0.947
+vr:7.69.13	vr-ce:7.61.13	fuzzy	0.961
 vr:7.69.14	vr-ce:7.61.14	exact	1.0
 vr:7.69.15	vr-ce:7.61.15	exact	1.0
 vr:7.69.16	vr-ce:7.61.16	fuzzy	0.943
@@ -22512,7 +22512,7 @@ vr:7.69.19	vr-ce:7.61.19	fuzzy	0.987
 vr:7.69.20	vr-ce:7.61.20	exact	1.0
 vr:7.69.21	vr-ce:7.61.21	fuzzy	0.957
 vr:7.69.22		not-in-ce	0
-vr:7.69.23	vr-ce:7.61.23	fuzzy	0.918
+vr:7.69.23	vr-ce:7.61.23	fuzzy	0.931
 vr:7.69.24		not-in-ce	0
 vr:7.69.25	vr-ce:7.61.25	fuzzy	0.883
 vr:7.69.26	vr-ce:7.61.26	fuzzy	0.946
@@ -22591,7 +22591,7 @@ vr:7.72.17	vr-ce:7.63.13	fuzzy	0.909
 vr:7.72.18	vr-ce:7.63.14	fuzzy	0.976
 vr:7.72.19	vr-ce:7.63.15	fuzzy	0.961
 vr:7.72.20	vr-ce:7.63.16	exact	1.0
-vr:7.72.21	vr-ce:7.63.17	fuzzy	0.933
+vr:7.72.21	vr-ce:7.63.17	fuzzy	0.947
 vr:7.73.1	vr-ce:7.64.1	exact	1.0
 vr:7.73.2	vr-ce:7.64.2	fuzzy	0.959
 vr:7.73.3	vr-ce:7.64.3	fuzzy	0.94
@@ -22631,7 +22631,7 @@ vr:7.74.17		not-in-ce	0
 vr:7.74.18		not-in-ce	0
 vr:7.74.19		not-in-ce	0
 vr:7.74.20	vr-ce:7.65.17	fuzzy	0.955
-vr:7.74.21	vr-ce:7.65.18	fuzzy	0.964
+vr:7.74.21	vr-ce:7.65.18	fuzzy	0.976
 vr:7.74.22		not-in-ce	0
 vr:7.74.23	vr-ce:7.65.19	fuzzy	0.933
 vr:7.74.24	vr-ce:7.65.20	fuzzy	0.968
@@ -22711,7 +22711,7 @@ vr:7.76.45		not-in-ce	0
 vr:7.76.46		not-in-ce	0
 vr:7.76.47		not-in-ce	0
 vr:7.76.48	vr-ce:7.67.15	fuzzy	0.961
-vr:7.76.49	vr-ce:7.67.16	fuzzy	0.919
+vr:7.76.49	vr-ce:7.67.16	fuzzy	0.932
 vr:7.76.50	vr-ce:7.67.17	fuzzy	0.987
 vr:7.76.51	vr-ce:7.67.18	fuzzy	0.974
 vr:7.76.52		not-in-ce	0
@@ -22759,7 +22759,7 @@ vr:7.78.19	vr-ce:7.69.18	fuzzy	0.969
 vr:7.78.20	vr-ce:7.69.19	exact	1.0
 vr:7.78.21	vr-ce:7.69.20	fuzzy	0.967
 vr:7.78.22	vr-ce:7.69.21	exact	1.0
-vr:7.78.23	vr-ce:7.69.22	fuzzy	0.964
+vr:7.78.23	vr-ce:7.69.22	fuzzy	0.976
 vr:7.78.24	vr-ce:7.69.23	fuzzy	0.951
 vr:7.78.25		not-in-ce	0
 vr:7.78.26		not-in-ce	0
@@ -22777,7 +22777,7 @@ vr:7.79.7	vr-ce:7.70.7	fuzzy	0.908
 vr:7.79.8	vr-ce:7.70.8	fuzzy	0.959
 vr:7.79.9	vr-ce:7.70.9	exact	1.0
 vr:7.79.10	vr-ce:7.70.10	exact	1.0
-vr:7.79.11	vr-ce:7.70.11	fuzzy	0.948
+vr:7.79.11	vr-ce:7.70.11	fuzzy	0.961
 vr:7.79.12	vr-ce:7.70.12	fuzzy	0.981
 vr:7.79.13	vr-ce:7.70.13	fuzzy	0.988
 vr:7.79.14	vr-ce:7.70.14	fuzzy	0.987
@@ -22785,7 +22785,7 @@ vr:7.79.15	vr-ce:7.70.15	fuzzy	0.967
 vr:7.79.16	vr-ce:7.70.16	fuzzy	0.97
 vr:7.79.17	vr-ce:7.70.17	exact	1.0
 vr:7.79.18	vr-ce:7.70.18	fuzzy	0.973
-vr:7.79.19	vr-ce:7.70.19	fuzzy	0.893
+vr:7.79.19	vr-ce:7.70.19	fuzzy	0.907
 vr:7.79.20		not-in-ce	0
 vr:7.80.1	vr-ce:7.71.1	exact	1.0
 vr:7.80.2	vr-ce:7.71.2	fuzzy	0.962
@@ -22832,7 +22832,7 @@ vr:7.82.2	vr-ce:7.73.2	exact	1.0
 vr:7.82.3	vr-ce:7.73.3	fuzzy	0.887
 vr:7.82.4	vr-ce:7.73.4	fuzzy	0.975
 vr:7.82.5	vr-ce:7.73.5	fuzzy	0.968
-vr:7.82.6	vr-ce:7.73.6	fuzzy	0.889
+vr:7.82.6	vr-ce:7.73.6	fuzzy	0.914
 vr:7.82.7	vr-ce:7.73.7	exact	1.0
 vr:7.82.8	vr-ce:7.73.8	exact	1.0
 vr:7.82.9	vr-ce:7.73.9	fuzzy	0.955
@@ -22870,7 +22870,7 @@ vr:7.83.20		not-in-ce	0
 vr:7.84.1	vr-ce:7.75.1	fuzzy	0.967
 vr:7.84.2	vr-ce:7.75.2	fuzzy	0.917
 vr:7.84.3	vr-ce:7.75.3	exact	1.0
-vr:7.84.4	vr-ce:7.75.4	fuzzy	0.986
+vr:7.84.4	vr-ce:7.75.4	exact	1.0
 vr:7.84.5	vr-ce:7.75.5	exact	1.0
 vr:7.84.6	vr-ce:7.75.6	fuzzy	0.958
 vr:7.84.7	vr-ce:7.75.7	fuzzy	0.966
@@ -22907,14 +22907,14 @@ vr:7.85.19	vr-ce:7.76.19	fuzzy	0.987
 vr:7.85.20	vr-ce:7.76.20	exact	1.0
 vr:7.85.21	vr-ce:7.76.21	fuzzy	0.987
 vr:7.85.22	vr-ce:7.76.22	fuzzy	0.909
-vr:7.86.1	vr-ce:7.77.1	fuzzy	0.915
+vr:7.86.1	vr-ce:7.77.1	fuzzy	0.927
 vr:7.86.2	vr-ce:7.77.2	exact	1.0
 vr:7.86.3	vr-ce:7.77.3	fuzzy	0.962
 vr:7.86.4	vr-ce:7.77.4	exact	1.0
 vr:7.86.5	vr-ce:7.77.5	fuzzy	0.904
 vr:7.86.6	vr-ce:7.77.6	exact	1.0
 vr:7.86.7	vr-ce:7.77.7	fuzzy	0.963
-vr:7.86.8	vr-ce:7.77.8	fuzzy	0.875
+vr:7.86.8	vr-ce:7.77.8	fuzzy	0.887
 vr:7.86.9	vr-ce:7.77.9	fuzzy	0.988
 vr:7.86.10	vr-ce:7.77.10	fuzzy	0.97
 vr:7.86.11	vr-ce:7.77.11	fuzzy	0.974
@@ -23071,7 +23071,7 @@ vr:7.92.12		not-in-ce	0
 vr:7.92.13	vr-ce:7.83.11	fuzzy	0.968
 vr:7.92.14		not-in-ce	0
 vr:7.92.15		not-in-ce	0
-vr:7.92.16	vr-ce:7.83.13	fuzzy	0.89
+vr:7.92.16	vr-ce:7.83.13	fuzzy	0.904
 vr:7.92.17	vr-ce:7.83.14	fuzzy	0.938
 vr:7.92.18	vr-ce:7.83.15	fuzzy	0.947
 vr:7.92.19	vr-ce:7.83.16	exact	1.0
@@ -23105,7 +23105,7 @@ vr:7.94.8		not-in-ce	0
 vr:7.94.9		not-in-ce	0
 vr:7.94.10		not-in-ce	0
 vr:7.94.11	vr-ce:7.85.6	fuzzy	0.912
-vr:7.94.12	vr-ce:7.85.7	fuzzy	0.859
+vr:7.94.12	vr-ce:7.85.7	fuzzy	0.872
 vr:7.94.13	vr-ce:7.85.8	exact	1.0
 vr:7.94.14	vr-ce:7.85.9	fuzzy	0.988
 vr:7.94.15	vr-ce:7.85.10	fuzzy	0.975
@@ -23160,7 +23160,7 @@ vr:7.96.15	vr-ce:7.87.13	fuzzy	0.928
 vr:7.96.16	vr-ce:7.87.14	fuzzy	0.931
 vr:7.96.17	vr-ce:7.87.15	fuzzy	0.973
 vr:7.96.18	vr-ce:7.87.16	fuzzy	0.974
-vr:7.96.19	vr-ce:7.87.17	fuzzy	0.936
+vr:7.96.19	vr-ce:7.87.17	fuzzy	0.949
 vr:7.96.20		not-in-ce	0
 vr:7.96.21		not-in-ce	0
 vr:7.96.22	vr-ce:7.87.19	fuzzy	0.924
@@ -23192,7 +23192,7 @@ vr:7.97.23	vr-ce:7.88.16	exact	1.0
 vr:7.97.24	vr-ce:7.88.17	exact	1.0
 vr:7.97.25	vr-ce:7.88.18	exact	1.0
 vr:7.97.26	vr-ce:7.88.19	exact	1.0
-vr:7.97.27	vr-ce:7.88.20	fuzzy	0.957
+vr:7.97.27	vr-ce:7.88.20	fuzzy	0.969
 vr:7.98.1		not-in-ce	0
 vr:7.98.2		not-in-ce	0
 vr:7.98.3		not-in-ce	0
@@ -23252,7 +23252,7 @@ vr:7.100.9	vr-ce:7.90.9	fuzzy	0.993
 vr:7.100.10	vr-ce:7.90.10	exact	1.0
 vr:7.100.11	vr-ce:7.90.11	fuzzy	0.933
 vr:7.100.12	vr-ce:7.90.12	fuzzy	0.903
-vr:7.100.13	vr-ce:7.90.13	fuzzy	0.886
+vr:7.100.13	vr-ce:7.90.13	fuzzy	0.899
 vr:7.100.14	vr-ce:7.90.14	fuzzy	0.994
 vr:7.100.15	vr-ce:7.90.15	fuzzy	0.958
 vr:7.100.16	vr-ce:7.90.16	fuzzy	0.967
@@ -23308,7 +23308,7 @@ vr:7.103.5	vr-ce:7.93.5	fuzzy	0.963
 vr:7.103.6	vr-ce:7.93.6	fuzzy	0.988
 vr:7.103.7	vr-ce:7.93.7	fuzzy	0.988
 vr:7.103.8	vr-ce:7.93.8	fuzzy	0.988
-vr:7.103.9	vr-ce:7.93.9	fuzzy	0.962
+vr:7.103.9	vr-ce:7.93.9	fuzzy	0.975
 vr:7.103.10	vr-ce:7.93.10	exact	1.0
 vr:7.103.11	vr-ce:7.93.11	fuzzy	0.973
 vr:7.103.12		not-in-ce	0
@@ -23366,7 +23366,7 @@ vr:7.106.9	vr-ce:7.96.9	fuzzy	0.958
 vr:7.106.10	vr-ce:7.96.10	fuzzy	0.981
 vr:7.106.11	vr-ce:7.96.11	fuzzy	0.904
 vr:7.106.12	vr-ce:7.96.12	exact	1.0
-vr:7.106.13	vr-ce:7.96.13	fuzzy	0.97
+vr:7.106.13	vr-ce:7.96.13	fuzzy	0.982
 vr:7.106.14	vr-ce:7.96.14	fuzzy	0.931
 vr:7.106.15	vr-ce:7.96.15	exact	1.0
 vr:7.106.16	vr-ce:7.96.16	fuzzy	0.934
@@ -23439,11 +23439,11 @@ vr:7.109.5	vr-ce:7.99.5	fuzzy	0.963
 vr:7.109.6		not-in-ce	0
 vr:7.109.7		not-in-ce	0
 vr:7.109.8	vr-ce:7.99.8	fuzzy	0.96
-vr:7.109.9	vr-ce:7.99.9	fuzzy	0.87
+vr:7.109.9	vr-ce:7.99.9	fuzzy	0.883
 vr:7.109.10	vr-ce:7.99.10	fuzzy	0.919
 vr:7.109.11	vr-ce:7.99.11	fuzzy	0.873
 vr:7.109.12		not-in-ce	0
-vr:7.109.13		not-in-ce	0
+vr:7.109.13	vr-ce:7.99.13	fuzzy	0.855
 vr:7.109.14	vr-ce:7.99.14	fuzzy	0.878
 vr:7.109.15		not-in-ce	0
 vr:7.109.16		not-in-ce	0

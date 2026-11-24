@@ -3,15 +3,15 @@
     {
       "batches": 77,
       "causal_batches": 25,
-      "causal_done": 0,
-      "causal_edges": 180,
+      "causal_done": 3,
+      "causal_edges": 261,
       "claimed": 0,
-      "done": 5,
+      "done": 8,
       "n": 1,
       "name": "Bālakāṇḍa",
       "needs_fix": 0,
-      "pct": 6.5,
-      "review_edges": 19
+      "pct": 10.4,
+      "review_edges": 27
     },
     {
       "batches": 119,
@@ -29,84 +29,84 @@
     {
       "batches": 75,
       "causal_batches": 12,
-      "causal_done": 0,
-      "causal_edges": 0,
+      "causal_done": 1,
+      "causal_edges": 65,
       "claimed": 0,
-      "done": 0,
+      "done": 3,
       "n": 3,
       "name": "Araṇyakāṇḍa",
       "needs_fix": 0,
-      "pct": 0.0,
-      "review_edges": 0
+      "pct": 4.0,
+      "review_edges": 8
     },
     {
       "batches": 68,
       "causal_batches": 15,
-      "causal_done": 0,
-      "causal_edges": 0,
+      "causal_done": 1,
+      "causal_edges": 72,
       "claimed": 0,
-      "done": 0,
+      "done": 2,
       "n": 4,
       "name": "Kiṣkindhākāṇḍa",
       "needs_fix": 0,
-      "pct": 0.0,
-      "review_edges": 0
+      "pct": 2.9,
+      "review_edges": 13
     },
     {
       "batches": 72,
       "causal_batches": 10,
-      "causal_done": 0,
-      "causal_edges": 0,
+      "causal_done": 1,
+      "causal_edges": 52,
       "claimed": 0,
-      "done": 0,
+      "done": 2,
       "n": 5,
       "name": "Sundarakāṇḍa",
       "needs_fix": 0,
-      "pct": 0.0,
-      "review_edges": 0
+      "pct": 2.8,
+      "review_edges": 11
     },
     {
       "batches": 137,
       "causal_batches": 23,
-      "causal_done": 0,
-      "causal_edges": 0,
+      "causal_done": 1,
+      "causal_edges": 68,
       "claimed": 0,
-      "done": 0,
+      "done": 3,
       "n": 6,
       "name": "Yuddhakāṇḍa",
       "needs_fix": 0,
-      "pct": 0.0,
-      "review_edges": 0
+      "pct": 2.2,
+      "review_edges": 2
     },
     {
       "batches": 111,
       "causal_batches": 47,
-      "causal_done": 0,
-      "causal_edges": 0,
+      "causal_done": 2,
+      "causal_edges": 63,
       "claimed": 0,
-      "done": 0,
+      "done": 2,
       "n": 7,
       "name": "Uttarakāṇḍa",
       "needs_fix": 0,
-      "pct": 0.0,
-      "review_edges": 0
+      "pct": 1.8,
+      "review_edges": 8
     }
   ],
   "epic": "ramayana",
   "prompt_version": "itihasa-v1",
   "totals": {
     "batches": 659,
-    "causal_edges": 280,
-    "done": 11,
+    "causal_edges": 681,
+    "done": 26,
     "mechanics": {
-      "boon": 4,
-      "conflict": 2,
-      "curse": 3,
-      "prophecy": 0,
-      "vow": 4
+      "boon": 11,
+      "conflict": 4,
+      "curse": 6,
+      "prophecy": 6,
+      "vow": 12
     },
-    "pct": 1.67,
-    "review_edges": 43
+    "pct": 3.95,
+    "review_edges": 93
   },
   "updated": "2026-11-24"
 }

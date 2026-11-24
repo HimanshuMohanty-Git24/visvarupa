@@ -53,7 +53,7 @@ bg:2.4	mbh:6.24.4	exact	1.0
 bg:2.5	mbh:6.24.5	fuzzy	0.996
 bg:2.6	mbh:6.24.6	exact	1.0
 bg:2.7	mbh:6.24.7	exact	1.0
-bg:2.8	mbh:6.24.8	fuzzy	0.991
+bg:2.8	mbh:6.24.8	exact	1.0
 bg:2.9	mbh:6.24.9	exact	1.0
 bg:2.10	mbh:6.24.10	exact	1.0
 bg:2.11	mbh:6.24.11	exact	1.0
@@ -146,7 +146,7 @@ bg:3.25	mbh:6.25.25	exact	1.0
 bg:3.26	mbh:6.25.26	exact	1.0
 bg:3.27	mbh:6.25.27	exact	1.0
 bg:3.28	mbh:6.25.28	exact	1.0
-bg:3.29	mbh:6.25.29	fuzzy	0.988
+bg:3.29	mbh:6.25.29	exact	1.0
 bg:3.30	mbh:6.25.30	exact	1.0
 bg:3.31	mbh:6.25.31	exact	1.0
 bg:3.32	mbh:6.25.32	exact	1.0
@@ -222,7 +222,7 @@ bg:5.16	mbh:6.27.16	exact	1.0
 bg:5.17	mbh:6.27.17	exact	1.0
 bg:5.18	mbh:6.27.18	exact	1.0
 bg:5.19	mbh:6.27.19	exact	1.0
-bg:5.20	mbh:6.27.20	fuzzy	0.989
+bg:5.20	mbh:6.27.20	exact	1.0
 bg:5.21	mbh:6.27.21	exact	1.0
 bg:5.22	mbh:6.27.22	exact	1.0
 bg:5.23	mbh:6.27.23	exact	1.0
@@ -266,13 +266,13 @@ bg:6.31	mbh:6.28.31	exact	1.0
 bg:6.32	mbh:6.28.32	fuzzy	0.994
 bg:6.33	mbh:6.28.33	exact	1.0
 bg:6.34	mbh:6.28.34	exact	1.0
-bg:6.35	mbh:6.28.35	fuzzy	0.987
+bg:6.35	mbh:6.28.35	exact	1.0
 bg:6.36	mbh:6.28.36	exact	1.0
 bg:6.37	mbh:6.28.37	exact	1.0
 bg:6.38	mbh:6.28.38	exact	1.0
 bg:6.39	mbh:6.28.39	exact	1.0
 bg:6.40	mbh:6.28.40	exact	1.0
-bg:6.41	mbh:6.28.41	fuzzy	0.981
+bg:6.41	mbh:6.28.41	fuzzy	0.994
 bg:6.42	mbh:6.28.42	exact	1.0
 bg:6.43	mbh:6.28.43	exact	1.0
 bg:6.44	mbh:6.28.44	exact	1.0
@@ -373,7 +373,7 @@ bg:9.33	mbh:6.31.33	exact	1.0
 bg:9.34	mbh:6.31.34	exact	1.0
 bg:10.1	mbh:6.32.1	fuzzy	0.993
 bg:10.2	mbh:6.32.2	exact	1.0
-bg:10.3	mbh:6.32.3	fuzzy	0.987
+bg:10.3	mbh:6.32.3	exact	1.0
 bg:10.4	mbh:6.32.4	exact	1.0
 bg:10.5	mbh:6.32.5	exact	1.0
 bg:10.6	mbh:6.32.6	exact	1.0
@@ -567,7 +567,7 @@ bg:15.15	mbh:6.37.15	fuzzy	0.991
 bg:15.16	mbh:6.37.16	exact	1.0
 bg:15.17	mbh:6.37.17	exact	1.0
 bg:15.18	mbh:6.37.18	exact	1.0
-bg:15.19	mbh:6.37.19	fuzzy	0.987
+bg:15.19	mbh:6.37.19	exact	1.0
 bg:15.20	mbh:6.37.20	exact	1.0
 bg:16.1	mbh:6.38.1	fuzzy	0.988
 bg:16.2	mbh:6.38.2	exact	1.0
