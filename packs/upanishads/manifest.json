@@ -95,7 +95,9 @@
     "default_view": "focus",
     "featured": [
       "upan:concept/shreyas"
-    ]
+    ],
+    "order": 2,
+    "plate": "plate-upanishads"
   },
   "version": "0.1.0"
 }

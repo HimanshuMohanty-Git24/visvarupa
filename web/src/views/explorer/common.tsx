@@ -252,6 +252,9 @@ const TRADITIONS: Record<string, string> = {
   "shruti-samhita": "Śruti · Saṃhitā",
   "shruti-vedanta": "Śruti · Vedānta",
   "kashmir-shaivism": "Āgama · Trika",
+  "advaita-vedanta": "Vedānta · Advaita",
+  "shakta-purana": "Purāṇa · Śākta",
+  "darshana-yoga": "Darśana · Yoga",
 };
 export const traditionLabel = (t: string): string => TRADITIONS[t] ?? t.replace(/-/g, " ");
 

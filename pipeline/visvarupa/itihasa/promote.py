@@ -20,7 +20,7 @@ from pathlib import Path
 from ..gates import core_ontology
 from ..ids import is_locus, parse_locus
 from ..translit import iast_to_dev, match_key, slugify
-from ..util import read_json, read_jsonl, repo_root, write_json, write_jsonl
+from ..util import nfc, read_json, read_jsonl, repo_root, write_json, write_jsonl
 from .workqueue import EPIC, batch_handles, qdir
 
 SLUG = {"mbh": "mahabharata", "vr": "ramayana"}
@@ -88,20 +88,43 @@ def tidy_labels(nodes: dict, seed_nodes: dict, reg: dict | None = None) -> None:
 def promote_epic(epic: str) -> dict:
     cfg = EPIC[epic]
     corpus, pack = cfg["corpus"], cfg["pack"]
-    root = repo_root() / "packs" / SLUG[corpus]
+    return promote_into(epic, repo_root() / "packs" / SLUG[corpus], pack, corpus, qdir(epic))
+
+
+def promote_into(epic: str, root: Path, pack: str, corpus: str, qd: Path, text: bool = False) -> dict:
+    """Gated outputs of workqueue/<epic>/ → root/{nodes,edges}/extracted-*. `text`: a Sacred Text pack built by
+    new-text (no seed-topology): every non-extracted node file is a seed, concepts dedupe against the pack's own
+    nodes too, and the agents' explicit speaker resolutions and rejected hub tags are applied."""
     onto = core_ontology()
     preds, kinds = onto["predicates"], onto["kinds"]
+    op = root / "ontology.json"
+    if op.exists():  # a pack's own predicates/kinds extend core
+        po = read_json(op)
+        preds, kinds = {**preds, **po.get("predicates", {})}, {**kinds, **po.get("kinds", {})}
     reg = {e["id"]: e for e in read_json(root / "alias_registry.json")["entities"]}
+    # dedupe key: the epics fold spellings (Bhīṣma/Bhishma). A Sacred Text pack compares exact IAST labels, because
+    # vowel length is identity there: Bhīmā (the Devī's form) is not Bhīma, Śivā is not Śiva, Kṛṣṇā is not Kṛṣṇa
+    dk = (lambda s: nfc(s).strip().lower()) if text else match_key
     key_index: dict[tuple[str, str], set[str]] = defaultdict(set)
     for e in reg.values():
-        for name in [e["label"]] + [a["a"] for a in e.get("aliases", []) if not a.get("ambiguous")]:
-            key_index[(e["kind"], match_key(name))].add(e["id"])
+        # names only: an inflected surface form (new-text's 'śivā') or a speaker word ('devī') is not a name and
+        # must never pull a different figure into this entity
+        for name in [e["label"]] + [a["a"] for a in e.get("aliases", [])
+                                    if not a.get("ambiguous") and a.get("t") not in ("inflected", "speaker")]:
+            key_index[(e["kind"], dk(name))].add(e["id"])
     seed_nodes = {}
-    for f in (root / "nodes").glob("seed-*.jsonl"):
+    for f in (root / "nodes").glob("*.jsonl" if text else "seed-*.jsonl"):
+        if f.name.startswith("extracted-"):
+            continue
         for n in read_jsonl(f):
             seed_nodes[n["id"]] = n
+            if text:  # the pack's tagged hub figures/ideas are dedupe targets under their exact labels
+                key_index[(n["kind"], dk(n.get("label", "")))].add(n["id"])
+    dedupe_kinds = ("person", "place", "group", "lineage", "object") + (("concept",) if text else ())
+    speaker_maps: list[tuple[str, str, str, dict]] = []  # (batch, speaker_raw, entity id, prov)
+    rejects: list[dict] = []
 
-    st = read_json(qdir(epic) / "state.json")
+    st = read_json(qd / "state.json")
     label_canon: dict[tuple, str] = {}
     nodes: dict[str, dict] = {}
     edges: dict[tuple, dict] = {}
@@ -147,9 +170,11 @@ def promote_epic(epic: str) -> dict:
             h = e["handle"]
             kind, slug = h[4:].split("/", 1)
             target = None
-            if kind in ("person", "place", "group", "lineage", "object"):
-                for name in [e.get("label", "")] + list(e.get("aliases", [])):
-                    hits = key_index.get((kind, match_key(name)), set())
+            if kind in dedupe_kinds:
+                # a text pack's hymn epithets are aliases of the praised one, not other figures (the Devī's 'Śivā'
+                # is not Śiva): there a new entity dedupes by its own label only
+                for name in [e.get("label", "")] + ([] if text else list(e.get("aliases", []))):
+                    hits = key_index.get((kind, dk(name)), set())
                     if len(hits) == 1:
                         target = next(iter(hits))
                         stats["new_deduped_to_registry"] += 1
@@ -210,6 +235,17 @@ def promote_epic(epic: str) -> dict:
                     continue
                 e["props"][k] = v
             stats["claims_promoted"] += 1
+        if text:
+            for sp in data.get("speakers", []):  # an agent's explicit resolution of 'ṛṣir uvāca' in this batch
+                who = resolve(sp.get("who", ""))
+                if who and not is_locus(who) and float(sp.get("conf", 1)) >= 0.75:
+                    kind = who.split(":", 1)[1].split("/", 1)[0]
+                    ensure_node(who, None, kind, None, {"locus": x["from"], "by": by, "run": bid})
+                    speaker_maps.append((bid, sp["raw"], who, {"by": by, "run": bid, "from": x["from"], "to": x["to"]}))
+            for rj in data.get("rejects", []):
+                tid = handles.get(rj.get("handle", ""))
+                if tid and rj.get("locus"):
+                    rejects.append({"locus": rj["locus"], "node": tid, "why": (rj.get("why") or "")[:240], "run": bid})
 
     # ---- derive missing shortcut edges from reified mechanics -------------------------------------
     by_s: dict[str, list] = defaultdict(list)
@@ -248,6 +284,33 @@ def promote_epic(epic: str) -> dict:
         if p == "FACES":
             add_shortcut(s, "DHARMA_CONFLICT", t, [e])
 
+    # ---- text packs: agent-resolved speakers → SPOKE edges over their turns -------------------------
+    speaker_of: dict[str, str] = {}  # locus → entity id
+    if text:
+        segp = root / "segments.jsonl"
+        segs = list(read_jsonl(segp)) if segp.exists() else []
+        units = _spine_loci(root, corpus)
+        for bid, raw, who, meta in speaker_maps:
+            lo, hi = parse_locus(meta["from"]).sort_key, parse_locus(meta["to"]).sort_key
+            for sg in segs:
+                if sg.get("speaker_raw") != raw:
+                    continue
+                a, b = parse_locus(sg["from"]).sort_key, parse_locus(sg["to"]).sort_key
+                if b < lo or a > hi:
+                    continue
+                for loc in units:
+                    k = parse_locus(loc).sort_key
+                    if max(a, lo) <= k <= min(b, hi):
+                        speaker_of[loc] = who
+        sp_path = root / "edges/speakers.jsonl"  # new-text's own SPOKE edges (speaker resolved from the hub lexicon)
+        structural = {(e["s"], e["t"]) for e in read_jsonl(sp_path)} if sp_path.exists() else set()
+        for loc, who in sorted(speaker_of.items()):
+            if who.split(":", 1)[1].startswith("person/") and (who, "SPOKE", loc) not in edges \
+                    and (who, loc) not in structural:
+                edges[(who, "SPOKE", loc)] = {"s": who, "p": "SPOKE", "t": loc, "basis": "text",
+                                              "prov": [{"locus": loc, "by": "promote:speaker-resolution"}],
+                                              "conf": 0.9, "props": {"layer": "structural",
+                                                                     "method": "speaker-line+agent-resolution"}}
     # ---- finalise statuses ------------------------------------------------------------------------
     for e in edges.values():
         causal = preds.get(e["p"], {}).get("causal")
@@ -255,7 +318,7 @@ def promote_epic(epic: str) -> dict:
             e["props"]["causal"] = "implied"
         e["status"] = "review" if (e["conf"] < 0.75 or (causal and e["props"]["causal"] == "implied")) else "auto"
         e["prov"].sort(key=lambda pr: parse_locus(pr["locus"]).sort_key)
-    used = {x for e in edges.values() for x in (e["s"], e["t"])}
+    used = {x for e in edges.values() for x in (e["s"], e["t"])} | set(speaker_of.values())
     dropped_nodes = [n for n in nodes if n not in used]
     for n in dropped_nodes:
         del nodes[n]
@@ -281,9 +344,11 @@ def promote_epic(epic: str) -> dict:
     chains = karma_chains(edges, {**seed_nodes, **nodes})
     write_json(root / "karma_chains.json", chains)
     write_json(root / "coverage.json", coverage_snapshot(epic, st, root, edges, nodes))
-    write_json(qdir(epic) / "promote_rejected.json", {"count": len(rejected), "items": rejected[:500]})
+    write_json(qd / "promote_rejected.json", {"count": len(rejected), "items": rejected[:500]})
+    text_out = _apply_text_layers(root, corpus, speaker_of, speaker_maps, rejects, {**seed_nodes, **nodes}) \
+        if text else {}
     pc = Counter(e["p"] for e in edges.values())
-    return {"epic": epic, "batches_promoted": stats["batches"], "claims_promoted": stats["claims_promoted"],
+    return {**text_out, "epic": epic, "batches_promoted": stats["batches"], "claims_promoted": stats["claims_promoted"],
             "rejected_claims": len(rejected), "new_nodes": len(nodes), "nodes_by_kind": {k: len(v) for k, v in by_kind.items()},
             "deduped_to_registry": stats["new_deduped_to_registry"], "edges": len(edges),
             "edges_auto": sum(1 for e in edges.values() if e["status"] == "auto"),
@@ -407,6 +472,88 @@ def karma_chains(edges: dict, nodes: dict) -> dict:
 def _is_sub(a: list, b: list) -> bool:
     n = len(a)
     return any(b[i:i + n] == a for i in range(len(b) - n + 1))
+
+
+def _spine_loci(root: Path, corpus: str) -> list[str]:
+    sp = read_json(root / "corpus" / f"{corpus}.structure.json")
+    out = []
+    for u in sp["units"]:
+        vs = u.get("verses") or [str(i) for i in range(1, (u.get("n") or 0) + 1)]
+        out += [f"{corpus}:{u['path']}.{v}" for v in vs]
+    return out
+
+
+def _apply_text_layers(root: Path, corpus: str, speaker_of: dict[str, str], speaker_maps: list, rejects: list,
+                       nodes: dict) -> dict:
+    """Text packs: write the agents' speaker resolutions into the passages, segments and alias registry (so a later
+    `new-text --refresh` resolves them again), and drop hub tags the agents rejected (kept in rejected_tags.json,
+    which new-text honours)."""
+    from ..newtext import apply_rejects, speaker_name
+
+    out: Counter = Counter()
+    pdir = root / "corpus" / corpus
+    if speaker_of and pdir.exists():
+        for f in sorted(pdir.glob("*.jsonl")):
+            recs = list(read_jsonl(f))
+            for r in recs:
+                if r["locus"] in speaker_of and r.get("speaker") != speaker_of[r["locus"]]:
+                    r["speaker"] = speaker_of[r["locus"]]
+                    out["passage_speakers"] += 1
+            write_jsonl(f, recs)
+    segp = root / "segments.jsonl"
+    if speaker_of and segp.exists():
+        segs = list(read_jsonl(segp))
+        for sg in segs:
+            if speaker_of.get(sg["from"]):
+                sg["speaker"] = speaker_of[sg["from"]]
+                out["segments_resolved"] += 1
+        write_jsonl(segp, segs, sort_key="id")
+    regp = root / "alias_registry.json"
+    reg = read_json(regp)
+    by_id = {e["id"]: e for e in reg["entities"]}
+    for e in by_id.values():  # speaker aliases are re-derived from the batch outputs on every promote
+        e["aliases"] = [a for a in e.get("aliases", []) if not (a.get("t") == "speaker" and "resolved by" in
+                                                                (a.get("note") or ""))]
+    for _bid, raw, who, meta in speaker_maps:
+        e = by_id.setdefault(who, {"id": who, "label": nodes.get(who, {}).get("label", who.split("/")[-1]),
+                                   "kind": who.split(":", 1)[1].split("/", 1)[0], "aliases": []})
+        name = speaker_name(raw)
+        scope = f"{meta['from']}..{meta['to']}"  # the batch's verse range: the same line can be another speaker elsewhere
+        if not any(a["a"] == name and a.get("t") == "speaker" and a.get("scope") == scope for a in e["aliases"]):
+            e["aliases"].append({"a": name, "t": "speaker", "lang": "sa", "scope": scope,
+                                 "note": f"speaker line ‘{raw}’, resolved by {meta['by']} in {meta['run']}"})
+            out["speaker_aliases"] += 1
+    # rejected hub tags: a pre-tagged form that, in that verse, is not the figure/idea (bhīma 'terrible')
+    rp = root / "rejected_tags.json"
+    old = read_json(rp)["items"] if rp.exists() else []
+    seen = {(r["locus"], r["node"]) for r in old}
+    items = old + [r for r in rejects if (r["locus"], r["node"]) not in seen]
+    if items:
+        write_json(rp, {"note": "hub tags rejected by an extraction agent (explicit choice in a batch); "
+                                "new-text --refresh and promote honour this list", "count": len(items),
+                        "items": sorted(items, key=lambda r: (r["node"], r["locus"]))})
+        hp, mp = root / "nodes/hub-linked.jsonl", root / "edges/mentions.jsonl"
+        if hp.exists() and mp.exists():
+            from ..newtext import edge_loci
+
+            keep = edge_loci((root / "edges").glob("extracted-*.jsonl"))
+            for loc, who in speaker_of.items():
+                keep.setdefault(who, loc)
+            hub_nodes, m_edges = list(read_jsonl(hp)), list(read_jsonl(mp))
+            n0, e0 = len(hub_nodes), len(m_edges)
+            hub_nodes, m_edges = apply_rejects(hub_nodes, m_edges, {(r["locus"], r["node"]) for r in items}, keep)
+            write_jsonl(hp, hub_nodes, sort_key="id")
+            write_jsonl(mp, m_edges)
+            alive = {n["id"] for n in hub_nodes}
+            gone = {i for i in by_id if i not in alive and i not in keep and i not in nodes and
+                    any(a.get("t") == "inflected" for a in by_id[i].get("aliases", []))}
+            for i in gone:
+                del by_id[i]
+            out.update({"rejected_tags": len(items), "mentions_dropped": e0 - len(m_edges),
+                        "hub_nodes_dropped": n0 - len(hub_nodes)})
+    reg["entities"] = sorted(by_id.values(), key=lambda e: e["id"])
+    write_json(regp, reg)
+    return dict(out)
 
 
 def _unused() -> None:  # keep imports referenced for linters in minimal builds

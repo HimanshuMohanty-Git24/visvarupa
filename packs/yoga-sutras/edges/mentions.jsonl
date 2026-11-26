@@ -1,0 +1,11 @@
+{"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"hub-lexicon"},"prov":[{"by":"new-text","locus":"ys:1.15","quote":"vairāgyam"}],"s":"ys:1.15","status":"auto","t":"yoga:concept/vairagya"}
+{"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"hub-lexicon"},"prov":[{"by":"new-text","locus":"ys:1.24","quote":"īśvaraḥ"}],"s":"ys:1.24","status":"auto","t":"yoga:concept/ishvara"}
+{"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"hub-lexicon"},"prov":[{"by":"new-text","locus":"ys:1.34","quote":"prāṇasya"}],"s":"ys:1.34","status":"auto","t":"yoga:concept/prana"}
+{"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"hub-lexicon"},"prov":[{"by":"new-text","locus":"ys:1.35","quote":"manasaḥ"}],"s":"ys:1.35","status":"auto","t":"yoga:concept/manas"}
+{"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"hub-lexicon"},"prov":[{"by":"new-text","locus":"ys:2.53","quote":"manasaḥ"}],"s":"ys:2.53","status":"auto","t":"yoga:concept/manas"}
+{"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"hub-lexicon"},"prov":[{"by":"new-text","locus":"ys:3.2","quote":"dhyānaṃ"}],"s":"ys:3.2","status":"auto","t":"yoga:concept/dhyana"}
+{"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"hub-lexicon"},"prov":[{"by":"new-text","locus":"ys:3.22","quote":"karma"}],"s":"ys:3.22","status":"auto","t":"yoga:concept/karman"}
+{"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"hub-lexicon"},"prov":[{"by":"new-text","locus":"ys:3.26","quote":"sūrye"}],"s":"ys:3.26","status":"auto","t":"yoga:person/surya"}
+{"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"hub-lexicon"},"prov":[{"by":"new-text","locus":"ys:3.52","quote":"jñānaṃ"}],"s":"ys:3.52","status":"auto","t":"yoga:concept/jnana"}
+{"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"hub-lexicon"},"prov":[{"by":"new-text","locus":"ys:4.32","quote":"guṇānāṃ"}],"s":"ys:4.32","status":"auto","t":"yoga:concept/guna"}
+{"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"hub-lexicon"},"prov":[{"by":"new-text","locus":"ys:4.34","quote":"guṇānāṃ"}],"s":"ys:4.34","status":"auto","t":"yoga:concept/guna"}

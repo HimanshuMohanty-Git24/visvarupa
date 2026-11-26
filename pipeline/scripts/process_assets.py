@@ -9,7 +9,7 @@ Originals are never modified. Deterministic: same inputs → byte-identical outp
 * visvarupa-emblem                 → assets/visvarupa-emblem{,-160}.webp (transparent) + web/public/favicon.png,
                                      apple-touch-icon.png
 * hero / arch / banners            → assets/<name>.webp (≤ 1600 w) and <name>-800.webp (mobile srcset)
-* plates                           → assets/plate-*.webp (≤ 900 w)
+* plates (every images/plate-*)    → assets/plate-*.webp (≤ 900 w, < 120 KB) + plate-*-480.webp
 * images/about/* (personal photos) → assets/about/<name>.webp (≤ 1200 px, EXIF-orientation applied, metadata
                                      dropped) and <name>-600.webp (gallery srcset) for the #/about colophon
 * assets/assets.json               → {path: {w, h, bytes, q}} so the web app can reserve space (no layout shift)
@@ -36,8 +36,11 @@ ICONS = [["curse", "boon", "vow", "conflict"], ["prophecy", "person", "place", "
          ["concept", "text", "bridge", "event"]]
 FIGURES = [["vyasa", "valmiki", "krishna", "rama"], ["bhishma", "draupadi", "hanuman", "abhinavagupta"]]
 WIDE = ["hero-visvarupa", "arch-torana-frame", "banner-comparator", "banner-karma-chains", "banner-renaissance"]
-PLATES = ["plate-mahabharata", "plate-ramayana", "plate-vedas", "plate-gita", "plate-upanishads", "plate-trika"]
-ABOUT = ["portrait-main", "pilgrimage-shivalinga", "pilgrimage-saffron", "pilgrimage-hanuman", "pilgrimage-ghat",
+# every images/plate-<name>.(png|jpg|webp) is a Sacred Text's bookplate (manifest ui.plate = "plate-<name>"): a
+# contributor drops the art in and re-runs this script; a pack without a plate gets an engraved title plate in the app
+PLATES = sorted({p.stem for p in SRC.iterdir() if p.suffix.lower() in EXTS and p.stem.startswith("plate-")}) \
+    if SRC.exists() else []
+ABOUT = ["portrait-main", "pilgrimage-saffron", "pilgrimage-hanuman", "pilgrimage-ghat",
          "pilgrimage-tilak", "pilgrimage-nandi"]
 
 KB = 1024
@@ -182,9 +185,15 @@ def main() -> int:
         save(fit_width(im, 1600), f"{stem}.webp", BUDGET["wide"])
         save(fit_width(im, 800), f"{stem}-800.webp", BUDGET["wide"] // 3)
 
-    # 5. plates (≤ 900 w) + 480 w cuts for thumbnails / card srcsets
+    # 5. plates (≤ 900 w) + 480 w cuts for thumbnails / card srcsets. Every plate frame in the app is landscape
+    #    (object-fit: cover at 50% 42%), so art taller than 4:3 is cut to 4:3 around that same focal point: nothing
+    #    that is ever shown is lost, and a portrait plate costs no more bytes than the rest
     for stem in PLATES:
         im = Image.open(find(stem)).convert("RGB")
+        if im.height > im.width * 0.75:
+            h = round(im.width * 0.75)
+            top = round((im.height - h) * 0.42)
+            im = im.crop((0, top, im.width, top + h))
         save(fit_width(im, 900), f"{stem}.webp", BUDGET["plate"])
         save(fit_width(im, 480), f"{stem}-480.webp", BUDGET["plate"] // 3)
 
@@ -197,7 +206,8 @@ def main() -> int:
             save(fit_box(im, 1200), f"about/{stem}.webp", BUDGET["photo"])
             save(fit_box(im, 600), f"about/{stem}-600.webp", BUDGET["photo-600"])
 
-    (OUT / "assets.json").write_text(json.dumps(manifest, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+    (OUT / "assets.json").write_text(json.dumps(manifest, indent=1, sort_keys=True) + "\n", encoding="utf-8",
+                                     newline="\n")
     # typed width/height table for the web app (reserve space → zero layout shift); generated, do not edit
     dims = {k[:-5]: [v["w"], v["h"]] for k, v in sorted(manifest.items()) if k.endswith(".webp")}
     (ROOT / "web/src/lib/assets.gen.ts").write_text(

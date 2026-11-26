@@ -8,6 +8,8 @@ import { fold, fmt, humanPred, layerOf } from "../lib/format";
 import { href, navigate } from "../lib/router";
 import { useUI } from "../lib/store";
 import type { Hub, PackIndexEntry } from "../lib/types";
+import { useIndex } from "../lib/useIndex";
+import { sacredTexts } from "./home/words";
 import "./scholar.css";
 
 // ── providers & local settings ──────────────────────────────────────────────────────────────────────────────
@@ -73,6 +75,7 @@ const STOP = new Set([
 const PACK_CUES: [string, RegExp][] = [
   ["mbh", /\bmahabharat|\bmbh\b/], ["ram", /\bramayan|\bvalmik/], ["gita", /\bgita\b|\bbhagavad/],
   ["upan", /\bupanisad/], ["veda", /\bveda|\brgved|\batharva|\byajur/], ["trika", /\btrika|\bkasmir|\bsaivism|\bsaiva\b/],
+  ["ashta", /\bastavakr/], ["devi", /\bdevi ?mahatm|\bdurga ?saptasat|\bcandi\b|\bsaptasat/], ["yoga", /\byoga ?sutr|\bpatanjal/],
 ];
 
 interface PackIdx { pack: PackIndexEntry; table: EntityTable; keys: [string, number[]][] }
@@ -407,6 +410,7 @@ const SUGGESTIONS = [
 export default function Scholar() {
   const { setScholarOpen, setHighlight, drawer, paletteOpen } = useUI();
   const turns = useTurns();
+  const nTexts = useIndex()?.packs.length;
   const [provider, setProviderState] = useState<Provider>(() => (lsGet(PROVIDER_STORE) === "openrouter" ? "openrouter" : "groq"));
   const [keys, setKeys] = useState<Record<Provider, string>>(() => ({ groq: lsGet(PROVIDERS.groq.keyStore), openrouter: lsGet(PROVIDERS.openrouter.keyStore) }));
   const [models, setModels] = useState<Record<Provider, string>>(() => ({
@@ -492,7 +496,7 @@ export default function Scholar() {
       <header className="sc-hd">
         <div className="stack" style={{ gap: 4 }}>
           <span className="eyebrow">Scholar · GraphRAG · bring your own key</span>
-          <h2 className="display-3">Ask the six Sacred Texts</h2>
+          <h2 className="display-3">Ask the {sacredTexts(nTexts)}</h2>
         </div>
         <div className="row" style={{ gap: 6 }}>
           {turns.length ? <button className="btn" onClick={() => setTurns(() => [])} disabled={busy} title="Clear this session's conversation">Clear</button> : null}
@@ -544,7 +548,7 @@ export default function Scholar() {
 
         {!key ? (
           <div className="sc-empty plate bookplate">
-            <span className="eyebrow">Ask across six Sacred Texts</span>
+            <span className="eyebrow">Ask across {nTexts ? `all ${sacredTexts(nTexts)}` : "the Sacred Texts"}</span>
             <p className="serif">Add your free Groq / OpenRouter key to ask cross-corpus questions.</p>
             <p className="small muted">
               Create one at <a href="https://console.groq.com/keys" target="_blank" rel="noopener noreferrer">console.groq.com/keys</a> or{" "}
@@ -573,7 +577,7 @@ export default function Scholar() {
       <form className="sc-composer" onSubmit={(e) => { e.preventDefault(); submit(); }}>
         <label className="sr-only" htmlFor="sc-q">Question</label>
         <textarea id="sc-q" ref={askRef} className="field" rows={2} value={q} disabled={!key}
-          placeholder={key ? "Ask across the six Sacred Texts…" : "Add a key above to ask"}
+          placeholder={key ? `Ask across the ${sacredTexts(nTexts)}…` : "Add a key above to ask"}
           onChange={(e) => setQ(e.target.value)}
           onKeyDown={(e) => { if (e.key === "Enter" && !e.shiftKey && !e.nativeEvent.isComposing) { e.preventDefault(); submit(); } }} />
         {busy ? (
@@ -590,7 +594,7 @@ export default function Scholar() {
 function TurnView({ t, onHighlight }: { t: Turn; onHighlight: (g: Grounding) => void }) {
   const known = new Set(t.grounding?.loci ?? []);
   const g = t.grounding;
-  const status = t.phase === "index" ? "Loading search shards for the six Sacred Texts…"
+  const status = t.phase === "index" ? "Loading search shards for every Sacred Text…"
     : t.phase === "retrieve" ? "Walking the graph: neighbours, shared hubs, karma chains…"
       : t.phase === "ask" ? `Asking ${PROVIDERS[t.provider].label} · ${t.model}…` : null;
   return (
@@ -607,7 +611,7 @@ function TurnView({ t, onHighlight }: { t: Turn; onHighlight: (g: Grounding) => 
       ) : null}
       {t.answer ? <AnswerText text={t.answer} known={known} /> : null}
       {t.phase === "empty" ? (
-        <p className="empty">No figure, place or concept in the six packs matched this question. Name one – Bhīṣma, Kaikeyī,
+        <p className="empty">No figure, place or concept in the Sacred Texts matched this question. Name one – Bhīṣma, Kaikeyī,
           dharma, ātman, Indra – or a text such as the Gītā.</p>
       ) : null}
       {t.error ? <p className="sc-error" role="alert">{t.error}</p> : null}

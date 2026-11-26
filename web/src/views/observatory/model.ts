@@ -80,7 +80,8 @@ const GROUP_LABEL: Record<string, string> = {
 };
 const GROUP_ORDER = ["person", "place", "object", "event", "concept", "text", "curse", "boon", "vow", "conflict", "prophecy", "other"];
 
-/** the camera bar: display order + short names of the six Sacred Texts (titles otherwise come from data) */
+/** the camera bar: display order + short names of the Sacred Texts (a pack not listed follows, named by its
+ *  manifest ui.short or its title) */
 export const BAR: { slug: string; label: string }[] = [
   { slug: "mahabharata", label: "Mahābhārata" },
   { slug: "ramayana", label: "Rāmāyaṇa" },
@@ -88,6 +89,9 @@ export const BAR: { slug: string; label: string }[] = [
   { slug: "bhagavad-gita", label: "Gītā" },
   { slug: "upanishads", label: "Upaniṣads" },
   { slug: "kashmiri-shaivism", label: "Kashmir Śaivism" },
+  { slug: "ashtavakra-gita", label: "Aṣṭāvakra" },
+  { slug: "devi-mahatmya", label: "Devī Māhātmya" },
+  { slug: "yoga-sutras", label: "Yoga Sūtras" },
 ];
 
 export const TOP_PER_PACK = 28;
@@ -198,7 +202,7 @@ export function buildModel(u: Universe): Model {
     const dx = c[0] - centre[0], dz = c[2] - centre[2];
     const len = Math.hypot(dx, dz);
     const out: [number, number, number] = len > 1e-6 ? [dx / len, 0, dz / len] : [0, 0, 1];
-    const bar = BAR.find((b) => b.slug === p.slug)?.label ?? shortTitle(p.title);
+    const bar = BAR.find((b) => b.slug === p.slug)?.label ?? p.short ?? shortTitle(p.title);
     return {
       entities: p.count,
       edges: edgesPer[pi],

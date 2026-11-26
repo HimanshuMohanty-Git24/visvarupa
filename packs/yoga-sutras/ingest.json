@@ -1,0 +1,40 @@
+{
+  "from_text": [
+    "wikisource-1-oldid75719.wiki",
+    "wikisource-2-oldid31155.wiki",
+    "wikisource-3-oldid31156.wiki",
+    "wikisource-4-oldid31157.wiki"
+  ],
+  "gloss": [
+    "vivekananda/raja-yoga-1-oldid12456122.wiki",
+    "vivekananda/raja-yoga-2-oldid12456123.wiki",
+    "vivekananda/raja-yoga-3-oldid12456120.wiki",
+    "vivekananda/raja-yoga-4-oldid12456116.wiki"
+  ],
+  "gloss_author": "Swami Vivekananda",
+  "gloss_licence": "Public domain (published 1896; translator d. 1902)",
+  "gloss_title": "Rāja Yoga (1896), Patañjali's Yoga Aphorisms tr. Swami Vivekananda; Complete Works vol. 1, English Wikisource",
+  "gloss_url": "https://en.wikisource.org/wiki/The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga",
+  "levels": [
+    "pada",
+    "sutra"
+  ],
+  "lexicon_hubs": [
+    "canon:concept/dhyana",
+    "canon:concept/guna",
+    "canon:concept/ishvara",
+    "canon:concept/jnana",
+    "canon:concept/karman",
+    "canon:concept/kshetra",
+    "canon:concept/manas",
+    "canon:concept/prana",
+    "canon:concept/vairagya",
+    "canon:person/surya"
+  ],
+  "licence": "CC BY-SA 4.0 (Wikisource transcription); underlying text public domain",
+  "note": "recorded by visvarupa new-text; `uv run visvarupa new-text <slug> --refresh` replays it. Local sources are read from data/raw/yoga-sutras/ (gitignored): fetch them again from source_url if missing.",
+  "redistribute": true,
+  "source_title": "Yogasūtram (pādas 1–4), Sanskrit Wikisource (oldids 75719, 31155, 31156, 31157)",
+  "source_url": "https://sa.wikisource.org/w/index.php?oldid=75719",
+  "title": "Patañjali's Yoga Sūtras"
+}

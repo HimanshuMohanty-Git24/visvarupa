@@ -1,0 +1,36 @@
+{
+  "count": 5,
+  "items": [
+    {
+      "locus": "ag:2.13",
+      "node": "ashta:person/daksha",
+      "run": "ag-002",
+      "why": "dakṣa here is the adjective 'able, skilful': 'there is no one here as able as I', not the Prajāpati Dakṣa."
+    },
+    {
+      "locus": "ag:15.7",
+      "node": "ashta:person/sagara",
+      "run": "ag-015",
+      "why": "sāgare is the ocean in a simile (the world appears like waves in the ocean), not the king Sāgara."
+    },
+    {
+      "locus": "ag:3.3",
+      "node": "ashta:person/sagara",
+      "run": "ag-003",
+      "why": "sāgare is the ocean in a simile: the world shimmers in the Self like waves on the sea; not the figure Sāgara/Sagara."
+    },
+    {
+      "locus": "ag:20.13",
+      "node": "ashta:person/shiva",
+      "run": "ag-020",
+      "why": "śivasya here qualifies Janaka's own Self ('for me, auspicious and free of adjuncts'), not the god Śiva."
+    },
+    {
+      "locus": "ag:18.22",
+      "node": "ashta:place/videha",
+      "run": "ag-018",
+      "why": "videha iva here means 'as if bodiless': the cool-minded sage shines like one without a body, not the kingdom of Videha."
+    }
+  ],
+  "note": "hub tags rejected by an extraction agent (explicit choice in a batch); new-text --refresh and promote honour this list"
+}

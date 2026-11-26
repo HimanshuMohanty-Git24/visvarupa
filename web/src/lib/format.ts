@@ -40,7 +40,25 @@ export const kindGlyph = (k: string) => KIND_GLYPH[k] ?? "·";
 /** CSS variable name for a kind's colour (defined in styles.css) */
 export const kindVar = (k: string) => `var(--k-${["curse", "boon", "vow", "conflict", "prophecy"].includes(k) ? "mech" : k in KIND_GLYPH ? k : "other"})`;
 
-export const PACK_ORDER = ["vedas", "upanishads", "bhagavad-gita", "mahabharata", "ramayana", "kashmiri-shaivism"];
+/** The canon as the shelves show it (fallback when a pack's manifest has no ui.order). */
+export const PACK_ORDER = ["vedas", "upanishads", "bhagavad-gita", "mahabharata", "ramayana", "kashmiri-shaivism",
+  "ashtavakra-gita", "devi-mahatmya", "yoga-sutras"];
+/** The ring (2D atlas clockwise from the top, 3D Cosmos): neighbours are texts that quote, contain or teach one
+ *  another. Same list as pipeline/visvarupa/webdata.py UNIVERSE_ORDER. Unlisted packs join at the end. */
+export const RING_ORDER = ["vedas", "upanishads", "bhagavad-gita", "mahabharata", "ramayana", "yoga-sutras",
+  "devi-mahatmya", "kashmiri-shaivism", "ashtavakra-gita"];
+
+/** shelf rank: manifest ui.order, else PACK_ORDER, else after every known text (alphabetical) */
+const shelfRank = (p: { slug: string; order?: number }) => p.order ?? ((PACK_ORDER.indexOf(p.slug) + 1) || 1000);
+/** packs in canon order – every view lists Sacred Texts through this, so text #10 needs no code change */
+export function orderPacks<T extends { slug: string; order?: number }>(ps: readonly T[]): T[] {
+  return [...ps].sort((a, b) => shelfRank(a) - shelfRank(b) || a.slug.localeCompare(b.slug));
+}
+/** packs in ring order (atlas, cosmos) */
+export function ringPacks<T extends { slug: string; order?: number }>(ps: readonly T[]): T[] {
+  const r = (p: T) => { const i = RING_ORDER.indexOf(p.slug); return i < 0 ? 1000 + shelfRank(p) : i; };
+  return [...ps].sort((a, b) => r(a) - r(b) || a.slug.localeCompare(b.slug));
+}
 
 export function packColor(slug: string): string {
   return `var(--pk-${slug})`;

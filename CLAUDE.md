@@ -9,7 +9,8 @@ This file is for you, the AI coding agent (Claude Code, Cursor, Codex, OpenCode;
 - Both epics are fetched, staged, aligned and tagged.
 - Extraction workqueues are ready.
 
-**Since built:** `promote`, `expand-itihasa`, `new-pack`, the bridge validator and the `web/` explorer (Phases 2–6).
+**Since built:** `promote`, `expand-itihasa`, `new-pack`, the bridge validator and the `web/` explorer (Phases 2–6); the
+Navaratna (Phase 9): nine Sacred Texts, with `new-text`, `queue` and `promote` working for any text pack.
 
 ## 0. Locked decisions
 
@@ -54,7 +55,7 @@ This file is for you, the AI coding agent (Claude Code, Cursor, Codex, OpenCode;
 ```powershell
 winget install astral-sh.uv; uv python install 3.12; uv sync
 $env:PYTHONUTF8 = "1"            # EVERY shell (cp1252 consoles crash on IAST)
-uv run pytest -q                 # 37 tests, no network
+uv run pytest -q                 # 60 tests, no network
 ```
 
 - **`python -I` ignores `PYTHONUTF8`.** Use `python -I -X utf8`.
@@ -90,9 +91,9 @@ uv run visvarupa fetch [source…]                # data/raw/<src>/ + FETCH.json
 uv run visvarupa stage [mbh vr]                 # DuckDB + spines (packs/mahabharata|ramayana/corpus/)
 uv run visvarupa align                          # bridges/align/*.tsv + spine sections (Gītā, Rāmopākhyāna)
 uv run visvarupa tag [mbh vr]                   # alias registry, mentions, speakers/frames, triggers, pack skeletons
-uv run visvarupa queue build|status|claim|complete <epic>   # extraction workqueues (§5); claim --priority causal [--book N | --ids a,b]
+uv run visvarupa queue build|status|claim|complete <epic|pack-slug>   # extraction workqueues (§5); claim --priority causal [--book N | --ids a,b]
 uv run visvarupa seed-topology [mahabharata ramayana]       # structural layer: seed nodes + ADDRESSED_TO/NARRATED_BY/CO_OCCURS_WITH
-uv run visvarupa promote [mahabharata ramayana]             # gated outputs → packs (extracted-*), shortcuts, karma_chains.json
+uv run visvarupa promote [mahabharata ramayana | <pack-slug>] # gated outputs → packs (extracted-*), shortcuts, karma_chains.json; text packs also get speakers + rejected tags
 uv run visvarupa expand-itihasa [mahabharata ramayana]      # deterministic scale-up (0 LLM tokens): MENTIONS edges, names attested in Sanskrit + aligned PD English, concept lexicon, episodes → expanded-*
 uv run visvarupa build-bridges                  # bridges/hubs.json + bridges/links.json (hubs + textual bridges)
 uv run visvarupa validate bridges               # every bridge endpoint resolves to a real node/verse
@@ -101,7 +102,8 @@ uv run visvarupa schemas                        # regenerate schemas/
 uv run python pipeline/scripts/process_assets.py   # web/public/images/* (source art, not shipped) → web/public/assets/**.webp
 cd web; pnpm dev | pnpm build | pnpm preview     # the Web Explorer (Vite + React; three.js lazy)
 uv run visvarupa new-pack <slug> --id <id> --title "<Title>"  # scaffold a new Sacred Text pack that validates from day one
-uv run visvarupa new-text <slug> --id <id> --title "<Title>" --from-text <file|url> [--licence … --redistribute]  # scaffold + ingest + hub-tag in one step
+uv run visvarupa new-text <slug> --id <id> --title "<Title>" --from-text <file|url> … [--licence … --redistribute] [--renumber-top] [--gloss <pd-file> …]  # scaffold + ingest + speakers + hub-tag
+uv run visvarupa new-text <slug> --refresh       # replay packs/<slug>/ingest.json (keeps every extracted-* file; --retag widens the lexicon)
 uv run visvarupa export-gloss | export-passages # PD English glosses / licence-gated Sanskrit (Baroda CE Rāmāyaṇa) → packs/
 uv run visvarupa find-parallels                 # verse↔verse parallels found in the Sanskrit → bridges/textual/parallels.jsonl (loci only; needs local corpora)
 uv run visvarupa align ram-episodes             # canonical Rāmāyaṇa episodes located in the text → vr spine sections → story nodes

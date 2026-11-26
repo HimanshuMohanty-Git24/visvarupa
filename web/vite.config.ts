@@ -1,4 +1,4 @@
-import { rmSync } from "node:fs";
+import { existsSync, readFileSync, rmSync } from "node:fs";
 import { resolve } from "node:path";
 import react from "@vitejs/plugin-react";
 import { defineConfig, type Plugin } from "vite";
@@ -18,6 +18,15 @@ const dropRawImages = (): Plugin => ({
 process.env.VITE_SITE_URL ??= process.env.VERCEL_PROJECT_PRODUCTION_URL
   ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
   : "https://visvarupa.vercel.app";
+
+// The number of Sacred Texts in the share-card copy (%VITE_SACRED_TEXTS% / %VITE_SACRED_TEXTS_LC%) is read from the
+// compiled data, never typed: crawlers do not run the app, so index.html gets it at build time.
+const NUM = ["No", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten", "Eleven", "Twelve"];
+const indexJson = resolve(__dirname, "public/data/index.json");
+const nTexts = existsSync(indexJson) ? (JSON.parse(readFileSync(indexJson, "utf-8")).packs?.length ?? 0) : 0;
+const textsPhrase = nTexts ? `${NUM[nTexts] ?? String(nTexts)} Sacred Texts` : "The Sacred Texts";
+process.env.VITE_SACRED_TEXTS ??= textsPhrase;
+process.env.VITE_SACRED_TEXTS_LC ??= nTexts && NUM[nTexts] ? textsPhrase.replace(/^\w/, (c) => c.toLowerCase()) : "the Sacred Texts";
 
 // Static SPA (hash routing) – deployable to Cloudflare Pages / Vercel / GitHub Pages with no server.
 // Data lives in public/data (built by `uv run visvarupa compile`) and is fetched lazily, shard by shard.

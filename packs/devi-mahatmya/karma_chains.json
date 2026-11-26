@@ -1,0 +1,962 @@
+{
+  "chains": [
+    {
+      "books": [
+        "1"
+      ],
+      "explicit_ratio": 0.8,
+      "id": "chain-001",
+      "length": 5,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "devi:event/madhu-kaitabha-threaten-brahma",
+          "locus": "dm:1.51",
+          "p": "MOTIVATES",
+          "quote": "dṛṣṭvā tāvasurau cograu prasuptaṃ ca janārdanam",
+          "status": "auto",
+          "to": "devi:event/brahma-hymn-to-yoganidra"
+        },
+        {
+          "causal": "explicit",
+          "from": "devi:event/brahma-hymn-to-yoganidra",
+          "locus": "dm:1.68",
+          "p": "CAUSES",
+          "quote": "evaṃ stutā tadā devī tāmasī tatra vedhasā | viṣṇoḥ prabodhanārthāya",
+          "status": "auto",
+          "to": "devi:event/awakening-of-vishnu"
+        },
+        {
+          "causal": "implied",
+          "from": "devi:event/awakening-of-vishnu",
+          "locus": "dm:1.72",
+          "p": "ENABLES",
+          "quote": "samutthāya tatastābhyāṃ yuyudhe",
+          "status": "review",
+          "to": "devi:event/vishnu-battles-madhu-kaitabha"
+        },
+        {
+          "causal": "explicit",
+          "from": "devi:boon/madhu-kaitabha-vishnu",
+          "locus": "dm:1.76",
+          "p": "TRIGGERED_BY",
+          "quote": "prītau svastava yuddhena",
+          "status": "auto",
+          "to": "devi:event/vishnu-battles-madhu-kaitabha"
+        },
+        {
+          "causal": "explicit",
+          "from": "devi:boon/madhu-kaitabha-vishnu",
+          "locus": "dm:1.77",
+          "p": "FULFILLED_IN",
+          "quote": "tathetyuktvā bhagavatā",
+          "status": "auto",
+          "to": "devi:event/slaying-of-madhu-kaitabha"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "devi:event/madhu-kaitabha-threaten-brahma",
+          "kind": "event",
+          "label": "Madhu and Kaiṭabha threaten Brahmā",
+          "locus": "dm:1.50"
+        },
+        {
+          "cast": [],
+          "id": "devi:event/brahma-hymn-to-yoganidra",
+          "kind": "event",
+          "label": "Brahmā's hymn to Yoganidrā",
+          "locus": "dm:1.51"
+        },
+        {
+          "cast": [],
+          "id": "devi:event/awakening-of-vishnu",
+          "kind": "event",
+          "label": "Awakening of Viṣṇu",
+          "locus": "dm:1.67"
+        },
+        {
+          "cast": [],
+          "id": "devi:event/vishnu-battles-madhu-kaitabha",
+          "kind": "event",
+          "label": "Viṣṇu's battle with Madhu and Kaiṭabha",
+          "locus": "dm:1.72"
+        },
+        {
+          "cast": [
+            {
+              "id": "devi:person/madhu",
+              "label": "Madhu",
+              "role": "GRANTED_BY"
+            },
+            {
+              "id": "devi:person/kaitabha",
+              "label": "Kaiṭabha",
+              "role": "GRANTED_BY"
+            },
+            {
+              "id": "devi:person/vishnu",
+              "label": "Viṣṇu",
+              "role": "GRANTED_TO"
+            },
+            {
+              "id": "devi:event/slaying-of-madhu-kaitabha",
+              "label": "Slaying of Madhu and Kaiṭabha",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "devi:boon/madhu-kaitabha-vishnu",
+          "kind": "boon",
+          "label": "Boon of Madhu and Kaiṭabha to Viṣṇu",
+          "locus": "dm:1.73"
+        },
+        {
+          "cast": [],
+          "id": "devi:event/slaying-of-madhu-kaitabha",
+          "kind": "event",
+          "label": "Slaying of Madhu and Kaiṭabha",
+          "locus": "dm:1.75"
+        }
+      ],
+      "title": "Madhu and Kaiṭabha threaten Brahmā → Brahmā's hymn to Yoganidrā → Awakening of Viṣṇu → Viṣṇu's battle with Madhu and Kaiṭabha → Boon of Madhu and Kaiṭabha to Viṣṇu → Slaying of Madhu and Kaiṭabha"
+    },
+    {
+      "books": [
+        "1"
+      ],
+      "explicit_ratio": 0.75,
+      "id": "chain-002",
+      "length": 4,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "devi:event/madhu-kaitabha-threaten-brahma",
+          "locus": "dm:1.67",
+          "p": "MOTIVATES",
+          "quote": "bodhaśca kriyatāmasya hantumetau mahāsurau",
+          "status": "auto",
+          "to": "devi:event/awakening-of-vishnu"
+        },
+        {
+          "causal": "implied",
+          "from": "devi:event/awakening-of-vishnu",
+          "locus": "dm:1.72",
+          "p": "ENABLES",
+          "quote": "samutthāya tatastābhyāṃ yuyudhe",
+          "status": "review",
+          "to": "devi:event/vishnu-battles-madhu-kaitabha"
+        },
+        {
+          "causal": "explicit",
+          "from": "devi:boon/madhu-kaitabha-vishnu",
+          "locus": "dm:1.76",
+          "p": "TRIGGERED_BY",
+          "quote": "prītau svastava yuddhena",
+          "status": "auto",
+          "to": "devi:event/vishnu-battles-madhu-kaitabha"
+        },
+        {
+          "causal": "explicit",
+          "from": "devi:boon/madhu-kaitabha-vishnu",
+          "locus": "dm:1.77",
+          "p": "FULFILLED_IN",
+          "quote": "tathetyuktvā bhagavatā",
+          "status": "auto",
+          "to": "devi:event/slaying-of-madhu-kaitabha"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "devi:event/madhu-kaitabha-threaten-brahma",
+          "kind": "event",
+          "label": "Madhu and Kaiṭabha threaten Brahmā",
+          "locus": "dm:1.50"
+        },
+        {
+          "cast": [],
+          "id": "devi:event/awakening-of-vishnu",
+          "kind": "event",
+          "label": "Awakening of Viṣṇu",
+          "locus": "dm:1.67"
+        },
+        {
+          "cast": [],
+          "id": "devi:event/vishnu-battles-madhu-kaitabha",
+          "kind": "event",
+          "label": "Viṣṇu's battle with Madhu and Kaiṭabha",
+          "locus": "dm:1.72"
+        },
+        {
+          "cast": [
+            {
+              "id": "devi:person/madhu",
+              "label": "Madhu",
+              "role": "GRANTED_BY"
+            },
+            {
+              "id": "devi:person/kaitabha",
+              "label": "Kaiṭabha",
+              "role": "GRANTED_BY"
+            },
+            {
+              "id": "devi:person/vishnu",
+              "label": "Viṣṇu",
+              "role": "GRANTED_TO"
+            },
+            {
+              "id": "devi:event/slaying-of-madhu-kaitabha",
+              "label": "Slaying of Madhu and Kaiṭabha",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "devi:boon/madhu-kaitabha-vishnu",
+          "kind": "boon",
+          "label": "Boon of Madhu and Kaiṭabha to Viṣṇu",
+          "locus": "dm:1.73"
+        },
+        {
+          "cast": [],
+          "id": "devi:event/slaying-of-madhu-kaitabha",
+          "kind": "event",
+          "label": "Slaying of Madhu and Kaiṭabha",
+          "locus": "dm:1.75"
+        }
+      ],
+      "title": "Madhu and Kaiṭabha threaten Brahmā → Awakening of Viṣṇu → Viṣṇu's battle with Madhu and Kaiṭabha → Boon of Madhu and Kaiṭabha to Viṣṇu → Slaying of Madhu and Kaiṭabha"
+    },
+    {
+      "books": [
+        "1"
+      ],
+      "explicit_ratio": 0.5,
+      "id": "chain-003",
+      "length": 4,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "devi:event/madhu-kaitabha-threaten-brahma",
+          "locus": "dm:1.51",
+          "p": "MOTIVATES",
+          "quote": "dṛṣṭvā tāvasurau cograu prasuptaṃ ca janārdanam",
+          "status": "auto",
+          "to": "devi:event/brahma-hymn-to-yoganidra"
+        },
+        {
+          "causal": "implied",
+          "from": "devi:event/brahma-hymn-to-yoganidra",
+          "locus": "dm:1.66",
+          "p": "CAUSES",
+          "quote": "mohayaitau durādharṣāvasuro madhukaiṭabhau",
+          "status": "review",
+          "to": "devi:event/mahamaya-deludes-madhu-kaitabha"
+        },
+        {
+          "causal": "implied",
+          "from": "devi:event/mahamaya-deludes-madhu-kaitabha",
+          "locus": "dm:1.73",
+          "p": "CAUSES",
+          "quote": "mahāmāyāvimohitau | uktavantau varo'smatto",
+          "status": "review",
+          "to": "devi:boon/madhu-kaitabha-vishnu"
+        },
+        {
+          "causal": "explicit",
+          "from": "devi:boon/madhu-kaitabha-vishnu",
+          "locus": "dm:1.77",
+          "p": "FULFILLED_IN",
+          "quote": "tathetyuktvā bhagavatā",
+          "status": "auto",
+          "to": "devi:event/slaying-of-madhu-kaitabha"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "devi:event/madhu-kaitabha-threaten-brahma",
+          "kind": "event",
+          "label": "Madhu and Kaiṭabha threaten Brahmā",
+          "locus": "dm:1.50"
+        },
+        {
+          "cast": [],
+          "id": "devi:event/brahma-hymn-to-yoganidra",
+          "kind": "event",
+          "label": "Brahmā's hymn to Yoganidrā",
+          "locus": "dm:1.51"
+        },
+        {
+          "cast": [],
+          "id": "devi:event/mahamaya-deludes-madhu-kaitabha",
+          "kind": "event",
+          "label": "Mahāmāyā deludes Madhu and Kaiṭabha",
+          "locus": "dm:1.66"
+        },
+        {
+          "cast": [
+            {
+              "id": "devi:person/madhu",
+              "label": "Madhu",
+              "role": "GRANTED_BY"
+            },
+            {
+              "id": "devi:person/kaitabha",
+              "label": "Kaiṭabha",
+              "role": "GRANTED_BY"
+            },
+            {
+              "id": "devi:person/vishnu",
+              "label": "Viṣṇu",
+              "role": "GRANTED_TO"
+            },
+            {
+              "id": "devi:event/slaying-of-madhu-kaitabha",
+              "label": "Slaying of Madhu and Kaiṭabha",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "devi:boon/madhu-kaitabha-vishnu",
+          "kind": "boon",
+          "label": "Boon of Madhu and Kaiṭabha to Viṣṇu",
+          "locus": "dm:1.73"
+        },
+        {
+          "cast": [],
+          "id": "devi:event/slaying-of-madhu-kaitabha",
+          "kind": "event",
+          "label": "Slaying of Madhu and Kaiṭabha",
+          "locus": "dm:1.75"
+        }
+      ],
+      "title": "Madhu and Kaiṭabha threaten Brahmā → Brahmā's hymn to Yoganidrā → Mahāmāyā deludes Madhu and Kaiṭabha → Boon of Madhu and Kaiṭabha to Viṣṇu → Slaying of Madhu and Kaiṭabha"
+    },
+    {
+      "books": [
+        "4",
+        "5"
+      ],
+      "explicit_ratio": 0.67,
+      "id": "chain-004",
+      "length": 3,
+      "links": [
+        {
+          "causal": "implied",
+          "from": "devi:event/mahishasura-vadha",
+          "locus": "dm:4.1",
+          "p": "MOTIVATES",
+          "quote": "stutimārebhire kartuṃ nihate mahiṣāsure",
+          "status": "review",
+          "to": "devi:event/devas-praise-devi"
+        },
+        {
+          "causal": "explicit",
+          "from": "devi:boon/devi-devas-protection",
+          "locus": "dm:4.30",
+          "p": "EARNED_BY",
+          "quote": "stavairebhiḥ supūjitā",
+          "status": "auto",
+          "to": "devi:event/devas-praise-devi"
+        },
+        {
+          "causal": "explicit",
+          "from": "devi:boon/devi-devas-protection",
+          "locus": "dm:5.5",
+          "p": "INVOKED_IN",
+          "quote": "yathā'patsu smṛtākhilāḥ",
+          "status": "auto",
+          "to": "devi:event/devas-praise-aparajita"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "devi:event/mahishasura-vadha",
+          "kind": "event",
+          "label": "Mahiṣāsura-vadha",
+          "locus": "dm:4.1"
+        },
+        {
+          "cast": [],
+          "id": "devi:event/devas-praise-devi",
+          "kind": "event",
+          "label": "The gods praise the Devī",
+          "locus": "dm:4.1"
+        },
+        {
+          "cast": [
+            {
+              "id": "devi:person/devi",
+              "label": "devī",
+              "role": "GRANTED_BY"
+            },
+            {
+              "id": "devi:person/indra",
+              "label": "Indra",
+              "role": "GRANTED_TO"
+            },
+            {
+              "id": "devi:person/devi",
+              "label": "devī",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "devi:boon/devi-devas-protection",
+          "kind": "boon",
+          "label": "The Devī's boon: to come when remembered",
+          "locus": "dm:4.30"
+        },
+        {
+          "cast": [],
+          "id": "devi:event/devas-praise-aparajita",
+          "kind": "event",
+          "label": "The gods praise Aparājitā on Himavat",
+          "locus": "dm:5.4"
+        }
+      ],
+      "title": "Mahiṣāsura-vadha → The gods praise the Devī → The Devī's boon: to come when remembered → The gods praise Aparājitā on Himavat"
+    },
+    {
+      "books": [
+        "11"
+      ],
+      "explicit_ratio": 0.33,
+      "id": "chain-005",
+      "length": 3,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "devi:event/death-of-shumbha",
+          "locus": "dm:11.1",
+          "p": "CAUSES",
+          "quote": "kātyāyanīṃ tuṣṭuvuriṣṭalābhād",
+          "status": "auto",
+          "to": "devi:event/narayani-stuti"
+        },
+        {
+          "causal": "implied",
+          "from": "devi:boon/devi-devas-descents",
+          "locus": "dm:11.35",
+          "p": "EARNED_BY",
+          "quote": "lokānāṃ varadā bhava",
+          "status": "review",
+          "to": "devi:event/narayani-stuti"
+        },
+        {
+          "causal": "implied",
+          "from": "devi:boon/devi-devas-descents",
+          "locus": "dm:11.51",
+          "p": "CAUSES",
+          "quote": "itthaṃ yadā yadā bādhā",
+          "status": "review",
+          "to": "devi:prophecy/devi-recurring-descents"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "devi:event/death-of-shumbha",
+          "kind": "event",
+          "label": "Death of Śumbha",
+          "locus": "dm:10.22"
+        },
+        {
+          "cast": [],
+          "id": "devi:event/narayani-stuti",
+          "kind": "event",
+          "label": "The gods praise Kātyāyanī",
+          "locus": "dm:11.1"
+        },
+        {
+          "cast": [
+            {
+              "id": "devi:person/devi",
+              "label": "devī",
+              "role": "GRANTED_BY"
+            }
+          ],
+          "id": "devi:boon/devi-devas-descents",
+          "kind": "boon",
+          "label": "The Devī's boon to the gods: to quell all troubles and destroy their foes",
+          "locus": "dm:11.35"
+        },
+        {
+          "cast": [
+            {
+              "id": "devi:person/devi",
+              "label": "devī",
+              "role": "PROPHESIED_BY"
+            },
+            {
+              "id": "devi:group/asuras",
+              "label": "Asuras",
+              "role": "PROPHECY_ABOUT"
+            }
+          ],
+          "id": "devi:prophecy/devi-recurring-descents",
+          "kind": "prophecy",
+          "label": "The Devī's promise to descend whenever dānavas afflict the world",
+          "locus": "dm:11.51"
+        }
+      ],
+      "title": "Death of Śumbha → The gods praise Kātyāyanī → The Devī's boon to the gods: to quell all troubles and destroy their foes → The Devī's promise to descend whenever dānavas afflict the world"
+    },
+    {
+      "books": [
+        "11"
+      ],
+      "explicit_ratio": 0.33,
+      "id": "chain-006",
+      "length": 3,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "devi:event/death-of-shumbha",
+          "locus": "dm:11.1",
+          "p": "CAUSES",
+          "quote": "kātyāyanīṃ tuṣṭuvuriṣṭalābhād",
+          "status": "auto",
+          "to": "devi:event/narayani-stuti"
+        },
+        {
+          "causal": "implied",
+          "from": "devi:boon/devi-devas-descents",
+          "locus": "dm:11.35",
+          "p": "EARNED_BY",
+          "quote": "lokānāṃ varadā bhava",
+          "status": "review",
+          "to": "devi:event/narayani-stuti"
+        },
+        {
+          "causal": "implied",
+          "from": "devi:boon/devi-devas-descents",
+          "locus": "dm:11.38",
+          "p": "CAUSES",
+          "quote": "aṣṭāviṃśatime yuge",
+          "status": "review",
+          "to": "devi:prophecy/devi-vindhyacalanivasini"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "devi:event/death-of-shumbha",
+          "kind": "event",
+          "label": "Death of Śumbha",
+          "locus": "dm:10.22"
+        },
+        {
+          "cast": [],
+          "id": "devi:event/narayani-stuti",
+          "kind": "event",
+          "label": "The gods praise Kātyāyanī",
+          "locus": "dm:11.1"
+        },
+        {
+          "cast": [
+            {
+              "id": "devi:person/devi",
+              "label": "devī",
+              "role": "GRANTED_BY"
+            }
+          ],
+          "id": "devi:boon/devi-devas-descents",
+          "kind": "boon",
+          "label": "The Devī's boon to the gods: to quell all troubles and destroy their foes",
+          "locus": "dm:11.35"
+        },
+        {
+          "cast": [
+            {
+              "id": "devi:person/devi",
+              "label": "devī",
+              "role": "PROPHESIED_BY"
+            },
+            {
+              "id": "devi:event/later-shumbha-nishumbha-vadha",
+              "label": "Slaying of the later Śumbha and Niśumbha",
+              "role": "PROPHECY_ABOUT"
+            },
+            {
+              "id": "devi:person/vindhyacalanivasini",
+              "label": "Vindhyācalanivāsinī",
+              "role": "PROPHECY_ABOUT"
+            },
+            {
+              "id": "devi:event/birth-of-vindhyacalanivasini",
+              "label": "Birth of Vindhyācalanivāsinī in Nandagopa's house",
+              "role": "PROPHECY_ABOUT"
+            }
+          ],
+          "id": "devi:prophecy/devi-vindhyacalanivasini",
+          "kind": "prophecy",
+          "label": "The Devī's prophecy of her birth as Vindhyācalanivāsinī",
+          "locus": "dm:11.38"
+        }
+      ],
+      "title": "Death of Śumbha → The gods praise Kātyāyanī → The Devī's boon to the gods: to quell all troubles and destroy their foes → The Devī's prophecy of her birth as Vindhyācalanivāsinī"
+    },
+    {
+      "books": [
+        "13"
+      ],
+      "explicit_ratio": 1.0,
+      "id": "chain-007",
+      "length": 2,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "devi:boon/devi-samadhi-jnana",
+          "locus": "dm:13.9",
+          "p": "EARNED_BY",
+          "quote": "evaṃ samārādhayatostribhirvarṣairyatātmanoḥ | parituṣṭā",
+          "status": "auto",
+          "to": "devi:event/suratha-samadhi-tapas"
+        },
+        {
+          "causal": "explicit",
+          "from": "devi:boon/devi-samadhi-jnana",
+          "locus": "dm:13.15",
+          "p": "FULFILLED_IN",
+          "quote": "tava jñānaṃ bhaviṣyati",
+          "status": "auto",
+          "to": "devi:event/samadhi-attains-jnana"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "devi:event/suratha-samadhi-tapas",
+          "kind": "event",
+          "label": "Tapas of Suratha and Samādhi on the river bank",
+          "locus": "dm:13.5"
+        },
+        {
+          "cast": [
+            {
+              "id": "devi:person/samadhi-vaishya",
+              "label": "vaiśya",
+              "role": "GRANTED_TO"
+            },
+            {
+              "id": "devi:person/devi",
+              "label": "devī",
+              "role": "GRANTED_BY"
+            }
+          ],
+          "id": "devi:boon/devi-samadhi-jnana",
+          "kind": "boon",
+          "label": "The Devī's boon to Samādhi: liberating knowledge",
+          "locus": "dm:13.9"
+        },
+        {
+          "cast": [],
+          "id": "devi:event/samadhi-attains-jnana",
+          "kind": "event",
+          "label": "Samādhi attains knowledge",
+          "locus": "dm:13.15"
+        }
+      ],
+      "title": "Tapas of Suratha and Samādhi on the river bank → The Devī's boon to Samādhi: liberating knowledge → Samādhi attains knowledge"
+    },
+    {
+      "books": [
+        "13"
+      ],
+      "explicit_ratio": 1.0,
+      "id": "chain-008",
+      "length": 2,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "devi:boon/devi-suratha-manu",
+          "locus": "dm:13.9",
+          "p": "EARNED_BY",
+          "quote": "evaṃ samārādhayatostribhirvarṣairyatātmanoḥ | parituṣṭā",
+          "status": "auto",
+          "to": "devi:event/suratha-samadhi-tapas"
+        },
+        {
+          "causal": "explicit",
+          "from": "devi:boon/devi-suratha-manu",
+          "locus": "dm:13.14",
+          "p": "FULFILLED_IN",
+          "quote": "mṛtaśca bhūyaḥ samprāpya janma devādvivasvataḥ",
+          "status": "auto",
+          "to": "devi:event/birth-of-savarni-manu"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "devi:event/suratha-samadhi-tapas",
+          "kind": "event",
+          "label": "Tapas of Suratha and Samādhi on the river bank",
+          "locus": "dm:13.5"
+        },
+        {
+          "cast": [
+            {
+              "id": "devi:person/suratha",
+              "label": "rājā",
+              "role": "GRANTED_TO"
+            },
+            {
+              "id": "devi:person/devi",
+              "label": "devī",
+              "role": "GRANTED_BY"
+            }
+          ],
+          "id": "devi:boon/devi-suratha-manu",
+          "kind": "boon",
+          "label": "The Devī's boon to Suratha: an unfailing kingdom in another birth, as Sāvarṇi Manu",
+          "locus": "dm:13.9"
+        },
+        {
+          "cast": [],
+          "id": "devi:event/birth-of-savarni-manu",
+          "kind": "event",
+          "label": "Birth of Sāvarṇi Manu from Sūrya",
+          "locus": "dm:13.14"
+        }
+      ],
+      "title": "Tapas of Suratha and Samādhi on the river bank → The Devī's boon to Suratha: an unfailing kingdom in another birth, as Sāvarṇi Manu → Birth of Sāvarṇi Manu from Sūrya"
+    },
+    {
+      "books": [
+        "13"
+      ],
+      "explicit_ratio": 1.0,
+      "id": "chain-009",
+      "length": 2,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "devi:boon/devi-suratha-kingdom",
+          "locus": "dm:13.9",
+          "p": "EARNED_BY",
+          "quote": "evaṃ samārādhayatostribhirvarṣairyatātmanoḥ | parituṣṭā",
+          "status": "auto",
+          "to": "devi:event/suratha-samadhi-tapas"
+        },
+        {
+          "causal": "explicit",
+          "from": "devi:boon/devi-suratha-kingdom",
+          "locus": "dm:13.13",
+          "p": "FULFILLED_IN",
+          "quote": "svalpairahobhirnṛpate svaṃ rājyaṃ prāpsyate bhavān",
+          "status": "auto",
+          "to": "devi:event/suratha-regains-kingdom"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "devi:event/suratha-samadhi-tapas",
+          "kind": "event",
+          "label": "Tapas of Suratha and Samādhi on the river bank",
+          "locus": "dm:13.5"
+        },
+        {
+          "cast": [
+            {
+              "id": "devi:person/suratha",
+              "label": "rājā",
+              "role": "GRANTED_TO"
+            },
+            {
+              "id": "devi:person/devi",
+              "label": "devī",
+              "role": "GRANTED_BY"
+            }
+          ],
+          "id": "devi:boon/devi-suratha-kingdom",
+          "kind": "boon",
+          "label": "The Devī's boon to Suratha: his own kingdom regained",
+          "locus": "dm:13.9"
+        },
+        {
+          "cast": [],
+          "id": "devi:event/suratha-regains-kingdom",
+          "kind": "event",
+          "label": "Suratha regains his kingdom",
+          "locus": "dm:13.13"
+        }
+      ],
+      "title": "Tapas of Suratha and Samādhi on the river bank → The Devī's boon to Suratha: his own kingdom regained → Suratha regains his kingdom"
+    },
+    {
+      "books": [
+        "3"
+      ],
+      "explicit_ratio": 0.5,
+      "id": "chain-010",
+      "length": 2,
+      "links": [
+        {
+          "causal": "implied",
+          "from": "devi:prophecy/devi-gods-will-roar",
+          "locus": "dm:3.37",
+          "p": "FULFILLED_IN",
+          "quote": "mayā tvayi hate'traiva",
+          "status": "review",
+          "to": "devi:event/death-of-mahishasura"
+        },
+        {
+          "causal": "explicit",
+          "from": "devi:event/death-of-mahishasura",
+          "locus": "dm:3.42",
+          "p": "CAUSES",
+          "quote": "mahiṣe vinipātite | jayetyuktaṃ",
+          "status": "auto",
+          "to": "devi:event/rejoicing-after-mahishasura-vadha"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [
+            {
+              "id": "devi:person/devi",
+              "label": "devī",
+              "role": "PROPHESIED_BY"
+            },
+            {
+              "id": "devi:person/mahishasura",
+              "label": "Mahiṣāsura",
+              "role": "PROPHECY_ABOUT"
+            },
+            {
+              "id": "devi:group/devas",
+              "label": "Devas",
+              "role": "PROPHECY_ABOUT"
+            }
+          ],
+          "id": "devi:prophecy/devi-gods-will-roar",
+          "kind": "prophecy",
+          "label": "Devī's word: the gods will roar at Mahiṣa's death",
+          "locus": "dm:3.37"
+        },
+        {
+          "cast": [],
+          "id": "devi:event/death-of-mahishasura",
+          "kind": "event",
+          "label": "Death of Mahiṣāsura",
+          "locus": "dm:2.7"
+        },
+        {
+          "cast": [],
+          "id": "devi:event/rejoicing-after-mahishasura-vadha",
+          "kind": "event",
+          "label": "Rejoicing at Mahiṣāsura's fall",
+          "locus": "dm:3.42"
+        }
+      ],
+      "title": "Devī's word: the gods will roar at Mahiṣa's death → Death of Mahiṣāsura → Rejoicing at Mahiṣāsura's fall"
+    },
+    {
+      "books": [
+        "5"
+      ],
+      "explicit_ratio": 1.0,
+      "id": "chain-011",
+      "length": 1,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "devi:vow/devi-defeat-in-battle",
+          "locus": "dm:5.71",
+          "p": "INVOKED_IN",
+          "quote": "kiṃ tvatra yatpratijñātaṃ mithyā tatkriyate katham",
+          "status": "auto",
+          "to": "devi:event/sugriva-duta-embassy"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [
+            {
+              "id": "devi:person/devi",
+              "label": "devī",
+              "role": "VOW_OF"
+            },
+            {
+              "id": "devi:person/shumbha",
+              "label": "śumbha",
+              "role": "CONSTRAINS"
+            },
+            {
+              "id": "devi:person/nishumbha",
+              "label": "Niśumbha",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "devi:vow/devi-defeat-in-battle",
+          "kind": "vow",
+          "label": "The Devī's vow: only her conqueror in battle may wed her",
+          "locus": "dm:5.71"
+        },
+        {
+          "cast": [],
+          "id": "devi:event/sugriva-duta-embassy",
+          "kind": "event",
+          "label": "Sugrīva's embassy to the Devī",
+          "locus": "dm:5.47"
+        }
+      ],
+      "title": "The Devī's vow: only her conqueror in battle may wed her → Sugrīva's embassy to the Devī"
+    },
+    {
+      "books": [
+        "3"
+      ],
+      "explicit_ratio": 0.0,
+      "id": "chain-012",
+      "length": 1,
+      "links": [
+        {
+          "causal": "implied",
+          "from": "devi:prophecy/devi-gods-will-roar",
+          "locus": "dm:3.43",
+          "p": "FULFILLED_IN",
+          "quote": "praharṣañca paraṃ jagmuḥ",
+          "status": "review",
+          "to": "devi:event/rejoicing-after-mahishasura-vadha"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [
+            {
+              "id": "devi:person/devi",
+              "label": "devī",
+              "role": "PROPHESIED_BY"
+            },
+            {
+              "id": "devi:person/mahishasura",
+              "label": "Mahiṣāsura",
+              "role": "PROPHECY_ABOUT"
+            },
+            {
+              "id": "devi:group/devas",
+              "label": "Devas",
+              "role": "PROPHECY_ABOUT"
+            }
+          ],
+          "id": "devi:prophecy/devi-gods-will-roar",
+          "kind": "prophecy",
+          "label": "Devī's word: the gods will roar at Mahiṣa's death",
+          "locus": "dm:3.37"
+        },
+        {
+          "cast": [],
+          "id": "devi:event/rejoicing-after-mahishasura-vadha",
+          "kind": "event",
+          "label": "Rejoicing at Mahiṣāsura's fall",
+          "locus": "dm:3.42"
+        }
+      ],
+      "title": "Devī's word: the gods will roar at Mahiṣa's death → Rejoicing at Mahiṣāsura's fall"
+    }
+  ],
+  "count": 12
+}

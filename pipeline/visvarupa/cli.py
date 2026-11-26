@@ -136,10 +136,12 @@ def new_pack_cmd(slug: Annotated[str, typer.Argument(help="folder slug, e.g. art
 @app.command("new-text")
 def new_text_cmd(
     slug: Annotated[str, typer.Argument(help="folder slug, e.g. yoga-sutra")],
-    title: Annotated[str, typer.Option(help="English title, e.g. \"Patañjali's Yoga Sūtras\"")],
+    title: Annotated[str, typer.Option(help="English title, e.g. \"Patañjali's Yoga Sūtras\" (required for a new "
+                                            "pack; --refresh reuses the recorded one)")] = "",
     id: Annotated[str | None, typer.Option(help="short pack id (default: from the slug)")] = None,
-    from_text: Annotated[str | None, typer.Option("--from-text", help="Sanskrit source: text with ‘॥ 1.1 ॥’ "
-                                                  "markers, .tsv (path<TAB>text) or .jsonl; a local file or URL")] = None,
+    from_text: Annotated[list[str] | None, typer.Option(
+        "--from-text", help="Sanskrit source: text with ‘॥ 1.1 ॥’ markers (plain or Wikisource wikitext), .tsv "
+        "(path<TAB>text), .jsonl or DCS .conllu; a local file or URL. Repeat for a text split over pages.")] = None,
     corpus: Annotated[str | None, typer.Option(help="corpus id (default = pack id)")] = None,
     levels: Annotated[str, typer.Option(help="comma-separated spine levels (default: from the verse numbering)")] = "",
     tradition: str = "",
@@ -148,14 +150,27 @@ def new_text_cmd(
     author: Annotated[str | None, typer.Option(help="editor / transcriber of the source")] = None,
     source_title: Annotated[str | None, typer.Option(help="edition title for manifest.sources[]")] = None,
     source_url: Annotated[str | None, typer.Option(help="canonical URL of the source")] = None,
+    renumber_top: Annotated[bool, typer.Option(help="number the top level 1…N in order of appearance (a text "
+                                                    "embedded in a larger work, e.g. Purāṇa chapters 81–93)")] = False,
+    gloss: Annotated[list[str] | None, typer.Option(help="public-domain Indian English translation printed with "
+                                                         "its Sanskrit (‘…॥N॥’ then ‘N. English’); repeatable")] = None,
+    gloss_author: Annotated[str | None, typer.Option(help="translator (Indian, public domain – gate G10)")] = None,
+    gloss_title: Annotated[str | None, typer.Option(help="edition of the translation")] = None,
+    gloss_licence: Annotated[str, typer.Option(help="the translation's licence (e.g. 'Public domain (1896)')")] = "",
+    gloss_url: Annotated[str | None, typer.Option(help="canonical URL of the translation")] = None,
+    refresh: Annotated[bool, typer.Option(help="re-ingest an existing pack in place (keeps README, ontology and "
+                                               "every extracted-* file); alone, it replays packs/<slug>/ingest.json")] = False,
+    retag: Annotated[bool, typer.Option(help="with --refresh: tag against today's hubs, not the ones recorded at "
+                                             "the first ingest (then re-verify the new tags: queue build <slug>)")] = False,
 ) -> None:
-    """Add a Sacred Text in one command: scaffold the pack, ingest its Sanskrit (spine + optional passages), and tag
-    the figures and ideas it shares with the canon so `build-bridges` links it in. Never writes outside packs/<slug>/
-    (and data/raw/<slug>/ for the local copy of the source)."""
+    """Add a Sacred Text in one command: scaffold the pack, ingest its Sanskrit (spine + optional passages, speaker
+    turns, optional PD English), and tag the figures and ideas it shares with the canon so `build-bridges` links it
+    in. Never writes outside packs/<slug>/ (and data/raw/<slug>/ for the local copy of the source)."""
     from .newtext import new_text
 
     emit(new_text(slug, title, id, corpus, [x.strip() for x in levels.split(",") if x.strip()] or None, tradition,
-                  from_text, licence, redistribute, author, source_title, source_url))
+                  from_text, licence, redistribute, author, source_title, source_url, renumber_top, gloss,
+                  gloss_author, gloss_title, gloss_licence, gloss_url, refresh, retag))
 
 
 @app.command()
@@ -242,11 +257,15 @@ def expand_itihasa_cmd(epics: Annotated[list[str] | None, typer.Argument(help="m
 
 
 @app.command()
-def promote(epics: Annotated[list[str] | None, typer.Argument(help="mahabharata | ramayana")] = None) -> None:
-    """Promote gated workqueue outputs into packs (dedupe via alias registry) + karma_chains.json."""
+def promote(epics: Annotated[list[str] | None, typer.Argument(
+        help="mahabharata | ramayana | any Sacred Text pack slug (e.g. yoga-sutras)")] = None) -> None:
+    """Promote gated workqueue outputs into packs (dedupe via alias registry) + karma_chains.json. A Sacred Text
+    pack's agent speaker resolutions and rejected hub tags are applied too."""
     from .itihasa.promote import promote_epic
+    from .textqueue import is_text_pack
+    from .textqueue import promote as promote_text
 
-    emit({e: promote_epic(e) for e in (epics or ["mahabharata", "ramayana"])})
+    emit({e: promote_text(e) if is_text_pack(e) else promote_epic(e) for e in (epics or ["mahabharata", "ramayana"])})
 
 
 @app.command("export-gloss")
@@ -300,11 +319,21 @@ def compile(
 
 
 @queue_app.command("build")
-def queue_build(which: Annotated[list[str] | None, typer.Argument(help="mahabharata | ramayana")] = None) -> None:
-    """Write self-contained chapter batch files + state.json under workqueue/<epic>/."""
-    from .itihasa.workqueue import build_queues
+def queue_build(which: Annotated[list[str] | None, typer.Argument(
+        help="mahabharata | ramayana | any Sacred Text pack slug (e.g. devi-mahatmya)")] = None) -> None:
+    """Write self-contained chapter batch files + state.json under workqueue/<epic-or-slug>/. A Sacred Text pack
+    needs no staging database: its batches come from the pack's own passages."""
+    from .textqueue import build as build_text
+    from .textqueue import is_text_pack
 
-    emit(build_queues(which or ["mahabharata", "ramayana"]))
+    names = which or ["mahabharata", "ramayana"]
+    out = {n: build_text(n) for n in names if is_text_pack(n)}
+    epics = [n for n in names if not is_text_pack(n)]
+    if epics:
+        from .itihasa.workqueue import build_queues
+
+        out.update(build_queues(epics))
+    emit(out)
 
 
 @queue_app.command("status")

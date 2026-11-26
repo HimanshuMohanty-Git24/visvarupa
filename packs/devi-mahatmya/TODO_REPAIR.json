@@ -1,0 +1,20 @@
+{
+  "count": 3,
+  "items": [
+    {
+      "id": "devi:corpus/dm",
+      "kind": "gloss-missing",
+      "note": "no public-domain Indian English translation located; add one (licence verified) with new-text --gloss"
+    },
+    {
+      "id": "devi:corpus/dm",
+      "kind": "edition-note",
+      "note": "dm:9.10 repeats dm:9.9 in the Wikisource edition; check against a printed edition"
+    },
+    {
+      "id": "devi:ontology",
+      "kind": "proposals",
+      "note": "proposals.jsonl: a group as recipient of a boon (GRANTED_TO), VAHANA_OF, NAMED_FOR, POSSESSES – for schema review"
+    }
+  ]
+}

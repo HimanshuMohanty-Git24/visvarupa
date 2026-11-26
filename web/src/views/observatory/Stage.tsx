@@ -5,7 +5,8 @@ import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties, 
 import { Icon } from "../../components/Asset";
 import { StudyInspector } from "../../components/StudyInspector";
 import { entityTable, loadUniverse, packs as loadPacks, readRoute } from "../../lib/data";
-import { fmt, PACK_ORDER } from "../../lib/format";
+import { fmt, orderPacks } from "../../lib/format";
+import { spell, spellCap } from "../home/words";
 import { href } from "../../lib/router";
 import type { DrawerState } from "../../lib/store";
 import type { PackIndexEntry } from "../../lib/types";
@@ -14,7 +15,7 @@ import type { ColorBy, Pick, SceneApi, ViewState } from "./types";
 import "./observatory.css";
 
 export interface StageProps {
-  /** fly into one Sacred Text (pack slug); undefined = all six */
+  /** fly into one Sacred Text (pack slug); undefined = all of them */
   slug?: string;
   /** entity id (or shared-hub id) to fly to and select */
   focus?: string;
@@ -145,7 +146,7 @@ export default function Stage({ slug, focus, onSelect, variant, height, onRoute 
   }, [status]);
 
   useEffect(() => {
-    if (status === "nogl") loadPacks().then((ps) => setFallbackPacks([...ps].sort((a, b) => PACK_ORDER.indexOf(a.slug) - PACK_ORDER.indexOf(b.slug)))).catch(() => {});
+    if (status === "nogl") loadPacks().then((ps) => setFallbackPacks(orderPacks(ps))).catch(() => {});
   }, [status]);
 
   // ── props → state (route / host driven) ───────────────────────────────────────────────────────────
@@ -157,6 +158,10 @@ export default function Stage({ slug, focus, onSelect, variant, height, onRoute 
 
   const infoRef = useRef<Info | null>(null);
   infoRef.current = info;
+  // a focus being resolved (async: the entity table loads) must not be overwritten by the URL echo below, which
+  // would otherwise write the new galaxy's URL without ?focus= and cancel the selection (in-app links into
+  // another galaxy, #/cosmos/<slug>?focus=<id>)
+  const pendingFocus = useRef<string | null>(null);
   useEffect(() => {
     if (!model) return;
     if (!focus) {
@@ -165,9 +170,12 @@ export default function Stage({ slug, focus, onSelect, variant, height, onRoute 
     }
     if (infoRef.current?.id === focus) return; // our own URL echo
     let dead = false;
+    pendingFocus.current = focus;
     resolveFocus(model, focus).then((p) => {
       if (!dead && p) setSel(p);
-    }).catch(() => {});
+    }).catch(() => {}).finally(() => {
+      if (pendingFocus.current === focus) pendingFocus.current = null;
+    });
     return () => {
       dead = true;
     };
@@ -221,7 +229,7 @@ export default function Stage({ slug, focus, onSelect, variant, height, onRoute 
   useEffect(() => {
     if (status !== "ready" || !model) return;
     const settled = (!sel && !info) || (sel && info?.key === keyOf(sel));
-    if (!settled) return;
+    if (!settled || pendingFocus.current) return;
     if (userAct.current) {
       userAct.current = false;
       latest.current.onSelect?.(info?.type === "node" ? info.id : null, info?.type === "node" ? info.slug : null);
@@ -235,13 +243,19 @@ export default function Stage({ slug, focus, onSelect, variant, height, onRoute 
     if (!el || !st) return;
     const ro = new ResizeObserver(() => {
       const w = el.getBoundingClientRect().width;
-      setSize(w < 760 ? "compact" : w < 1140 ? "mid" : "wide");
+      // "wide" puts the camera bar between the title and the orbit controls (equal 1fr side columns): only when
+      // the bar's own width – one button per Sacred Text, however many there are – leaves room for both sides
+      const bar = barRef.current, title = el.querySelector<HTMLElement>(".obs-title"), hud = el.querySelector<HTMLElement>(".obs-hud-tr");
+      const side = Math.max(title?.scrollWidth ?? 260, hud?.scrollWidth ?? 120) + 28;
+      const fitsBetween = !bar || w - 40 >= bar.scrollWidth + 2 * side;
+      setSize(w < 760 ? "compact" : w < 1140 || !fitsBetween ? "mid" : "wide");
       setNoInspector(variant === "embed" && st.getBoundingClientRect().width < 640 && innerWidth > 900);
     });
     ro.observe(el);
     ro.observe(st);
+    if (barRef.current) ro.observe(barRef.current);
     return () => ro.disconnect();
-  }, [variant]);
+  }, [variant, status]);
   useEffect(() => {
     if (compact) setHudOpen(false);
   }, [compact]);
@@ -293,7 +307,7 @@ export default function Stage({ slug, focus, onSelect, variant, height, onRoute 
       setSel(null);
     }
   }, [model, sel]);
-  /** the camera bar: fly into a galaxy (or back out to all six); the same choice again re-frames it */
+  /** the camera bar: fly into a galaxy (or back out to all of them); the same choice again re-frames it */
   const goGalaxy = useCallback((i: number | null) => {
     if (i === iso) apiRef.current?.fit();
     else isolate(i);
@@ -392,15 +406,15 @@ export default function Stage({ slug, focus, onSelect, variant, height, onRoute 
           <div className="obs-title" data-obs-avoid="" data-obs-inset="">
             <div className="eyebrow">3D Cosmos</div>
             <h1 className="obs-h1">
-              {isoTitle ?? <>Viśvarūpa <i>· all six Sacred Texts</i></>}
+              {isoTitle ?? <>Viśvarūpa <i>· all {spell(u?.packs.length ?? 0)} Sacred Texts</i></>}
             </h1>
           </div>
 
           {ready ? (
             <div ref={barRef} className="obs-galaxybar" role="group" aria-label="Fly the camera to a Sacred Text" data-obs-avoid="" data-obs-inset="">
               <button className={iso === null ? "on" : ""} aria-pressed={iso === null} onClick={() => goGalaxy(null)}
-                title={`All six Sacred Texts · ${fmt(u.stats.entities)} entities`}>
-                All 6 Texts
+                title={`All ${spell(u.packs.length)} Sacred Texts · ${fmt(u.stats.entities)} entities`}>
+                All {u.packs.length} Texts
               </button>
               {model.barOrder.map((i) => (
                 <button key={u.packs[i].slug} className={iso === i ? "on" : ""} aria-pressed={iso === i} onClick={() => goGalaxy(i)}
@@ -422,7 +436,7 @@ export default function Stage({ slug, focus, onSelect, variant, height, onRoute 
         {status === "loading" ? (
           <div className="obs-loading" role="status">
             <span className="obs-loading-ring" />
-            <span className="eyebrow">Gathering the six Sacred Texts</span>
+            <span className="eyebrow">Gathering the Sacred Texts</span>
           </div>
         ) : null}
 
@@ -530,7 +544,7 @@ function Legend({ model, pal, iso, onGalaxy }: { model: Model; pal: Palette; iso
         <dt>Hub arcs</dt><dd>{fmt(u.stats.hub_arcs)}</dd>
         <dt>Textual links</dt><dd>{fmt(model.textualLinks)}</dd>
       </dl>
-      <div className="eyebrow">Six Sacred Texts</div>
+      <div className="eyebrow">{spellCap(u.packs.length)} Sacred Texts</div>
       <div className="stack" style={{ gap: 4 }}>
         {model.barOrder.map((i) => (
           <button key={u.packs[i].slug} className={`obs-legend-pack${iso === i ? " on" : ""}`} onClick={() => onGalaxy(iso === i ? null : i)}>

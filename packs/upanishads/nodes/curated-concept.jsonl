@@ -1,0 +1,2 @@
+{"basis":"text","id":"upan:concept/dhyana","kind":"concept","label":"Dhyāna","props":{"layer":"curated","note":"Sanatkumāra's teaching to Nārada; a limb of the Maitri's yoga"},"prov":[{"by":"curated:yoga-sutras-bridges","locus":"up:chandogya.7.6.1","quote":"dhyānaṃ"}]}
+{"basis":"text","id":"upan:concept/samadhi","kind":"concept","label":"Samādhi","props":{"layer":"curated","note":"the last of the Maitri's six limbs of yoga"},"prov":[{"by":"curated:yoga-sutras-bridges","locus":"up:maitri.6.18","quote":"samādhiḥ"}]}

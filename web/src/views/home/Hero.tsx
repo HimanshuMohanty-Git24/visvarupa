@@ -1,5 +1,5 @@
 // The opening of Viśvarūpa (route #/): a cinematic obsidian stage in both themes.
-// A live canvas mini-cosmos inside the arch (MiniCosmos: six Sacred Texts as star clusters round a golden core of
+// A live canvas mini-cosmos inside the arch (MiniCosmos: every Sacred Text as a star cluster round a golden core of
 // shared hubs) · torana arch at the perimeter · the copperplate cosmic form as centrepiece (pointer/scroll
 // parallax) · a slowly turning armillary ring behind the emblem · the title · the Gītā 11.13 epigraph (rendered ONLY
 // from index.json → epigraph; never retyped) · four figures summed from index.json · two calls to action.

@@ -1009,6 +1009,60 @@
       ],
       "layer": 3,
       "group": "mechanics"
+    },
+    "MEANS_TO": {
+      "domain": ["concept"],
+      "range": ["concept"],
+      "group": "doctrine",
+      "notes": "a practice or method by which the target is attained (abhyāsa-vairāgya → nirodha; īśvarapraṇidhāna → samādhi)"
+    },
+    "LEADS_TO": {
+      "domain": ["concept"],
+      "range": ["concept"],
+      "group": "doctrine",
+      "notes": "the text states that X gives rise to / results in Y (saṃyama on X → a siddhi; viveka → kaivalya)"
+    },
+    "OBSTACLE_TO": {
+      "domain": ["concept"],
+      "range": ["concept"],
+      "group": "doctrine",
+      "notes": "X hinders or opposes Y (the antarāyas → yoga; attachment → mokṣa)"
+    },
+    "REMOVES": {
+      "domain": ["concept"],
+      "range": ["concept"],
+      "group": "doctrine",
+      "notes": "X destroys, dissolves or overcomes Y (vivekakhyāti → avidyā; knowledge → saṃsāra)"
+    },
+    "ASPECT_OF": {
+      "domain": ["concept"],
+      "range": ["concept"],
+      "group": "doctrine",
+      "notes": "X is named by the text as a limb, kind, division or member of Y (yama → aṣṭāṅga; asmitā → kleśa)"
+    },
+    "IDENTIFIED_WITH": {
+      "domain": ["person", "concept"],
+      "range": ["person", "concept"],
+      "group": "identity",
+      "notes": "the text equates X with Y (the Devī is Mahāmāyā; 'you are pure consciousness')"
+    },
+    "PRAISES": {
+      "domain": ["verse"],
+      "range": ["person", "concept"],
+      "group": "doctrine",
+      "notes": "a hymn (stuti) verse addressed to and praising the target"
+    },
+    "EMERGES_FROM": {
+      "domain": ["person"],
+      "range": ["person", "concept", "group"],
+      "group": "identity",
+      "notes": "X comes forth from Y's body, power or radiance (Kālī from Ambikā's brow; the Devī from the gods' tejas)"
+    },
+    "SHAKTI_OF": {
+      "domain": ["person"],
+      "range": ["person"],
+      "group": "identity",
+      "notes": "X is the śakti (power, consort-form) of Y (Brāhmī of Brahmā, Vaiṣṇavī of Viṣṇu)"
     }
   }
 }

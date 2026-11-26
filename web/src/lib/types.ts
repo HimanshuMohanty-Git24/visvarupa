@@ -8,6 +8,14 @@ export interface PackIndexEntry {
   thesis: string;
   tradition: string;
   accent?: string;
+  /** parchment-theme accent (manifest ui.accent_light); `accent` serves the obsidian theme */
+  accent_light?: string;
+  /** shelf position in the canon (manifest ui.order); packs without one follow, alphabetically */
+  order?: number;
+  /** copperplate art in public/assets/ (manifest ui.plate); missing art → an engraved title plate */
+  plate?: string;
+  /** short display name for plates, pills and the camera bar (manifest ui.short) */
+  short?: string;
   hash: string;
   corpora: { id: string; title: string; levels: string[] }[];
   has_passages: boolean;
@@ -34,6 +42,9 @@ export interface BridgesSummary {
   textual_links: number;
   textual_by_pair: Record<string, Record<string, number>>;
   shared_hubs_by_pair: Record<string, number>;
+  /** cross-references already recorded to a corpus no pack holds yet (e.g. {bs: 17}: the Upaniṣads' Brahma Sūtra
+   *  citations) – the links a contributor's new text would close */
+  awaiting?: Record<string, number>;
 }
 export interface SiteIndex {
   packs: PackIndexEntry[];
@@ -67,12 +78,12 @@ export interface FullGraph {
   };
 }
 
-/** universe-3d.json – all packs in one sky (lazy). Six constellations on a hexagon around the shared hubs.
+/** universe-3d.json – all packs in one sky (lazy). One constellation per Sacred Text on a ring around the shared hubs.
  *  nodes: [x, y, z, packIdx, kindIdx, rank, entityIdx]   (entityIdx → that pack's entities.json row)
  *  edges: [globalA, globalB, review]   hubs: [x, y, z, nPacks, kind]   hub_arcs: [globalNode, hubIdx]
  *  pack_arcs: [packIdxA, packIdxB, textualLinkCount]  (verse-level bridges, aggregated per pack pair) */
 export interface Universe {
-  packs: { slug: string; id: string; title: string; center: [number, number, number]; /** galaxy radius (world units) */ radius?: number; offset: number; count: number }[];
+  packs: { slug: string; id: string; title: string; center: [number, number, number]; /** galaxy radius (world units) */ radius?: number; offset: number; count: number; short?: string }[];
   kinds: string[];
   node_cols: string[];
   nodes: [number, number, number, number, number, number, number][];
@@ -302,7 +313,8 @@ export interface GlobalCoverage {
   updated: string | null;
   epics: Record<string, EpicCoverage>;
   packs: { slug: string; title: string; entities: number; edges: number; by_layer: Record<string, number>; status: string }[];
-  ungraphed: { name: string; domain: string; corpus: string }[];
+  /** classical texts awaiting a pack (a live slug drops out); `closes` = cross-references it would resolve */
+  ungraphed: { name: string; domain: string; corpus: string; slug?: string; awaits?: string; closes?: number }[];
 }
 export interface Metrics {
   nodes: number;

@@ -1,0 +1,126 @@
+{
+  "count": 20,
+  "items": [
+    {
+      "locus": "dm:1.71",
+      "node": "devi:concept/brahman",
+      "run": "dm-001",
+      "why": "brahmāṇaṃ is the accusative of Brahmā the creator, whom the asuras try to devour, not the neuter Brahman."
+    },
+    {
+      "locus": "dm:1.36",
+      "node": "devi:concept/pashu",
+      "run": "dm-001",
+      "why": "paśu here means literal animals (beasts, birds, deer), not the Trika bound soul."
+    },
+    {
+      "locus": "dm:8.37",
+      "node": "devi:concept/prithivi",
+      "run": "dm-008",
+      "why": "pṛthivyāṃ here just means 'on the ground', where the slain asuras fell; not Pṛthivī as element or goddess."
+    },
+    {
+      "locus": "dm:3.31",
+      "node": "devi:concept/purusha",
+      "run": "dm-003",
+      "why": "puruṣaṃ here is 'the man', Mahiṣāsura's human form that the Devī cuts down, not the concept Puruṣa."
+    },
+    {
+      "locus": "dm:8.43",
+      "node": "devi:concept/purusha",
+      "run": "dm-008",
+      "why": "puruṣā here means 'men, warriors' born from Raktabīja's blood-drops; not the cosmic Puruṣa."
+    },
+    {
+      "locus": "dm:8.44",
+      "node": "devi:concept/purusha",
+      "run": "dm-008",
+      "why": "puruṣā raktasambhavāḥ means 'the blood-born men' (warriors); not the cosmic Puruṣa."
+    },
+    {
+      "locus": "dm:9.33",
+      "node": "devi:concept/purusha",
+      "run": "dm-009",
+      "why": "puruṣo here is 'a man/being' emerging from Niśumbha's heart, not the cosmic or metaphysical Puruṣa."
+    },
+    {
+      "locus": "dm:1.36",
+      "node": "devi:concept/satya",
+      "run": "dm-001",
+      "why": "satyaṃ is adverbial here: 'truly, humans have knowledge', not the concept of truthfulness."
+    },
+    {
+      "locus": "dm:2.21",
+      "node": "devi:concept/shakti",
+      "run": "dm-002",
+      "why": "śaktiṃ here is a spear/dart, the weapon Agni (hutāśana) gives the Devī, not the concept Śakti."
+    },
+    {
+      "locus": "dm:3.11",
+      "node": "devi:concept/shakti",
+      "run": "dm-003",
+      "why": "śaktiṃ here is the spear Cāmara hurls at the Devī, not the concept Śakti."
+    },
+    {
+      "locus": "dm:3.12",
+      "node": "devi:concept/shakti",
+      "run": "dm-003",
+      "why": "śaktiṃ here is Cāmara's broken spear lying on the ground, not the concept Śakti."
+    },
+    {
+      "locus": "dm:9.11",
+      "node": "devi:concept/shakti",
+      "run": "dm-009",
+      "why": "śaktiṃ here is the spear (śakti weapon) Niśumbha hurls, not the concept Śakti."
+    },
+    {
+      "locus": "dm:11.47",
+      "node": "devi:person/bhima",
+      "run": "dm-011",
+      "why": "bhīmaṃ qualifies rūpa: 'a terrible form'; it is not the figure Bhīma."
+    },
+    {
+      "locus": "dm:11.48",
+      "node": "devi:person/bhima",
+      "run": "dm-011",
+      "why": "bhīmā is the Devī's foretold name Bhīmā Devī (a goddess form), a different figure from Bhīma."
+    },
+    {
+      "locus": "dm:7.18",
+      "node": "devi:person/bhima",
+      "run": "dm-007",
+      "why": "bhīmaṃ is adverbial here: Kālī laughed 'terribly'. Not the figure Bhīma."
+    },
+    {
+      "locus": "dm:2.20",
+      "node": "devi:person/krishna",
+      "run": "dm-002",
+      "why": "kṛṣṇaḥ here names Viṣṇu, the discus-bearer (cakrin, 2.9) who gives a discus from his own; not Kṛṣṇa Vāsudeva."
+    },
+    {
+      "locus": "dm:11.16",
+      "node": "devi:person/shiva",
+      "run": "dm-011",
+      "why": "śive is the vocative of Śivā, 'auspicious one', addressed to the Devī in her boar form, not the god Śiva."
+    },
+    {
+      "locus": "dm:11.9",
+      "node": "devi:person/shiva",
+      "run": "dm-011",
+      "why": "śive is the vocative of Śivā, 'auspicious one', addressed to the Devī (Nārāyaṇī), not the god Śiva."
+    },
+    {
+      "locus": "dm:2.17",
+      "node": "devi:person/shiva",
+      "run": "dm-002",
+      "why": "śivā here is the feminine 'the auspicious one', the Devī born of the gods' tejas, not the god Śiva."
+    },
+    {
+      "locus": "dm:5.57",
+      "node": "devi:person/sugriva",
+      "run": "dm-005",
+      "why": "Sugrīva here is Śumbha's asura messenger (dūta), not the vānara king; declared as new:person/sugriva-duta."
+    }
+  ],
+  "note": "hub tags rejected by an extraction agent (explicit choice in a batch); new-text --refresh and promote honour this list"
+}

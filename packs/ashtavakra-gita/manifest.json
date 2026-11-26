@@ -1,0 +1,69 @@
+{
+  "contract": "visvarupa.pack/1",
+  "corpora": [
+    {
+      "edition": "Aṣṭāvakragītā, Sanskrit Wikisource (oldid 302658)",
+      "id": "ag",
+      "levels": [
+        "prakarana",
+        "shloka"
+      ],
+      "passages": "corpus/ag",
+      "sources": [
+        "src:ashtavakra-gita-text"
+      ],
+      "structure": "corpus/ag.structure.json",
+      "title": "Aṣṭāvakra Gītā"
+    }
+  ],
+  "coverage": {
+    "layers": [
+      "L1 spine",
+      "L2 hub-linked figures and ideas (new-text lexicon)",
+      "L2 speaker turns (deterministic)"
+    ],
+    "pending": "the text's own figures, relations and teachings (visvarupa queue build ashtavakra-gita)"
+  },
+  "id": "ashta",
+  "licence": {
+    "graph": "CC-BY-4.0",
+    "text": "TODO – per source, see sources[]"
+  },
+  "maintainers": [],
+  "ontology": "ontology.json",
+  "slug": "ashtavakra-gita",
+  "sources": [
+    {
+      "id": "src:ashtavakra-gita-text",
+      "lang": "sa",
+      "licence": "CC BY-SA 4.0 (Wikisource transcription); underlying text public domain",
+      "notes": "ingested by visvarupa new-text from wikisource-1-oldid302658.wiki; Devanāgarī/IAST by deterministic transliteration",
+      "redistribute": true,
+      "retrieved": "2026-11-26",
+      "role": "primary-text",
+      "sha256": "8f602dcd38f954a9ee4dbd2c3d59c21eff63f035b4802745fef4ec293b0c877c",
+      "title": "Aṣṭāvakragītā, Sanskrit Wikisource (oldid 302658)",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=302658"
+    }
+  ],
+  "thesis": "A single dialogue in which the sage Aṣṭāvakra teaches King Janaka that the Self is the one witness, already free, and Janaka answers from that freedom: Advaita stated verse by verse, without ritual or argument.",
+  "title": {
+    "en": "Aṣṭāvakra Gītā",
+    "iast": "aṣṭāvakragītā",
+    "sa": "अष्टावक्रगीता"
+  },
+  "tradition": "advaita-vedanta",
+  "ui": {
+    "accent": "#C5CDD8",
+    "accent_light": "#5E6B7D",
+    "default_view": "focus",
+    "featured": [
+      "ashta:person/ashtavakra",
+      "ashta:concept/atman"
+    ],
+    "order": 7,
+    "plate": "plate-ashtavakra",
+    "short": "Aṣṭāvakra Gītā"
+  },
+  "version": "0.1.0"
+}

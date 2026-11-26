@@ -5,18 +5,23 @@ import type { PackIndexEntry } from "../../lib/types";
 
 const WORDS = ["no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve"];
 
-/** 6 → "six" (falls back to digits above twelve) */
+/** 9 → "nine" (falls back to digits above twelve) */
 export const spell = (n: number): string => WORDS[n] ?? fmt(n);
 
-/** 6 → "Six" */
+/** 9 → "Nine" */
 export const spellCap = (n: number): string => {
   const s = spell(n);
   return s.charAt(0).toUpperCase() + s.slice(1);
 };
 
-/** "Kashmir Śaivism (Trika)" → "Kashmir Śaivism"; "The Principal Upaniṣads" → "Principal Upaniṣads" */
+/** 9 → "nine Sacred Texts" (cap → "Nine Sacred Texts"); unknown yet → "Sacred Texts". Copy never hard-codes the count. */
+export const sacredTexts = (n: number | null | undefined, cap = false): string =>
+  n ? `${cap ? spellCap(n) : spell(n)} Sacred Texts` : cap ? "The Sacred Texts" : "Sacred Texts";
+
+/** manifest ui.short if set; else "Kashmir Śaivism (Trika)" → "Kashmir Śaivism", "The Principal Upaniṣads" →
+ *  "Principal Upaniṣads" */
 export function shortTitle(p: PackIndexEntry): string {
-  return (p.title.en ?? p.slug).replace(/\s*\(.*\)\s*$/, "").replace(/^The\s+/, "");
+  return p.short ?? (p.title.en ?? p.slug).replace(/\s*\(.*\)\s*$/, "").replace(/^The\s+/, "");
 }
 
 /** the sum of one count over every Sacred Text in the index */

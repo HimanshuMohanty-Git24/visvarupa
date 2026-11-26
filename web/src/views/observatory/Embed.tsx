@@ -3,7 +3,7 @@
 import Stage from "./Stage";
 
 export interface ObservatoryEmbedProps {
-  /** fly into one Sacred Text's galaxy (pack slug); undefined = all six */
+  /** fly into one Sacred Text's galaxy (pack slug); undefined = all of them */
   slug?: string;
   /** entity id to fly to and select on open */
   focus?: string;

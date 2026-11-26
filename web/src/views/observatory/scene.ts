@@ -7,7 +7,7 @@
 // Intra-pack edges, sweeping quadratic-Bézier hub arcs and the galaxy-to-galaxy bridge ribbons are additive
 // LineSegments. Renders on demand only (controls moving, a tween, auto-orbit or hover), pauses while the tab or
 // the canvas is hidden. Labels are a pooled HTML overlay projected after each rendered frame with greedy
-// collision culling: six galaxy headers above their spheres, landmarks only when zoomed in, crisp labels for
+// collision culling: one galaxy header above each sphere, landmarks only when zoomed in, crisp labels for
 // the hovered / selected star and its neighbourhood. Picking is screen-space (no raycaster over 10k sprites).
 import {
   AdditiveBlending, BufferAttribute, BufferGeometry, CanvasTexture, Color, DynamicDrawUsage, FogExp2, LineBasicMaterial,
@@ -142,7 +142,7 @@ export function createScene(o: SceneOptions): SceneApi {
   renderer.setClearColor(bgC, 1);
   const canvas = renderer.domElement;
   canvas.className = "obs-canvas";
-  canvas.setAttribute("aria-label", "3D cosmos of every entity in the six Sacred Texts. Drag to orbit, scroll to zoom, click a star.");
+  canvas.setAttribute("aria-label", "3D cosmos of every entity in the Sacred Texts. Drag to orbit, scroll to zoom, click a star.");
   canvas.setAttribute("role", "img");
   o.host.appendChild(canvas);
   let maxPoint = 256;
@@ -911,7 +911,7 @@ export function createScene(o: SceneOptions): SceneApi {
     const focal = focalPx();
     const cp = camera.position;
     projectStars();
-    // landmarks appear only once the camera closes in on a galaxy: none in the full-sky framing (only the six
+    // landmarks appear only once the camera closes in on a galaxy: none in the full-sky framing (only the
     // headers), more the nearer it gets
     const zoomedIn = view.isolate !== null || camera.position.distanceTo(controls.target) < overviewR * 0.72;
     for (let p = 0; p < P; p++) {

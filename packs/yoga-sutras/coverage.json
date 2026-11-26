@@ -1,0 +1,73 @@
+{
+  "books": [
+    {
+      "batches": 1,
+      "causal_batches": 0,
+      "causal_done": 0,
+      "causal_edges": 230,
+      "claimed": 0,
+      "done": 1,
+      "n": 1,
+      "name": "1",
+      "needs_fix": 0,
+      "pct": 100.0,
+      "review_edges": 23
+    },
+    {
+      "batches": 1,
+      "causal_batches": 0,
+      "causal_done": 0,
+      "causal_edges": 210,
+      "claimed": 0,
+      "done": 1,
+      "n": 2,
+      "name": "2",
+      "needs_fix": 0,
+      "pct": 100.0,
+      "review_edges": 5
+    },
+    {
+      "batches": 1,
+      "causal_batches": 0,
+      "causal_done": 0,
+      "causal_edges": 249,
+      "claimed": 0,
+      "done": 1,
+      "n": 3,
+      "name": "3",
+      "needs_fix": 0,
+      "pct": 100.0,
+      "review_edges": 14
+    },
+    {
+      "batches": 1,
+      "causal_batches": 0,
+      "causal_done": 0,
+      "causal_edges": 162,
+      "claimed": 0,
+      "done": 1,
+      "n": 4,
+      "name": "4",
+      "needs_fix": 0,
+      "pct": 100.0,
+      "review_edges": 24
+    }
+  ],
+  "epic": "yoga-sutras",
+  "prompt_version": "text-v1",
+  "totals": {
+    "batches": 4,
+    "causal_edges": 851,
+    "done": 4,
+    "mechanics": {
+      "boon": 0,
+      "conflict": 0,
+      "curse": 0,
+      "prophecy": 0,
+      "vow": 0
+    },
+    "pct": 100.0,
+    "review_edges": 66
+  },
+  "updated": "2026-11-26"
+}

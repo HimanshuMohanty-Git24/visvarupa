@@ -1,0 +1,303 @@
+{
+  "contract": "visvarupa.aliases/1",
+  "entities": [
+    {
+      "aliases": [
+        {
+          "a": "abhāve",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "yoga:concept/abhava",
+      "kind": "concept",
+      "label": "Abhāva"
+    },
+    {
+      "aliases": [],
+      "id": "yoga:concept/avidya",
+      "kind": "concept",
+      "label": "Avidyā"
+    },
+    {
+      "aliases": [
+        {
+          "a": "cittasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "cittaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "yoga:concept/chitta",
+      "kind": "concept",
+      "label": "Citta"
+    },
+    {
+      "aliases": [
+        {
+          "a": "dhyānaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "yoga:concept/dhyana",
+      "kind": "concept",
+      "label": "Dhyāna"
+    },
+    {
+      "aliases": [
+        {
+          "a": "duḥkhaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "yoga:concept/duhkha",
+      "kind": "concept",
+      "label": "Duḥkha"
+    },
+    {
+      "aliases": [
+        {
+          "a": "dveṣaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "yoga:concept/dvesha",
+      "kind": "concept",
+      "label": "Dveṣa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "guṇānāṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "yoga:concept/guna",
+      "kind": "concept",
+      "label": "Guṇa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "guruḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "yoga:concept/guru",
+      "kind": "concept",
+      "label": "Guru"
+    },
+    {
+      "aliases": [
+        {
+          "a": "īśvaraḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "yoga:concept/ishvara",
+      "kind": "concept",
+      "label": "Īśvara"
+    },
+    {
+      "aliases": [
+        {
+          "a": "jñānaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "yoga:concept/jnana",
+      "kind": "concept",
+      "label": "Jñāna"
+    },
+    {
+      "aliases": [
+        {
+          "a": "kaivalyaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "yoga:concept/kaivalya",
+      "kind": "concept",
+      "label": "Kaivalya"
+    },
+    {
+      "aliases": [],
+      "id": "yoga:concept/karman",
+      "kind": "concept",
+      "label": "Karma"
+    },
+    {
+      "aliases": [
+        {
+          "a": "kleśāḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "yoga:concept/klesha",
+      "kind": "concept",
+      "label": "Kleśa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "kramaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "yoga:concept/krama",
+      "kind": "concept",
+      "label": "Krama"
+    },
+    {
+      "aliases": [
+        {
+          "a": "manasaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "yoga:concept/manas",
+      "kind": "concept",
+      "label": "Manas"
+    },
+    {
+      "aliases": [
+        {
+          "a": "nirodhe",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "yoga:concept/nirodha",
+      "kind": "concept",
+      "label": "Nirodha"
+    },
+    {
+      "aliases": [
+        {
+          "a": "prāṇasya",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "yoga:concept/prana",
+      "kind": "concept",
+      "label": "Prāṇa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "prāṇāyāmaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "yoga:concept/pranayama",
+      "kind": "concept",
+      "label": "Prāṇāyāma"
+    },
+    {
+      "aliases": [
+        {
+          "a": "samādhiḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "yoga:concept/samadhi",
+      "kind": "concept",
+      "label": "Samādhi"
+    },
+    {
+      "aliases": [
+        {
+          "a": "saṃskārebhyaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "saṃskārāt",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "yoga:concept/samskara",
+      "kind": "concept",
+      "label": "Saṃskāra"
+    },
+    {
+      "aliases": [
+        {
+          "a": "smṛtiḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "yoga:concept/smriti",
+      "kind": "concept",
+      "label": "Smṛti"
+    },
+    {
+      "aliases": [
+        {
+          "a": "sūkṣmāḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "yoga:concept/sukshma",
+      "kind": "concept",
+      "label": "Sūkṣma"
+    },
+    {
+      "aliases": [
+        {
+          "a": "vairāgyam",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "yoga:concept/vairagya",
+      "kind": "concept",
+      "label": "Vairāgya"
+    },
+    {
+      "aliases": [
+        {
+          "a": "vikalpāḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "yoga:concept/vikalpa",
+      "kind": "concept",
+      "label": "Vikalpa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "sūrye",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "yoga:person/surya",
+      "kind": "person",
+      "label": "Sūrya"
+    }
+  ]
+}

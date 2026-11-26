@@ -7,6 +7,8 @@
 // darkened to bronze (.ico) – see styles.css "artwork".
 import type { CSSProperties } from "react";
 import { ASSET_DIMS } from "../lib/assets.gen";
+import { PACK_PLATES } from "../lib/data";
+import type { PackIndexEntry } from "../lib/types";
 
 const BASE = `${import.meta.env.BASE_URL}assets/`;
 
@@ -40,12 +42,51 @@ const FIGURE_BY_ID = new Map<string, FigureName>(FIGURES.map((f) => [f.id, f.nam
 /** medallion for an entity id, if we have one (e.g. chain casts, hub members) */
 export const figureFor = (id: string): FigureName | null => FIGURE_BY_ID.get(id) ?? null;
 
+/** legacy slug → plate map; index.json (manifest ui.plate) is the source of truth – see plateOf */
 export const PLATE: Record<string, string> = {
   mahabharata: "plate-mahabharata", ramayana: "plate-ramayana", vedas: "plate-vedas",
   "bhagavad-gita": "plate-gita", upanishads: "plate-upanishads", "kashmiri-shaivism": "plate-trika",
+  "ashtavakra-gita": "plate-ashtavakra", "devi-mahatmya": "plate-devi-mahatmya", "yoga-sutras": "plate-yoga-sutras",
 };
 
+/** the pack's copperplate asset, if it has been processed (process_assets.py); null → draw the TitlePlate */
+export function plateOf(slug: string): string | null {
+  const name = PACK_PLATES.get(slug) ?? PLATE[slug];
+  return name && ASSET_DIMS[name] ? name : null;
+}
+
 const dims = (name: string): [number, number] => ASSET_DIMS[name] ?? [1, 1];
+
+/** A Sacred Text's bookplate: its copperplate art, or – for a text whose art has not been made yet – an engraved
+ *  title plate (yantra in the pack's accent + the Devanāgarī title), so every shelf, atlas and band stays complete. */
+export function PackArt({ p, sizes, priority, alt = "" }: {
+  p: Pick<PackIndexEntry, "slug" | "title">; sizes?: string; priority?: boolean; alt?: string;
+}) {
+  const name = plateOf(p.slug);
+  return name ? <Art name={name} alt={alt} sizes={sizes} priority={priority} /> : <TitlePlate title={p.title} />;
+}
+
+export function TitlePlate({ title }: { title: PackIndexEntry["title"] }) {
+  const petals = Array.from({ length: 16 }, (_, i) => i * 22.5);
+  return (
+    <svg className="art title-plate" viewBox="0 0 900 600" preserveAspectRatio="xMidYMid slice" aria-hidden>
+      <rect width="900" height="600" className="tp-ground" />
+      <g className="tp-frame">
+        <rect x="22" y="22" width="856" height="556" />
+        <rect x="34" y="34" width="832" height="532" />
+      </g>
+      {/* the yantra only: every frame that shows a plate prints the title beside it */}
+      <g className="tp-yantra" transform="translate(450 282)">
+        {[176, 150, 92].map((r) => <circle key={r} r={r} />)}
+        {petals.map((a) => <path key={a} transform={`rotate(${a})`} d="M0,-92 C 22,-120 22,-138 0,-150 C -22,-138 -22,-120 0,-92 Z" />)}
+        <path d="M0,-78 L67.5,39 L-67.5,39 Z" />
+        <path d="M0,78 L67.5,-39 L-67.5,-39 Z" />
+        <circle r="6" className="tp-bindu" />
+      </g>
+      <title>{title.en ?? title.iast ?? ""}</title>
+    </svg>
+  );
+}
 
 export function assetUrl(name: string): string {
   return `${BASE}${name}.webp`;

@@ -357,6 +357,10 @@ def complete(epic: str, bid: str) -> dict:
 
     onto = core_ontology()
     preds, kinds = onto["predicates"], set(onto["kinds"])
+    if st.get("pack_slug"):  # a Sacred Text pack's queue: its own ontology extends core
+        op = repo_root() / "packs" / st["pack_slug"] / "ontology.json"
+        po = read_json(op) if op.exists() else {}
+        preds, kinds = {**preds, **po.get("predicates", {})}, kinds | set(po.get("kinds", {}))
     new_kind = {}
     problems, ok_claims = [], 0
     for i, e in enumerate(data.get("new_entities", [])):
@@ -408,6 +412,29 @@ def complete(epic: str, bid: str) -> dict:
             problems.append(f"claim {i}: quote not verbatim in {loc}")
             continue
         ok_claims += 1
+    # text packs: explicit speaker resolutions and rejected pre-tags (both optional, both gated)
+    raws = set(re.findall(r"^- \S+ ‘([^’]+)’", md.split("## Speaker turns", 1)[1], re.M)) \
+        if "## Speaker turns" in md else set()
+    tagged = set(re.findall(r"^- `([^`]+)` \*[^*]+\* → (@\d+)", md, re.M))
+    for i, sp in enumerate(data.get("speakers", [])):
+        who = sp.get("who", "")
+        if sp.get("raw") not in raws:
+            problems.append(f"speaker {i}: raw {sp.get('raw')!r} is not a speaker line of this batch")
+        elif kind_of(who) not in ("person", "group"):
+            problems.append(f"speaker {i}: who {who!r} must be a person/group @handle or declared new: entity")
+    for i, rj in enumerate(data.get("rejects", [])):
+        loc = rj.get("locus", "")
+        if (loc.split(":", 1)[-1], rj.get("handle")) not in tagged:
+            problems.append(f"reject {i}: ({loc}, {rj.get('handle')}) is not a pre-tagged mention of this batch")
+        elif not rj.get("why"):
+            problems.append(f"reject {i}: needs why (what the word means in that verse)")
+    # a figure rejected in a verse cannot be the subject of a claim in that same verse (a homonym gets its own entity)
+    rejected = {(rj.get("locus"), rj.get("handle")) for rj in data.get("rejects", [])}
+    for i, c in enumerate(data.get("claims", [])):
+        for end in (c.get("s"), c.get("t")):
+            if (c.get("locus"), end) in rejected:
+                problems.append(f"claim {i}: uses {end} at {c.get('locus')}, where this batch rejects it as not that "
+                                "figure/idea – declare the homonym as a new: entity")
     with _Lock(p):
         st = read_json(p)
         st["batches"][bid].update(status="done" if not problems else "needs-fix", done_at=_now(),

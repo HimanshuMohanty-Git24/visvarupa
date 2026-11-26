@@ -1,20 +1,17 @@
-// "The Six Sacred Texts": a 3 × 2 gallery of illustrated bookplates (1 column on phones). Each plate: the
-// copperplate art, the title in English, Devanāgarī and IAST, the thesis and the live counts – all from
-// index.json – and a link into that Sacred Text in the Explorer.
+// "The N Sacred Texts": a gallery of illustrated bookplates, three across (3 × 3 for the nine texts; 2 across on
+// tablets, 1 on phones). Each plate: the copperplate art (or the engraved title plate), the title in English,
+// Devanāgarī and IAST, the thesis and the live counts – all from index.json – and a link into that Sacred Text.
 import type { CSSProperties } from "react";
-import { Art, PLATE } from "../../components/Asset";
-import { fmt, PACK_ORDER, packColor } from "../../lib/format";
+import { PackArt } from "../../components/Asset";
+import { fmt, orderPacks, PACK_ORDER, packColor } from "../../lib/format";
 import { Reveal } from "../../lib/motion";
 import { href } from "../../lib/router";
 import type { PackIndexEntry, SiteIndex } from "../../lib/types";
 import { spellCap } from "./words";
 
-/** id="sacred-texts" is the hero's "Explore the Six Sacred Texts" scroll target */
+/** id="sacred-texts" is the hero's "Explore the N Sacred Texts" scroll target */
 export default function Gallery({ idx }: { idx: SiteIndex | null }) {
-  const packs = idx
-    ? [...PACK_ORDER.map((s) => idx.packs.find((p) => p.slug === s)), ...idx.packs.filter((p) => !PACK_ORDER.includes(p.slug))]
-      .filter((p): p is PackIndexEntry => !!p)
-    : [];
+  const packs = idx ? orderPacks(idx.packs) : [];
   return (
     <section className="sg" id="sacred-texts" aria-labelledby="sg-title">
       <header className="hm-head">
@@ -30,7 +27,7 @@ export default function Gallery({ idx }: { idx: SiteIndex | null }) {
       <ul className="sg-grid">
         {packs.length
           ? packs.map((p, i) => <Plate key={p.slug} p={p} i={i} />)
-          : Array.from({ length: 6 }, (_, i) => <li key={i} className="sg-card sg-card-sk"><span className="skeleton" /></li>)}
+          : Array.from({ length: PACK_ORDER.length }, (_, i) => <li key={i} className="sg-card sg-card-sk"><span className="skeleton" /></li>)}
       </ul>
     </section>
   );
@@ -43,7 +40,7 @@ function Plate({ p, i }: { p: PackIndexEntry; i: number }) {
     <Reveal as="li" className="sg-item" delay={1 + (i % 3)} style={{ "--pk": packColor(p.slug) } as CSSProperties}>
       <a className="sg-card" href={href({ view: "explore", slug: p.slug })} aria-label={`${p.title.en}: open in the Explorer`}>
         <span className="sg-art" aria-hidden>
-          {PLATE[p.slug] ? <Art name={PLATE[p.slug]} alt="" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 560px" /> : null}
+          <PackArt p={p} sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 560px" />
         </span>
         <span className="sg-body">
           <span className="sg-rule" aria-hidden />

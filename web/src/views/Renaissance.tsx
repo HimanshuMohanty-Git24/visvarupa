@@ -221,13 +221,17 @@ function StudioTabs({ tab, setTab }: { tab: StudioTab; setTab: (t: StudioTab) =>
   );
 }
 
-interface Scripture { name: string; slug: string; id: string; tradition: string; hubs: string[]; why: string }
-/** Suggested texts and the shared hubs each would join (only hubs that exist are shown, with their live text count). */
+interface Scripture {
+  name: string; slug: string; id: string; tradition: string; hubs: string[]; why: string;
+  /** corpus id other packs already cite (index.json bridges.awaiting): the cross-references this text would close */
+  awaits?: string; closesWhat?: string;
+}
+/** Suggested texts and the shared hubs each would join (only hubs that exist are shown, with their live text count).
+ *  A text that is already a pack drops out of the list by itself (matched on slug or id against index.json). */
 const SCRIPTURES: Scripture[] = [
-  { name: "Devī Māhātmya", slug: "devi-mahatmya", id: "devi", tradition: "shakta", why: "gives Śakti its second text",
-    hubs: ["canon:concept/shakti", "canon:concept/maya", "canon:person/vishnu", "canon:person/shiva", "canon:person/indra"] },
-  { name: "Patañjali's Yoga Sūtras", slug: "yoga-sutra", id: "yogas", tradition: "darshana", why: "joins the Gītā and Upaniṣads on yoga",
-    hubs: ["canon:concept/yoga", "canon:concept/purusha", "canon:concept/prakriti", "canon:concept/ishvara", "canon:concept/prana"] },
+  { name: "Brahma Sūtras", slug: "brahma-sutras", id: "brahmas", tradition: "vedanta", why: "Bādarāyaṇa's sūtras on the Upaniṣads",
+    awaits: "bs", closesWhat: "Upaniṣad cross-references",
+    hubs: ["canon:concept/brahman", "canon:concept/atman", "canon:concept/moksha", "canon:person/vyasa", "canon:concept/karman"] },
   { name: "Bhāgavata Purāṇa", slug: "bhagavata", id: "bhag", tradition: "purana", why: "Kṛṣṇa and bhakti beyond the epic",
     hubs: ["canon:person/krishna", "canon:concept/bhakti", "canon:person/vishnu", "canon:person/narada", "canon:person/vyasa"] },
   { name: "Śiva Purāṇa", slug: "shiva-purana", id: "shivap", tradition: "purana", why: "Śiva across every text that names him",
@@ -244,6 +248,8 @@ const SCRIPTURES: Scripture[] = [
     hubs: ["canon:person/shiva", "canon:person/indra", "canon:concept/manas", "canon:concept/buddhi"] },
   { name: "Harivaṃśa", slug: "harivamsha", id: "hari", tradition: "itihasa", why: "the Mahābhārata's appendix (khila)",
     hubs: ["canon:person/krishna", "canon:person/vishnu", "canon:person/vyasa", "canon:place/ganga"] },
+  { name: "Nārada Bhakti Sūtras", slug: "narada-bhakti-sutras", id: "naradab", tradition: "bhakti", why: "bhakti defined, beside the Gītā's",
+    hubs: ["canon:concept/bhakti", "canon:person/narada", "canon:concept/moksha", "canon:person/krishna"] },
 ];
 type ToolKey = "claude" | "cursor" | "codex" | "opencode";
 const TOOLS: { key: ToolKey; label: string; launch: string; read: string }[] = [
@@ -279,8 +285,9 @@ function AddScripture({ idx }: { idx: SiteIndex | null }) {
   const hubPacks = useMemo(() => new Map((hubs ?? []).map((h) => [h.id, { label: h.label, n: new Set(h.members.map((m) => m.pack)).size }])), [hubs]);
   const repo = (idx?.repo ?? "").replace(/\/$/, "");
   const clone = repo ? `git clone ${repo}.git && cd visvarupa && uv sync` : "git clone <this repository> && cd visvarupa && uv sync";
-  const chosen = custom.trim() ? null : SCRIPTURES[pick];
-  const name = custom.trim() || chosen!.name;
+  const open = useMemo(() => SCRIPTURES.filter((s) => !idx?.packs.some((p) => p.slug === s.slug || p.id === s.id)), [idx]);
+  const chosen = custom.trim() ? null : open[Math.min(pick, open.length - 1)] ?? null;
+  const name = custom.trim() || chosen?.name || "a new Sacred Text";
   const slug = chosen?.slug ?? asSlug(name);
   const id = chosen?.id ?? asId(slug);
   const t = TOOLS.find((x) => x.key === tool)!;
@@ -296,14 +303,16 @@ function AddScripture({ idx }: { idx: SiteIndex | null }) {
         <li className="rn-step">
           <div className="rn-step-hd"><span className="rn-step-n">2</span><span className="rn-step-t">Pick a scripture and your coding agent</span></div>
           <div className="rn-scrips" role="radiogroup" aria-label="Scripture">
-            {SCRIPTURES.map((s, i) => {
+            {open.map((s, i) => {
               const on = !custom.trim() && pick === i;
               const joins = s.hubs.map((h) => [h, hubPacks.get(h)] as const).filter(([, v]) => v);
+              const closes = s.awaits ? idx?.bridges.awaiting?.[s.awaits] : undefined;
               return (
-                <button key={s.slug} role="radio" aria-checked={on} className={`rn-scrip${on ? " on" : ""}`}
+                <button key={s.slug} role="radio" aria-checked={on} className={`rn-scrip${on ? " on" : ""}${closes ? " spot" : ""}`}
                   onClick={() => { setPick(i); setCustom(""); }}>
                   <span className="rn-scrip-name serif">{s.name}</span>
                   <span className="rn-scrip-why">{s.why}</span>
+                  {closes ? <span className="rn-scrip-closes">closes {fmt(closes)} existing {s.closesWhat ?? "cross-references"}</span> : null}
                   <span className="rn-scrip-hubs">
                     {joins.slice(0, 4).map(([h, v]) => (
                       <span key={h} className="rn-hubchip" title={`${v!.label}: shared by ${v!.n} Sacred ${v!.n === 1 ? "Text" : "Texts"} today`}>
@@ -318,7 +327,7 @@ function AddScripture({ idx }: { idx: SiteIndex | null }) {
           <label className="rn-custom">
             <span className="small muted">Or type any Hindu scripture you love</span>
             <input type="text" value={custom} onChange={(e) => setCustom(e.target.value)} maxLength={80}
-              placeholder="Rāmacaritamānasa, Brahma Sūtras, Lalitā Sahasranāma, Tukārām's Abhaṅgas…" />
+              placeholder="Rāmacaritamānasa, Lalitā Sahasranāma, Gītagovinda, Tukārām's Abhaṅgas…" />
           </label>
           <div className="seg rn-tools" role="radiogroup" aria-label="Coding agent">
             {TOOLS.map((x) => (

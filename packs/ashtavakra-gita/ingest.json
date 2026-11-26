@@ -1,0 +1,50 @@
+{
+  "from_text": [
+    "wikisource-1-oldid302658.wiki"
+  ],
+  "levels": [
+    "prakarana",
+    "shloka"
+  ],
+  "lexicon_hubs": [
+    "canon:concept/ajnana",
+    "canon:concept/artha",
+    "canon:concept/atman",
+    "canon:concept/brahman",
+    "canon:concept/dharma",
+    "canon:concept/dhyana",
+    "canon:concept/guna",
+    "canon:concept/ishvara",
+    "canon:concept/jnana",
+    "canon:concept/kama",
+    "canon:concept/karman",
+    "canon:concept/lobha",
+    "canon:concept/manas",
+    "canon:concept/maya",
+    "canon:concept/moha",
+    "canon:concept/moksha",
+    "canon:concept/naraka",
+    "canon:concept/paramatman",
+    "canon:concept/prakriti",
+    "canon:concept/samsara",
+    "canon:concept/shanti",
+    "canon:concept/srishti",
+    "canon:concept/svabhava",
+    "canon:concept/tejas",
+    "canon:concept/tyaga",
+    "canon:concept/vairagya",
+    "canon:concept/vidya",
+    "canon:concept/yoga",
+    "canon:person/daksha",
+    "canon:person/janaka",
+    "canon:person/sagara",
+    "canon:person/shiva",
+    "canon:place/videha"
+  ],
+  "licence": "CC BY-SA 4.0 (Wikisource transcription); underlying text public domain",
+  "note": "recorded by visvarupa new-text; `uv run visvarupa new-text <slug> --refresh` replays it. Local sources are read from data/raw/ashtavakra-gita/ (gitignored): fetch them again from source_url if missing.",
+  "redistribute": true,
+  "source_title": "Aṣṭāvakragītā, Sanskrit Wikisource (oldid 302658)",
+  "source_url": "https://sa.wikisource.org/w/index.php?oldid=302658",
+  "title": "Aṣṭāvakra Gītā"
+}

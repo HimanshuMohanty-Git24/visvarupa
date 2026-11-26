@@ -1,0 +1,15 @@
+{
+  "count": 2,
+  "items": [
+    {
+      "id": "yoga:gloss/4.16",
+      "kind": "gloss-gap",
+      "note": "Vivekananda's Rāja Yoga has no 4.16 (often read as a Bhāṣya line)"
+    },
+    {
+      "id": "yoga:ontology",
+      "kind": "proposals",
+      "note": "proposals.jsonl: OBJECT_OF_SAMYAMA, DESIGNATES, EXISTS_FOR, SUSTAINS, DIRECTS, ACCOMPANIES"
+    }
+  ]
+}

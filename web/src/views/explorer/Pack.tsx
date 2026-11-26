@@ -4,11 +4,12 @@
 // chain live in the URL (?tab=…&sel=…&chain=…, replace – no Back spam).
 import { lazy, Suspense, useEffect, useRef, type ReactNode } from "react";
 import { Loading } from "../../components/Bits";
-import { entityTable, loadChains, loadMetrics, packBySlug } from "../../lib/data";
+import { entityTable, loadChains, loadIndex, loadMetrics, packBySlug } from "../../lib/data";
 import { fmt, layerLabel, layerVar } from "../../lib/format";
 import { DrawRule, Reveal } from "../../lib/motion";
 import { href, navigate, type PackTab } from "../../lib/router";
 import type { Metrics, PackIndexEntry } from "../../lib/types";
+import { spell } from "../home/words";
 import { CountUp, PlateBand } from "./Band";
 import { ExBar, Failure, prefersReducedMotion, traditionLabel, useLoad, type ExploreRoute } from "./common";
 import ShelfTab from "./Shelf";
@@ -31,6 +32,7 @@ const hasChains = (p?: PackIndexEntry) => !!p && p.counts.karma_chains > 0;
 export default function PackView({ route }: { route: ExploreRoute }) {
   const slug = route.slug!;
   const head = useLoad(`pack-head|${slug}`, () => Promise.all([packBySlug(slug), loadMetrics(slug).catch(() => undefined)]));
+  const nTexts = useLoad("index", loadIndex).data?.packs.length ?? 0;
   const pack0 = head.data?.[0];
   const tab: PackTab = route.tab === "chains" && pack0 && !hasChains(pack0) ? "graph" : route.tab ?? "graph";
   const ws = useRef<HTMLElement>(null);
@@ -73,7 +75,7 @@ export default function PackView({ route }: { route: ExploreRoute }) {
               ))}
             </div>
             <span className="spacer" />
-            {pack ? <span className="ex-tabs-note">{tabNote(tab, pack)}</span> : null}
+            {pack ? <span className="ex-tabs-note">{tabNote(tab, pack, nTexts)}</span> : null}
           </div>
         </div>
         <div id="ex-tabpanel" role="tabpanel" aria-labelledby={`ex-tab-${tab}`}>
@@ -97,9 +99,9 @@ export default function PackView({ route }: { route: ExploreRoute }) {
   );
 }
 
-function tabNote(tab: PackTab, pack: PackIndexEntry): string {
+function tabNote(tab: PackTab, pack: PackIndexEntry, nTexts: number): string {
   if (tab === "graph") return `Every entity · layout computed once at compile time`;
-  if (tab === "3d") return `${pack.title.en ?? pack.slug} among the six Sacred Texts`;
+  if (tab === "3d") return `${pack.title.en ?? pack.slug} among ${nTexts ? `the ${spell(nTexts)}` : "all the"} Sacred Texts`;
   if (tab === "chains") return `${fmt(pack.counts.karma_chains)} chains of curses, boons, vows and conflicts · every link cites a verse`;
   return "Books by extent · named sections · communities";
 }
@@ -146,7 +148,7 @@ function PackHeader({ pack, metrics, onChains }: { pack: PackIndexEntry; metrics
   const spine = pack.counts.spine_verses ?? metrics?.spine_verses;
   const cited = pack.counts.cited_verses ?? metrics?.cited_verses;
   return (
-    <PlateBand slug={pack.slug}>
+    <PlateBand slug={pack.slug} title={pack.title}>
       <ExBar crumbs={[{ label: "Canon", to: { view: "explore" } }, { label: pack.title.en ?? pack.slug }]} level="Pack" />
       <div className="ex-packhead">
         <Reveal className="eyebrow ex-packhead-eyebrow"><span className="dot" style={{ background: "var(--pk)" }} /> {traditionLabel(pack.tradition)}</Reveal>

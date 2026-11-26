@@ -63,6 +63,9 @@
 .rn-scrip:focus-visible { outline: 2px solid var(--gilt); outline-offset: 2px; }
 .rn-scrip-name { font-size: 15.5px; line-height: 1.25; color: var(--text); }
 .rn-scrip-why { font-size: 12.5px; line-height: 1.4; color: var(--text-3); }
+/* a bounty that would close links the canon already records (index.json bridges.awaiting) */
+.rn-scrip-closes { font-size: 12px; line-height: 1.35; color: var(--gilt); font-weight: 600; }
+.rn-scrip.spot { border-color: var(--gilt-line, var(--gilt)); }
 .rn-scrip-hubs { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 3px; }
 .rn-hubchip { display: inline-flex; align-items: center; gap: 4px; padding: 1px 7px; border-radius: 999px; border: 1px solid var(--line-2);
   font: 500 11px/1.6 var(--f-sans); color: var(--text-2); }

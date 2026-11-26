@@ -97,7 +97,9 @@
     "default_view": "overview",
     "featured": [
       "ram:person/rama"
-    ]
+    ],
+    "order": 5,
+    "plate": "plate-ramayana"
   },
   "version": "0.1.0"
 }

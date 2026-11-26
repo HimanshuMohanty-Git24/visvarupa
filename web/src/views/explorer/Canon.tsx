@@ -1,10 +1,12 @@
-// Level 0 – the canon: six illustrated bookplates (copperplate art, gilt rule, ledger from the index), each opening
-// its pack. Plates glide in with a stagger; the engraving drifts with the pointer (rAF, transform only) and a gilt
-// sheen crosses the plate on hover. Reduced motion: everything is simply shown.
+// Level 0 – the canon: one illustrated bookplate per Sacred Text (copperplate art or engraved title plate, gilt
+// rule, ledger from the index), each opening its pack; a 3 × 3 shelf for the nine. Plates glide in with a stagger;
+// the engraving drifts with the pointer (rAF, transform only) and a gilt sheen crosses the plate on hover.
+// Reduced motion: everything is simply shown.
 import { useEffect, useRef, type PointerEvent } from "react";
-import { Art, PLATE } from "../../components/Asset";
+import { PackArt } from "../../components/Asset";
 import { loadIndex } from "../../lib/data";
-import { fmt, PACK_ORDER } from "../../lib/format";
+import { fmt, orderPacks, PACK_ORDER } from "../../lib/format";
+import { spellCap } from "../home/words";
 import { DrawRule, Reveal, reducedMotion } from "../../lib/motion";
 import { href } from "../../lib/router";
 import type { PackIndexEntry } from "../../lib/types";
@@ -13,16 +15,14 @@ import { ExBar, Failure, kb, pkStyle, roman, traditionLabel, useHighlight, useLo
 export default function Canon() {
   const idx = useLoad("index", loadIndex);
   const hl = useHighlight();
-  const packs = idx.data
-    ? [...idx.data.packs].sort((a, b) => order(a.slug) - order(b.slug))
-    : [];
+  const packs = idx.data ? orderPacks(idx.data.packs) : [];
   const br = idx.data?.bridges;
   return (
     <div className="page ex ex-canonpage">
       <ExBar crumbs={[{ label: "Canon" }]} level="Canon" />
       <header className="ex-hero">
         <Reveal className="eyebrow">Explorer · the canon, shelved</Reveal>
-        <Reveal delay={1}><h1 className="display-1">Six libraries, one cited graph</h1></Reveal>
+        <Reveal delay={1}><h1 className="display-1">{packs.length ? `${spellCap(packs.length)} libraries` : "The libraries"}, one cited graph</h1></Reveal>
         <Reveal delay={2}>
           <p className="lede">
             Each Sacred Text is compiled as its own pack, and every edge cites a verse. Choose a bookplate to descend:
@@ -32,7 +32,7 @@ export default function Canon() {
       </header>
       {idx.error ? <Failure what="the site index" error={idx.error} /> : null}
       {idx.loading ? (
-        <div className="ex-plates">{Array.from({ length: 6 }, (_, i) => <div key={i} className="skeleton ex-plate-skel" />)}</div>
+        <div className="ex-plates">{Array.from({ length: PACK_ORDER.length }, (_, i) => <div key={i} className="skeleton ex-plate-skel" />)}</div>
       ) : null}
       {packs.length ? (
         <div className="ex-plates">
@@ -49,11 +49,6 @@ export default function Canon() {
     </div>
   );
 }
-
-const order = (slug: string) => {
-  const i = PACK_ORDER.indexOf(slug);
-  return i < 0 ? 99 : i;
-};
 
 function Bookplate({ p, n, lit }: { p: PackIndexEntry; n: number; lit: boolean }) {
   const art = useRef<HTMLDivElement>(null);
@@ -74,17 +69,14 @@ function Bookplate({ p, n, lit }: { p: PackIndexEntry; n: number; lit: boolean }
     cancelAnimationFrame(raf.current);
     if (art.current) art.current.style.transform = "";
   };
-  const plate = PLATE[p.slug];
   return (
     <Reveal as="a" delay={n} className={`ex-plate plate bookplate sheen${lit ? " hl" : ""}`} href={href({ view: "explore", slug: p.slug })}
       style={pkStyle(p.slug)} aria-label={`Open ${p.title.en ?? p.slug}`} onPointerMove={onMove} onPointerLeave={onLeave}>
-      {plate ? (
-        <div className="ex-plate-art" aria-hidden>
-          <div className="ex-plate-art-in" ref={art}>
-            <Art name={plate} sizes="(min-width: 1200px) 34vw, (min-width: 700px) 50vw, 100vw" />
-          </div>
+      <div className="ex-plate-art" aria-hidden>
+        <div className="ex-plate-art-in" ref={art}>
+          <PackArt p={p} sizes="(min-width: 1200px) 34vw, (min-width: 700px) 50vw, 100vw" />
         </div>
-      ) : null}
+      </div>
       <div className="ex-plate-top">
         <span className="eyebrow">{traditionLabel(p.tradition)}</span>
         <span className="ex-plate-no">No. {roman(n)}</span>

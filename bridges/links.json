@@ -24,13 +24,2923 @@
       "p": "INSTANCE_OF",
       "prov": [
         {
+          "locus": "ag:1.13"
+        }
+      ],
+      "s": "ashta:concept/abhasa",
+      "status": "auto",
+      "t": "canon:concept/abhasa",
+      "why": "Ābhāsa: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:11.1"
+        }
+      ],
+      "s": "ashta:concept/abhava",
+      "status": "auto",
+      "t": "canon:concept/abhava",
+      "why": "Abhāva: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:4.6"
+        }
+      ],
+      "s": "ashta:concept/abhaya",
+      "status": "auto",
+      "t": "canon:concept/abhaya",
+      "why": "Abhaya: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:1.8"
+        }
+      ],
+      "s": "ashta:concept/abhimana",
+      "status": "auto",
+      "t": "canon:concept/abhimana",
+      "why": "Abhimāna: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:17.1"
+        }
+      ],
+      "s": "ashta:concept/abhyasa",
+      "status": "auto",
+      "t": "canon:concept/abhyasa",
+      "why": "Abhyāsa: named in 4 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:1.6"
+        }
+      ],
+      "s": "ashta:concept/adharma",
+      "status": "auto",
+      "t": "canon:concept/adharma",
+      "why": "Adharma: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:12.3"
+        }
+      ],
+      "s": "ashta:concept/adhyasa",
+      "status": "auto",
+      "t": "canon:concept/adhyasa",
+      "why": "Adhyāsa: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:1.13"
+        }
+      ],
+      "s": "ashta:concept/advaita",
+      "status": "auto",
+      "t": "canon:concept/advaita",
+      "why": "Advaita: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:8.4"
+        }
+      ],
+      "s": "ashta:concept/ahamkara",
+      "status": "auto",
+      "t": "canon:concept/ahamkara",
+      "why": "Ahaṃkāra: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:20.9"
+        }
+      ],
+      "s": "ashta:concept/aikagrya",
+      "status": "auto",
+      "t": "canon:concept/aikagrya",
+      "why": "Aikāgrya: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:2.15"
+        }
+      ],
+      "s": "ashta:concept/ajnana",
+      "status": "auto",
+      "t": "canon:concept/ajnana",
+      "why": "Ajñāna: named in 4 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:16.4"
+        }
+      ],
+      "s": "ashta:concept/alasya",
+      "status": "auto",
+      "t": "canon:concept/alasya",
+      "why": "Ālasya: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:1.10"
+        }
+      ],
+      "s": "ashta:concept/ananda",
+      "status": "auto",
+      "t": "canon:concept/ananda",
+      "why": "Ānanda: named in 4 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:18.2"
+        }
+      ],
+      "s": "ashta:concept/artha",
+      "status": "auto",
+      "t": "canon:concept/artha",
+      "why": "Artha: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:1.5"
+        }
+      ],
+      "s": "ashta:concept/asanga",
+      "status": "auto",
+      "t": "canon:concept/asanga",
+      "why": "Asaṅga: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:1.12"
+        }
+      ],
+      "s": "ashta:concept/atman",
+      "status": "approved",
+      "t": "canon:concept/atman",
+      "why": "Ātman (ashta) ↔ shared concept Ātman (curated hub: maintainer-reviewed identity)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:10.5"
+        }
+      ],
+      "s": "ashta:concept/avidya",
+      "status": "auto",
+      "t": "canon:concept/avidya",
+      "why": "Avidyā: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:1.4"
+        }
+      ],
+      "s": "ashta:concept/bandha",
+      "status": "auto",
+      "t": "canon:concept/bandha",
+      "why": "Bandha: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:7.4"
+        }
+      ],
+      "s": "ashta:concept/bhava",
+      "status": "auto",
+      "t": "canon:concept/bhava",
+      "why": "Bhāva: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:12.7"
+        }
+      ],
+      "s": "ashta:concept/bhavana",
+      "status": "auto",
+      "t": "canon:concept/bhavana",
+      "why": "Bhāvanā: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:18.91"
+        }
+      ],
+      "s": "ashta:concept/bhikshu",
+      "status": "auto",
+      "t": "canon:concept/bhikshu",
+      "why": "Bhikṣu: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:3.14"
+        }
+      ],
+      "s": "ashta:concept/bhoga",
+      "status": "auto",
+      "t": "canon:concept/bhoga",
+      "why": "Bhoga: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:15.17"
+        }
+      ],
+      "s": "ashta:concept/bhranti",
+      "status": "auto",
+      "t": "canon:concept/bhranti",
+      "why": "Bhrānti: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:9.7"
+        }
+      ],
+      "s": "ashta:concept/bhuta",
+      "status": "auto",
+      "t": "canon:concept/bhuta",
+      "why": "Bhūta: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:1.20"
+        }
+      ],
+      "s": "ashta:concept/brahman",
+      "status": "approved",
+      "t": "canon:concept/brahman",
+      "why": "Brahman (ashta) ↔ shared concept Brahman (curated hub: maintainer-reviewed identity)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:1.17"
+        }
+      ],
+      "s": "ashta:concept/buddhi",
+      "status": "auto",
+      "t": "canon:concept/buddhi",
+      "why": "Buddhi: named in 6 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:3.4"
+        }
+      ],
+      "s": "ashta:concept/chaitanya",
+      "status": "auto",
+      "t": "canon:concept/chaitanya",
+      "why": "Caitanya: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:1.16"
+        }
+      ],
+      "s": "ashta:concept/chitta",
+      "status": "auto",
+      "t": "canon:concept/chitta",
+      "why": "Citta: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:11.3"
+        }
+      ],
+      "s": "ashta:concept/daiva",
+      "status": "auto",
+      "t": "canon:concept/daiva",
+      "why": "Daiva: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:1.2"
+        }
+      ],
+      "s": "ashta:concept/daya",
+      "status": "auto",
+      "t": "canon:concept/daya",
+      "why": "Dayā: named in 4 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:18.12"
+        }
+      ],
+      "s": "ashta:concept/dharma",
+      "status": "approved",
+      "t": "canon:concept/dharma",
+      "why": "Dharma (ashta) ↔ shared concept Dharma (curated hub: maintainer-reviewed identity)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:12.5"
+        }
+      ],
+      "s": "ashta:concept/dhyana",
+      "status": "auto",
+      "t": "canon:concept/dhyana",
+      "why": "Dhyāna: named in 5 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:2.16"
+        }
+      ],
+      "s": "ashta:concept/drishya",
+      "status": "auto",
+      "t": "canon:concept/drishya",
+      "why": "Dṛśya: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:1.6"
+        }
+      ],
+      "s": "ashta:concept/duhkha",
+      "status": "auto",
+      "t": "canon:concept/duhkha",
+      "why": "Duḥkha: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:3.14"
+        }
+      ],
+      "s": "ashta:concept/dvandva",
+      "status": "auto",
+      "t": "canon:concept/dvandva",
+      "why": "Dvandva: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:4.5"
+        }
+      ],
+      "s": "ashta:concept/dvesha",
+      "status": "auto",
+      "t": "canon:concept/dvesha",
+      "why": "Dveṣa: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:12.2"
+        }
+      ],
+      "s": "ashta:concept/ekagrata",
+      "status": "auto",
+      "t": "canon:concept/ekagrata",
+      "why": "Ekāgratā: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:15.9"
+        }
+      ],
+      "s": "ashta:concept/guna",
+      "status": "auto",
+      "t": "canon:concept/guna",
+      "why": "Guṇa: named in 5 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:9.6"
+        }
+      ],
+      "s": "ashta:concept/guru",
+      "status": "auto",
+      "t": "canon:concept/guru",
+      "why": "Guru: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:17.16"
+        }
+      ],
+      "s": "ashta:concept/himsa",
+      "status": "auto",
+      "t": "canon:concept/himsa",
+      "why": "Hiṃsā: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:19.1"
+        }
+      ],
+      "s": "ashta:concept/hridaya",
+      "status": "auto",
+      "t": "canon:concept/hridaya",
+      "why": "Hṛdaya: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:11.3"
+        }
+      ],
+      "s": "ashta:concept/indriya",
+      "status": "auto",
+      "t": "canon:concept/indriya",
+      "why": "Indriya: named in 4 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:11.2"
+        }
+      ],
+      "s": "ashta:concept/ishvara",
+      "status": "auto",
+      "t": "canon:concept/ishvara",
+      "why": "Īśvara: named in 6 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:18.94"
+        }
+      ],
+      "s": "ashta:concept/jagrat",
+      "status": "auto",
+      "t": "canon:concept/jagrat",
+      "why": "Jāgrat: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:10.6"
+        }
+      ],
+      "s": "ashta:concept/janman",
+      "status": "auto",
+      "t": "canon:concept/janman",
+      "why": "Janman: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:2.22"
+        }
+      ],
+      "s": "ashta:concept/jiva",
+      "status": "auto",
+      "t": "canon:concept/jiva",
+      "why": "Jīva: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:4.1"
+        }
+      ],
+      "s": "ashta:concept/jivanmukti",
+      "status": "auto",
+      "t": "canon:concept/jivanmukti",
+      "why": "Jīvanmukti: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:2.15"
+        }
+      ],
+      "s": "ashta:concept/jnana",
+      "status": "auto",
+      "t": "canon:concept/jnana",
+      "why": "Jñāna: named in 8 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:11.6"
+        }
+      ],
+      "s": "ashta:concept/kaivalya",
+      "status": "auto",
+      "t": "canon:concept/kaivalya",
+      "why": "Kaivalya: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:10.7"
+        }
+      ],
+      "s": "ashta:concept/kama",
+      "status": "auto",
+      "t": "canon:concept/kama",
+      "why": "Kāma: named in 6 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:10.8"
+        }
+      ],
+      "s": "ashta:concept/karman",
+      "status": "approved",
+      "t": "canon:concept/karman",
+      "why": "Karma (ashta) ↔ shared concept Karma (curated hub: maintainer-reviewed identity)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:11.1"
+        }
+      ],
+      "s": "ashta:concept/klesha",
+      "status": "auto",
+      "t": "canon:concept/klesha",
+      "why": "Kleśa: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:1.2"
+        }
+      ],
+      "s": "ashta:concept/kshama",
+      "status": "auto",
+      "t": "canon:concept/kshama",
+      "why": "Kṣamā: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:2.10"
+        }
+      ],
+      "s": "ashta:concept/laya",
+      "status": "auto",
+      "t": "canon:concept/laya",
+      "why": "Laya: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:3.2"
+        }
+      ],
+      "s": "ashta:concept/lobha",
+      "status": "auto",
+      "t": "canon:concept/lobha",
+      "why": "Lobha: named in 5 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:3.5"
+        }
+      ],
+      "s": "ashta:concept/mamatva",
+      "status": "auto",
+      "t": "canon:concept/mamatva",
+      "why": "Mamatva: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:10.8"
+        }
+      ],
+      "s": "ashta:concept/manas",
+      "status": "auto",
+      "t": "canon:concept/manas",
+      "why": "Manas: named in 7 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:20.11"
+        }
+      ],
+      "s": "ashta:concept/maya",
+      "status": "approved",
+      "t": "canon:concept/maya",
+      "why": "Māyā (ashta) ↔ shared concept Māyā (curated hub: maintainer-reviewed identity)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:15.8"
+        }
+      ],
+      "s": "ashta:concept/moha",
+      "status": "auto",
+      "t": "canon:concept/moha",
+      "why": "Moha: named in 5 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:1.2"
+        }
+      ],
+      "s": "ashta:concept/moksha",
+      "status": "approved",
+      "t": "canon:concept/moksha",
+      "why": "Mokṣa (ashta) ↔ shared concept Mokṣa (curated hub: maintainer-reviewed identity)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:13.4"
+        }
+      ],
+      "s": "ashta:concept/naishkarmya",
+      "status": "auto",
+      "t": "canon:concept/naishkarmya",
+      "why": "Naiṣkarmya: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:18.80"
+        }
+      ],
+      "s": "ashta:concept/naraka",
+      "status": "auto",
+      "t": "canon:concept/naraka",
+      "why": "Naraka: named in 4 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:18.17"
+        }
+      ],
+      "s": "ashta:concept/nirodha",
+      "status": "auto",
+      "t": "canon:concept/nirodha",
+      "why": "Nirodha: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:2.17"
+        }
+      ],
+      "s": "ashta:concept/nirvikalpa",
+      "status": "auto",
+      "t": "canon:concept/nirvikalpa",
+      "why": "Nirvikalpa: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:18.20"
+        }
+      ],
+      "s": "ashta:concept/nivritti",
+      "status": "auto",
+      "t": "canon:concept/nivritti",
+      "why": "Nivṛtti: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:4.3"
+        }
+      ],
+      "s": "ashta:concept/papa",
+      "status": "auto",
+      "t": "canon:concept/papa",
+      "why": "Pāpa: named in 4 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:2.3"
+        }
+      ],
+      "s": "ashta:concept/paramatman",
+      "status": "auto",
+      "t": "canon:concept/paramatman",
+      "why": "Paramātman: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:1.15"
+        }
+      ],
+      "s": "ashta:concept/prakasha",
+      "status": "auto",
+      "t": "canon:concept/prakasha",
+      "why": "Prakāśa: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:2.1"
+        }
+      ],
+      "s": "ashta:concept/prakriti",
+      "status": "approved",
+      "t": "canon:concept/prakriti",
+      "why": "Prakṛti (ashta) ↔ shared concept Prakṛti (curated hub: maintainer-reviewed identity)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:20.8"
+        }
+      ],
+      "s": "ashta:concept/pramana",
+      "status": "auto",
+      "t": "canon:concept/pramana",
+      "why": "Pramāṇa: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:4.3"
+        }
+      ],
+      "s": "ashta:concept/punya",
+      "status": "auto",
+      "t": "canon:concept/punya",
+      "why": "Puṇya: named in 4 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:14.3"
+        }
+      ],
+      "s": "ashta:concept/purusha",
+      "status": "approved",
+      "t": "canon:concept/purusha",
+      "why": "Puruṣa (ashta) ↔ shared concept Puruṣa (curated hub: maintainer-reviewed identity)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:13.2"
+        }
+      ],
+      "s": "ashta:concept/purushartha",
+      "status": "auto",
+      "t": "canon:concept/purushartha",
+      "why": "Puruṣārtha: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:18.88"
+        }
+      ],
+      "s": "ashta:concept/rajas",
+      "status": "auto",
+      "t": "canon:concept/rajas",
+      "why": "Rajas: named in 5 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:2.21"
+        }
+      ],
+      "s": "ashta:concept/rati",
+      "status": "auto",
+      "t": "canon:concept/rati",
+      "why": "Rati: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:18.66"
+        }
+      ],
+      "s": "ashta:concept/sadhana",
+      "status": "auto",
+      "t": "canon:concept/sadhana",
+      "why": "Sādhana: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:1.15"
+        }
+      ],
+      "s": "ashta:concept/samadhi",
+      "status": "auto",
+      "t": "canon:concept/samadhi",
+      "why": "Samādhi: named in 4 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:5.4"
+        }
+      ],
+      "s": "ashta:concept/samatva",
+      "status": "auto",
+      "t": "canon:concept/samatva",
+      "why": "Samatva: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:20.7"
+        }
+      ],
+      "s": "ashta:concept/samhara",
+      "status": "auto",
+      "t": "canon:concept/samhara",
+      "why": "Saṃhāra: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:18.67"
+        }
+      ],
+      "s": "ashta:concept/samnyasa",
+      "status": "auto",
+      "t": "canon:concept/samnyasa",
+      "why": "Saṃnyāsa: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:9.8"
+        }
+      ],
+      "s": "ashta:concept/samsara",
+      "status": "auto",
+      "t": "canon:concept/samsara",
+      "why": "Saṃsāra: named in 4 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:18.30"
+        }
+      ],
+      "s": "ashta:concept/samshaya",
+      "status": "auto",
+      "t": "canon:concept/samshaya",
+      "why": "Saṃśaya: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:18.21"
+        }
+      ],
+      "s": "ashta:concept/samskara",
+      "status": "auto",
+      "t": "canon:concept/samskara",
+      "why": "Saṃskāra: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:18.5"
+        }
+      ],
+      "s": "ashta:concept/sankocha",
+      "status": "auto",
+      "t": "canon:concept/sankocha",
+      "why": "Saṅkoca: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:15.1"
+        }
+      ],
+      "s": "ashta:concept/sattva",
+      "status": "auto",
+      "t": "canon:concept/sattva",
+      "why": "Sattva: named in 6 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:1.2"
+        }
+      ],
+      "s": "ashta:concept/satya",
+      "status": "auto",
+      "t": "canon:concept/satya",
+      "why": "Satya: named in 7 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:15.13"
+        }
+      ],
+      "s": "ashta:concept/shanti",
+      "status": "auto",
+      "t": "canon:concept/shanti",
+      "why": "Śānti: named in 4 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:14.2"
+        }
+      ],
+      "s": "ashta:concept/shastra",
+      "status": "auto",
+      "t": "canon:concept/shastra",
+      "why": "Śāstra: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:15.9"
+        }
+      ],
+      "s": "ashta:concept/shoka",
+      "status": "auto",
+      "t": "canon:concept/shoka",
+      "why": "Śoka: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:18.48"
+        }
+      ],
+      "s": "ashta:concept/shravana",
+      "status": "auto",
+      "t": "canon:concept/shravana",
+      "why": "Śravaṇa: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:9.4"
+        }
+      ],
+      "s": "ashta:concept/siddhi",
+      "status": "auto",
+      "t": "canon:concept/siddhi",
+      "why": "Siddhi: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:20.7"
+        }
+      ],
+      "s": "ashta:concept/srishti",
+      "status": "auto",
+      "t": "canon:concept/srishti",
+      "why": "Sṛṣṭi: named in 4 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:1.4"
+        }
+      ],
+      "s": "ashta:concept/sukha",
+      "status": "auto",
+      "t": "canon:concept/sukha",
+      "why": "Sukha: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:19.6"
+        }
+      ],
+      "s": "ashta:concept/sukshma",
+      "status": "auto",
+      "t": "canon:concept/sukshma",
+      "why": "Sūkṣma: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:18.94"
+        }
+      ],
+      "s": "ashta:concept/sushupti",
+      "status": "auto",
+      "t": "canon:concept/sushupti",
+      "why": "Suṣupti: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:3.13"
+        }
+      ],
+      "s": "ashta:concept/svabhava",
+      "status": "auto",
+      "t": "canon:concept/svabhava",
+      "why": "Svabhāva: named in 4 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:14.4"
+        }
+      ],
+      "s": "ashta:concept/svachchanda",
+      "status": "auto",
+      "t": "canon:concept/svachchanda",
+      "why": "Svacchanda: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:10.2"
+        }
+      ],
+      "s": "ashta:concept/svapna",
+      "status": "auto",
+      "t": "canon:concept/svapna",
+      "why": "Svapna: named in 4 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:2.20"
+        }
+      ],
+      "s": "ashta:concept/svarga",
+      "status": "auto",
+      "t": "canon:concept/svarga",
+      "why": "Svarga: named in 4 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:1.16"
+        }
+      ],
+      "s": "ashta:concept/svarupa",
+      "status": "auto",
+      "t": "canon:concept/svarupa",
+      "why": "Svarūpa: named in 4 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:18.50"
+        }
+      ],
+      "s": "ashta:concept/svatantrya",
+      "status": "auto",
+      "t": "canon:concept/svatantrya",
+      "why": "Svātantrya: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:18.78"
+        }
+      ],
+      "s": "ashta:concept/tamas",
+      "status": "auto",
+      "t": "canon:concept/tamas",
+      "why": "Tamas: named in 6 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:18.1"
+        }
+      ],
+      "s": "ashta:concept/tejas",
+      "status": "auto",
+      "t": "canon:concept/tejas",
+      "why": "Tejas: named in 5 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:10.3"
+        }
+      ],
+      "s": "ashta:concept/trishna",
+      "status": "auto",
+      "t": "canon:concept/trishna",
+      "why": "Tṛṣṇā: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:19.5"
+        }
+      ],
+      "s": "ashta:concept/turiya",
+      "status": "auto",
+      "t": "canon:concept/turiya",
+      "why": "Turīya: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:6.1"
+        }
+      ],
+      "s": "ashta:concept/tyaga",
+      "status": "auto",
+      "t": "canon:concept/tyaga",
+      "why": "Tyāga: named in 4 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:9.4"
+        }
+      ],
+      "s": "ashta:concept/upeksha",
+      "status": "auto",
+      "t": "canon:concept/upeksha",
+      "why": "Upekṣā: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:1.1"
+        }
+      ],
+      "s": "ashta:concept/vairagya",
+      "status": "auto",
+      "t": "canon:concept/vairagya",
+      "why": "Vairāgya: named in 5 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:1.5"
+        }
+      ],
+      "s": "ashta:concept/varna",
+      "status": "auto",
+      "t": "canon:concept/varna",
+      "why": "Varṇa: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:9.8"
+        }
+      ],
+      "s": "ashta:concept/vasana",
+      "status": "auto",
+      "t": "canon:concept/vasana",
+      "why": "Vāsanā: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:2.5"
+        }
+      ],
+      "s": "ashta:concept/vichara",
+      "status": "auto",
+      "t": "canon:concept/vichara",
+      "why": "Vicāra: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:18.74"
+        }
+      ],
+      "s": "ashta:concept/vidya",
+      "status": "auto",
+      "t": "canon:concept/vidya",
+      "why": "Vidyā: named in 4 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:14.2"
+        }
+      ],
+      "s": "ashta:concept/vijnana",
+      "status": "auto",
+      "t": "canon:concept/vijnana",
+      "why": "Vijñāna: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:2.9"
+        }
+      ],
+      "s": "ashta:concept/vikalpa",
+      "status": "auto",
+      "t": "canon:concept/vikalpa",
+      "why": "Vikalpa: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:12.2"
+        }
+      ],
+      "s": "ashta:concept/vikshepa",
+      "status": "auto",
+      "t": "canon:concept/vikshepa",
+      "why": "Vikṣepa: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:20.10"
+        }
+      ],
+      "s": "ashta:concept/vimarsha",
+      "status": "auto",
+      "t": "canon:concept/vimarsha",
+      "why": "Vimarśa: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:1.2"
+        }
+      ],
+      "s": "ashta:concept/vishaya",
+      "status": "auto",
+      "t": "canon:concept/vishaya",
+      "why": "Viṣaya: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:3.8"
+        }
+      ],
+      "s": "ashta:concept/viveka",
+      "status": "auto",
+      "t": "canon:concept/viveka",
+      "why": "Viveka: named in 4 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:18.51"
+        }
+      ],
+      "s": "ashta:concept/vritti",
+      "status": "auto",
+      "t": "canon:concept/vritti",
+      "why": "Vṛtti: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ag:19.8"
+        }
+      ],
+      "s": "ashta:concept/yoga",
+      "status": "approved",
+      "t": "canon:concept/yoga",
+      "why": "Yoga (ashta) ↔ shared concept Yoga (curated hub: maintainer-reviewed identity)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:4.17"
+        }
+      ],
+      "s": "devi:concept/abhaya",
+      "status": "auto",
+      "t": "canon:concept/abhaya",
+      "why": "Abhaya: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:10.3"
+        }
+      ],
+      "s": "devi:concept/advaita",
+      "status": "auto",
+      "t": "canon:concept/advaita",
+      "why": "Advaita: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:1.54"
+        }
+      ],
+      "s": "devi:concept/akshara",
+      "status": "auto",
+      "t": "canon:concept/akshara",
+      "why": "Akṣara: named in 4 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:11.3"
+        }
+      ],
+      "s": "devi:concept/apas",
+      "status": "auto",
+      "t": "canon:concept/apas",
+      "why": "Āpas: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:11.40"
+        }
+      ],
+      "s": "devi:concept/avatara",
+      "status": "auto",
+      "t": "canon:concept/avatara",
+      "why": "Avatāra: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:9.16"
+        }
+      ],
+      "s": "devi:concept/ayudha",
+      "status": "auto",
+      "t": "canon:concept/ayudha",
+      "why": "Āyudha: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:1.44"
+        }
+      ],
+      "s": "devi:concept/bandha",
+      "status": "auto",
+      "t": "canon:concept/bandha",
+      "why": "Bandha: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:2.34"
+        }
+      ],
+      "s": "devi:concept/bhakti",
+      "status": "auto",
+      "t": "canon:concept/bhakti",
+      "why": "Bhakti: named in 4 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:5.35"
+        }
+      ],
+      "s": "devi:concept/bhranti",
+      "status": "auto",
+      "t": "canon:concept/bhranti",
+      "why": "Bhrānti: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:4.5"
+        }
+      ],
+      "s": "devi:concept/buddhi",
+      "status": "auto",
+      "t": "canon:concept/buddhi",
+      "why": "Buddhi: named in 6 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:5.37"
+        }
+      ],
+      "s": "devi:concept/chiti",
+      "status": "auto",
+      "t": "canon:concept/chiti",
+      "why": "Citi: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:1.25"
+        }
+      ],
+      "s": "devi:concept/chitta",
+      "status": "auto",
+      "t": "canon:concept/chitta",
+      "why": "Citta: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:4.21"
+        }
+      ],
+      "s": "devi:concept/daya",
+      "status": "auto",
+      "t": "canon:concept/daya",
+      "why": "Dayā: named in 4 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:12.38"
+        }
+      ],
+      "s": "devi:concept/dharma",
+      "status": "approved",
+      "t": "canon:concept/dharma",
+      "why": "Dharma (devi) ↔ shared concept Dharma (curated hub: maintainer-reviewed identity)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:5.27"
+        }
+      ],
+      "s": "devi:concept/dhriti",
+      "status": "auto",
+      "t": "canon:concept/dhriti",
+      "why": "Dhṛti: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:1.19"
+        }
+      ],
+      "s": "devi:concept/duhkha",
+      "status": "auto",
+      "t": "canon:concept/duhkha",
+      "why": "Duḥkha: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:1.59"
+        }
+      ],
+      "s": "devi:concept/guna",
+      "status": "auto",
+      "t": "canon:concept/guna",
+      "why": "Guṇa: named in 5 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:5.36"
+        }
+      ],
+      "s": "devi:concept/indriya",
+      "status": "auto",
+      "t": "canon:concept/indriya",
+      "why": "Indriya: named in 4 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:1.60"
+        }
+      ],
+      "s": "devi:concept/ishvara",
+      "status": "auto",
+      "t": "canon:concept/ishvara",
+      "why": "Īśvara: named in 6 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:13.6"
+        }
+      ],
+      "s": "devi:concept/japa",
+      "status": "auto",
+      "t": "canon:concept/japa",
+      "why": "Japa: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:5.21"
+        }
+      ],
+      "s": "devi:concept/jati",
+      "status": "auto",
+      "t": "canon:concept/jati",
+      "why": "Jāti: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:1.37"
+        }
+      ],
+      "s": "devi:concept/jnana",
+      "status": "auto",
+      "t": "canon:concept/jnana",
+      "why": "Jñāna: named in 8 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:1.49"
+        }
+      ],
+      "s": "devi:concept/kalpa",
+      "status": "auto",
+      "t": "canon:concept/kalpa",
+      "why": "Kalpa: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:11.29"
+        }
+      ],
+      "s": "devi:concept/kama",
+      "status": "auto",
+      "t": "canon:concept/kama",
+      "why": "Kāma: named in 6 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:4.16"
+        }
+      ],
+      "s": "devi:concept/karman",
+      "status": "approved",
+      "t": "canon:concept/karman",
+      "why": "Karman (devi) ↔ shared concept Karma (curated hub: maintainer-reviewed identity)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:1.71"
+        }
+      ],
+      "s": "devi:concept/krodha",
+      "status": "auto",
+      "t": "canon:concept/krodha",
+      "why": "Krodha: named in 4 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:10.4"
+        }
+      ],
+      "s": "devi:concept/laya",
+      "status": "auto",
+      "t": "canon:concept/laya",
+      "why": "Laya: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:1.39"
+        }
+      ],
+      "s": "devi:concept/lobha",
+      "status": "auto",
+      "t": "canon:concept/lobha",
+      "why": "Lobha: named in 5 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:12.17"
+        }
+      ],
+      "s": "devi:concept/maitri",
+      "status": "auto",
+      "t": "canon:concept/maitri",
+      "why": "Maitrī: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:1.11"
+        }
+      ],
+      "s": "devi:concept/mamatva",
+      "status": "auto",
+      "t": "canon:concept/mamatva",
+      "why": "Mamatva: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:1.29"
+        }
+      ],
+      "s": "devi:concept/manas",
+      "status": "auto",
+      "t": "canon:concept/manas",
+      "why": "Manas: named in 7 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:11.4"
+        }
+      ],
+      "s": "devi:concept/maya",
+      "status": "approved",
+      "t": "canon:concept/maya",
+      "why": "Māyā (devi) ↔ shared concept Māyā (curated hub: maintainer-reviewed identity)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:1.42"
+        }
+      ],
+      "s": "devi:concept/moha",
+      "status": "auto",
+      "t": "canon:concept/moha",
+      "why": "Moha: named in 5 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:1.43"
+        }
+      ],
+      "s": "devi:concept/moksha",
+      "status": "approved",
+      "t": "canon:concept/moksha",
+      "why": "Mokṣa (devi) ↔ shared concept Mokṣa (curated hub: maintainer-reviewed identity)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:4.18"
+        }
+      ],
+      "s": "devi:concept/naraka",
+      "status": "auto",
+      "t": "canon:concept/naraka",
+      "why": "Naraka: named in 4 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:5.15"
+        }
+      ],
+      "s": "devi:concept/nidra",
+      "status": "auto",
+      "t": "canon:concept/nidra",
+      "why": "Nidrā: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:4.18"
+        }
+      ],
+      "s": "devi:concept/papa",
+      "status": "auto",
+      "t": "canon:concept/papa",
+      "why": "Pāpa: named in 4 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:11.8"
+        }
+      ],
+      "s": "devi:concept/parinama",
+      "status": "auto",
+      "t": "canon:concept/parinama",
+      "why": "Pariṇāma: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:1.59"
+        }
+      ],
+      "s": "devi:concept/prakriti",
+      "status": "approved",
+      "t": "canon:concept/prakriti",
+      "why": "Prakṛti (devi) ↔ shared concept Prakṛti (curated hub: maintainer-reviewed identity)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:2.60"
+        }
+      ],
+      "s": "devi:concept/prana",
+      "status": "auto",
+      "t": "canon:concept/prana",
+      "why": "Prāṇa: named in 7 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:1.43"
+        }
+      ],
+      "s": "devi:concept/prasada",
+      "status": "auto",
+      "t": "canon:concept/prasada",
+      "why": "Prasāda: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:2.14"
+        }
+      ],
+      "s": "devi:concept/prithivi",
+      "status": "auto",
+      "t": "canon:concept/prithivi",
+      "why": "Pṛthivī: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:1.53"
+        }
+      ],
+      "s": "devi:concept/samhara",
+      "status": "auto",
+      "t": "canon:concept/samhara",
+      "why": "Saṃhāra: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:1.40"
+        }
+      ],
+      "s": "devi:concept/samsara",
+      "status": "auto",
+      "t": "canon:concept/samsara",
+      "why": "Saṃsāra: named in 4 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:13.12"
+        }
+      ],
+      "s": "devi:concept/sanga",
+      "status": "auto",
+      "t": "canon:concept/sanga",
+      "why": "Saṅga: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:4.10"
+        }
+      ],
+      "s": "devi:concept/shabda",
+      "status": "auto",
+      "t": "canon:concept/shabda",
+      "why": "Śabda: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:8.18"
+        }
+      ],
+      "s": "devi:concept/shakti",
+      "status": "approved",
+      "t": "canon:concept/shakti",
+      "why": "Śakti (devi) ↔ shared concept Śakti (curated hub: maintainer-reviewed identity)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:1.60"
+        }
+      ],
+      "s": "devi:concept/shanti",
+      "status": "auto",
+      "t": "canon:concept/shanti",
+      "why": "Śānti: named in 4 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:2.7"
+        }
+      ],
+      "s": "devi:concept/sharana",
+      "status": "auto",
+      "t": "canon:concept/sharana",
+      "why": "Śaraṇa: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:11.2"
+        }
+      ],
+      "s": "devi:concept/sharanagati",
+      "status": "auto",
+      "t": "canon:concept/sharanagati",
+      "why": "Śaraṇāgati: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:4.11"
+        }
+      ],
+      "s": "devi:concept/shastra",
+      "status": "auto",
+      "t": "canon:concept/shastra",
+      "why": "Śāstra: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:1.16"
+        }
+      ],
+      "s": "devi:concept/shoka",
+      "status": "auto",
+      "t": "canon:concept/shoka",
+      "why": "Śoka: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:12.6"
+        }
+      ],
+      "s": "devi:concept/shravana",
+      "status": "auto",
+      "t": "canon:concept/shravana",
+      "why": "Śravaṇa: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:5.9"
+        }
+      ],
+      "s": "devi:concept/siddhi",
+      "status": "auto",
+      "t": "canon:concept/siddhi",
+      "why": "Siddhi: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:12.25"
+        }
+      ],
+      "s": "devi:concept/smarana",
+      "status": "auto",
+      "t": "canon:concept/smarana",
+      "why": "Smaraṇa: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:1.58"
+        }
+      ],
+      "s": "devi:concept/smriti",
+      "status": "auto",
+      "t": "canon:concept/smriti",
+      "why": "Smṛti: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:1.20"
+        }
+      ],
+      "s": "devi:concept/sneha",
+      "status": "auto",
+      "t": "canon:concept/sneha",
+      "why": "Sneha: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:1.43"
+        }
+      ],
+      "s": "devi:concept/srishti",
+      "status": "auto",
+      "t": "canon:concept/srishti",
+      "why": "Sṛṣṭi: named in 4 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:1.46"
+        }
+      ],
+      "s": "devi:concept/svabhava",
+      "status": "auto",
+      "t": "canon:concept/svabhava",
+      "why": "Svabhāva: named in 4 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:12.15"
+        }
+      ],
+      "s": "devi:concept/svapna",
+      "status": "auto",
+      "t": "canon:concept/svapna",
+      "why": "Svapna: named in 4 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:4.16"
+        }
+      ],
+      "s": "devi:concept/svarga",
+      "status": "auto",
+      "t": "canon:concept/svarga",
+      "why": "Svarga: named in 4 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:1.46"
+        }
+      ],
+      "s": "devi:concept/svarupa",
+      "status": "auto",
+      "t": "canon:concept/svarupa",
+      "why": "Svarūpa: named in 4 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:13.5"
+        }
+      ],
+      "s": "devi:concept/tapas",
+      "status": "auto",
+      "t": "canon:concept/tapas",
+      "why": "Tapas: named in 7 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:1.53"
+        }
+      ],
+      "s": "devi:concept/tejas",
+      "status": "auto",
+      "t": "canon:concept/tejas",
+      "why": "Tejas: named in 5 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:4.7"
+        }
+      ],
+      "s": "devi:concept/triguna",
+      "status": "auto",
+      "t": "canon:concept/triguna",
+      "why": "Triguṇa: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:5.19"
+        }
+      ],
+      "s": "devi:concept/trishna",
+      "status": "auto",
+      "t": "canon:concept/trishna",
+      "why": "Tṛṣṇā: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:4.10"
+        }
+      ],
+      "s": "devi:concept/varta",
+      "status": "auto",
+      "t": "canon:concept/varta",
+      "why": "Vārtā: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:10.3"
+        }
+      ],
+      "s": "devi:concept/vibhuti",
+      "status": "auto",
+      "t": "canon:concept/vibhuti",
+      "why": "Vibhūti: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:1.44"
+        }
+      ],
+      "s": "devi:concept/vidya",
+      "status": "auto",
+      "t": "canon:concept/vidya",
+      "why": "Vidyā: named in 4 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:12.34"
+        }
+      ],
+      "s": "devi:concept/vijnana",
+      "status": "auto",
+      "t": "canon:concept/vijnana",
+      "why": "Vijñāna: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:1.32"
+        }
+      ],
+      "s": "devi:concept/vishaya",
+      "status": "auto",
+      "t": "canon:concept/vishaya",
+      "why": "Viṣaya: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:1.33"
+        }
+      ],
+      "s": "devi:concept/viveka",
+      "status": "auto",
+      "t": "canon:concept/viveka",
+      "why": "Viveka: named in 4 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:5.28"
+        }
+      ],
+      "s": "devi:concept/vritti",
+      "status": "auto",
+      "t": "canon:concept/vritti",
+      "why": "Vṛtti: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "dm:4.8"
+        }
+      ],
+      "s": "devi:concept/yajna",
+      "status": "approved",
+      "t": "canon:concept/yajna",
+      "why": "Yajña (devi) ↔ shared concept Yajña (curated hub: maintainer-reviewed identity)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
           "locus": "bg:6.35"
         }
       ],
       "s": "gita:concept/abhyasa",
       "status": "auto",
       "t": "canon:concept/abhyasa",
-      "why": "Abhyāsa: named in 2 Sacred Texts"
+      "why": "Abhyāsa: named in 4 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -60,7 +2970,7 @@
       "s": "gita:concept/ahimsa",
       "status": "auto",
       "t": "canon:concept/ahimsa",
-      "why": "Ahiṃsā: named in 2 Sacred Texts"
+      "why": "Ahiṃsā: named in 3 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -75,7 +2985,7 @@
       "s": "gita:concept/ajnana",
       "status": "auto",
       "t": "canon:concept/ajnana",
-      "why": "Ajñāna: named in 2 Sacred Texts"
+      "why": "Ajñāna: named in 4 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -90,7 +3000,7 @@
       "s": "gita:concept/akshara",
       "status": "auto",
       "t": "canon:concept/akshara",
-      "why": "Akṣara: named in 3 Sacred Texts"
+      "why": "Akṣara: named in 4 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -129,13 +3039,28 @@
       "p": "INSTANCE_OF",
       "prov": [
         {
+          "locus": "bg:4.5"
+        }
+      ],
+      "s": "gita:concept/avatara",
+      "status": "auto",
+      "t": "canon:concept/avatara",
+      "why": "Avatāra: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
           "locus": "bg:4.3"
         }
       ],
       "s": "gita:concept/bhakti",
       "status": "auto",
       "t": "canon:concept/bhakti",
-      "why": "Bhakti: named in 3 Sacred Texts"
+      "why": "Bhakti: named in 4 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -165,7 +3090,7 @@
       "s": "gita:concept/buddhi",
       "status": "auto",
       "t": "canon:concept/buddhi",
-      "why": "Buddhi: named in 3 Sacred Texts"
+      "why": "Buddhi: named in 6 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -210,7 +3135,22 @@
       "s": "gita:concept/dhyana",
       "status": "auto",
       "t": "canon:concept/dhyana",
-      "why": "Dhyāna: named in 2 Sacred Texts"
+      "why": "Dhyāna: named in 5 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "bg:2.45"
+        }
+      ],
+      "s": "gita:concept/gunas",
+      "status": "auto",
+      "t": "canon:concept/triguna",
+      "why": "Triguṇa: named in 2 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -240,7 +3180,7 @@
       "s": "gita:concept/ishvara",
       "status": "auto",
       "t": "canon:concept/ishvara",
-      "why": "Īśvara: named in 3 Sacred Texts"
+      "why": "Īśvara: named in 6 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -255,7 +3195,7 @@
       "s": "gita:concept/jnana",
       "status": "auto",
       "t": "canon:concept/jnana",
-      "why": "Jñāna: named in 5 Sacred Texts"
+      "why": "Jñāna: named in 8 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -300,7 +3240,7 @@
       "s": "gita:concept/manas",
       "status": "auto",
       "t": "canon:concept/manas",
-      "why": "Manas: named in 4 Sacred Texts"
+      "why": "Manas: named in 7 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -345,7 +3285,7 @@
       "s": "gita:concept/paramatman",
       "status": "auto",
       "t": "canon:concept/paramatman",
-      "why": "Paramātman: named in 2 Sacred Texts"
+      "why": "Paramātman: named in 3 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -375,7 +3315,7 @@
       "s": "gita:concept/prana",
       "status": "auto",
       "t": "canon:concept/prana",
-      "why": "Prāṇa: named in 5 Sacred Texts"
+      "why": "Prāṇa: named in 7 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -435,7 +3375,22 @@
       "s": "gita:concept/rajas",
       "status": "auto",
       "t": "canon:concept/rajas",
-      "why": "Rajas: named in 4 Sacred Texts"
+      "why": "Rajas: named in 5 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "bg:2.53"
+        }
+      ],
+      "s": "gita:concept/samadhi",
+      "status": "auto",
+      "t": "canon:concept/samadhi",
+      "why": "Samādhi: named in 4 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -450,7 +3405,7 @@
       "s": "gita:concept/samatva",
       "status": "auto",
       "t": "canon:concept/samatva",
-      "why": "Samatva: named in 2 Sacred Texts"
+      "why": "Samatva: named in 3 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -465,7 +3420,7 @@
       "s": "gita:concept/samsara",
       "status": "auto",
       "t": "canon:concept/samsara",
-      "why": "Saṃsāra: named in 2 Sacred Texts"
+      "why": "Saṃsāra: named in 4 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -495,7 +3450,7 @@
       "s": "gita:concept/sannyasa",
       "status": "auto",
       "t": "canon:concept/samnyasa",
-      "why": "Saṃnyāsa: named in 2 Sacred Texts"
+      "why": "Saṃnyāsa: named in 3 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -510,7 +3465,7 @@
       "s": "gita:concept/sattva",
       "status": "auto",
       "t": "canon:concept/sattva",
-      "why": "Sattva: named in 4 Sacred Texts"
+      "why": "Sattva: named in 6 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -525,7 +3480,7 @@
       "s": "gita:concept/satya",
       "status": "auto",
       "t": "canon:concept/satya",
-      "why": "Satya: named in 5 Sacred Texts"
+      "why": "Satya: named in 7 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -540,7 +3495,22 @@
       "s": "gita:concept/sharanagati",
       "status": "auto",
       "t": "canon:concept/sharanagati",
-      "why": "Śaraṇāgati: named in 2 Sacred Texts"
+      "why": "Śaraṇāgati: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "bg:3.6"
+        }
+      ],
+      "s": "gita:concept/smarana",
+      "status": "auto",
+      "t": "canon:concept/smarana",
+      "why": "Smaraṇa: named in 2 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -570,7 +3540,7 @@
       "s": "gita:concept/svabhava",
       "status": "auto",
       "t": "canon:concept/svabhava",
-      "why": "Svabhāva: named in 2 Sacred Texts"
+      "why": "Svabhāva: named in 4 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -600,7 +3570,7 @@
       "s": "gita:concept/tamas",
       "status": "auto",
       "t": "canon:concept/tamas",
-      "why": "Tamas: named in 5 Sacred Texts"
+      "why": "Tamas: named in 6 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -615,7 +3585,7 @@
       "s": "gita:concept/tapas",
       "status": "auto",
       "t": "canon:concept/tapas",
-      "why": "Tapas: named in 5 Sacred Texts"
+      "why": "Tapas: named in 7 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -630,7 +3600,7 @@
       "s": "gita:concept/tyaga",
       "status": "auto",
       "t": "canon:concept/tyaga",
-      "why": "Tyāga: named in 3 Sacred Texts"
+      "why": "Tyāga: named in 4 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -645,7 +3615,22 @@
       "s": "gita:concept/vairagya",
       "status": "auto",
       "t": "canon:concept/vairagya",
-      "why": "Vairāgya: named in 3 Sacred Texts"
+      "why": "Vairāgya: named in 5 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "bg:1.41"
+        }
+      ],
+      "s": "gita:concept/varna",
+      "status": "auto",
+      "t": "canon:concept/varna",
+      "why": "Varṇa: named in 2 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -660,7 +3645,22 @@
       "s": "gita:concept/vibhuti",
       "status": "auto",
       "t": "canon:concept/vibhuti",
-      "why": "Vibhūti: named in 2 Sacred Texts"
+      "why": "Vibhūti: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "bg:3.41"
+        }
+      ],
+      "s": "gita:concept/vijnana",
+      "status": "auto",
+      "t": "canon:concept/vijnana",
+      "why": "Vijñāna: named in 3 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -720,7 +3720,7 @@
       "s": "mbh:concept/abhyasa",
       "status": "auto",
       "t": "canon:concept/abhyasa",
-      "why": "Abhyāsa: named in 2 Sacred Texts"
+      "why": "Abhyāsa: named in 4 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -735,7 +3735,7 @@
       "s": "mbh:concept/adharma",
       "status": "auto",
       "t": "canon:concept/adharma",
-      "why": "Adharma: named in 2 Sacred Texts"
+      "why": "Adharma: named in 3 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -759,13 +3759,28 @@
       "p": "INSTANCE_OF",
       "prov": [
         {
+          "locus": "mbh:6.25.27"
+        }
+      ],
+      "s": "mbh:concept/ahamkara",
+      "status": "auto",
+      "t": "canon:concept/ahamkara",
+      "why": "Ahaṃkāra: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
           "locus": "mbh:6.24.5"
         }
       ],
       "s": "mbh:concept/ahimsa",
       "status": "auto",
       "t": "canon:concept/ahimsa",
-      "why": "Ahiṃsā: named in 2 Sacred Texts"
+      "why": "Ahiṃsā: named in 3 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -780,7 +3795,7 @@
       "s": "mbh:concept/ajnana",
       "status": "auto",
       "t": "canon:concept/ajnana",
-      "why": "Ajñāna: named in 2 Sacred Texts"
+      "why": "Ajñāna: named in 4 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -795,7 +3810,7 @@
       "s": "mbh:concept/akshara",
       "status": "auto",
       "t": "canon:concept/akshara",
-      "why": "Akṣara: named in 3 Sacred Texts"
+      "why": "Akṣara: named in 4 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -840,7 +3855,22 @@
       "s": "mbh:concept/artha",
       "status": "auto",
       "t": "canon:concept/artha",
-      "why": "Artha: named in 2 Sacred Texts"
+      "why": "Artha: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "mbh:6.37.3"
+        }
+      ],
+      "s": "mbh:concept/asanga",
+      "status": "auto",
+      "t": "canon:concept/asanga",
+      "why": "Asaṅga: named in 2 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -885,7 +3915,37 @@
       "s": "mbh:concept/bhakti",
       "status": "auto",
       "t": "canon:concept/bhakti",
-      "why": "Bhakti: named in 3 Sacred Texts"
+      "why": "Bhakti: named in 4 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "mbh:1.86.1"
+        }
+      ],
+      "s": "mbh:concept/bhikshu",
+      "status": "auto",
+      "t": "canon:concept/bhikshu",
+      "why": "Bhikṣu: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "mbh:6.28.14"
+        }
+      ],
+      "s": "mbh:concept/brahmacarya",
+      "status": "auto",
+      "t": "canon:concept/brahmacharya",
+      "why": "Brahmacarya: named in 2 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -930,7 +3990,7 @@
       "s": "mbh:concept/buddhi",
       "status": "auto",
       "t": "canon:concept/buddhi",
-      "why": "Buddhi: named in 3 Sacred Texts"
+      "why": "Buddhi: named in 6 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -945,7 +4005,7 @@
       "s": "mbh:concept/daiva",
       "status": "auto",
       "t": "canon:concept/daiva",
-      "why": "Daiva: named in 2 Sacred Texts"
+      "why": "Daiva: named in 3 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -975,7 +4035,7 @@
       "s": "mbh:concept/daya",
       "status": "auto",
       "t": "canon:concept/daya",
-      "why": "Dayā: named in 2 Sacred Texts"
+      "why": "Dayā: named in 4 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -999,13 +4059,28 @@
       "p": "INSTANCE_OF",
       "prov": [
         {
+          "locus": "mbh:6.40.33"
+        }
+      ],
+      "s": "mbh:concept/dhriti",
+      "status": "auto",
+      "t": "canon:concept/dhriti",
+      "why": "Dhṛti: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
           "locus": "mbh:6.34.12"
         }
       ],
       "s": "mbh:concept/dhyana",
       "status": "auto",
       "t": "canon:concept/dhyana",
-      "why": "Dhyāna: named in 2 Sacred Texts"
+      "why": "Dhyāna: named in 5 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -1035,7 +4110,7 @@
       "s": "mbh:concept/guna",
       "status": "auto",
       "t": "canon:concept/guna",
-      "why": "Guṇa: named in 2 Sacred Texts"
+      "why": "Guṇa: named in 5 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -1059,13 +4134,43 @@
       "p": "INSTANCE_OF",
       "prov": [
         {
+          "locus": "mbh:6.37.7"
+        }
+      ],
+      "s": "mbh:concept/jiva",
+      "status": "auto",
+      "t": "canon:concept/jiva",
+      "why": "Jīva: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
           "locus": "mbh:6.25.3"
         }
       ],
       "s": "mbh:concept/jnana",
       "status": "auto",
       "t": "canon:concept/jnana",
-      "why": "Jñāna: named in 5 Sacred Texts"
+      "why": "Jñāna: named in 8 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "mbh:6.31.7"
+        }
+      ],
+      "s": "mbh:concept/kalpa",
+      "status": "auto",
+      "t": "canon:concept/kalpa",
+      "why": "Kalpa: named in 2 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -1080,7 +4185,7 @@
       "s": "mbh:concept/kama",
       "status": "auto",
       "t": "canon:concept/kama",
-      "why": "Kāma: named in 4 Sacred Texts"
+      "why": "Kāma: named in 6 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -1140,7 +4245,7 @@
       "s": "mbh:concept/krodha",
       "status": "auto",
       "t": "canon:concept/krodha",
-      "why": "Krodha: named in 2 Sacred Texts"
+      "why": "Krodha: named in 4 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -1155,7 +4260,7 @@
       "s": "mbh:concept/kshama",
       "status": "auto",
       "t": "canon:concept/kshama",
-      "why": "Kṣamā: named in 2 Sacred Texts"
+      "why": "Kṣamā: named in 3 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -1200,7 +4305,7 @@
       "s": "mbh:concept/lobha",
       "status": "auto",
       "t": "canon:concept/lobha",
-      "why": "Lobha: named in 2 Sacred Texts"
+      "why": "Lobha: named in 5 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -1230,7 +4335,7 @@
       "s": "mbh:concept/moha",
       "status": "auto",
       "t": "canon:concept/moha",
-      "why": "Moha: named in 2 Sacred Texts"
+      "why": "Moha: named in 5 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -1254,13 +4359,43 @@
       "p": "INSTANCE_OF",
       "prov": [
         {
+          "locus": "mbh:6.40.49"
+        }
+      ],
+      "s": "mbh:concept/naishkarmya",
+      "status": "auto",
+      "t": "canon:concept/naishkarmya",
+      "why": "Naiṣkarmya: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
           "locus": "mbh:1.41.27"
         }
       ],
       "s": "mbh:concept/naraka",
       "status": "auto",
       "t": "canon:concept/naraka",
-      "why": "Naraka: named in 2 Sacred Texts"
+      "why": "Naraka: named in 4 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "mbh:6.38.7"
+        }
+      ],
+      "s": "mbh:concept/nivritti",
+      "status": "auto",
+      "t": "canon:concept/nivritti",
+      "why": "Nivṛtti: named in 3 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -1275,7 +4410,7 @@
       "s": "mbh:concept/papa",
       "status": "auto",
       "t": "canon:concept/papa",
-      "why": "Pāpa: named in 2 Sacred Texts"
+      "why": "Pāpa: named in 4 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -1290,7 +4425,7 @@
       "s": "mbh:concept/paramatman",
       "status": "auto",
       "t": "canon:concept/paramatman",
-      "why": "Paramātman: named in 2 Sacred Texts"
+      "why": "Paramātman: named in 3 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -1320,7 +4455,22 @@
       "s": "mbh:concept/prana",
       "status": "auto",
       "t": "canon:concept/prana",
-      "why": "Prāṇa: named in 5 Sacred Texts"
+      "why": "Prāṇa: named in 7 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "mbh:6.26.29"
+        }
+      ],
+      "s": "mbh:concept/pranayama",
+      "status": "auto",
+      "t": "canon:concept/pranayama",
+      "why": "Prāṇāyāma: named in 2 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -1350,7 +4500,7 @@
       "s": "mbh:concept/punya",
       "status": "auto",
       "t": "canon:concept/punya",
-      "why": "Puṇya: named in 2 Sacred Texts"
+      "why": "Puṇya: named in 4 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -1410,7 +4560,7 @@
       "s": "mbh:concept/rajas",
       "status": "auto",
       "t": "canon:concept/rajas",
-      "why": "Rajas: named in 4 Sacred Texts"
+      "why": "Rajas: named in 5 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -1425,7 +4575,7 @@
       "s": "mbh:concept/samatva",
       "status": "auto",
       "t": "canon:concept/samatva",
-      "why": "Samatva: named in 2 Sacred Texts"
+      "why": "Samatva: named in 3 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -1455,7 +4605,7 @@
       "s": "mbh:concept/samnyasa",
       "status": "auto",
       "t": "canon:concept/samnyasa",
-      "why": "Saṃnyāsa: named in 2 Sacred Texts"
+      "why": "Saṃnyāsa: named in 3 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -1470,7 +4620,7 @@
       "s": "mbh:concept/samsara",
       "status": "auto",
       "t": "canon:concept/samsara",
-      "why": "Saṃsāra: named in 2 Sacred Texts"
+      "why": "Saṃsāra: named in 4 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -1485,7 +4635,7 @@
       "s": "mbh:concept/sattva",
       "status": "auto",
       "t": "canon:concept/sattva",
-      "why": "Sattva: named in 4 Sacred Texts"
+      "why": "Sattva: named in 6 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -1500,7 +4650,7 @@
       "s": "mbh:concept/satya",
       "status": "auto",
       "t": "canon:concept/satya",
-      "why": "Satya: named in 5 Sacred Texts"
+      "why": "Satya: named in 7 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -1515,7 +4665,37 @@
       "s": "mbh:concept/shanti",
       "status": "auto",
       "t": "canon:concept/shanti",
-      "why": "Śānti: named in 2 Sacred Texts"
+      "why": "Śānti: named in 4 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "mbh:6.40.66"
+        }
+      ],
+      "s": "mbh:concept/sharana",
+      "status": "auto",
+      "t": "canon:concept/sharana",
+      "why": "Śaraṇa: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "mbh:6.38.23"
+        }
+      ],
+      "s": "mbh:concept/shastra",
+      "status": "auto",
+      "t": "canon:concept/shastra",
+      "why": "Śāstra: named in 3 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -1545,7 +4725,22 @@
       "s": "mbh:concept/shaucha",
       "status": "auto",
       "t": "canon:concept/shaucha",
-      "why": "Śauca: named in 2 Sacred Texts"
+      "why": "Śauca: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "mbh:17.3.31"
+        }
+      ],
+      "s": "mbh:concept/sneha",
+      "status": "auto",
+      "t": "canon:concept/sneha",
+      "why": "Sneha: named in 2 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -1569,13 +4764,28 @@
       "p": "INSTANCE_OF",
       "prov": [
         {
+          "locus": "mbh:6.40.37"
+        }
+      ],
+      "s": "mbh:concept/sukha",
+      "status": "auto",
+      "t": "canon:concept/sukha",
+      "why": "Sukha: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
           "locus": "mbh:6.27.14"
         }
       ],
       "s": "mbh:concept/svabhava",
       "status": "auto",
       "t": "canon:concept/svabhava",
-      "why": "Svabhāva: named in 2 Sacred Texts"
+      "why": "Svabhāva: named in 4 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -1605,7 +4815,7 @@
       "s": "mbh:concept/svadhyaya",
       "status": "auto",
       "t": "canon:concept/svadhyaya",
-      "why": "Svādhyāya: named in 2 Sacred Texts"
+      "why": "Svādhyāya: named in 3 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -1620,7 +4830,7 @@
       "s": "mbh:concept/svarga",
       "status": "auto",
       "t": "canon:concept/svarga",
-      "why": "Svarga: named in 2 Sacred Texts"
+      "why": "Svarga: named in 4 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -1635,7 +4845,7 @@
       "s": "mbh:concept/svatantrya",
       "status": "auto",
       "t": "canon:concept/svatantrya",
-      "why": "Svātantrya: named in 2 Sacred Texts"
+      "why": "Svātantrya: named in 3 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -1650,7 +4860,7 @@
       "s": "mbh:concept/tamas",
       "status": "auto",
       "t": "canon:concept/tamas",
-      "why": "Tamas: named in 5 Sacred Texts"
+      "why": "Tamas: named in 6 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -1665,7 +4875,7 @@
       "s": "mbh:concept/tapas",
       "status": "auto",
       "t": "canon:concept/tapas",
-      "why": "Tapas: named in 5 Sacred Texts"
+      "why": "Tapas: named in 7 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -1680,7 +4890,7 @@
       "s": "mbh:concept/tejas",
       "status": "auto",
       "t": "canon:concept/tejas",
-      "why": "Tejas: named in 3 Sacred Texts"
+      "why": "Tejas: named in 5 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -1695,7 +4905,7 @@
       "s": "mbh:concept/tyaga",
       "status": "auto",
       "t": "canon:concept/tyaga",
-      "why": "Tyāga: named in 3 Sacred Texts"
+      "why": "Tyāga: named in 4 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -1710,7 +4920,7 @@
       "s": "mbh:concept/vairagya",
       "status": "auto",
       "t": "canon:concept/vairagya",
-      "why": "Vairāgya: named in 3 Sacred Texts"
+      "why": "Vairāgya: named in 5 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -1725,7 +4935,7 @@
       "s": "mbh:concept/vibhuti",
       "status": "auto",
       "t": "canon:concept/vibhuti",
-      "why": "Vibhūti: named in 2 Sacred Texts"
+      "why": "Vibhūti: named in 3 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -1785,7 +4995,7 @@
       "s": "ram:concept/adharma",
       "status": "auto",
       "t": "canon:concept/adharma",
-      "why": "Adharma: named in 2 Sacred Texts"
+      "why": "Adharma: named in 3 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -1815,7 +5025,7 @@
       "s": "ram:concept/artha",
       "status": "auto",
       "t": "canon:concept/artha",
-      "why": "Artha: named in 2 Sacred Texts"
+      "why": "Artha: named in 3 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -1845,7 +5055,7 @@
       "s": "ram:concept/bhakti",
       "status": "auto",
       "t": "canon:concept/bhakti",
-      "why": "Bhakti: named in 3 Sacred Texts"
+      "why": "Bhakti: named in 4 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -1875,7 +5085,7 @@
       "s": "ram:concept/daiva",
       "status": "auto",
       "t": "canon:concept/daiva",
-      "why": "Daiva: named in 2 Sacred Texts"
+      "why": "Daiva: named in 3 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -1905,7 +5115,7 @@
       "s": "ram:concept/daya",
       "status": "auto",
       "t": "canon:concept/daya",
-      "why": "Dayā: named in 2 Sacred Texts"
+      "why": "Dayā: named in 4 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -1935,7 +5145,7 @@
       "s": "ram:concept/jnana",
       "status": "auto",
       "t": "canon:concept/jnana",
-      "why": "Jñāna: named in 5 Sacred Texts"
+      "why": "Jñāna: named in 8 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -1950,7 +5160,7 @@
       "s": "ram:concept/kama",
       "status": "auto",
       "t": "canon:concept/kama",
-      "why": "Kāma: named in 4 Sacred Texts"
+      "why": "Kāma: named in 6 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -1995,7 +5205,7 @@
       "s": "ram:concept/krodha",
       "status": "auto",
       "t": "canon:concept/krodha",
-      "why": "Krodha: named in 2 Sacred Texts"
+      "why": "Krodha: named in 4 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -2010,7 +5220,7 @@
       "s": "ram:concept/kshama",
       "status": "auto",
       "t": "canon:concept/kshama",
-      "why": "Kṣamā: named in 2 Sacred Texts"
+      "why": "Kṣamā: named in 3 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -2040,7 +5250,7 @@
       "s": "ram:concept/lobha",
       "status": "auto",
       "t": "canon:concept/lobha",
-      "why": "Lobha: named in 2 Sacred Texts"
+      "why": "Lobha: named in 5 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -2070,7 +5280,7 @@
       "s": "ram:concept/moha",
       "status": "auto",
       "t": "canon:concept/moha",
-      "why": "Moha: named in 2 Sacred Texts"
+      "why": "Moha: named in 5 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -2100,7 +5310,7 @@
       "s": "ram:concept/naraka",
       "status": "auto",
       "t": "canon:concept/naraka",
-      "why": "Naraka: named in 2 Sacred Texts"
+      "why": "Naraka: named in 4 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -2115,7 +5325,7 @@
       "s": "ram:concept/papa",
       "status": "auto",
       "t": "canon:concept/papa",
-      "why": "Pāpa: named in 2 Sacred Texts"
+      "why": "Pāpa: named in 4 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -2130,7 +5340,7 @@
       "s": "ram:concept/prana",
       "status": "auto",
       "t": "canon:concept/prana",
-      "why": "Prāṇa: named in 5 Sacred Texts"
+      "why": "Prāṇa: named in 7 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -2160,7 +5370,7 @@
       "s": "ram:concept/punya",
       "status": "auto",
       "t": "canon:concept/punya",
-      "why": "Puṇya: named in 2 Sacred Texts"
+      "why": "Puṇya: named in 4 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -2190,7 +5400,7 @@
       "s": "ram:concept/rajas",
       "status": "auto",
       "t": "canon:concept/rajas",
-      "why": "Rajas: named in 4 Sacred Texts"
+      "why": "Rajas: named in 5 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -2220,7 +5430,7 @@
       "s": "ram:concept/sattva",
       "status": "auto",
       "t": "canon:concept/sattva",
-      "why": "Sattva: named in 4 Sacred Texts"
+      "why": "Sattva: named in 6 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -2235,7 +5445,7 @@
       "s": "ram:concept/satya",
       "status": "auto",
       "t": "canon:concept/satya",
-      "why": "Satya: named in 5 Sacred Texts"
+      "why": "Satya: named in 7 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -2250,7 +5460,7 @@
       "s": "ram:concept/shanti",
       "status": "auto",
       "t": "canon:concept/shanti",
-      "why": "Śānti: named in 2 Sacred Texts"
+      "why": "Śānti: named in 4 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -2265,7 +5475,7 @@
       "s": "ram:concept/sharanagati",
       "status": "auto",
       "t": "canon:concept/sharanagati",
-      "why": "Śaraṇāgati: named in 2 Sacred Texts"
+      "why": "Śaraṇāgati: named in 3 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -2280,7 +5490,7 @@
       "s": "ram:concept/shaucha",
       "status": "auto",
       "t": "canon:concept/shaucha",
-      "why": "Śauca: named in 2 Sacred Texts"
+      "why": "Śauca: named in 3 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -2310,7 +5520,7 @@
       "s": "ram:concept/svarga",
       "status": "auto",
       "t": "canon:concept/svarga",
-      "why": "Svarga: named in 2 Sacred Texts"
+      "why": "Svarga: named in 4 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -2325,7 +5535,7 @@
       "s": "ram:concept/tamas",
       "status": "auto",
       "t": "canon:concept/tamas",
-      "why": "Tamas: named in 5 Sacred Texts"
+      "why": "Tamas: named in 6 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -2340,7 +5550,7 @@
       "s": "ram:concept/tapas",
       "status": "auto",
       "t": "canon:concept/tapas",
-      "why": "Tapas: named in 5 Sacred Texts"
+      "why": "Tapas: named in 7 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -2355,7 +5565,7 @@
       "s": "ram:concept/tejas",
       "status": "auto",
       "t": "canon:concept/tejas",
-      "why": "Tejas: named in 3 Sacred Texts"
+      "why": "Tejas: named in 5 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -2394,13 +5604,58 @@
       "p": "INSTANCE_OF",
       "prov": [
         {
+          "locus": "ks:ph.2"
+        }
+      ],
+      "s": "trika:concept/abhasa",
+      "status": "auto",
+      "t": "canon:concept/abhasa",
+      "why": "Ābhāsa: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ks:vbt.43"
+        }
+      ],
+      "s": "trika:concept/abhava",
+      "status": "auto",
+      "t": "canon:concept/abhava",
+      "why": "Abhāva: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
           "locus": "ks:ph.7"
         }
       ],
       "s": "trika:concept/adhvan",
       "status": "auto",
       "t": "canon:concept/adhvan",
-      "why": "Adhvan: named in 2 Sacred Texts"
+      "why": "Adhvan: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ks:ph.15"
+        }
+      ],
+      "s": "trika:concept/akasha-tattva",
+      "status": "auto",
+      "t": "canon:concept/akasha",
+      "why": "Ākāśa: named in 2 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -2415,7 +5670,7 @@
       "s": "trika:concept/ananda",
       "status": "auto",
       "t": "canon:concept/ananda",
-      "why": "Ānanda: named in 2 Sacred Texts"
+      "why": "Ānanda: named in 4 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -2439,13 +5694,73 @@
       "p": "INSTANCE_OF",
       "prov": [
         {
+          "locus": "ks:vbt.45"
+        }
+      ],
+      "s": "trika:concept/apas-tattva",
+      "status": "auto",
+      "t": "canon:concept/apas",
+      "why": "Āpas: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ks:bs.6"
+        }
+      ],
+      "s": "trika:concept/bhava",
+      "status": "auto",
+      "t": "canon:concept/bhava",
+      "why": "Bhāva: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
           "locus": "ks:ph.5"
         }
       ],
       "s": "trika:concept/buddhi-tattva",
       "status": "auto",
       "t": "canon:concept/buddhi",
-      "why": "Buddhi: named in 3 Sacred Texts"
+      "why": "Buddhi: named in 6 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ks:ph.1"
+        }
+      ],
+      "s": "trika:concept/chaitanya",
+      "status": "auto",
+      "t": "canon:concept/chaitanya",
+      "why": "Caitanya: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ks:ph.1"
+        }
+      ],
+      "s": "trika:concept/chiti",
+      "status": "auto",
+      "t": "canon:concept/chiti",
+      "why": "Citi: named in 3 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -2469,13 +5784,73 @@
       "p": "INSTANCE_OF",
       "prov": [
         {
+          "locus": "ks:bs.9"
+        }
+      ],
+      "s": "trika:concept/guru",
+      "status": "auto",
+      "t": "canon:concept/guru",
+      "why": "Guru: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ks:bs.1"
+        }
+      ],
+      "s": "trika:concept/hridaya",
+      "status": "auto",
+      "t": "canon:concept/hridaya",
+      "why": "Hṛdaya: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
           "locus": "ks:ph.3"
         }
       ],
       "s": "trika:concept/ishvara-tattva",
       "status": "auto",
       "t": "canon:concept/ishvara",
-      "why": "Īśvara: named in 3 Sacred Texts"
+      "why": "Īśvara: named in 6 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ks:ph.19"
+        }
+      ],
+      "s": "trika:concept/jagrat",
+      "status": "auto",
+      "t": "canon:concept/jagrat",
+      "why": "Jāgrat: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ks:bs.4"
+        }
+      ],
+      "s": "trika:concept/jivanmukti",
+      "status": "auto",
+      "t": "canon:concept/jivanmukti",
+      "why": "Jīvanmukti: named in 2 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -2490,7 +5865,22 @@
       "s": "trika:concept/jnana",
       "status": "auto",
       "t": "canon:concept/jnana",
-      "why": "Jñāna: named in 5 Sacred Texts"
+      "why": "Jñāna: named in 8 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ks:ph.11"
+        }
+      ],
+      "s": "trika:concept/krama",
+      "status": "auto",
+      "t": "canon:concept/krama",
+      "why": "Krama: named in 2 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -2505,7 +5895,7 @@
       "s": "trika:concept/manas-tattva",
       "status": "auto",
       "t": "canon:concept/manas",
-      "why": "Manas: named in 4 Sacred Texts"
+      "why": "Manas: named in 7 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -2529,6 +5919,21 @@
       "p": "INSTANCE_OF",
       "prov": [
         {
+          "locus": "ks:ph.18"
+        }
+      ],
+      "s": "trika:concept/nirvikalpa",
+      "status": "auto",
+      "t": "canon:concept/nirvikalpa",
+      "why": "Nirvikalpa: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
           "locus": "ks:ph.4"
         }
       ],
@@ -2536,6 +5941,21 @@
       "status": "auto",
       "t": "canon:concept/pashu",
       "why": "Paśu: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ks:bs.1"
+        }
+      ],
+      "s": "trika:concept/prakasha",
+      "status": "auto",
+      "t": "canon:concept/prakasha",
+      "why": "Prakāśa: named in 2 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -2559,13 +5979,28 @@
       "p": "INSTANCE_OF",
       "prov": [
         {
+          "locus": "ks:ph.18"
+        }
+      ],
+      "s": "trika:concept/pratibha",
+      "status": "auto",
+      "t": "canon:concept/pratibha",
+      "why": "Pratibhā: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
           "locus": "ks:bs.2"
         }
       ],
       "s": "trika:concept/prithivi-tattva",
       "status": "auto",
       "t": "canon:concept/prithivi",
-      "why": "Pṛthivī: named in 2 Sacred Texts"
+      "why": "Pṛthivī: named in 3 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -2595,7 +6030,52 @@
       "s": "trika:concept/rajas",
       "status": "auto",
       "t": "canon:concept/rajas",
-      "why": "Rajas: named in 4 Sacred Texts"
+      "why": "Rajas: named in 5 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ks:ph.18"
+        }
+      ],
+      "s": "trika:concept/sadhana",
+      "status": "auto",
+      "t": "canon:concept/sadhana",
+      "why": "Sādhana: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ks:ph.10"
+        }
+      ],
+      "s": "trika:concept/samhara",
+      "status": "auto",
+      "t": "canon:concept/samhara",
+      "why": "Saṃhāra: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ks:ph.4"
+        }
+      ],
+      "s": "trika:concept/sankocha",
+      "status": "auto",
+      "t": "canon:concept/sankocha",
+      "why": "Saṅkoca: named in 2 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -2610,7 +6090,7 @@
       "s": "trika:concept/sattva",
       "status": "auto",
       "t": "canon:concept/sattva",
-      "why": "Sattva: named in 4 Sacred Texts"
+      "why": "Sattva: named in 6 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -2655,7 +6135,67 @@
       "s": "trika:concept/srishti",
       "status": "auto",
       "t": "canon:concept/srishti",
-      "why": "Sṛṣṭi: named in 2 Sacred Texts"
+      "why": "Sṛṣṭi: named in 4 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ks:sk.1.5"
+        }
+      ],
+      "s": "trika:concept/sushupti",
+      "status": "auto",
+      "t": "canon:concept/sushupti",
+      "why": "Suṣupti: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ks:bs.2"
+        }
+      ],
+      "s": "trika:concept/svachchanda",
+      "status": "auto",
+      "t": "canon:concept/svachchanda",
+      "why": "Svacchanda: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ks:sk.1.4"
+        }
+      ],
+      "s": "trika:concept/svapna",
+      "status": "auto",
+      "t": "canon:concept/svapna",
+      "why": "Svapna: named in 4 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ks:bs.1"
+        }
+      ],
+      "s": "trika:concept/svarupa",
+      "status": "auto",
+      "t": "canon:concept/svarupa",
+      "why": "Svarūpa: named in 4 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -2670,7 +6210,7 @@
       "s": "trika:concept/svatantrya",
       "status": "auto",
       "t": "canon:concept/svatantrya",
-      "why": "Svātantrya: named in 2 Sacred Texts"
+      "why": "Svātantrya: named in 3 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -2685,7 +6225,7 @@
       "s": "trika:concept/tamas",
       "status": "auto",
       "t": "canon:concept/tamas",
-      "why": "Tamas: named in 5 Sacred Texts"
+      "why": "Tamas: named in 6 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -2700,7 +6240,7 @@
       "s": "trika:concept/tejas-tattva",
       "status": "auto",
       "t": "canon:concept/tejas",
-      "why": "Tejas: named in 3 Sacred Texts"
+      "why": "Tejas: named in 5 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -2715,7 +6255,7 @@
       "s": "trika:concept/turya",
       "status": "auto",
       "t": "canon:concept/turiya",
-      "why": "Turīya: named in 2 Sacred Texts"
+      "why": "Turīya: named in 3 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -2730,7 +6270,67 @@
       "s": "trika:concept/vidya-tattva",
       "status": "auto",
       "t": "canon:concept/vidya",
-      "why": "Vidyā: named in 2 Sacred Texts"
+      "why": "Vidyā: named in 4 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ks:ph.5"
+        }
+      ],
+      "s": "trika:concept/vikalpa",
+      "status": "auto",
+      "t": "canon:concept/vikalpa",
+      "why": "Vikalpa: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ks:bs.4"
+        }
+      ],
+      "s": "trika:concept/vimarsha",
+      "status": "auto",
+      "t": "canon:concept/vimarsha",
+      "why": "Vimarśa: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "up:brihadaranyaka.1.4.2"
+        }
+      ],
+      "s": "upan:concept/abhaya",
+      "status": "auto",
+      "t": "canon:concept/abhaya",
+      "why": "Abhaya: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "up:kena.3.1"
+        }
+      ],
+      "s": "upan:concept/abhimana",
+      "status": "auto",
+      "t": "canon:concept/abhimana",
+      "why": "Abhimāna: named in 2 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -2745,7 +6345,7 @@
       "s": "upan:concept/akshara",
       "status": "auto",
       "t": "canon:concept/akshara",
-      "why": "Akṣara: named in 3 Sacred Texts"
+      "why": "Akṣara: named in 4 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -2760,7 +6360,7 @@
       "s": "upan:concept/ananda",
       "status": "auto",
       "t": "canon:concept/ananda",
-      "why": "Ānanda: named in 2 Sacred Texts"
+      "why": "Ānanda: named in 4 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -2799,6 +6399,21 @@
       "p": "INSTANCE_OF",
       "prov": [
         {
+          "locus": "up:katha.1.2.4"
+        }
+      ],
+      "s": "upan:concept/avidya",
+      "status": "auto",
+      "t": "canon:concept/avidya",
+      "why": "Avidyā: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
           "locus": "up:mandukya.2"
         }
       ],
@@ -2814,13 +6429,43 @@
       "p": "INSTANCE_OF",
       "prov": [
         {
+          "locus": "up:chandogya.7.6.1"
+        }
+      ],
+      "s": "upan:concept/dhyana",
+      "status": "auto",
+      "t": "canon:concept/dhyana",
+      "why": "Dhyāna: named in 5 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
           "locus": "up:shvetashvatara.4.5"
         }
       ],
       "s": "upan:concept/guna",
       "status": "auto",
       "t": "canon:concept/guna",
-      "why": "Guṇa: named in 2 Sacred Texts"
+      "why": "Guṇa: named in 5 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "up:katha.1.3.4"
+        }
+      ],
+      "s": "upan:concept/indriya",
+      "status": "auto",
+      "t": "canon:concept/indriya",
+      "why": "Indriya: named in 4 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -2835,7 +6480,7 @@
       "s": "upan:concept/ishvara",
       "status": "auto",
       "t": "canon:concept/ishvara",
-      "why": "Īśvara: named in 3 Sacred Texts"
+      "why": "Īśvara: named in 6 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -2850,7 +6495,7 @@
       "s": "upan:concept/kama",
       "status": "auto",
       "t": "canon:concept/kama",
-      "why": "Kāma: named in 4 Sacred Texts"
+      "why": "Kāma: named in 6 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -2880,7 +6525,7 @@
       "s": "upan:concept/manas",
       "status": "auto",
       "t": "canon:concept/manas",
-      "why": "Manas: named in 4 Sacred Texts"
+      "why": "Manas: named in 7 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -2925,7 +6570,22 @@
       "s": "upan:concept/prana",
       "status": "auto",
       "t": "canon:concept/prana",
-      "why": "Prāṇa: named in 5 Sacred Texts"
+      "why": "Prāṇa: named in 7 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "up:katha.1.2.20"
+        }
+      ],
+      "s": "upan:concept/prasada",
+      "status": "auto",
+      "t": "canon:concept/prasada",
+      "why": "Prasāda: named in 3 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -2994,13 +6654,28 @@
       "p": "INSTANCE_OF",
       "prov": [
         {
+          "locus": "up:maitri.6.18"
+        }
+      ],
+      "s": "upan:concept/samadhi",
+      "status": "auto",
+      "t": "canon:concept/samadhi",
+      "why": "Samādhi: named in 4 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
           "locus": "up:mundaka.3.1.6"
         }
       ],
       "s": "upan:concept/satya",
       "status": "auto",
       "t": "canon:concept/satya",
-      "why": "Satya: named in 5 Sacred Texts"
+      "why": "Satya: named in 7 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -3015,7 +6690,7 @@
       "s": "upan:concept/srshti",
       "status": "auto",
       "t": "canon:concept/srishti",
-      "why": "Sṛṣṭi: named in 2 Sacred Texts"
+      "why": "Sṛṣṭi: named in 4 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -3030,7 +6705,7 @@
       "s": "upan:concept/svadhyaya",
       "status": "auto",
       "t": "canon:concept/svadhyaya",
-      "why": "Svādhyāya: named in 2 Sacred Texts"
+      "why": "Svādhyāya: named in 3 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -3045,7 +6720,7 @@
       "s": "upan:concept/tapas",
       "status": "auto",
       "t": "canon:concept/tapas",
-      "why": "Tapas: named in 5 Sacred Texts"
+      "why": "Tapas: named in 7 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -3060,7 +6735,7 @@
       "s": "upan:concept/turiya",
       "status": "auto",
       "t": "canon:concept/turiya",
-      "why": "Turīya: named in 2 Sacred Texts"
+      "why": "Turīya: named in 3 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -3075,7 +6750,7 @@
       "s": "upan:concept/tyaga",
       "status": "auto",
       "t": "canon:concept/tyaga",
-      "why": "Tyāga: named in 3 Sacred Texts"
+      "why": "Tyāga: named in 4 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -3090,7 +6765,7 @@
       "s": "upan:concept/vairagya",
       "status": "auto",
       "t": "canon:concept/vairagya",
-      "why": "Vairāgya: named in 3 Sacred Texts"
+      "why": "Vairāgya: named in 5 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -3105,7 +6780,22 @@
       "s": "upan:concept/vidya",
       "status": "auto",
       "t": "canon:concept/vidya",
-      "why": "Vidyā: named in 2 Sacred Texts"
+      "why": "Vidyā: named in 4 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "up:katha.1.2.2"
+        }
+      ],
+      "s": "upan:concept/viveka",
+      "status": "auto",
+      "t": "canon:concept/viveka",
+      "why": "Viveka: named in 4 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -3150,7 +6840,7 @@
       "s": "veda:concept/adhvan",
       "status": "auto",
       "t": "canon:concept/adhvan",
-      "why": "Adhvan: named in 2 Sacred Texts"
+      "why": "Adhvan: named in 3 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -3189,6 +6879,36 @@
       "p": "INSTANCE_OF",
       "prov": [
         {
+          "locus": "rv:1.39.2"
+        }
+      ],
+      "s": "veda:concept/ayudha",
+      "status": "auto",
+      "t": "canon:concept/ayudha",
+      "why": "Āyudha: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "rv:1.10.11"
+        }
+      ],
+      "s": "veda:concept/ayus",
+      "status": "auto",
+      "t": "canon:concept/ayus",
+      "why": "Āyus: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
           "locus": "rv:6.75.19"
         }
       ],
@@ -3219,13 +6939,28 @@
       "p": "INSTANCE_OF",
       "prov": [
         {
+          "locus": "rv:1.23.12"
+        }
+      ],
+      "s": "veda:concept/janman",
+      "status": "auto",
+      "t": "canon:concept/janman",
+      "why": "Janman: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
           "locus": "rv:10.71.1"
         }
       ],
       "s": "veda:concept/jnana",
       "status": "auto",
       "t": "canon:concept/jnana",
-      "why": "Jñāna: named in 5 Sacred Texts"
+      "why": "Jñāna: named in 8 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -3240,7 +6975,7 @@
       "s": "veda:concept/kama",
       "status": "auto",
       "t": "canon:concept/kama",
-      "why": "Kāma: named in 4 Sacred Texts"
+      "why": "Kāma: named in 6 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -3270,7 +7005,7 @@
       "s": "veda:concept/manas",
       "status": "auto",
       "t": "canon:concept/manas",
-      "why": "Manas: named in 4 Sacred Texts"
+      "why": "Manas: named in 7 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -3315,7 +7050,7 @@
       "s": "veda:concept/prana",
       "status": "auto",
       "t": "canon:concept/prana",
-      "why": "Prāṇa: named in 5 Sacred Texts"
+      "why": "Prāṇa: named in 7 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -3330,7 +7065,22 @@
       "s": "veda:concept/prithivi-earth",
       "status": "auto",
       "t": "canon:concept/prithivi",
-      "why": "Pṛthivī: named in 2 Sacred Texts"
+      "why": "Pṛthivī: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "rv:1.179.1"
+        }
+      ],
+      "s": "veda:concept/rati",
+      "status": "auto",
+      "t": "canon:concept/rati",
+      "why": "Rati: named in 2 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -3375,7 +7125,7 @@
       "s": "veda:concept/satya",
       "status": "auto",
       "t": "canon:concept/satya",
-      "why": "Satya: named in 5 Sacred Texts"
+      "why": "Satya: named in 7 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -3405,7 +7155,7 @@
       "s": "veda:concept/tamas",
       "status": "auto",
       "t": "canon:concept/tamas",
-      "why": "Tamas: named in 5 Sacred Texts"
+      "why": "Tamas: named in 6 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -3420,7 +7170,7 @@
       "s": "veda:concept/tapas",
       "status": "auto",
       "t": "canon:concept/tapas",
-      "why": "Tapas: named in 5 Sacred Texts"
+      "why": "Tapas: named in 7 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -3451,6 +7201,1776 @@
       "status": "approved",
       "t": "canon:concept/purusha",
       "why": "Puruṣa (veda) ↔ shared concept Puruṣa (curated hub: maintainer-reviewed identity)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:1.10"
+        }
+      ],
+      "s": "yoga:concept/abhava",
+      "status": "auto",
+      "t": "canon:concept/abhava",
+      "why": "Abhāva: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:1.12"
+        }
+      ],
+      "s": "yoga:concept/abhyasa",
+      "status": "auto",
+      "t": "canon:concept/abhyasa",
+      "why": "Abhyāsa: named in 4 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:4.12"
+        }
+      ],
+      "s": "yoga:concept/adhvan",
+      "status": "auto",
+      "t": "canon:concept/adhvan",
+      "why": "Adhvan: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:3.17"
+        }
+      ],
+      "s": "yoga:concept/adhyasa",
+      "status": "auto",
+      "t": "canon:concept/adhyasa",
+      "why": "Adhyāsa: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:2.30"
+        }
+      ],
+      "s": "yoga:concept/ahimsa",
+      "status": "auto",
+      "t": "canon:concept/ahimsa",
+      "why": "Ahiṃsā: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:2.41"
+        }
+      ],
+      "s": "yoga:concept/aikagrya",
+      "status": "auto",
+      "t": "canon:concept/aikagrya",
+      "why": "Aikāgrya: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:2.34"
+        }
+      ],
+      "s": "yoga:concept/ajnana",
+      "status": "auto",
+      "t": "canon:concept/ajnana",
+      "why": "Ajñāna: named in 4 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:3.41"
+        }
+      ],
+      "s": "yoga:concept/akasha",
+      "status": "auto",
+      "t": "canon:concept/akasha",
+      "why": "Ākāśa: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:1.30"
+        }
+      ],
+      "s": "yoga:concept/alasya",
+      "status": "auto",
+      "t": "canon:concept/alasya",
+      "why": "Ālasya: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:1.17"
+        }
+      ],
+      "s": "yoga:concept/ananda",
+      "status": "auto",
+      "t": "canon:concept/ananda",
+      "why": "Ānanda: named in 4 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:2.5"
+        }
+      ],
+      "s": "yoga:concept/atman",
+      "status": "approved",
+      "t": "canon:concept/atman",
+      "why": "Ātman (yoga) ↔ shared concept Ātman (curated hub: maintainer-reviewed identity)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:2.3"
+        }
+      ],
+      "s": "yoga:concept/avidya",
+      "status": "auto",
+      "t": "canon:concept/avidya",
+      "why": "Avidyā: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:2.13"
+        }
+      ],
+      "s": "yoga:concept/ayus",
+      "status": "auto",
+      "t": "canon:concept/ayus",
+      "why": "Āyus: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:3.38"
+        }
+      ],
+      "s": "yoga:concept/bandha",
+      "status": "auto",
+      "t": "canon:concept/bandha",
+      "why": "Bandha: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:1.28"
+        }
+      ],
+      "s": "yoga:concept/bhavana",
+      "status": "auto",
+      "t": "canon:concept/bhavana",
+      "why": "Bhāvanā: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:2.13"
+        }
+      ],
+      "s": "yoga:concept/bhoga",
+      "status": "auto",
+      "t": "canon:concept/bhoga",
+      "why": "Bhoga: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:2.18"
+        }
+      ],
+      "s": "yoga:concept/bhuta",
+      "status": "auto",
+      "t": "canon:concept/bhuta",
+      "why": "Bhūta: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:2.30"
+        }
+      ],
+      "s": "yoga:concept/brahmacharya",
+      "status": "auto",
+      "t": "canon:concept/brahmacharya",
+      "why": "Brahmacarya: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:4.21"
+        }
+      ],
+      "s": "yoga:concept/buddhi",
+      "status": "auto",
+      "t": "canon:concept/buddhi",
+      "why": "Buddhi: named in 6 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:4.22"
+        }
+      ],
+      "s": "yoga:concept/chit",
+      "status": "auto",
+      "t": "canon:concept/chiti",
+      "why": "Citi: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:1.2"
+        }
+      ],
+      "s": "yoga:concept/chitta",
+      "status": "auto",
+      "t": "canon:concept/chitta",
+      "why": "Citta: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:1.39"
+        }
+      ],
+      "s": "yoga:concept/dhyana",
+      "status": "auto",
+      "t": "canon:concept/dhyana",
+      "why": "Dhyāna: named in 5 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:2.17"
+        }
+      ],
+      "s": "yoga:concept/drishya",
+      "status": "auto",
+      "t": "canon:concept/drishya",
+      "why": "Dṛśya: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:1.31"
+        }
+      ],
+      "s": "yoga:concept/duhkha",
+      "status": "auto",
+      "t": "canon:concept/duhkha",
+      "why": "Duḥkha: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:2.48"
+        }
+      ],
+      "s": "yoga:concept/dvandva",
+      "status": "auto",
+      "t": "canon:concept/dvandva",
+      "why": "Dvandva: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:2.3"
+        }
+      ],
+      "s": "yoga:concept/dvesha",
+      "status": "auto",
+      "t": "canon:concept/dvesha",
+      "why": "Dveṣa: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:3.11"
+        }
+      ],
+      "s": "yoga:concept/ekagrata",
+      "status": "auto",
+      "t": "canon:concept/ekagrata",
+      "why": "Ekāgratā: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:1.16"
+        }
+      ],
+      "s": "yoga:concept/guna",
+      "status": "auto",
+      "t": "canon:concept/guna",
+      "why": "Guṇa: named in 5 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:1.26"
+        }
+      ],
+      "s": "yoga:concept/guru",
+      "status": "auto",
+      "t": "canon:concept/guru",
+      "why": "Guru: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:2.34"
+        }
+      ],
+      "s": "yoga:concept/himsa",
+      "status": "auto",
+      "t": "canon:concept/himsa",
+      "why": "Hiṃsā: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:2.18"
+        }
+      ],
+      "s": "yoga:concept/indriya",
+      "status": "auto",
+      "t": "canon:concept/indriya",
+      "why": "Indriya: named in 4 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:1.23"
+        }
+      ],
+      "s": "yoga:concept/ishvara",
+      "status": "auto",
+      "t": "canon:concept/ishvara",
+      "why": "Īśvara: named in 6 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:1.28"
+        }
+      ],
+      "s": "yoga:concept/japa",
+      "status": "auto",
+      "t": "canon:concept/japa",
+      "why": "Japa: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:2.13"
+        }
+      ],
+      "s": "yoga:concept/jati",
+      "status": "auto",
+      "t": "canon:concept/jati",
+      "why": "Jāti: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:2.28"
+        }
+      ],
+      "s": "yoga:concept/jnana",
+      "status": "auto",
+      "t": "canon:concept/jnana",
+      "why": "Jñāna: named in 8 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:2.25"
+        }
+      ],
+      "s": "yoga:concept/kaivalya",
+      "status": "auto",
+      "t": "canon:concept/kaivalya",
+      "why": "Kaivalya: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:1.24"
+        }
+      ],
+      "s": "yoga:concept/karman",
+      "status": "approved",
+      "t": "canon:concept/karman",
+      "why": "Karma (yoga) ↔ shared concept Karma (curated hub: maintainer-reviewed identity)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:1.24"
+        }
+      ],
+      "s": "yoga:concept/klesha",
+      "status": "auto",
+      "t": "canon:concept/klesha",
+      "why": "Kleśa: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:3.15"
+        }
+      ],
+      "s": "yoga:concept/krama",
+      "status": "auto",
+      "t": "canon:concept/krama",
+      "why": "Krama: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:2.34"
+        }
+      ],
+      "s": "yoga:concept/krodha",
+      "status": "auto",
+      "t": "canon:concept/krodha",
+      "why": "Krodha: named in 4 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:2.34"
+        }
+      ],
+      "s": "yoga:concept/lobha",
+      "status": "auto",
+      "t": "canon:concept/lobha",
+      "why": "Lobha: named in 5 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:1.33"
+        }
+      ],
+      "s": "yoga:concept/maitri",
+      "status": "auto",
+      "t": "canon:concept/maitri",
+      "why": "Maitrī: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:1.35"
+        }
+      ],
+      "s": "yoga:concept/manas",
+      "status": "auto",
+      "t": "canon:concept/manas",
+      "why": "Manas: named in 7 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:2.34"
+        }
+      ],
+      "s": "yoga:concept/moha",
+      "status": "auto",
+      "t": "canon:concept/moha",
+      "why": "Moha: named in 5 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:1.6"
+        }
+      ],
+      "s": "yoga:concept/nidra",
+      "status": "auto",
+      "t": "canon:concept/nidra",
+      "why": "Nidrā: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:1.2"
+        }
+      ],
+      "s": "yoga:concept/nirodha",
+      "status": "auto",
+      "t": "canon:concept/nirodha",
+      "why": "Nirodha: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:4.30"
+        }
+      ],
+      "s": "yoga:concept/nivritti",
+      "status": "auto",
+      "t": "canon:concept/nivritti",
+      "why": "Nivṛtti: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:2.15"
+        }
+      ],
+      "s": "yoga:concept/parinama",
+      "status": "auto",
+      "t": "canon:concept/parinama",
+      "why": "Pariṇāma: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:1.19"
+        }
+      ],
+      "s": "yoga:concept/prakriti",
+      "status": "approved",
+      "t": "canon:concept/prakriti",
+      "why": "Prakṛti (yoga) ↔ shared concept Prakṛti (curated hub: maintainer-reviewed identity)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:1.6"
+        }
+      ],
+      "s": "yoga:concept/pramana",
+      "status": "auto",
+      "t": "canon:concept/pramana",
+      "why": "Pramāṇa: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:1.34"
+        }
+      ],
+      "s": "yoga:concept/prana",
+      "status": "auto",
+      "t": "canon:concept/prana",
+      "why": "Prāṇa: named in 7 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:2.29"
+        }
+      ],
+      "s": "yoga:concept/pranayama",
+      "status": "auto",
+      "t": "canon:concept/pranayama",
+      "why": "Prāṇāyāma: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:1.33"
+        }
+      ],
+      "s": "yoga:concept/prasada",
+      "status": "auto",
+      "t": "canon:concept/prasada",
+      "why": "Prasāda: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:3.33"
+        }
+      ],
+      "s": "yoga:concept/pratibha",
+      "status": "auto",
+      "t": "canon:concept/pratibha",
+      "why": "Pratibhā: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:2.14"
+        }
+      ],
+      "s": "yoga:concept/punya",
+      "status": "auto",
+      "t": "canon:concept/punya",
+      "why": "Puṇya: named in 4 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:1.16"
+        }
+      ],
+      "s": "yoga:concept/purusha",
+      "status": "approved",
+      "t": "canon:concept/purusha",
+      "why": "Puruṣa (yoga) ↔ shared concept Puruṣa (curated hub: maintainer-reviewed identity)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:4.34"
+        }
+      ],
+      "s": "yoga:concept/purushartha",
+      "status": "auto",
+      "t": "canon:concept/purushartha",
+      "why": "Puruṣārtha: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:1.17"
+        }
+      ],
+      "s": "yoga:concept/samadhi",
+      "status": "auto",
+      "t": "canon:concept/samadhi",
+      "why": "Samādhi: named in 4 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:1.30"
+        }
+      ],
+      "s": "yoga:concept/samshaya",
+      "status": "auto",
+      "t": "canon:concept/samshaya",
+      "why": "Saṃśaya: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:1.18"
+        }
+      ],
+      "s": "yoga:concept/samskara",
+      "status": "auto",
+      "t": "canon:concept/samskara",
+      "why": "Saṃskāra: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:3.51"
+        }
+      ],
+      "s": "yoga:concept/sanga",
+      "status": "auto",
+      "t": "canon:concept/sanga",
+      "why": "Saṅga: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:2.41"
+        }
+      ],
+      "s": "yoga:concept/sattva",
+      "status": "auto",
+      "t": "canon:concept/sattva",
+      "why": "Sattva: named in 6 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:2.30"
+        }
+      ],
+      "s": "yoga:concept/satya",
+      "status": "auto",
+      "t": "canon:concept/satya",
+      "why": "Satya: named in 7 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:3.17"
+        }
+      ],
+      "s": "yoga:concept/shabda",
+      "status": "auto",
+      "t": "canon:concept/shabda",
+      "why": "Śabda: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:2.32"
+        }
+      ],
+      "s": "yoga:concept/shauca",
+      "status": "auto",
+      "t": "canon:concept/shaucha",
+      "why": "Śauca: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:3.36"
+        }
+      ],
+      "s": "yoga:concept/shravana",
+      "status": "auto",
+      "t": "canon:concept/shravana",
+      "why": "Śravaṇa: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:2.43"
+        }
+      ],
+      "s": "yoga:concept/siddhi",
+      "status": "auto",
+      "t": "canon:concept/siddhi",
+      "why": "Siddhi: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:1.6"
+        }
+      ],
+      "s": "yoga:concept/smriti",
+      "status": "auto",
+      "t": "canon:concept/smriti",
+      "why": "Smṛti: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:2.5"
+        }
+      ],
+      "s": "yoga:concept/sukha",
+      "status": "auto",
+      "t": "canon:concept/sukha",
+      "why": "Sukha: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:4.13"
+        }
+      ],
+      "s": "yoga:concept/sukshma",
+      "status": "auto",
+      "t": "canon:concept/sukshma",
+      "why": "Sūkṣma: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:2.1"
+        }
+      ],
+      "s": "yoga:concept/svadhyaya",
+      "status": "auto",
+      "t": "canon:concept/svadhyaya",
+      "why": "Svādhyāya: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:1.38"
+        }
+      ],
+      "s": "yoga:concept/svapna",
+      "status": "auto",
+      "t": "canon:concept/svapna",
+      "why": "Svapna: named in 4 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:1.3"
+        }
+      ],
+      "s": "yoga:concept/svarupa",
+      "status": "auto",
+      "t": "canon:concept/svarupa",
+      "why": "Svarūpa: named in 4 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:2.1"
+        }
+      ],
+      "s": "yoga:concept/tapas",
+      "status": "auto",
+      "t": "canon:concept/tapas",
+      "why": "Tapas: named in 7 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:1.15"
+        }
+      ],
+      "s": "yoga:concept/trishna",
+      "status": "auto",
+      "t": "canon:concept/trishna",
+      "why": "Tṛṣṇā: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:1.33"
+        }
+      ],
+      "s": "yoga:concept/upeksha",
+      "status": "auto",
+      "t": "canon:concept/upeksha",
+      "why": "Upekṣā: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:1.12"
+        }
+      ],
+      "s": "yoga:concept/vairagya",
+      "status": "auto",
+      "t": "canon:concept/vairagya",
+      "why": "Vairāgya: named in 5 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:3.36"
+        }
+      ],
+      "s": "yoga:concept/varta",
+      "status": "auto",
+      "t": "canon:concept/varta",
+      "why": "Vārtā: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:4.8"
+        }
+      ],
+      "s": "yoga:concept/vasana",
+      "status": "auto",
+      "t": "canon:concept/vasana",
+      "why": "Vāsanā: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:1.17"
+        }
+      ],
+      "s": "yoga:concept/vicara",
+      "status": "auto",
+      "t": "canon:concept/vichara",
+      "why": "Vicāra: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:1.6"
+        }
+      ],
+      "s": "yoga:concept/vikalpa",
+      "status": "auto",
+      "t": "canon:concept/vikalpa",
+      "why": "Vikalpa: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:1.30"
+        }
+      ],
+      "s": "yoga:concept/vikshepa",
+      "status": "auto",
+      "t": "canon:concept/vikshepa",
+      "why": "Vikṣepa: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:1.11"
+        }
+      ],
+      "s": "yoga:concept/vishaya",
+      "status": "auto",
+      "t": "canon:concept/vishaya",
+      "why": "Viṣaya: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:2.15"
+        }
+      ],
+      "s": "yoga:concept/viveka",
+      "status": "auto",
+      "t": "canon:concept/viveka",
+      "why": "Viveka: named in 4 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:1.2"
+        }
+      ],
+      "s": "yoga:concept/vritti",
+      "status": "auto",
+      "t": "canon:concept/vritti",
+      "why": "Vṛtti: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ys:1.1"
+        }
+      ],
+      "s": "yoga:concept/yoga",
+      "status": "approved",
+      "t": "canon:concept/yoga",
+      "why": "Yoga (yoga) ↔ shared concept Yoga (curated hub: maintainer-reviewed identity)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "ag:1.2"
+        }
+      ],
+      "s": "ashta:person/ashtavakra",
+      "status": "approved",
+      "t": "canon:person/ashtavakra",
+      "why": "Aṣṭāvakra: identity verified across 3 Sacred Texts (Aṣṭāvakra, son of Kahoḍa: his debate at Janaka's court is the Āraṇyakaparvan's Aṣṭāvakrīya (3.132–134), the Rāmāyaṇa recalls him (Baroda CE 6.107.16), and the Aṣṭāvakra Gītā is his teaching to Janaka)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "ag:1.1"
+        }
+      ],
+      "s": "ashta:person/janaka",
+      "status": "review",
+      "t": "canon:person/janaka",
+      "why": "Janaka: same name, different figures? (Janaka is a dynastic title of the Videha kings; the epics name several)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "ag:16.11"
+        }
+      ],
+      "s": "ashta:person/shiva",
+      "status": "approved",
+      "t": "canon:person/shiva",
+      "why": "Śiva (ashta) ↔ shared person Śiva (curated hub: maintainer-reviewed identity)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "ag:16.11"
+        }
+      ],
+      "s": "ashta:person/vishnu",
+      "status": "approved",
+      "t": "canon:person/vishnu",
+      "why": "Viṣṇu (ashta) ↔ shared person Viṣṇu (curated hub: maintainer-reviewed identity)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "dm:2.5"
+        }
+      ],
+      "s": "devi:person/agni",
+      "status": "approved",
+      "t": "canon:person/agni",
+      "why": "Agni (devi) ↔ shared person Agni (curated hub: maintainer-reviewed identity)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "dm:11.49"
+        }
+      ],
+      "s": "devi:person/aruna-asura",
+      "status": "review",
+      "t": "canon:person/aruna",
+      "why": "Aruṇa: named in 2 Sacred Texts (same name; identity not yet verified)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "dm:3.19"
+        }
+      ],
+      "s": "devi:person/durmukha-asura",
+      "status": "review",
+      "t": "canon:person/durmukha",
+      "why": "Durmukha: same name, different figures? (the Devī Māhātmya's asura general vs the Mahābhārata's Durmukhas (a Kaurava and others))"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "dm:8.17"
+        }
+      ],
+      "s": "devi:person/garuda",
+      "status": "review",
+      "t": "canon:person/garuda",
+      "why": "Garuḍa: named in 3 Sacred Texts (same name; identity not yet verified)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "dm:2.1"
+        }
+      ],
+      "s": "devi:person/indra",
+      "status": "approved",
+      "t": "canon:person/indra",
+      "why": "Indra (devi) ↔ shared person Indra (curated hub: maintainer-reviewed identity)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "dm:1.50"
+        }
+      ],
+      "s": "devi:person/kaitabha",
+      "status": "review",
+      "t": "canon:person/kaitabha",
+      "why": "Kaiṭabha: named in 2 Sacred Texts (same name; identity not yet verified)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "dm:3.16"
+        }
+      ],
+      "s": "devi:person/karala-asura",
+      "status": "review",
+      "t": "canon:person/karala",
+      "why": "Karāla: same name, different figures? (the Devī Māhātmya's asura Karāla vs the Mahābhārata's figures of that name)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "dm:2.15"
+        }
+      ],
+      "s": "devi:person/kubera",
+      "status": "review",
+      "t": "canon:person/kubera",
+      "why": "Kubera: named in 3 Sacred Texts (same name; identity not yet verified)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "dm:8.12"
+        }
+      ],
+      "s": "devi:person/maheshvari",
+      "status": "review",
+      "t": "canon:person/maheshvari",
+      "why": "Māheśvarī: named in 2 Sacred Texts (same name; identity not yet verified)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "dm:1.1"
+        }
+      ],
+      "s": "devi:person/markandeya",
+      "status": "approved",
+      "t": "canon:person/markandeya",
+      "why": "Mārkaṇḍeya: identity verified across 2 Sacred Texts (Mārkaṇḍeya, the long-lived sage: narrator of the Āraṇyakaparvan's Mārkaṇḍeya-samāsyā and of the Purāṇa that holds the Devī Māhātmya)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "dm:4.11"
+        }
+      ],
+      "s": "devi:person/parvati",
+      "status": "approved",
+      "t": "canon:person/parvati",
+      "why": "Pārvatī: identity verified across 2 Sacred Texts (Pārvatī, daughter of Himavat and Śiva's consort, in the epic and the Devī Māhātmya (5.84))"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "dm:2.28"
+        }
+      ],
+      "s": "devi:person/samudra",
+      "status": "review",
+      "t": "canon:person/samudra",
+      "why": "Samudra: named in 2 Sacred Texts (same name; identity not yet verified)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "dm:1.49"
+        }
+      ],
+      "s": "devi:person/shesha",
+      "status": "review",
+      "t": "canon:person/shesha",
+      "why": "Śeṣa: named in 2 Sacred Texts (same name; identity not yet verified)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "dm:8.27"
+        }
+      ],
+      "s": "devi:person/shiva",
+      "status": "approved",
+      "t": "canon:person/shiva",
+      "why": "Śiva (devi) ↔ shared person Śiva (curated hub: maintainer-reviewed identity)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "dm:2.5"
+        }
+      ],
+      "s": "devi:person/soma",
+      "status": "review",
+      "t": "canon:person/soma",
+      "why": "Soma: named in 3 Sacred Texts (same name; identity not yet verified)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "dm:1.1"
+        }
+      ],
+      "s": "devi:person/surya",
+      "status": "review",
+      "t": "canon:person/surya",
+      "why": "Sūrya: verified for mbh, ram, veda; the devi member is the same name, not yet verified"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "dm:5.50"
+        }
+      ],
+      "s": "devi:person/uccaihshrava",
+      "status": "review",
+      "t": "canon:person/uchchaihshrava",
+      "why": "Uccaiḥśravā: named in 2 Sacred Texts (same name; identity not yet verified)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "dm:2.5"
+        }
+      ],
+      "s": "devi:person/vayu",
+      "status": "review",
+      "t": "canon:person/vayu",
+      "why": "Vāyu: verified for mbh, ram, veda; the devi member is the same name, not yet verified"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "dm:1.51"
+        }
+      ],
+      "s": "devi:person/vishnu",
+      "status": "approved",
+      "t": "canon:person/vishnu",
+      "why": "Viṣṇu (devi) ↔ shared person Viṣṇu (curated hub: maintainer-reviewed identity)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "dm:2.27"
+        }
+      ],
+      "s": "devi:person/vishvakarman",
+      "status": "review",
+      "t": "canon:person/vishvakarman",
+      "why": "Viśvakarman: verified for mbh, veda; the devi member is the same name, not yet verified"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "dm:11.18"
+        }
+      ],
+      "s": "devi:person/vritra",
+      "status": "review",
+      "t": "canon:person/vritra",
+      "why": "Vṛtra: named in 3 Sacred Texts (same name; identity not yet verified)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "dm:5.40"
+        }
+      ],
+      "s": "devi:place/ganga",
+      "status": "approved",
+      "t": "canon:place/ganga",
+      "why": "Gaṅgā (devi) ↔ shared place Gaṅgā (curated hub: maintainer-reviewed identity)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "dm:5.6"
+        }
+      ],
+      "s": "devi:place/himavat",
+      "status": "review",
+      "t": "canon:place/himavat",
+      "why": "Himavat: named in 2 Sacred Texts (same name; identity not yet verified)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "dm:5.64"
+        }
+      ],
+      "s": "devi:place/kshiroda",
+      "status": "review",
+      "t": "canon:place/kshiroda",
+      "why": "Kṣīroda: named in 2 Sacred Texts (same name; identity not yet verified)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "dm:4.28"
+        }
+      ],
+      "s": "devi:place/nandana",
+      "status": "review",
+      "t": "canon:place/namdana",
+      "why": "Naṃdana: named in 2 Sacred Texts (same name; identity not yet verified)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "dm:8.25"
+        }
+      ],
+      "s": "devi:place/patala",
+      "status": "review",
+      "t": "canon:place/patala",
+      "why": "Pātāla: named in 2 Sacred Texts (same name; identity not yet verified)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "dm:2.6"
+        }
+      ],
+      "s": "devi:place/svarga",
+      "status": "review",
+      "t": "canon:place/svarga",
+      "why": "Svarga: named in 3 Sacred Texts (same name; identity not yet verified)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "dm:11.39"
+        }
+      ],
+      "s": "devi:place/vindhya",
+      "status": "review",
+      "t": "canon:place/vimdhya",
+      "why": "Viṃdhya: named in 2 Sacred Texts (same name; identity not yet verified)"
     },
     {
       "basis": "derived",
@@ -3804,6 +9324,21 @@
       "p": "SAME_AS",
       "prov": [
         {
+          "locus": "mbh:3.263.1"
+        }
+      ],
+      "s": "mbh:person/aruna",
+      "status": "review",
+      "t": "canon:person/aruna",
+      "why": "Aruṇa: named in 2 Sacred Texts (same name; identity not yet verified)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
           "locus": "mbh:3.106.10"
         }
       ],
@@ -3811,6 +9346,21 @@
       "status": "auto",
       "t": "canon:person/asamamja",
       "why": "Asamaṃjā: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "mbh:3.132.5"
+        }
+      ],
+      "s": "mbh:person/ashtavakra",
+      "status": "approved",
+      "t": "canon:person/ashtavakra",
+      "why": "Aṣṭāvakra: identity verified across 3 Sacred Texts (Aṣṭāvakra, son of Kahoḍa: his debate at Janaka's court is the Āraṇyakaparvan's Aṣṭāvakrīya (3.132–134), the Rāmāyaṇa recalls him (Baroda CE 6.107.16), and the Aṣṭāvakra Gītā is his teaching to Janaka)"
     },
     {
       "basis": "derived",
@@ -4044,6 +9594,21 @@
       "p": "SAME_AS",
       "prov": [
         {
+          "locus": "mbh:1.61.83"
+        }
+      ],
+      "s": "mbh:person/durmukha",
+      "status": "review",
+      "t": "canon:person/durmukha",
+      "why": "Durmukha: same name, different figures? (the Devī Māhātmya's asura general vs the Mahābhārata's Durmukhas (a Kaurava and others))"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
           "locus": "mbh:1.1.65"
         }
       ],
@@ -4168,9 +9733,9 @@
         }
       ],
       "s": "mbh:person/garuda",
-      "status": "auto",
+      "status": "review",
       "t": "canon:person/garuda",
-      "why": "Garuḍa: named in 2 Sacred Texts"
+      "why": "Garuḍa: named in 3 Sacred Texts (same name; identity not yet verified)"
     },
     {
       "basis": "derived",
@@ -4344,6 +9909,21 @@
       "p": "SAME_AS",
       "prov": [
         {
+          "locus": "mbh:1.177.20"
+        }
+      ],
+      "s": "mbh:person/kaitabha",
+      "status": "review",
+      "t": "canon:person/kaitabha",
+      "why": "Kaiṭabha: named in 2 Sacred Texts (same name; identity not yet verified)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
           "locus": "mbh:1.59.12"
         }
       ],
@@ -4351,6 +9931,21 @@
       "status": "auto",
       "t": "canon:person/kapila",
       "why": "Kapila: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "mbh:12.296.37"
+        }
+      ],
+      "s": "mbh:person/karala",
+      "status": "review",
+      "t": "canon:person/karala",
+      "why": "Karāla: same name, different figures? (the Devī Māhātmya's asura Karāla vs the Mahābhārata's figures of that name)"
     },
     {
       "basis": "derived",
@@ -4453,9 +10048,9 @@
         }
       ],
       "s": "mbh:person/kubera",
-      "status": "auto",
+      "status": "review",
       "t": "canon:person/kubera",
-      "why": "Kubera: named in 2 Sacred Texts"
+      "why": "Kubera: named in 3 Sacred Texts (same name; identity not yet verified)"
     },
     {
       "basis": "derived",
@@ -4516,6 +10111,21 @@
       "status": "auto",
       "t": "canon:person/lakshmana",
       "why": "Lakṣmaṇa: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "mbh:3.82.101"
+        }
+      ],
+      "s": "mbh:person/maheshvari",
+      "status": "review",
+      "t": "canon:person/maheshvari",
+      "why": "Māheśvarī: named in 2 Sacred Texts (same name; identity not yet verified)"
     },
     {
       "basis": "derived",
@@ -4606,6 +10216,21 @@
       "status": "auto",
       "t": "canon:person/marichi",
       "why": "Marīci: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "mbh:2.4.13"
+        }
+      ],
+      "s": "mbh:person/markandeya",
+      "status": "approved",
+      "t": "canon:person/markandeya",
+      "why": "Mārkaṇḍeya: identity verified across 2 Sacred Texts (Mārkaṇḍeya, the long-lived sage: narrator of the Āraṇyakaparvan's Mārkaṇḍeya-samāsyā and of the Purāṇa that holds the Devī Māhātmya)"
     },
     {
       "basis": "derived",
@@ -4786,6 +10411,21 @@
       "status": "review",
       "t": "canon:person/parva",
       "why": "Parva: same name, different figures? (a name of uncertain identity in both epics)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "mbh:7.57.36"
+        }
+      ],
+      "s": "mbh:person/parvati",
+      "status": "approved",
+      "t": "canon:person/parvati",
+      "why": "Pārvatī: identity verified across 2 Sacred Texts (Pārvatī, daughter of Himavat and Śiva's consort, in the epic and the Devī Māhātmya (5.84))"
     },
     {
       "basis": "derived",
@@ -5094,6 +10734,21 @@
       "p": "SAME_AS",
       "prov": [
         {
+          "locus": "mbh:1.1.158"
+        }
+      ],
+      "s": "mbh:person/shesha",
+      "status": "review",
+      "t": "canon:person/shesha",
+      "why": "Śeṣa: named in 2 Sacred Texts (same name; identity not yet verified)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
           "locus": "mbh:1.1.20"
         }
       ],
@@ -5190,7 +10845,7 @@
       "s": "mbh:person/soma",
       "status": "review",
       "t": "canon:person/soma",
-      "why": "Soma: named in 2 Sacred Texts (same name; identity not yet verified)"
+      "why": "Soma: named in 3 Sacred Texts (same name; identity not yet verified)"
     },
     {
       "basis": "derived",
@@ -5265,7 +10920,7 @@
       "s": "mbh:person/surya",
       "status": "approved",
       "t": "canon:person/surya",
-      "why": "Sūrya: identity verified across 3 Sacred Texts (Sūrya, the sun-god, hymned in the Veda and invoked in both epics)"
+      "why": "Sūrya: identity verified across 5 Sacred Texts (Sūrya, the sun-god, hymned in the Veda and invoked in both epics)"
     },
     {
       "basis": "derived",
@@ -5364,6 +11019,21 @@
       "p": "SAME_AS",
       "prov": [
         {
+          "locus": "mbh:1.18.2"
+        }
+      ],
+      "s": "mbh:person/uchchaihshrava",
+      "status": "review",
+      "t": "canon:person/uchchaihshrava",
+      "why": "Uccaiḥśravā: named in 2 Sacred Texts (same name; identity not yet verified)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
           "locus": "mbh:1.113.9"
         }
       ],
@@ -5445,7 +11115,7 @@
       "s": "mbh:person/vayu",
       "status": "approved",
       "t": "canon:person/vayu",
-      "why": "Vāyu: identity verified across 3 Sacred Texts (Vāyu, the wind-god of the Veda; Bhīma's divine father in the Mahābhārata)"
+      "why": "Vāyu: identity verified across 4 Sacred Texts (Vāyu, the wind-god of the Veda; Bhīma's divine father in the Mahābhārata)"
     },
     {
       "basis": "derived",
@@ -5535,7 +11205,7 @@
       "s": "mbh:person/vishvakarman-viswakarman",
       "status": "approved",
       "t": "canon:person/vishvakarman",
-      "why": "Viśvakarman: identity verified across 2 Sacred Texts (Viśvakarman, the All-maker of RV 10.81–82 and the gods' architect)"
+      "why": "Viśvakarman: identity verified across 3 Sacred Texts (Viśvakarman, the All-maker of RV 10.81–82 and the gods' architect)"
     },
     {
       "basis": "derived",
@@ -5578,9 +11248,9 @@
         }
       ],
       "s": "mbh:person/vritra",
-      "status": "auto",
+      "status": "review",
       "t": "canon:person/vritra",
-      "why": "Vṛtra: named in 2 Sacred Texts"
+      "why": "Vṛtra: named in 3 Sacred Texts (same name; identity not yet verified)"
     },
     {
       "basis": "derived",
@@ -5731,6 +11401,21 @@
       "status": "approved",
       "t": "canon:place/hastinapura",
       "why": "Hastināpura (mbh) ↔ shared place Hastināpura (curated hub: maintainer-reviewed identity)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "mbh:1.26.14"
+        }
+      ],
+      "s": "mbh:place/himavat",
+      "status": "review",
+      "t": "canon:place/himavat",
+      "why": "Himavat: named in 2 Sacred Texts (same name; identity not yet verified)"
     },
     {
       "basis": "derived",
@@ -5964,6 +11649,21 @@
       "p": "SAME_AS",
       "prov": [
         {
+          "locus": "mbh:1.84.17"
+        }
+      ],
+      "s": "mbh:place/namdana",
+      "status": "review",
+      "t": "canon:place/namdana",
+      "why": "Naṃdana: named in 2 Sacred Texts (same name; identity not yet verified)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
           "locus": "mbh:3.261.38"
         }
       ],
@@ -5986,6 +11686,21 @@
       "status": "auto",
       "t": "canon:place/pampa",
       "why": "Pampā: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "mbh:5.97.1"
+        }
+      ],
+      "s": "mbh:place/patala",
+      "status": "review",
+      "t": "canon:place/patala",
+      "why": "Pātāla: named in 2 Sacred Texts (same name; identity not yet verified)"
     },
     {
       "basis": "derived",
@@ -6028,9 +11743,9 @@
         }
       ],
       "s": "mbh:place/svarga",
-      "status": "auto",
+      "status": "review",
       "t": "canon:place/svarga",
-      "why": "Svarga: named in 2 Sacred Texts"
+      "why": "Svarga: named in 3 Sacred Texts (same name; identity not yet verified)"
     },
     {
       "basis": "derived",
@@ -6076,6 +11791,21 @@
       "status": "auto",
       "t": "canon:place/videha",
       "why": "Videha: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "mbh:1.201.6"
+        }
+      ],
+      "s": "mbh:place/vimdhya",
+      "status": "review",
+      "t": "canon:place/vimdhya",
+      "why": "Viṃdhya: named in 2 Sacred Texts (same name; identity not yet verified)"
     },
     {
       "basis": "derived",
@@ -6181,6 +11911,21 @@
       "status": "auto",
       "t": "canon:person/asamamja",
       "why": "Asamaṃjā: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "vr-ce:6.107.16"
+        }
+      ],
+      "s": "ram:person/ashtavakra",
+      "status": "approved",
+      "t": "canon:person/ashtavakra",
+      "why": "Aṣṭāvakra: identity verified across 3 Sacred Texts (Aṣṭāvakra, son of Kahoḍa: his debate at Janaka's court is the Āraṇyakaparvan's Aṣṭāvakrīya (3.132–134), the Rāmāyaṇa recalls him (Baroda CE 6.107.16), and the Aṣṭāvakra Gītā is his teaching to Janaka)"
     },
     {
       "basis": "derived",
@@ -6343,9 +12088,9 @@
         }
       ],
       "s": "ram:person/garuda",
-      "status": "auto",
+      "status": "review",
       "t": "canon:person/garuda",
-      "why": "Garuḍa: named in 2 Sacred Texts"
+      "why": "Garuḍa: named in 3 Sacred Texts (same name; identity not yet verified)"
     },
     {
       "basis": "derived",
@@ -6553,9 +12298,9 @@
         }
       ],
       "s": "ram:person/kubera",
-      "status": "auto",
+      "status": "review",
       "t": "canon:person/kubera",
-      "why": "Kubera: named in 2 Sacred Texts"
+      "why": "Kubera: named in 3 Sacred Texts (same name; identity not yet verified)"
     },
     {
       "basis": "derived",
@@ -6969,6 +12714,21 @@
       "p": "SAME_AS",
       "prov": [
         {
+          "locus": "vr:1.1.17"
+        }
+      ],
+      "s": "ram:person/samudra",
+      "status": "review",
+      "t": "canon:person/samudra",
+      "why": "Samudra: named in 2 Sacred Texts (same name; identity not yet verified)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
           "locus": "vr:5.24.10"
         }
       ],
@@ -7170,7 +12930,7 @@
       "s": "ram:person/surya",
       "status": "approved",
       "t": "canon:person/surya",
-      "why": "Sūrya: identity verified across 3 Sacred Texts (Sūrya, the sun-god, hymned in the Veda and invoked in both epics)"
+      "why": "Sūrya: identity verified across 5 Sacred Texts (Sūrya, the sun-god, hymned in the Veda and invoked in both epics)"
     },
     {
       "basis": "derived",
@@ -7275,7 +13035,7 @@
       "s": "ram:person/vayu",
       "status": "approved",
       "t": "canon:person/vayu",
-      "why": "Vāyu: identity verified across 3 Sacred Texts (Vāyu, the wind-god of the Veda; Bhīma's divine father in the Mahābhārata)"
+      "why": "Vāyu: identity verified across 4 Sacred Texts (Vāyu, the wind-god of the Veda; Bhīma's divine father in the Mahābhārata)"
     },
     {
       "basis": "derived",
@@ -7348,9 +13108,9 @@
         }
       ],
       "s": "ram:person/vritra",
-      "status": "auto",
+      "status": "review",
       "t": "canon:person/vritra",
-      "why": "Vṛtra: named in 2 Sacred Texts"
+      "why": "Vṛtra: named in 3 Sacred Texts (same name; identity not yet verified)"
     },
     {
       "basis": "derived",
@@ -7554,6 +13314,21 @@
       "p": "SAME_AS",
       "prov": [
         {
+          "locus": "vr:4.40.42"
+        }
+      ],
+      "s": "ram:place/kshiroda",
+      "status": "review",
+      "t": "canon:place/kshiroda",
+      "why": "Kṣīroda: named in 2 Sacred Texts (same name; identity not yet verified)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
           "locus": "vr:1.1.73"
         }
       ],
@@ -7738,9 +13513,9 @@
         }
       ],
       "s": "ram:place/svarga",
-      "status": "auto",
+      "status": "review",
       "t": "canon:place/svarga",
-      "why": "Svarga: named in 2 Sacred Texts"
+      "why": "Svarga: named in 3 Sacred Texts (same name; identity not yet verified)"
     },
     {
       "basis": "derived",
@@ -7861,6 +13636,21 @@
       "status": "approved",
       "t": "canon:person/indra",
       "why": "Indra (upan) ↔ shared person Indra (curated hub: maintainer-reviewed identity)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "up:brihadaranyaka.3.6.1"
+        }
+      ],
+      "s": "upan:person/janaka",
+      "status": "review",
+      "t": "canon:person/janaka",
+      "why": "Janaka: same name, different figures? (Janaka is a dynastic title of the Videha kings; the epics name several) · the Bṛhadāraṇyaka's Janaka of Videha, Yājñavalkya's royal pupil: the dynastic name the epics and the Aṣṭāvakra Gītā share"
     },
     {
       "basis": "derived",
@@ -8325,7 +14115,7 @@
       "s": "veda:person/soma",
       "status": "review",
       "t": "canon:person/soma",
-      "why": "Soma: named in 2 Sacred Texts (same name; identity not yet verified)"
+      "why": "Soma: named in 3 Sacred Texts (same name; identity not yet verified)"
     },
     {
       "basis": "derived",
@@ -8340,7 +14130,7 @@
       "s": "veda:person/surya",
       "status": "approved",
       "t": "canon:person/surya",
-      "why": "Sūrya: identity verified across 3 Sacred Texts (Sūrya, the sun-god, hymned in the Veda and invoked in both epics)"
+      "why": "Sūrya: identity verified across 5 Sacred Texts (Sūrya, the sun-god, hymned in the Veda and invoked in both epics)"
     },
     {
       "basis": "derived",
@@ -8430,7 +14220,7 @@
       "s": "veda:person/vayu",
       "status": "approved",
       "t": "canon:person/vayu",
-      "why": "Vāyu: identity verified across 3 Sacred Texts (Vāyu, the wind-god of the Veda; Bhīma's divine father in the Mahābhārata)"
+      "why": "Vāyu: identity verified across 4 Sacred Texts (Vāyu, the wind-god of the Veda; Bhīma's divine father in the Mahābhārata)"
     },
     {
       "basis": "derived",
@@ -8475,7 +14265,7 @@
       "s": "veda:person/vishvakarman",
       "status": "approved",
       "t": "canon:person/vishvakarman",
-      "why": "Viśvakarman: identity verified across 2 Sacred Texts (Viśvakarman, the All-maker of RV 10.81–82 and the gods' architect)"
+      "why": "Viśvakarman: identity verified across 3 Sacred Texts (Viśvakarman, the All-maker of RV 10.81–82 and the gods' architect)"
     },
     {
       "basis": "derived",
@@ -8536,6 +14326,21 @@
       "status": "approved",
       "t": "canon:person/yajnavalkya",
       "why": "Yājñavalkya: identity verified across 3 Sacred Texts (Yājñavalkya of the Śukla Yajurveda teaches Janaka in the Bṛhadāraṇyaka and in the Śāntiparvan)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "ys:3.26"
+        }
+      ],
+      "s": "yoga:person/surya",
+      "status": "review",
+      "t": "canon:person/surya",
+      "why": "Sūrya: verified for mbh, ram, veda; the yoga member is the same name, not yet verified"
     },
     {
       "basis": "editorial",
@@ -27925,29 +33730,6 @@
       "method": "shingle-align",
       "p": "PARALLEL",
       "props": {
-        "coverage": 0.562,
-        "kind": "parallel",
-        "letters": 45
-      },
-      "prov": [
-        {
-          "locus": "vr-ce:3.27.29"
-        },
-        {
-          "locus": "mbh:6.49.28"
-        }
-      ],
-      "s": "vr-ce:3.27.29",
-      "status": "auto",
-      "t": "mbh:6.49.28",
-      "why": "Found in the Sanskrit of both texts: a shared verse-run (45 matching letters, 56% of the shorter verse)."
-    },
-    {
-      "basis": "text",
-      "kind": "textual",
-      "method": "shingle-align",
-      "p": "PARALLEL",
-      "props": {
         "coverage": 0.582,
         "kind": "parallel",
         "letters": 46
@@ -30754,52 +36536,6 @@
       "method": "shingle-align",
       "p": "PARALLEL",
       "props": {
-        "coverage": 0.512,
-        "kind": "parallel",
-        "letters": 41
-      },
-      "prov": [
-        {
-          "locus": "vr:3.26.9"
-        },
-        {
-          "locus": "mbh:6.109.16"
-        }
-      ],
-      "s": "vr:3.26.9",
-      "status": "auto",
-      "t": "mbh:6.109.16",
-      "why": "Found in the Sanskrit of both texts: a shared verse-run (41 matching letters, 51% of the shorter verse)."
-    },
-    {
-      "basis": "text",
-      "kind": "textual",
-      "method": "shingle-align",
-      "p": "PARALLEL",
-      "props": {
-        "coverage": 0.512,
-        "kind": "parallel",
-        "letters": 41
-      },
-      "prov": [
-        {
-          "locus": "vr:3.26.9"
-        },
-        {
-          "locus": "mbh:6.49.28"
-        }
-      ],
-      "s": "vr:3.26.9",
-      "status": "auto",
-      "t": "mbh:6.49.28",
-      "why": "Found in the Sanskrit of both texts: a shared verse-run (41 matching letters, 51% of the shorter verse)."
-    },
-    {
-      "basis": "text",
-      "kind": "textual",
-      "method": "shingle-align",
-      "p": "PARALLEL",
-      "props": {
         "coverage": 0.714,
         "kind": "parallel",
         "letters": 55
@@ -30839,29 +36575,6 @@
       "status": "auto",
       "t": "mbh:4.52.24",
       "why": "Found in the Sanskrit of both texts: a shared verse-run (53 matching letters, 67% of the shorter verse)."
-    },
-    {
-      "basis": "text",
-      "kind": "textual",
-      "method": "shingle-align",
-      "p": "PARALLEL",
-      "props": {
-        "coverage": 0.562,
-        "kind": "parallel",
-        "letters": 45
-      },
-      "prov": [
-        {
-          "locus": "vr:3.28.32"
-        },
-        {
-          "locus": "mbh:6.49.28"
-        }
-      ],
-      "s": "vr:3.28.32",
-      "status": "auto",
-      "t": "mbh:6.49.28",
-      "why": "Found in the Sanskrit of both texts: a shared verse-run (45 matching letters, 56% of the shorter verse)."
     },
     {
       "basis": "text",

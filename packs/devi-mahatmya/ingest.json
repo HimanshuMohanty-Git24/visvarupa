@@ -1,0 +1,48 @@
+{
+  "from_text": [
+    "wikisource-1-oldid410281.wiki",
+    "wikisource-2-oldid363171.wiki",
+    "wikisource-3-oldid363170.wiki"
+  ],
+  "levels": [
+    "adhyaya",
+    "shloka"
+  ],
+  "lexicon_hubs": [
+    "canon:concept/brahman",
+    "canon:concept/buddhi",
+    "canon:concept/daya",
+    "canon:concept/dharma",
+    "canon:concept/jnana",
+    "canon:concept/kama",
+    "canon:concept/lobha",
+    "canon:concept/manas",
+    "canon:concept/maya",
+    "canon:concept/moha",
+    "canon:concept/moksha",
+    "canon:concept/naraka",
+    "canon:concept/papa",
+    "canon:concept/pashu",
+    "canon:concept/prana",
+    "canon:concept/prithivi",
+    "canon:concept/purusha",
+    "canon:concept/satya",
+    "canon:concept/shakti",
+    "canon:concept/shanti",
+    "canon:concept/tejas",
+    "canon:concept/vidya",
+    "canon:person/bhima",
+    "canon:person/krishna",
+    "canon:person/shiva",
+    "canon:person/sugriva",
+    "canon:person/vishnu",
+    "canon:person/vishvakarman"
+  ],
+  "licence": "CC BY-SA 4.0 (Wikisource transcription); underlying text public domain",
+  "note": "recorded by visvarupa new-text; `uv run visvarupa new-text <slug> --refresh` replays it. Local sources are read from data/raw/devi-mahatmya/ (gitignored): fetch them again from source_url if missing.",
+  "redistribute": true,
+  "renumber": true,
+  "source_title": "Devīmāhātmya = Mārkaṇḍeya Purāṇa 81–93, Sanskrit Wikisource (oldids 410281, 363171, 363170)",
+  "source_url": "https://sa.wikisource.org/w/index.php?oldid=410281",
+  "title": "Devī Māhātmya"
+}

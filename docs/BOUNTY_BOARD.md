@@ -65,20 +65,26 @@ merge into one chain:
 
 ## 2 · New Sacred Texts (each one a new Tradition Pack)
 
-Start each pack with `uv run visvarupa new-pack <slug> --id <id> --title "<Title>"`. **Authentic Indian sources
-only**: record every source's licence, sha256 and `redistribute` flag, and never use Western translations.
+Live since Phase 9: the **Aṣṭāvakra Gītā**, the **Devī Māhātmya** and **Patañjali's Yoga Sūtras**. Add the next one
+with [`skills/add-sacred-text/SKILL.md`](../skills/add-sacred-text/SKILL.md): `uv run visvarupa new-text <slug> …`
+ingests the Sanskrit (Wikisource pages, GRETIL text, DCS CoNLL-U), then `queue build <slug>` → in-agent extraction →
+`promote <slug>`. **Authentic Indian sources only**: record every source's licence, sha256 and `redistribute` flag,
+and never use Western translations. The site's Open Renaissance page lists these with a ready prompt per coding agent;
+a text drops off that list by itself once its pack is live.
 
-| Sacred Text | Suggested slug / id | First milestone |
+| Sacred Text | Suggested slug / id | Why it matters · first milestone |
 |---|---|---|
-| Kauṭilya's **Arthaśāstra** | `arthashastra` / `artha` | spine (15 adhikaraṇas → adhyāyas → sūtras) + offices, kings, policies as entities |
-| **Tamil Saṅgam corpus**: *Tirukkuṟaḷ*, *Cilappatikāram* | `tirukkural` / `kural`, `cilappatikaram` / `cilap` | Tamil primary text + spine; virtues (aṟam, poruḷ, iṉpam) as concepts |
-| **Caraka & Suśruta Saṃhitā** | `charaka` / `caraka`, `sushruta` / `susruta` | sthānas → adhyāyas; doṣas, substances, therapies |
-| **Sāraḷā Dāsa's Odia Mahābhārata** | `sarala-mahabharata` / `sarala` | Odia text + spine; bridges to the Sanskrit Mahābhārata (RETELLS, PARALLEL) |
-| **Pañcatantra** | `panchatantra` / `panca` | tantras → frame stories → embedded tales (a story-in-story graph) |
-| **Bhāgavata Purāṇa** | `bhagavata` / `bhag` | skandhas → adhyāyas; avatāras, devotees; hubs to Gītā & Upaniṣad concepts |
-| **Śākta Tantra**: Devī Māhātmya, Lalitā Sahasranāma | `shakta` / `shakta` | Devī's names and battles; hubs to the Vedic Devī-sūkta |
-| Patañjali's **Yoga Sūtras** | `yoga-sutra` / `yogas` | 4 pādas → 195 sūtras; aṣṭāṅga concepts; hubs to Gītā/Upaniṣad yoga |
-| Bharata's **Nāṭyaśāstra** | `natyashastra` / `natya` | 36 adhyāyas; rasas, bhāvas, theatre roles |
+| ⭐ **Brahma Sūtras** (Bādarāyaṇa) | `brahma-sutras` / `brahmas` | **Closes the cross-references the Upaniṣads already record to it** (17 today: `index.json → bridges.awaiting.bs`). 4 adhyāyas → pādas → sūtras; Brahman, Ātman, Mokṣa hubs |
+| **Bhāgavata Purāṇa** | `bhagavata` / `bhag` | Kṛṣṇa and bhakti beyond the epic. 12 skandhas → adhyāyas; avatāras, devotees; hubs to Gītā and Upaniṣad concepts |
+| **Śiva Purāṇa** | `shiva-purana` / `shivap` | Śiva across every text that names him. Saṃhitās → adhyāyas; Kailāsa, Gaṅgā, Śakti, Tapas hubs |
+| Kauṭilya's **Arthaśāstra** | `arthashastra` / `artha` | Polity beside the Śāntiparvan. 15 adhikaraṇas → adhyāyas → sūtras; offices, kings, policies |
+| **Tirukkuṟaḷ & Tamil Saṅgam** | `tirukkural` / `kural` | Aṟam beside dharma, from the Tamil canon. Tamil primary text + spine; aṟam, poruḷ, iṉpam as concepts |
+| **Sāraḷā Dāsa's Odia Mahābhārata** | `sarala-mahabharata` / `sarala` | A regional retelling of the epic. Odia text + spine; RETELLS / PARALLEL bridges to the Sanskrit Mahābhārata |
+| **Caraka Saṃhitā** | `charaka` / `caraka` | Prāṇa and the guṇas in medicine. 8 sthānas → adhyāyas; doṣas, substances, therapies |
+| Bharata's **Nāṭyaśāstra** | `natyashastra` / `natya` | Rasa theory, which Abhinavagupta read. 36 adhyāyas; rasas, bhāvas, theatre roles |
+| **Harivaṃśa** | `harivamsha` / `hari` | The Mahābhārata's appendix (khila). Parvans → adhyāyas; Kṛṣṇa's lineage; bridges to the epic |
+| **Nārada Bhakti Sūtras** | `narada-bhakti-sutras` / `naradab` | Bhakti defined, beside the Gītā's. 84 sūtras; Bhakti, Nārada, Mokṣa hubs |
+| **Pañcatantra** | `panchatantra` / `panca` | Tantras → frame stories → embedded tales (a story-in-story graph) |
 
 ## 3 · Repair & review (good first issues)
 
@@ -86,4 +92,5 @@ only**: record every source's licence, sha256 and `redistribute` flag, and never
 - **`TODO_REPAIR.json`:** lineage and authorship claims waiting for a verse locus, mainly in Trika.
 - **Cross-text person/place hubs:** marked `review` because the same name doesn't prove the same figure. Confirm them or split them.
 - **Discovered names (`identity: by-name`):** split homonyms such as the several Bhīmas and Janamejayas.
-- **Ontology proposals from extractors:** `TRANSFORMS_INTO`, `WORSHIPS`, `COUSIN_OF`, `VOW_AGAINST`, `ESTABLISHES_NORM` and others. Discuss them, then adopt or decline.
+- **Ontology proposals from extractors:** `TRANSFORMS_INTO`, `WORSHIPS`, `COUSIN_OF`, `VOW_AGAINST`, `ESTABLISHES_NORM` and others, plus the Navaratna packs' `proposals.jsonl` (`VAHANA_OF`, `OBJECT_OF_SAMYAMA`, a group as a boon's recipient …). Discuss them, then adopt or decline.
+- **English for the Aṣṭāvakra Gītā and the Devī Māhātmya:** find a public-domain translation by an Indian translator (licence verified) and add it with `new-text <slug> --refresh --gloss …`.

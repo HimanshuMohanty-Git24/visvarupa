@@ -1,22 +1,24 @@
 // Viśvarūpa — the home (route #/), top to bottom:
 //   1. the cinematic opening with its live canvas mini-cosmos (home/Hero, home/MiniCosmos)
 //   2. a glimpse of the 3D Cosmos with quick-jump pills (home/Glimpse)
-//   3. the Six Sacred Texts as illustrated bookplates (home/Gallery)
-//   4. the Unified Cross-Text Atlas: the interactive hexagonal bridge map (below, in this file)
+//   3. the Sacred Texts as illustrated bookplates (home/Gallery)
+//   4. the Unified Cross-Text Atlas: the interactive radial bridge map (below, in this file)
 //   5. Voices of the Canon: eight medallions with verbatim quotations from the data (home/Voices)
 //
-// The atlas: six Sacred Text plates on a wide hexagon (PACK_ORDER, clockwise from top-left), the shared hubs on
-// concentric elliptical kind-rings inside (concept · person · place; text hubs at the centre). Each hub sits on
+// The atlas: one plate per Sacred Text on a wide ellipse (RING_ORDER, clockwise from the top; any number of texts –
+// plates shrink only when neighbours would touch), the shared hubs on concentric elliptical kind-rings inside
+// (concept · person · place; text hubs at the centre). The Gītārthasaṅgraha corridor runs through the centre from
+// Trika to the Gītā wherever their plates stand, and the rings leave a gap where it crosses them. Each hub sits on
 // the side of the Sacred Texts it joins (the barycentre of its plates, projected onto its ring), neighbours are
 // spaced by a 1-D least-squares dodge, and labels are horizontal and placed greedily (outward first, then the
 // other sides) against every plate, dot, bridge label and already placed label: a label that cannot be placed
 // cleanly is not drawn and appears on hover instead, and at most MAX_LABELS are ever drawn at rest.
 // Every coordinate is computed from the data deterministically — no simulation, no physics, no randomness.
 import { useEffect, useMemo, useRef, useState, type CSSProperties, type KeyboardEvent } from "react";
-import { Art, PLATE } from "../components/Asset";
+import { PackArt } from "../components/Asset";
 import { EntityChip, Loading, LocusBadge, Pill } from "../components/Bits";
 import { cmp, entityTable, loadHubs, loadIndex, loadTextual, prettyId, sortKey, unitOf } from "../lib/data";
-import { fmt, humanPred, kindVar, PACK_ORDER, packColor } from "../lib/format";
+import { fmt, humanPred, kindVar, orderPacks, packColor, ringPacks } from "../lib/format";
 import { DrawRule, Reveal, reducedMotion } from "../lib/motion";
 import { href, type Route } from "../lib/router";
 import { useUI } from "../lib/store";
@@ -31,15 +33,27 @@ import "./cosmic.css";
 // ───────────────────────────────────────────────────────────── geometry (viewBox units)
 type P = [number, number];
 type Box = [number, number, number, number]; // x0, y0, x1, y1
-const W = 1400, H = 940, CX = 700, CY = 470;
-const PW = 248, PH = 178; // plate size
+const W = 1400, H = 1000, CX = 700, CY = 500;
+const PW0 = 248, PH0 = 178; // full plate size (scaled down only when the ring is too crowded)
 const EDGE = 14; // outer margin: every plate sits fully inside the canvas
-const DX = 335; // horizontal offset of the four diagonal plates
-// wide hexagon of plate centres, clockwise from top-left: vedas, upaniṣads, gītā, mbh, rāmāyaṇa, trika
-const SLOTS: P[] = [
-  [CX - DX, EDGE + PH / 2], [CX + DX, EDGE + PH / 2], [W - EDGE - PW / 2, CY],
-  [CX + DX, H - EDGE - PH / 2], [CX - DX, H - EDGE - PH / 2], [EDGE + PW / 2, CY],
-];
+const PLATE_GAP = 14; // least clearance between two neighbouring plates
+
+/** Plate centres on a wide ellipse, clockwise from the top, for any number of Sacred Texts; the largest plate scale
+ *  (≤ 1) at which no two plates come closer than PLATE_GAP and every plate stays inside the canvas. */
+function plateSlots(n: number): { slots: P[]; pw: number; ph: number; scale: number } {
+  for (let s = 1; s >= 0.5; s -= 0.025) {
+    const pw = PW0 * s, ph = PH0 * s;
+    const ax = W / 2 - EDGE - pw / 2, ay = H / 2 - EDGE - ph / 2;
+    const slots: P[] = Array.from({ length: n }, (_, i) => {
+      const t = -Math.PI / 2 + (TAU * i) / n;
+      return [CX + ax * Math.cos(t), CY + ay * Math.sin(t)];
+    });
+    const clear = slots.every((a, i) => slots.every((b, j) => j <= i ||
+      Math.abs(a[0] - b[0]) >= pw + PLATE_GAP || Math.abs(a[1] - b[1]) >= ph + PLATE_GAP));
+    if (clear || s <= 0.5) return { slots, pw, ph, scale: s };
+  }
+  return { slots: [], pw: PW0, ph: PH0, scale: 1 };
+}
 const ASPECT = 1.42; // rings are ellipses (rx = ry · ASPECT) to use the wide canvas
 const RING_RY: Record<string, number> = { concept: 102, person: 182, place: 254 };
 const RING_ORDER = ["concept", "person", "place"];
@@ -138,27 +152,39 @@ interface HubPos {
   alt: LabelPos | null; // where the name appears on hover when it is not placed at rest
 }
 interface ArcPos { bridge: BridgeDef; key: string; d: string; ends: [P, P]; label: SegLabel | null; tx: number; ty: number; my: number; anchor: "start" | "middle" | "end" }
-interface Layout { plates: PlatePos[]; plateById: Map<string, PlatePos>; rings: { kind: string; rx: number; ry: number }[]; hubs: HubPos[]; arcs: ArcPos[] }
+interface Layout {
+  plates: PlatePos[]; plateById: Map<string, PlatePos>; rings: { kind: string; rx: number; ry: number }[]; hubs: HubPos[];
+  arcs: ArcPos[]; pw: number; ph: number; scale: number;
+}
 
 /** point where the ray from a plate centre towards `to` leaves the plate (plus a small gap) */
-function exitRect(c: P, to: P, gap = 5): P {
+function exitRect(c: P, to: P, gap: number, pw: number, ph: number): P {
   const dx = to[0] - c[0], dy = to[1] - c[1];
-  const t = Math.min((PW / 2 + gap) / Math.max(Math.abs(dx), 1e-6), (PH / 2 + gap) / Math.max(Math.abs(dy), 1e-6));
+  const t = Math.min((pw / 2 + gap) / Math.max(Math.abs(dx), 1e-6), (ph / 2 + gap) / Math.max(Math.abs(dy), 1e-6));
   return [c[0] + dx * t, c[1] + dy * t];
 }
 
-/** Ring parameter u ∈ [0, 2A]: from 9 o'clock over the top to 3 o'clock (A), across the right corridor, then
- *  under the bottom back to 9 o'clock (2A). The two corridor gaps (±g around the horizontal) are skipped. */
-function toU(theta: number, g: number, A: number): number {
-  const t = ((theta % TAU) + TAU) % TAU;
-  if (t >= Math.PI + g && t <= TAU - g) return t - Math.PI - g;
-  if (t >= g && t <= Math.PI - g) return A + (t - g);
-  if (t > TAU - g || t < g) return A;
-  return t < Math.PI ? 2 * A : 0;
+/** The two corridor gaps of a ring, centred on the corridor's two legs (ring angles c1 < c2 in [0, 2π)), split it
+ *  into two arcs: arc 1 runs from c1 + g to c2 − g, arc 2 from c2 + g round to c1 − g. Hubs are packed on each arc
+ *  separately, so a crowd leaning one way tightens on its own side instead of wrapping round the ring. */
+interface RingArcs { c1: number; c2: number; g: number; A1: number; A2: number }
+function ringArcs(a: number, b: number, g: number): RingArcs {
+  const n = (x: number) => ((x % TAU) + TAU) % TAU;
+  const [c1, c2] = [n(a), n(b)].sort((x, y) => x - y);
+  return { c1, c2, g, A1: Math.max(0, c2 - c1 - 2 * g), A2: Math.max(0, TAU - (c2 - c1) - 2 * g) };
 }
-/** u → ring angle; `lower` says which half-arc u was packed on (u = A is the end of the upper arc but the start
- *  of the lower one, on opposite sides of the right-hand corridor) */
-const fromU = (u: number, g: number, A: number, lower: boolean) => (lower ? g + (u - A) : Math.PI + g + u);
+/** ring angle → arc parameter u ∈ [0, A1 + A2] (arc 1 is [0, A1), arc 2 is [A1, A1 + A2]); a preference that falls
+ *  inside a gap snaps to the nearer arc end */
+function toU(theta: number, r: RingArcs): number {
+  const t = (((theta - r.c1) % TAU) + TAU) % TAU, d = r.c2 - r.c1;
+  if (t >= r.g && t <= d - r.g) return Math.min(t - r.g, r.A1 - 1e-6);
+  if (t >= d + r.g && t <= TAU - r.g) return r.A1 + (t - d - r.g);
+  if (t < r.g) return 0;
+  if (t > TAU - r.g) return r.A1 + r.A2;
+  return t < d ? Math.max(0, r.A1 - 1e-6) : r.A1;
+}
+/** u → ring angle on the arc it was packed on */
+const fromU = (u: number, r: RingArcs, second: boolean) => (second ? r.c2 + r.g + (u - r.A1) : r.c1 + r.g + u);
 
 /** 1-D least-squares dodge: sorted preferences → positions ≥ s apart inside [lo, hi] (pool-adjacent clusters) */
 function dodge(prefs: number[], s: number, lo: number, hi: number): number[] {
@@ -209,12 +235,17 @@ function labelCands(x: number, y: number, a: number, r: number, text: string): L
 }
 
 function buildLayout(d: Loaded, showAuto: boolean): Layout {
-  const plates: PlatePos[] = [];
-  PACK_ORDER.forEach((slug, i) => {
-    const p = d.idx.packs.find((x) => x.slug === slug);
-    if (p && SLOTS[i]) plates.push({ pack: p, x: SLOTS[i][0], y: SLOTS[i][1] });
-  });
+  const ring = ringPacks(d.idx.packs);
+  const { slots, pw, ph, scale } = plateSlots(ring.length);
+  const PW = pw, PH = ph;
+  const exit = (c: P, to: P, gap = 5) => exitRect(c, to, gap, PW, PH);
+  const plates: PlatePos[] = ring.map((p, i) => ({ pack: p, x: slots[i][0], y: slots[i][1] }));
   const plateById = new Map(plates.map((p) => [p.pack.id, p]));
+  // the corridor's two legs (centre → each of its plates), as angles in the normalised ring space
+  const corridor = BRIDGES.find((b) => b.corridor);
+  const legs = corridor ? corridor.segs[0].map((pid) => plateById.get(pid)).filter((x): x is PlatePos => !!x) : [];
+  const legAngle = (pl: PlatePos) => Math.atan2(pl.y - CY, (pl.x - CX) / ASPECT);
+  const [gapA, gapB] = legs.length === 2 ? [legAngle(legs[0]), legAngle(legs[1])] : [0, Math.PI];
   // unit direction of each plate in the normalised (circular) ring space
   const dir = new Map<string, P>(plates.map((p) => {
     const vx = (p.x - CX) / ASPECT, vy = p.y - CY, l = Math.hypot(vx, vy) || 1;
@@ -239,7 +270,7 @@ function buildLayout(d: Loaded, showAuto: boolean): Layout {
   });
 
   const visible = d.hubs.filter((h) => h.origin === "curated" || showAuto);
-  const order = (ids: string[]) => PACK_ORDER.map((s) => d.idx.packs.find((p) => p.slug === s)?.id).filter((x): x is string => !!x && ids.includes(x));
+  const order = (ids: string[]) => ring.map((p) => p.id).filter((x) => ids.includes(x));
   const packsOf = (hub: Hub) => {
     const b = bridgeOfHub(hub.id);
     return order([...new Set([...hub.members.map((m) => m.pack), ...(b ? bridgePacks(b) : [])])]);
@@ -248,22 +279,22 @@ function buildLayout(d: Loaded, showAuto: boolean): Layout {
 
   const hubs: HubPos[] = [];
   const angle = new Map<string, number>();
-  for (const ring of rings) {
-    const hs = visible.filter((h) => h.kind === ring.kind);
+  for (const rg of rings) {
+    const hs = visible.filter((h) => h.kind === rg.kind);
     if (!hs.length) continue;
-    const g = Math.asin(Math.min(0.9, CORRIDOR / ring.ry));
-    const A = Math.PI - 2 * g;
-    const items = hs.map((h) => ({ h, u: toU(prefAngle(h), g, A) })).sort((a, b) => a.u - b.u || byLabel(a.h, b.h));
-    // the upper and lower half-arcs are packed independently, so a crowd of hubs leaning one way (the shared
-    // epic figures, all Mahābhārata + Rāmāyaṇa) tightens on its own side instead of wrapping round the ring
-    const halves = [items.filter((i) => i.u < A), items.filter((i) => i.u >= A)];
+    const r = ringArcs(gapA, gapB, Math.asin(Math.min(0.9, CORRIDOR / rg.ry)));
+    const items = hs.map((h) => ({ h, u: toU(prefAngle(h), r) })).sort((a, b) => a.u - b.u || byLabel(a.h, b.h));
+    // the two arcs either side of the corridor are packed independently, so a crowd of hubs leaning one way (the
+    // shared epic figures, all Mahābhārata + Rāmāyaṇa) tightens on its own side instead of wrapping round the ring
+    const halves = [items.filter((i) => i.u < r.A1), items.filter((i) => i.u >= r.A1)];
     halves.forEach((hv, k) => {
-      const s = hv.length > 1 ? Math.min(SPACING / ring.ry, A / (hv.length - 1)) : 0;
-      const us = dodge(hv.map((i) => i.u), s, k * A, (k + 1) * A);
+      const len = k ? r.A2 : r.A1;
+      const s = hv.length > 1 ? Math.min(SPACING / rg.ry, len / (hv.length - 1)) : 0;
+      const us = dodge(hv.map((i) => i.u), s, k ? r.A1 : 0, k ? r.A1 + r.A2 : r.A1);
       hv.forEach(({ h }, i) => {
-        const a = fromU(us[i], g, A, k === 1);
+        const a = fromU(us[i], r, k === 1);
         angle.set(h.id, a);
-        hubs.push({ hub: h, x: CX + ring.rx * Math.cos(a), y: CY + ring.ry * Math.sin(a), dot: dotR(h), packs: packsOf(h), auto: h.origin !== "curated", center: false, label: null, alt: null });
+        hubs.push({ hub: h, x: CX + rg.rx * Math.cos(a), y: CY + rg.ry * Math.sin(a), dot: dotR(h), packs: packsOf(h), auto: h.origin !== "curated", center: false, label: null, alt: null });
       });
     });
   }
@@ -281,24 +312,44 @@ function buildLayout(d: Loaded, showAuto: boolean): Layout {
       const A = plateById.get(pa), B = plateById.get(pb);
       if (!A || !B) return;
       if (b.corridor) {
-        const p0 = exitRect([A.x, A.y], [CX, CY]), p2 = exitRect([B.x, B.y], [CX, CY]);
+        const p0 = exit([A.x, A.y], [CX, CY]), p2 = exit([B.x, B.y], [CX, CY]);
         arcs.push({ bridge: b, key: `${b.id}${si}`, d: `M${f1(p0[0])},${f1(p0[1])} L${CX},${CY} L${f1(p2[0])},${f1(p2[1])}`, ends: [p0, p2], label: null, tx: CX, ty: CY, my: CY, anchor: "middle" });
         return;
       }
-      const p0 = exitRect([A.x, A.y], [B.x, B.y]), p2 = exitRect([B.x, B.y], [A.x, A.y]);
+      const p0 = exit([A.x, A.y], [B.x, B.y]), p2 = exit([B.x, B.y], [A.x, A.y]);
       const mx = (p0[0] + p2[0]) / 2, my = (p0[1] + p2[1]) / 2;
       let nx = mx - CX, ny = my - CY;
       const nl = Math.hypot(nx, ny) || 1;
       nx /= nl; ny /= nl;
       const bow = 30;
       const q: P = [mx + 2 * bow * nx, my + 2 * bow * ny];
-      const at: P = [mx + (bow + 12) * nx, my + (bow + 12) * ny];
-      const anchor = nx > 0.4 ? "start" : nx < -0.4 ? "end" : "middle";
-      // title / meta baselines: stacked away from the centre
-      const ty = anchor === "middle" ? (ny < 0 ? at[1] - 20 : at[1] + 14) : at[1] - 4;
-      const tmy = anchor === "middle" ? (ny < 0 ? at[1] - 2 : at[1] + 32) : at[1] + 15;
+      const lab = labels[si] ?? null;
+      // label: outward from the arc first; further out, then the other anchor – the first box clear of every plate
+      // and inside the canvas (neighbouring plates sit close on a ring of nine)
+      const w = lab ? Math.max(estW(lab.title, 19, 0.47), estW(lab.meta, 14, 0.55)) : 0;
+      const place = (dist: number, anchor: "start" | "middle" | "end") => {
+        const at: P = [mx + dist * nx, my + dist * ny];
+        // title / meta baselines: stacked away from the centre
+        const ty = anchor === "middle" ? (ny < 0 ? at[1] - 20 : at[1] + 14) : at[1] - 4;
+        const tmy = anchor === "middle" ? (ny < 0 ? at[1] - 2 : at[1] + 32) : at[1] + 15;
+        const x0 = anchor === "start" ? at[0] : anchor === "end" ? at[0] - w : at[0] - w / 2;
+        return { tx: at[0], ty, my: tmy, anchor, box: [x0, Math.min(ty, tmy) - 17, x0 + w, Math.max(ty, tmy) + 5] as Box };
+      };
+      const first = nx > 0.4 ? "start" : nx < -0.4 ? "end" : "middle";
+      const anchors: ("start" | "middle" | "end")[] = [first, ...(["start", "middle", "end"] as const).filter((a) => a !== first)];
+      const plateBoxes = plates.map((pl): Box => pad([pl.x - PW / 2, pl.y - PH / 2, pl.x + PW / 2, pl.y + PH / 2], 6));
+      const fits = (bx: Box) => bx[0] >= 6 && bx[2] <= W - 6 && bx[1] >= 6 && bx[3] <= H - 6 && !plateBoxes.some((o) => hits(bx, o));
+      let best = place(bow + 12, first);
+      if (lab) {
+        found: for (const dist of [bow + 12, bow + 40, bow + 72, bow + 110]) {
+          for (const a of anchors) {
+            const c = place(dist, a);
+            if (fits(c.box)) { best = c; break found; }
+          }
+        }
+      }
       arcs.push({
-        bridge: b, key: `${b.id}${si}`, ends: [p0, p2], label: labels[si] ?? null, tx: at[0], ty, my: tmy, anchor,
+        bridge: b, key: `${b.id}${si}`, ends: [p0, p2], label: lab, tx: best.tx, ty: best.ty, my: best.my, anchor: best.anchor,
         d: `M${f1(p0[0])},${f1(p0[1])} Q${f1(q[0])},${f1(q[1])} ${f1(p2[0])},${f1(p2[1])}`,
       });
     });
@@ -306,7 +357,14 @@ function buildLayout(d: Loaded, showAuto: boolean): Layout {
 
   // ── labels: greedy, deterministic, collision-free ───────────────────
   const obstacles: Box[] = plates.map((p) => pad([p.x - PW / 2, p.y - PH / 2, p.x + PW / 2, p.y + PH / 2], 8));
-  obstacles.push([EDGE + PW, CY - 4, W - EDGE - PW, CY + 4]); // the corridor hairline
+  for (const leg of legs) { // the corridor hairline, centre → plate, as a chain of small boxes (it may be slanted)
+    const e = exit([leg.x, leg.y], [CX, CY]);
+    const n = Math.max(2, Math.ceil(Math.hypot(e[0] - CX, e[1] - CY) / 14));
+    for (let k = 0; k <= n; k++) {
+      const x = CX + ((e[0] - CX) * k) / n, y = CY + ((e[1] - CY) * k) / n;
+      obstacles.push([x - 7, y - 4, x + 7, y + 4]);
+    }
+  }
   for (const a of arcs) {
     if (!a.label) continue;
     const wt = estW(a.label.title, 19, 0.47), wm = estW(a.label.meta, 14, 0.55), w = Math.max(wt, wm);
@@ -348,7 +406,7 @@ function buildLayout(d: Loaded, showAuto: boolean): Layout {
       drawn++;
     }
   }
-  return { plates, plateById, rings, hubs, arcs };
+  return { plates, plateById, rings, hubs, arcs, pw: PW, ph: PH, scale };
 }
 
 // ───────────────────────────────────────────────────────────── small pieces
@@ -487,7 +545,7 @@ export default function CosmicMap({ route }: { route: Route }) {
   }, [data]);
 
   const ctx: Ctx | null = data ? { sum: data.idx.bridges, ram: data.ram } : null;
-  const ordered = data ? PACK_ORDER.map((s) => data.idx.packs.find((p) => p.slug === s)).filter((p): p is PackIndexEntry => !!p) : [];
+  const ordered = data ? orderPacks(data.idx.packs) : [];
   // names that are not drawn at rest appear for the hovered / focused / selected hub
   const extraLabels = L ? L.hubs.filter((hp) => !hp.center && !hp.label && hp.alt && (hp.hub.id === focus?.hub || (sel?.type === "hub" && sel.id === hp.hub.id))) : [];
 
@@ -557,7 +615,7 @@ export default function CosmicMap({ route }: { route: Route }) {
                               return [...all.filter((s) => !s.lit), ...all.filter((s) => s.lit)].map(({ hp, pid, lit }) => {
                                 const pl = L.plateById.get(pid);
                                 if (!pl) return null;
-                                const e = exitRect([pl.x, pl.y], [hp.x, hp.y], 1);
+                                const e = exitRect([pl.x, pl.y], [hp.x, hp.y], 1, L.pw, L.ph);
                                 const cls = `cm-spoke${hp.auto ? " auto" : ""}${lit ? " lit" : focus ? " cm-dim" : ""}`;
                                 return <line key={hp.hub.id + pid} className={cls} x1={f1(hp.x)} y1={f1(hp.y)} x2={f1(e[0])} y2={f1(e[1])} stroke={packColor(pl.pack.slug)} />;
                               });
@@ -637,12 +695,15 @@ export default function CosmicMap({ route }: { route: Route }) {
                             return (
                               <a key={p.id} href={href({ view: "explore", slug: p.slug })}
                                 className={`cm-plate${hot ? " hot" : ""}${faint ? " faint" : ""}`}
-                                style={{ "--pk": packColor(p.slug), left: pct(pl.x - PW / 2, W), top: pct(pl.y - PH / 2, H), width: pct(PW, W), height: pct(PH, H) } as CSSProperties}
+                                style={{
+                                  "--pk": packColor(p.slug), left: pct(pl.x - L.pw / 2, W), top: pct(pl.y - L.ph / 2, H), width: pct(L.pw, W), height: pct(L.ph, H),
+                                  ...(L.scale < 1 ? { "--u": `calc(100cqw / ${W} * ${L.scale.toFixed(3)})` } : {}),
+                                } as CSSProperties}
                                 aria-label={`${p.title.en}: ${fmt(p.counts.entities)} entities, ${fmt(p.counts.edges)} edges. Open in the Explorer`}
                                 onMouseEnter={() => setHover({ pack: p.id })} onMouseLeave={() => setHover(null)}
                                 onFocus={() => setHover({ pack: p.id })} onBlur={() => setHover(null)}>
                                 <span className="cm-plate-art" aria-hidden>
-                                  {PLATE[p.slug] ? <Art name={PLATE[p.slug]} alt="" sizes="240px" /> : null}
+                                  <PackArt p={p} sizes="240px" />
                                 </span>
                                 <span className="cm-plate-rule" aria-hidden />
                                 <span className="cm-plate-t">{shortTitle(p)}</span>
@@ -782,10 +843,8 @@ function HubPanel({ hub, data, ctx, onClear, onHub }: { hub: Hub; data: Loaded; 
   const { openDrawer } = useUI();
   const slugOf = (id: string) => data.packsById.get(id.split(":")[0])?.slug;
   const labels = useEntityLabels(hub.members.map((m) => m.id), slugOf);
-  const groups = PACK_ORDER.map((slug) => {
-    const p = data.idx.packs.find((x) => x.slug === slug);
-    return { p, members: p ? hub.members.filter((m) => m.pack === p.id) : [] };
-  }).filter((g) => g.p && g.members.length);
+  const groups = orderPacks(data.idx.packs).map((p) => ({ p, members: hub.members.filter((m) => m.pack === p.id) }))
+    .filter((g) => g.members.length);
   const n = groups.length;
   const bridge = bridgeOfHub(hub.id);
   return (

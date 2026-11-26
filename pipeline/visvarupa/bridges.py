@@ -78,6 +78,12 @@ HUBS: list[tuple] = [
     ("place", "kashi", "Kāśī", ["kāśī", "vārāṇasī"], ["place"]),
     ("place", "kailasa", "Kailāsa", ["kailāsa"], ["place"]),
 ]
+# surface forms the new-text hub lexicon must not tag: a curated key's inflection that is, in running text, a
+# different word (each entry says which). Ambiguity is never merged: such a form is left to the extractor.
+LEXICON_EXCLUDE = {
+    "brahmā", "brahmāṇam", "brahmāṇau", "brahmāṇaḥ",  # masculine only: Brahmā the creator god, not Brahman
+    "brahmaṇā", "brahmaṇe", "brahmaṇaḥ", "brahmaṇi",  # oblique cases shared by Brahmā (m.) and Brahman (n.)
+}
 CROSS_KIND_PACKS = {"canon:person/shiva": {"trika", "upan"},  # Trika's Śiva-tattva; the Śvetāśvatara's Rudra
                     "canon:concept/purusha": {"veda"}, "canon:place/ganga": {"mbh"}}
 
@@ -140,12 +146,31 @@ HUB_VERIFIED = {
     "canon:person/trita": "Trita Āptya fallen into the well: RV 1.105 and the Śalyaparvan's Trita",
     "canon:person/vishvavasu": "Viśvāvasu the gandharva (RV 10.85; the epics)",
     "canon:person/sita": "Sītā, Rāma's queen, in the Rāmāyaṇa and the Mahābhārata's Rāmopākhyāna",
+    "canon:person/ashtavakra": "Aṣṭāvakra, son of Kahoḍa: his debate at Janaka's court is the Āraṇyakaparvan's "
+                               "Aṣṭāvakrīya (3.132–134), the Rāmāyaṇa recalls him (Baroda CE 6.107.16), and the "
+                               "Aṣṭāvakra Gītā is his teaching to Janaka",
+    "canon:person/markandeya": "Mārkaṇḍeya, the long-lived sage: narrator of the Āraṇyakaparvan's Mārkaṇḍeya-samāsyā "
+                               "and of the Purāṇa that holds the Devī Māhātmya",
+    "canon:person/parvati": "Pārvatī, daughter of Himavat and Śiva's consort, in the epic and the Devī Māhātmya (5.84)",
 }
 # SPLIT: a member of the same name that is a different figure is dropped from the hub (never silently merged).
 HUB_SPLIT = {
     "canon:person/arjuna": {"ram:person/arjuna": "the Rāmāyaṇa's Arjuna is Kārtavīrya Arjuna (Uttara), not the Pāṇḍava"},
     "canon:person/sita": {"veda:person/sita": "the Vedic Sītā is the Furrow, a goddess of the ploughed field"},
+    "canon:person/sugriva": {"devi:person/sugriva-duta": "the Devī Māhātmya's Sugrīva is Śumbha's asura messenger "
+                                                         "(5.57), not the vānara king"},
+    "canon:person/bhima": {"devi:person/bhima-devi": "Bhīmā is a foretold form of the Devī (Devī Māhātmya 11.48), not "
+                                                     "the Pāṇḍava Bhīma"},
 }
+# a verification speaks for the texts it was made on: a member from a pack added later joins a verified hub as
+# "review" until a curator checks that it is the same figure there too (entry → packs it covers; default: the six
+# packs of the original canon)
+HUB_VERIFIED_PACKS = {
+    "canon:person/ashtavakra": {"ashta", "mbh", "ram"},
+    "canon:person/markandeya": {"devi", "mbh"},
+    "canon:person/parvati": {"devi", "mbh"},
+}
+ORIGINAL_CANON = {"gita", "mbh", "ram", "upan", "veda", "trika"}
 # HOMONYMS: epic-only hubs whose members are different figures of one name → "review", never "auto".
 HUB_HOMONYMS = {
     "canon:person/sagara": "the Mahābhārata member is Sāgara, the Ocean; the Rāmāyaṇa's is King Sagara",
@@ -165,6 +190,16 @@ HUB_HOMONYMS = {
     "canon:person/pracheta": "Pracetas names a group and its descendant (Dakṣa's father; Vālmīki's patronymic)",
     "canon:person/gamdharvi": "a generic name (a gandharva woman), not one figure",
     "canon:place/vanaprastha": "a stage of life read as a place name, not one place",
+    "canon:person/suratha": "the Devī Māhātmya's Suratha, king of the Caitra line who becomes Manu Sāvarṇi, vs the "
+                            "Mahābhārata's Surathas",
+    "canon:person/durmukha": "the Devī Māhātmya's asura general vs the Mahābhārata's Durmukhas (a Kaurava and others)",
+    "canon:person/karala": "the Devī Māhātmya's asura Karāla vs the Mahābhārata's figures of that name",
+}
+# EXTRA MEMBERS: a node whose label carries an epithet the label key cannot see ("Janaka of Videha") joins the
+# automatic hub of that name. It takes the hub's own status (a homonym stays "review") and the reason is recorded.
+HUB_EXTRA_MEMBERS = {
+    "canon:person/janaka": {"upan:person/janaka": "the Bṛhadāraṇyaka's Janaka of Videha, Yājñavalkya's royal pupil: "
+                                                  "the dynastic name the epics and the Aṣṭāvakra Gītā share"},
 }
 TEXT_HUBS = [("text", "gitartha-sangraha", "Gītārthasaṅgraha",
               "Abhinavagupta's commentary on the Bhagavad Gītā (Kashmir recension) – the Trika reading of the Gītā")]
@@ -281,6 +316,10 @@ def build_bridges() -> dict:
             continue
         split = HUB_SPLIT.get(hid, {})
         per = {pid: v for pid, v in per.items() if v[0][0] not in split}
+        for nid, _why in HUB_EXTRA_MEMBERS.get(hid, {}).items():
+            pid = nid.split(":")[0]
+            if pid not in per and nid in packs.get(pid, {}).get("nodes", {}) and nid not in taken:
+                per[pid] = [(nid, packs[pid]["nodes"][nid].label)]
         if len(per) < 2:
             continue
         epics_only = set(per) == {"mbh", "ram"}
@@ -294,14 +333,21 @@ def build_bridges() -> dict:
             status, why = "review", f"{label}: same name, different figures? ({HUB_HOMONYMS[hid]})"
         hubs[hid] = {"id": hid, "kind": kind, "label": label, "keys": [label], "origin": origin,
                      "packs": sorted(per), **({"split": split} if split else {})}
+        covered = HUB_VERIFIED_PACKS.get(hid, ORIGINAL_CANON)
         for pid in sorted(per):
             nid = per[pid][0][0]
             loc = _first_locus(packs[pid]["nodes"][nid])
             if not loc:
                 continue
+            st, wy = status, why
+            if hid in HUB_VERIFIED and pid not in covered:
+                st, wy = "review", f"{label}: verified for {', '.join(sorted(covered & set(per)))}; the {pid} member " \
+                                   "is the same name, not yet verified"
+            elif nid in HUB_EXTRA_MEMBERS.get(hid, {}):
+                wy = f"{why} · {HUB_EXTRA_MEMBERS[hid][nid]}"
             links.append({"s": nid, "p": "INSTANCE_OF" if kind == "concept" else "SAME_AS", "t": hid,
-                          "kind": "hub", "basis": "derived", "status": status, "prov": [{"locus": loc}],
-                          "why": why, "method": "label-key"})
+                          "kind": "hub", "basis": "derived", "status": st, "prov": [{"locus": loc}],
+                          "why": wy, "method": "label-key"})
             taken.add(nid)
         stats["auto_hubs"] += 1
         stats[f"auto_hubs:{origin}:{kind}"] += 1

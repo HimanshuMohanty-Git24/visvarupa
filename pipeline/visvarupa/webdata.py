@@ -26,26 +26,38 @@ from .ids import is_locus, parse_locus
 from .util import dumps, gz_size, read_json, repo_root, write_json
 
 BRIDGE_BUDGET = 60_000
-UNGRAPHED = [  # classical traditions awaiting a Tradition Pack (contributors welcome)
-    {"name": "Arthaśāstra", "domain": "polity & statecraft", "corpus": "Kauṭilya, 15 adhikaraṇas"},
-    {"name": "Saṅgam literature", "domain": "Tamil poetics", "corpus": "Eṭṭuttokai & Pattuppāṭṭu"},
-    {"name": "Caraka Saṃhitā", "domain": "Āyurveda", "corpus": "8 sthānas"},
-    {"name": "Purāṇas", "domain": "cosmology & lineage", "corpus": "18 mahāpurāṇas"},
-    {"name": "Śākta Tantra", "domain": "Śāktism", "corpus": "Devī Māhātmya, Lalitā Sahasranāma …"},
-    {"name": "Yoga Sūtra", "domain": "yoga darśana", "corpus": "Patañjali, 4 pādas"},
-    {"name": "Nāṭyaśāstra", "domain": "aesthetics & performance", "corpus": "Bharata, 36 adhyāyas"},
-    {"name": "Harivaṃśa", "domain": "itihāsa appendix", "corpus": "khila of the Mahābhārata"},
+UNGRAPHED = [  # classical traditions awaiting a Tradition Pack (contributors welcome); a live slug drops out
+    {"name": "Brahma Sūtras", "slug": "brahma-sutras", "corpus": "Bādarāyaṇa, 4 adhyāyas", "domain": "Vedānta darśana",
+     "awaits": "bs"},
+    {"name": "Bhāgavata Purāṇa", "slug": "bhagavata", "domain": "bhakti & Purāṇa", "corpus": "12 skandhas"},
+    {"name": "Śiva Purāṇa", "slug": "shiva-purana", "domain": "Śaiva Purāṇa", "corpus": "7 saṃhitās"},
+    {"name": "Kauṭilya's Arthaśāstra", "slug": "arthashastra", "domain": "polity & statecraft",
+     "corpus": "15 adhikaraṇas"},
+    {"name": "Tirukkuṟaḷ & Saṅgam", "slug": "tirukkural", "domain": "Tamil ethics & poetics",
+     "corpus": "1,330 kuṟaḷ; Eṭṭuttokai & Pattuppāṭṭu"},
+    {"name": "Sāraḷā Dāsa's Odia Mahābhārata", "slug": "sarala-mahabharata", "domain": "Odia itihāsa",
+     "corpus": "18 parvas"},
+    {"name": "Caraka Saṃhitā", "slug": "charaka", "domain": "Āyurveda", "corpus": "8 sthānas"},
+    {"name": "Nāṭyaśāstra", "slug": "natyashastra", "domain": "aesthetics & performance", "corpus": "Bharata, 36 adhyāyas"},
+    {"name": "Harivaṃśa", "slug": "harivamsha", "domain": "itihāsa appendix", "corpus": "khila of the Mahābhārata"},
+    {"name": "Nārada Bhakti Sūtras", "slug": "narada-bhakti-sutras", "domain": "bhakti", "corpus": "84 sūtras"},
 ]
 
 
 UNIVERSE_BUDGET = 400_000
-UNIVERSE_ORDER = ["vedas", "upanishads", "bhagavad-gita", "mahabharata", "ramayana", "kashmiri-shaivism"]
+# ring order of the Sacred Texts in the 3D Cosmos (and the 2D atlas, web/src/lib/format.ts RING_ORDER): neighbours
+# are texts that quote, contain or teach one another (Upaniṣads–Gītā–Mahābhārata–Rāmāyaṇa, Yoga Sūtras beside the
+# Gītā's yoga, the Devī Māhātmya beside Trika's Śakti, the Aṣṭāvakra Gītā between the Vedas' Upaniṣadic heirs).
+# A pack not listed (a contributor's new text) joins the ring at the end.
+UNIVERSE_ORDER = ["vedas", "upanishads", "bhagavad-gita", "mahabharata", "ramayana", "yoga-sutras", "devi-mahatmya",
+                  "kashmiri-shaivism", "ashtavakra-gita"]
 EPIGRAPH = {"locus": "bg:11.13", "parallel": "mbh:6.33.13", "gloss_ce": "6.33",
             "gloss_find": ("beheld", "universe")}  # Ganguli's own sentence for the verse (public domain)
 
 
 def _universe(packs3d: dict[str, dict], hubs_out: list[dict], pair_counts: dict) -> dict:
-    """All entities of all packs in one 3D sky: six true 3D galaxies on a hexagon around the golden hub core.
+    """All entities of all packs in one 3D sky: one true 3D galaxy per Sacred Text on a ring around the golden hub
+    core (spaced so neighbours never touch, however many texts there are).
     Each galaxy keeps its pack's 2D community structure (azimuth, latitude band per community), PageRank pulls
     entities to the core, low-degree entities form the outer halo. Deterministic. Columnar."""
     import math
@@ -74,7 +86,9 @@ def _universe(packs3d: dict[str, dict], hubs_out: list[dict], pair_counts: dict)
     for pi, slug in enumerate(order):
         fg = packs3d[slug]["fg"]
         th = 2 * math.pi * pi / m - math.pi / 2
-        c = (R * math.cos(th), (R * 0.1 if pi % 2 else -R * 0.1), R * math.sin(th))
+        # a gentle wave above / below the hub plane, symmetric for any number of texts (alternating ± for even rings)
+        lift = (0.1 if pi % 2 else -0.1) if m % 2 == 0 else -0.1 * math.cos(2 * th)
+        c = (R * math.cos(th), R * lift, R * math.sin(th))
         centers.append([round(c[0]), round(c[1]), round(c[2])])
         gr = rad_of[slug]
         radii.append(round(gr))
@@ -139,7 +153,8 @@ def _universe(packs3d: dict[str, dict], hubs_out: list[dict], pair_counts: dict)
                         for a, b in [pair.split("~")] if a in pid2i and b in pid2i], key=lambda x: -x[2])
     return {
         "packs": [{"slug": s, "id": packs3d[s]["id"], "title": packs3d[s]["title"], "center": centers[i],
-                   "radius": radii[i], "offset": offset[s], "count": len(packs3d[s]["fg"]["nodes"])}
+                   "radius": radii[i], "offset": offset[s], "count": len(packs3d[s]["fg"]["nodes"]),
+                   **({"short": packs3d[s]["short"]} if packs3d[s].get("short") else {})}
                   for i, s in enumerate(order)],
         "kinds": kinds, "node_cols": ["x", "y", "z", "pack", "kind", "rank", "entity"], "nodes": nodes,
         "labels": labels, "edges": edges, "edge_cols": ["a", "b", "review"],
@@ -224,7 +239,7 @@ def compile_all(pack_dirs: list[Path], out: Path) -> dict:
         if fg:
             ents = orjson.loads(next(f.data for f in res.files if f.name == "entities.json"))["rows"]
             packs3d[m.slug] = {"slug": m.slug, "id": m.id, "title": m.title.get("en"), "fg": orjson.loads(fg),
-                               "verses": metrics.get("spine_verses"),
+                               "verses": metrics.get("spine_verses"), "short": m.ui.get("short"),
                                "eidx": {r[0]: k for k, r in enumerate(ents)}}
         latest = read_json(dest / "latest.json")["hash"]
         summ = res.summary()
@@ -235,7 +250,11 @@ def compile_all(pack_dirs: list[Path], out: Path) -> dict:
         index.append({"id": m.id, "slug": m.slug, "title": m.title, "thesis": m.thesis, "tradition": m.tradition,
                       "corpora": [{"id": c.id, "title": c.title, "levels": c.levels} for c in m.corpora],
                       "has_passages": bool(pack.passages), "ego_buckets": res.stats.get("ego_buckets"),
-                      "accent": m.ui.get("accent"), "hash": latest, "counts": {"entities": metrics["nodes"],
+                      "accent": m.ui.get("accent"),
+                      # presentation the web reads instead of hard-coding packs: shelf position, copperplate art
+                      # (process_assets.py → assets/<plate>.webp; none = an engraved title plate), short name
+                      **{k: m.ui[k] for k in ("order", "plate", "short", "accent_light") if m.ui.get(k) is not None},
+                      "hash": latest, "counts": {"entities": metrics["nodes"],
                       "edges": metrics["edges"], "karma_chains": metrics.get("karma_chains", 0),
                       "spine_verses": metrics.get("spine_verses"), "cited_verses": metrics.get("cited_verses")},
                       "layers": {k: v for k, v in layer_labels(m.id).items() if k in (metrics.get("by_layer") or {})},
@@ -308,8 +327,22 @@ def compile_all(pack_dirs: list[Path], out: Path) -> dict:
             if gz > BRIDGE_BUDGET:
                 over.append(["bridges", name, gz, BRIDGE_BUDGET])
 
+    # cross-references a pack already records to a corpus no pack holds yet (e.g. the Upaniṣads' 'bs' = Brahma Sūtras
+    # citations): the number of links a contributor's new text would close, read from the data, never typed
+    awaiting: Counter = Counter()
+    for d in pack_dirs:
+        bc = d / "bridge_candidates.jsonl"
+        for r in (orjson.loads(x) for x in bc.read_bytes().splitlines() if x.strip()) if bc.exists() else []:
+            c = str(r.get("t_ref", "")).split(":")[0]
+            if c and c not in corpus_owner and not str(r.get("t_ref", "")).startswith("canon:"):
+                awaiting[c] += 1
+    if bsum:
+        bsum["awaiting"] = dict(sorted(awaiting.items()))
     # ---- global coverage (Digital Renaissance view) --------------------------------------------------
-    cov = {"updated": None, "epics": {}, "packs": [], "ungraphed": UNGRAPHED}
+    live = {row["slug"] for row in index} | {row["id"] for row in index}
+    cov = {"updated": None, "epics": {}, "packs": [],
+           "ungraphed": [{**u, **({"closes": awaiting[u["awaits"]]} if u.get("awaits") in awaiting else {})}
+                         for u in UNGRAPHED if u["slug"] not in live]}
     for d in pack_dirs:
         cp = d / "coverage.json"
         if cp.exists():

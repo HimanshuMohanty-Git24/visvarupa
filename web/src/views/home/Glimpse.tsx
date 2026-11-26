@@ -1,8 +1,8 @@
 // "A glimpse of the 3D Cosmos": a wide obsidian card with a small live mini-cosmos (the same canvas scene as the
-// hero, framed and labelled) and quick-jump pills into the Cosmos – all six Sacred Texts, or one of them.
+// hero, framed and labelled) and quick-jump pills into the Cosmos – every Sacred Text at once, or one of them.
 // Titles and figures come from index.json; the 3D scene itself (universe-3d.json, three.js) loads only on #/cosmos.
 import type { CSSProperties } from "react";
-import { fmt, packColor } from "../../lib/format";
+import { fmt, orderPacks, packColor } from "../../lib/format";
 import { Reveal } from "../../lib/motion";
 import { href } from "../../lib/router";
 import type { PackIndexEntry, SiteIndex } from "../../lib/types";
@@ -10,12 +10,14 @@ import { compactTitle } from "./cosmos";
 import MiniCosmos from "./MiniCosmos";
 import { spellCap, total } from "./words";
 
-/** pill order: the two epics, then śruti, the Gītā, the Upaniṣads and Trika */
-const JUMP = ["mahabharata", "ramayana", "vedas", "bhagavad-gita", "upanishads", "kashmiri-shaivism"];
+/** pill order: the two epics, then śruti, the Gītā, the Upaniṣads, Trika and the three darśana / Śākta texts;
+ *  a pack not listed (a contributor's new text) follows in canon order */
+const JUMP = ["mahabharata", "ramayana", "vedas", "bhagavad-gita", "upanishads", "kashmiri-shaivism", "yoga-sutras",
+  "devi-mahatmya", "ashtavakra-gita"];
 
 export default function Glimpse({ idx }: { idx: SiteIndex | null }) {
   const packs = idx
-    ? [...JUMP.map((s) => idx.packs.find((p) => p.slug === s)), ...idx.packs.filter((p) => !JUMP.includes(p.slug))]
+    ? [...JUMP.map((s) => idx.packs.find((p) => p.slug === s)), ...orderPacks(idx.packs).filter((p) => !JUMP.includes(p.slug))]
       .filter((p): p is PackIndexEntry => !!p)
     : [];
   const n = idx?.packs.length ?? 0;

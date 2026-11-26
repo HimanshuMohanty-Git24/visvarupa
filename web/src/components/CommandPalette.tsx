@@ -122,7 +122,7 @@ export function CommandPalette() {
           }} />
         <ul>
           {!items && q && !results.length ? <li className="empty">Loading search shards…</li> : null}
-          {items && q && !results.length ? <li className="empty">No match in the six Sacred Texts.</li> : null}
+          {items && q && !results.length ? <li className="empty">No match in the Sacred Texts.</li> : null}
           {!q ? <li className="empty small">Try “Bhīṣma”, “dharma”, “Hanumān”, “Kaikeyī”, “ātman” or “mbh:6.24.47”.</li> : null}
           {results.map((r, i) => (
             <li key={`${r.kind}${r.label}${r.meta}`} className={i === sel ? "on" : ""} onMouseEnter={() => setSel(i)} onClick={() => choose(r)}>

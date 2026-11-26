@@ -9,7 +9,7 @@ export type Pick = { type: "node"; index: number } | { type: "hub"; index: numbe
 export type ColorBy = "tradition" | "kind";
 
 export interface ViewState {
-  /** pack index (universe.packs order) of the galaxy the camera is flown into; null = all six Sacred Texts */
+  /** pack index (universe.packs order) of the galaxy the camera is flown into; null = all the Sacred Texts */
   isolate: number | null;
   colorBy: ColorBy;
   /** by kind index (universe.kinds); true = filtered out (not drawn, not pickable) */
@@ -46,7 +46,7 @@ export interface SceneApi {
   setView(v: ViewState, fly: boolean): void;
   select(p: Pick | null, fly: boolean): void;
   setAutoOrbit(on: boolean): void;
-  /** fly to the framing of the current mode (all six, or the chosen galaxy) */
+  /** fly to the framing of the current mode (all of them, or the chosen galaxy) */
   fit(): void;
   /** the opening glide from deep space to the current framing (selection › chosen galaxy › overview) */
   entry(): void;

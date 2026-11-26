@@ -64,7 +64,9 @@
     "default_view": "focus",
     "featured": [
       "gita:person/arjuna"
-    ]
+    ],
+    "order": 3,
+    "plate": "plate-gita"
   },
   "version": "0.1.0"
 }

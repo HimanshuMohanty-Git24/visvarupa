@@ -64,7 +64,7 @@ function Shell() {
       {fullBleed ? null : (
         <footer className="footer">
           <Emblem size={18} />
-          <span>Every edge cites a verse. BORI Critical Edition (Mahābhārata) · RSVP / IIT Kanpur (Rāmāyaṇa) · public-domain glosses by K.M. Ganguli & M.N. Dutt.</span>
+          <span>Every edge cites a verse. BORI Critical Edition (Mahābhārata) · RSVP / IIT Kanpur (Rāmāyaṇa) · Sanskrit Wikisource · public-domain English by K.M. Ganguli, M.N. Dutt & Swami Vivekananda.</span>
           <span className="spacer" />
           <span className="footer-links">
             <a href={href({ view: "about" })}>About</a>

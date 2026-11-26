@@ -10,7 +10,7 @@ cover ≥ 40 letters (about a half-verse) and at least half of the shorter verse
   parallel   ≥ 50 % of the shorter verse (a shared half-verse or pāda run, with variants)
 
 Only addresses, kind, coverage and matched letters ship, never text. The text sources:
-  bg, up, vr-ce            committed passages (packs/*/corpus/<corpus>/*.jsonl)
+  bg, up, vr-ce, ag, dm, ys …  committed passages (packs/*/corpus/<corpus>/*.jsonl), discovered from the manifests
   mbh, vr                  data/staged/itihasa.duckdb (BORI CE ©, RSVP vulgate: read locally, never shipped)
   rv, av, yv               the VedaGraph export, read in place and strictly read-only (GRETIL / Wikisource)
 A source that is not on this machine is skipped and reported. Output: `bridges/textual/parallels.jsonl`, committed.
@@ -36,7 +36,9 @@ MIN_SHARED = 2
 MIN_LETTERS = 40
 MIN_BLOCK = 6
 PACK_OF = {"bg": "gita", "up": "upan", "mbh": "mbh", "vr": "ram", "vr-ce": "ram", "rv": "veda", "av": "veda",
-           "yv": "veda", "ks": "trika"}
+           "yv": "veda", "ks": "trika"}  # + every pack corpus with committed passages (read from the manifests)
+# direction of a PARALLEL: the younger text points at the older one; a pack not ranked here is treated as younger
+RANK = {"veda": 0, "upan": 1, "gita": 2, "mbh": 3, "ram": 4, "yoga": 5, "devi": 6, "trika": 7, "ashta": 8}
 GITA_IN_MBH = ((6, 23), (6, 40))  # BORI CE adhyāyas of the embedded Gītā (bridges/align/gita~bhishma.tsv)
 VEDAGRAPH = Path(r"D:\VedaGraph")
 
@@ -88,9 +90,25 @@ def _from_vedagraph(src: Path) -> dict[str, list[tuple[str, str]]]:
     return {c: sorted(v) for c, v in out.items()}
 
 
+def _committed_corpora() -> dict[str, list[tuple[str, str]]]:
+    """Every corpus whose passages a pack commits (licence-gated by G10): the Gītā, Upaniṣads, Baroda CE Rāmāyaṇa
+    and every Sacred Text added with `new-text --redistribute`. Registers its pack id in PACK_OF."""
+    from .util import read_json
+
+    out = {}
+    for mf in sorted((repo_root() / "packs").glob("*/manifest.json")):
+        man = read_json(mf)
+        for c in man.get("corpora", []):
+            if c.get("passages") and c["id"] not in out:
+                rows = _from_pack(man["slug"], c["id"])
+                if rows:
+                    out[c["id"]] = rows
+                    PACK_OF.setdefault(c["id"], man["id"])
+    return out
+
+
 def load_corpora(vedagraph: Path = VEDAGRAPH) -> tuple[dict[str, list[tuple[str, str]]], dict]:
-    corpora = {"bg": _from_pack("bhagavad-gita", "bg"), "up": _from_pack("upanishads", "up"),
-               "vr-ce": _from_pack("ramayana", "vr-ce"), "mbh": _from_duckdb("mbh"), "vr": _from_duckdb("vr")}
+    corpora = {**_committed_corpora(), "mbh": _from_duckdb("mbh"), "vr": _from_duckdb("vr")}
     corpora.update(_from_vedagraph(vedagraph))
     return {c: v for c, v in corpora.items() if v}, {c: len(v) for c, v in corpora.items()}
 
@@ -149,8 +167,7 @@ def find_parallels(corpora: dict[str, list[tuple[str, str]]]) -> tuple[list[dict
             continue
         kind = "identical" if cov >= 0.92 and short / max(len(sa_), len(sb)) >= 0.8 else "parallel"
         # direction: the Upaniṣad/Gītā/epic verse points at its Vedic (or older-corpus) counterpart
-        rank = {"veda": 0, "upan": 1, "gita": 2, "mbh": 3, "ram": 4, "trika": 5}
-        s, t = (la, lb) if rank[pa] >= rank[pb] else (lb, la)
+        s, t = (la, lb) if RANK.get(pa, 99) >= RANK.get(pb, 99) else (lb, la)
         out.append({"s": s, "p": "PARALLEL", "t": t, "kind": kind, "coverage": round(cov, 3), "letters": matched,
                     "method": "shingle-align", "basis": "text"})
         stats[f"{min(pa, pb)}~{max(pa, pb)}:{kind}"] += 1

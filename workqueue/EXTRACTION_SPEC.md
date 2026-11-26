@@ -126,3 +126,74 @@ All four kinds below are written as **claims**: `s`, `p`, `t`, `locus`, `quote`,
 ```
 
 (Loci and wording in this example are illustrative only.)
+
+---
+
+# Text packs: `text-v1`
+
+**For:** a batch whose header says `prompt_version text-v1`: one chapter of a Sacred Text pack built by
+`visvarupa new-text` (Aṣṭāvakra Gītā, Devī Māhātmya, Yoga Sūtras, and every text contributors add later). Everything
+above still applies (loop, hard rules, output shape). These texts are compact and doctrinal, so the graph is about
+**ideas and figures, verse by verse**. Extract completely: every verse should be the `locus` of at least one claim.
+
+```powershell
+uv run visvarupa queue claim <pack-slug> --n 1 --agent <your-name>
+# read ONLY that batch file → write workqueue/<pack-slug>/out/<batch>.json
+uv run visvarupa queue complete <pack-slug> <batch>      # gate: loci, verbatim quotes, speakers, rejects
+```
+
+## What to extract (all as claims with `locus`, verbatim `quote`, `conf`, `why`)
+
+1. **Teachings.** For each verse, the concepts it states or teaches → `new:concept/<slug>` (or the @handle):
+   - `DEFINES_CONCEPT` (verse → concept) when the verse says what X *is* (YS 1.2 defines Yoga).
+   - `TEACHES` (verse → concept) when it teaches about X without defining it.
+2. **Doctrine between ideas** (concept → concept, the verse stating it is the locus):
+   - `MEANS_TO`: X is the practice or method for Y. `LEADS_TO`: X gives rise to / results in Y (incl. a siddhi).
+   - `OBSTACLE_TO`: X hinders Y. `REMOVES`: X destroys or dissolves Y.
+   - `ASPECT_OF`: X is named as a limb, kind, division or member of Y (yama → aṣṭāṅga; asmitā → kleśa).
+   - `CONTRASTS_WITH` (symmetric) and `IDENTIFIED_WITH` (the text equates them: "you are consciousness itself").
+3. **Figures, places, objects** (persons incl. devas, devīs, asuras, ṛṣis, kings; groups such as the Mātṛkās; the
+   weapons the gods give). Use the core predicates: `KILLS`, `DEFEATS`, `ENEMY_OF`, `ALLY_OF`, `GIVES`, `WIELDS`,
+   `RULES`, `LIVES_IN`, `TRAVELS_TO`, `TEACHER_OF`, `ADDRESSED_TO` (speaker → listener), `SERVES`, `MEMBER_OF`;
+   for the Devī and the gods: `MANIFESTS_AS`, `EMERGES_FROM` (Kālī from Ambikā's brow; the Devī from the gods'
+   tejas), `SHAKTI_OF` (Brāhmī → Brahmā), `IDENTIFIED_WITH` (the Devī is Mahāmāyā).
+4. **Hymns.** A stuti verse → `PRAISES` (verse → the person or concept praised). Hymn epithets that are names of
+   the praised one go in `new_entities[].aliases`, never as new figures.
+5. **Episodes.** `new:story/<slug>` (`madhu-kaitabha-vadha`, `janaka-aṣṭāvakra-dialogue` …) with `IN_STORY` (verse →
+   story): one claim on the episode's first verse with `to` = its last verse, plus one on each key verse.
+   Events and mechanics exactly as above (§3 of itihasa-v1): births, battles, slayings → `new:event/…` with
+   `PARTICIPATES_IN`; boons, curses, vows with their reified edges and `props.causal`.
+6. **Speakers.** The batch lists the speaker turns found by code. For each **unresolved** turn the verses identify,
+   add `{"raw": "<the speaker line exactly as listed>", "who": "@handle | new:person/<slug>", "conf": 0.9,
+   "why": "…"}` to `speakers[]` (e.g. the narrating ṛṣi is the sage the chapter names). Use the same `new:` slug
+   in every batch (`new:person/medhas`), so batches merge. Unsure → leave it unresolved.
+7. **Verify the pre-tagged mentions.** The hub lexicon matches word forms, not meanings. For every tag that, in
+   that verse, is NOT the figure/idea (`bhīma` "terrible", `kṛṣṇa` "black", `sāgara` as a metaphor for the self,
+   `dakṣa` "skilled", a different figure of the same name), add `{"handle": "@n", "locus": "<corpus>:<path>",
+   "why": "<what the word means here>"}` to `rejects[]`. A correct tag needs nothing.
+
+## Labels and slugs (bridges form on the label)
+
+- **IAST, as the text names it**: proper names in title case (`Mahiṣāsura`, `Caṇḍikā`, `Aṣṭāvakra`); concepts in
+  stem form (`Samādhi`, `Kaivalya`, `Citta`, `Vṛtti`, `Kleśa`, `Avidyā`, `Īśvara`, `Puruṣa`, `Prakṛti`, `Prāṇa`,
+  `Tapas`, `Māyā`, `Śakti`, `Yoga`, `Ātman`, `Sākṣin`).
+- **The batch's "Canon vocabulary" section lists the labels the other Sacred Texts already use.** When this verse
+  names the *same* idea, figure or place, use that label exactly. A *different* figure of a shared name gets a
+  qualified label and slug (`Sugrīva (dūta)` / `sugriva-duta`) and its hub tag is rejected.
+- Slugs: ASCII-folded IAST (`samadhi`, `ishvara-pranidhana`, `mahishasura`, `chandika`); canonical concept slugs
+  as in itihasa-v1, plus `citta`, `vritti`, `nirodha`, `abhyasa`, `vairagya`, `samadhi`, `kaivalya`, `klesha`,
+  `avidya`, `asmita`, `samyama`, `viveka`, `siddhi`, `pranayama`, `dharana`, `dhyana`, `ishvara`, `sakshin`,
+  `chit`, `mahamaya`. Never invent a name the text does not use; later-tradition names go in `aliases` only if
+  the text uses them.
+
+## Output additions (see `claims.schema.json`)
+
+```json
+{"batch": "dm-001", "prompt_version": "text-v1", "extractor": "claude-code/<agent>",
+ "claims": [...], "new_entities": [...],
+ "speakers": [{"raw": "ṛṣiruvāca", "who": "new:person/medhas", "conf": 0.95, "why": "The sage of 1.x is Medhas."}],
+ "rejects": [{"handle": "@4", "locus": "dm:2.20", "why": "kṛṣṇa here qualifies a weapon: 'black'."}],
+ "proposals": [], "notes": ""}
+```
+
+(Loci and wording in this example are illustrative only.)

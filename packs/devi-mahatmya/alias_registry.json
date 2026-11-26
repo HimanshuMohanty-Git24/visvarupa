@@ -1,0 +1,784 @@
+{
+  "contract": "visvarupa.aliases/1",
+  "entities": [
+    {
+      "aliases": [
+        {
+          "a": "buddhiḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "devi:concept/buddhi",
+      "kind": "concept",
+      "label": "Buddhi"
+    },
+    {
+      "aliases": [
+        {
+          "a": "cittaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "citte",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "devi:concept/chitta",
+      "kind": "concept",
+      "label": "Citta"
+    },
+    {
+      "aliases": [],
+      "id": "devi:concept/daya",
+      "kind": "concept",
+      "label": "Dayā"
+    },
+    {
+      "aliases": [
+        {
+          "a": "dharme",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "devi:concept/dharma",
+      "kind": "concept",
+      "label": "Dharma"
+    },
+    {
+      "aliases": [
+        {
+          "a": "jñānaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "devi:concept/jnana",
+      "kind": "concept",
+      "label": "Jñāna"
+    },
+    {
+      "aliases": [
+        {
+          "a": "kāmān",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "devi:concept/kama",
+      "kind": "concept",
+      "label": "Kāma"
+    },
+    {
+      "aliases": [
+        {
+          "a": "layam",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "devi:concept/laya",
+      "kind": "concept",
+      "label": "Laya"
+    },
+    {
+      "aliases": [
+        {
+          "a": "lobhāt",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "devi:concept/lobha",
+      "kind": "concept",
+      "label": "Lobha"
+    },
+    {
+      "aliases": [
+        {
+          "a": "mamatvaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "devi:concept/mamatva",
+      "kind": "concept",
+      "label": "Mamatva"
+    },
+    {
+      "aliases": [
+        {
+          "a": "manasaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "devi:concept/manas",
+      "kind": "concept",
+      "label": "Manas"
+    },
+    {
+      "aliases": [],
+      "id": "devi:concept/maya",
+      "kind": "concept",
+      "label": "Māyā"
+    },
+    {
+      "aliases": [
+        {
+          "a": "mohāya",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "devi:concept/moha",
+      "kind": "concept",
+      "label": "Moha"
+    },
+    {
+      "aliases": [
+        {
+          "a": "muktaye",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "devi:concept/moksha",
+      "kind": "concept",
+      "label": "Mokṣa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "narakāya",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "devi:concept/naraka",
+      "kind": "concept",
+      "label": "Naraka"
+    },
+    {
+      "aliases": [
+        {
+          "a": "nidrāṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "devi:concept/nidra",
+      "kind": "concept",
+      "label": "Nidrā"
+    },
+    {
+      "aliases": [
+        {
+          "a": "pāpam",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "pāpebhyo",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "devi:concept/papa",
+      "kind": "concept",
+      "label": "Pāpa"
+    },
+    {
+      "aliases": [],
+      "id": "devi:concept/pashu",
+      "kind": "concept",
+      "label": "Paśu"
+    },
+    {
+      "aliases": [
+        {
+          "a": "prāṇān",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "devi:concept/prana",
+      "kind": "concept",
+      "label": "Prāṇa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "pṛthivyāṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "devi:concept/prithivi",
+      "kind": "concept",
+      "label": "Pṛthivī"
+    },
+    {
+      "aliases": [
+        {
+          "a": "śakte",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śaktiḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śaktiṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "devi:concept/shakti",
+      "kind": "concept",
+      "label": "Śakti"
+    },
+    {
+      "aliases": [
+        {
+          "a": "śāntiḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "devi:concept/shanti",
+      "kind": "concept",
+      "label": "Śānti"
+    },
+    {
+      "aliases": [
+        {
+          "a": "śaraṇaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "devi:concept/sharana",
+      "kind": "concept",
+      "label": "Śaraṇa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "śāstreṣu",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "devi:concept/shastra",
+      "kind": "concept",
+      "label": "Śāstra"
+    },
+    {
+      "aliases": [
+        {
+          "a": "svapnaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "devi:concept/svapna",
+      "kind": "concept",
+      "label": "Svapna"
+    },
+    {
+      "aliases": [
+        {
+          "a": "svarūpeṇa",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "devi:concept/svarupa",
+      "kind": "concept",
+      "label": "Svarūpa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "tejasaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "tejasā",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "devi:concept/tejas",
+      "kind": "concept",
+      "label": "Tejas"
+    },
+    {
+      "aliases": [],
+      "id": "devi:concept/varta",
+      "kind": "concept",
+      "label": "Vārtā"
+    },
+    {
+      "aliases": [
+        {
+          "a": "vidyāḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "devi:concept/vidya",
+      "kind": "concept",
+      "label": "Vidyā"
+    },
+    {
+      "aliases": [
+        {
+          "a": "vijñānaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "devi:concept/vijnana",
+      "kind": "concept",
+      "label": "Vijñāna"
+    },
+    {
+      "aliases": [
+        {
+          "a": "viṣaye",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "devi:concept/vishaya",
+      "kind": "concept",
+      "label": "Viṣaya"
+    },
+    {
+      "aliases": [
+        {
+          "a": "devāḥ",
+          "lang": "sa",
+          "note": "speaker line ‘devā ūcuḥ’, resolved by agent:claude-code/opus-dm-004-005/text-v1 in dm-004",
+          "scope": "dm:4.1..dm:4.38",
+          "t": "speaker"
+        },
+        {
+          "a": "devāḥ",
+          "lang": "sa",
+          "note": "speaker line ‘devā ūcuḥ’, resolved by agent:claude-code/opus-dm-004-005/text-v1 in dm-005",
+          "scope": "dm:5.1..dm:5.79",
+          "t": "speaker"
+        },
+        {
+          "a": "devāḥ",
+          "lang": "sa",
+          "note": "speaker line ‘devā ūcuḥ’, resolved by agent:claude-code/opus-5.5-dm-011/text-v1 in dm-011",
+          "scope": "dm:11.1..dm:11.51",
+          "t": "speaker"
+        }
+      ],
+      "id": "devi:group/devas",
+      "kind": "group",
+      "label": "devāḥ"
+    },
+    {
+      "aliases": [
+        {
+          "a": "brahmā",
+          "lang": "sa",
+          "note": "speaker line ‘brahmovāca’, resolved by agent:claude-code/claude-opus-5-5:dm-a/text-v1 in dm-001",
+          "scope": "dm:1.1..dm:1.78",
+          "t": "speaker"
+        }
+      ],
+      "id": "devi:person/brahma",
+      "kind": "person",
+      "label": "brahmā"
+    },
+    {
+      "aliases": [
+        {
+          "a": "devī",
+          "lang": "sa",
+          "note": "speaker line ‘devyuvāca’, resolved by agent:claude-code/opus-dm-002-003/text-v1 in dm-003",
+          "scope": "dm:3.1..dm:3.44",
+          "t": "speaker"
+        },
+        {
+          "a": "devī",
+          "lang": "sa",
+          "note": "speaker line ‘devyuvāca’, resolved by agent:claude-code/opus-dm-004-005/text-v1 in dm-004",
+          "scope": "dm:4.1..dm:4.38",
+          "t": "speaker"
+        },
+        {
+          "a": "devī",
+          "lang": "sa",
+          "note": "speaker line ‘devyuvāca’, resolved by agent:claude-code/opus-dm-004-005/text-v1 in dm-005",
+          "scope": "dm:5.1..dm:5.79",
+          "t": "speaker"
+        },
+        {
+          "a": "devī",
+          "lang": "sa",
+          "note": "speaker line ‘śrīdevyuvāca’, resolved by agent:claude-code/opus-5.5-dm-06-08/text-v1 in dm-006",
+          "scope": "dm:6.1..dm:6.20",
+          "t": "speaker"
+        },
+        {
+          "a": "devī",
+          "lang": "sa",
+          "note": "speaker line ‘śrīdevyuvāca’, resolved by agent:claude-code/opus-5.5-dm-06-08/text-v1 in dm-007",
+          "scope": "dm:7.1..dm:7.26",
+          "t": "speaker"
+        },
+        {
+          "a": "devī",
+          "lang": "sa",
+          "note": "speaker line ‘śrīdevyuvāca’, resolved by agent:claude-code/opus-5.5-dm-ch9-10/text-v1 in dm-010",
+          "scope": "dm:10.1..dm:10.27",
+          "t": "speaker"
+        },
+        {
+          "a": "devī",
+          "lang": "sa",
+          "note": "speaker line ‘śrīdevyuvāca’, resolved by agent:claude-code/opus-5.5-dm-011/text-v1 in dm-011",
+          "scope": "dm:11.1..dm:11.51",
+          "t": "speaker"
+        },
+        {
+          "a": "devī",
+          "lang": "sa",
+          "note": "speaker line ‘devyuvāca’, resolved by agent:claude-code/opus-5.5-dm-012/text-v1 in dm-012",
+          "scope": "dm:12.1..dm:12.38",
+          "t": "speaker"
+        },
+        {
+          "a": "devī",
+          "lang": "sa",
+          "note": "speaker line ‘śrīdevyuvāca’, resolved by agent:claude-code/opus-5.5-dm-013/text-v1 in dm-013",
+          "scope": "dm:13.1..dm:13.17",
+          "t": "speaker"
+        }
+      ],
+      "id": "devi:person/devi",
+      "kind": "person",
+      "label": "devī"
+    },
+    {
+      "aliases": [],
+      "id": "devi:person/maheshvari",
+      "kind": "person",
+      "label": "Māheśvarī"
+    },
+    {
+      "aliases": [
+        {
+          "a": "mārkaṇḍeya",
+          "lang": "sa",
+          "note": "speaker line ‘mārkaṇḍeya uvāca’, resolved by agent:claude-code/claude-opus-5-5:dm-a/text-v1 in dm-001",
+          "scope": "dm:1.1..dm:1.78",
+          "t": "speaker"
+        },
+        {
+          "a": "mārkaṇḍeya",
+          "lang": "sa",
+          "note": "speaker line ‘mārkaṇḍeya uvāca’, resolved by agent:claude-code/opus-5.5-dm-013/text-v1 in dm-013",
+          "scope": "dm:13.1..dm:13.17",
+          "t": "speaker"
+        }
+      ],
+      "id": "devi:person/markandeya",
+      "kind": "person",
+      "label": "mārkaṇḍeya"
+    },
+    {
+      "aliases": [
+        {
+          "a": "ṛṣi",
+          "lang": "sa",
+          "note": "speaker line ‘ṛṣiruvāca’, resolved by agent:claude-code/claude-opus-5-5:dm-a/text-v1 in dm-001",
+          "scope": "dm:1.1..dm:1.78",
+          "t": "speaker"
+        },
+        {
+          "a": "ṛṣi",
+          "lang": "sa",
+          "note": "speaker line ‘ṛṣiruvāca’, resolved by agent:claude-code/opus-dm-002-003/text-v1 in dm-002",
+          "scope": "dm:2.1..dm:2.70",
+          "t": "speaker"
+        },
+        {
+          "a": "ṛṣi",
+          "lang": "sa",
+          "note": "speaker line ‘ṛṣiruvāca’, resolved by agent:claude-code/opus-dm-002-003/text-v1 in dm-003",
+          "scope": "dm:3.1..dm:3.44",
+          "t": "speaker"
+        },
+        {
+          "a": "ṛṣi",
+          "lang": "sa",
+          "note": "speaker line ‘ṛṣiruvāca’, resolved by agent:claude-code/opus-dm-004-005/text-v1 in dm-004",
+          "scope": "dm:4.1..dm:4.38",
+          "t": "speaker"
+        },
+        {
+          "a": "ṛṣī",
+          "lang": "sa",
+          "note": "speaker line ‘ṛṣīruvāca’, resolved by agent:claude-code/opus-dm-004-005/text-v1 in dm-004",
+          "scope": "dm:4.1..dm:4.38",
+          "t": "speaker"
+        },
+        {
+          "a": "ṛṣi",
+          "lang": "sa",
+          "note": "speaker line ‘ṛṣiruvāca’, resolved by agent:claude-code/opus-dm-004-005/text-v1 in dm-005",
+          "scope": "dm:5.1..dm:5.79",
+          "t": "speaker"
+        },
+        {
+          "a": "ṛṣi",
+          "lang": "sa",
+          "note": "speaker line ‘ṛṣiruvāca’, resolved by agent:claude-code/opus-5.5-dm-06-08/text-v1 in dm-006",
+          "scope": "dm:6.1..dm:6.20",
+          "t": "speaker"
+        },
+        {
+          "a": "ṛṣi",
+          "lang": "sa",
+          "note": "speaker line ‘ṛṣiruvāca’, resolved by agent:claude-code/opus-5.5-dm-06-08/text-v1 in dm-007",
+          "scope": "dm:7.1..dm:7.26",
+          "t": "speaker"
+        },
+        {
+          "a": "ṛṣi",
+          "lang": "sa",
+          "note": "speaker line ‘ṛṣiruvāca’, resolved by agent:claude-code/opus-5.5-dm-06-08/text-v1 in dm-008",
+          "scope": "dm:8.1..dm:8.61",
+          "t": "speaker"
+        },
+        {
+          "a": "ṛṣi",
+          "lang": "sa",
+          "note": "speaker line ‘ṛṣiruvāca’, resolved by agent:claude-code/opus-5.5-dm-ch9-10/text-v1 in dm-009",
+          "scope": "dm:9.1..dm:9.39",
+          "t": "speaker"
+        },
+        {
+          "a": "ṛṣi",
+          "lang": "sa",
+          "note": "speaker line ‘ṛṣiruvāca’, resolved by agent:claude-code/opus-5.5-dm-ch9-10/text-v1 in dm-010",
+          "scope": "dm:10.1..dm:10.27",
+          "t": "speaker"
+        },
+        {
+          "a": "ṛṣi",
+          "lang": "sa",
+          "note": "speaker line ‘ṛṣiruvāca’, resolved by agent:claude-code/opus-5.5-dm-011/text-v1 in dm-011",
+          "scope": "dm:11.1..dm:11.51",
+          "t": "speaker"
+        },
+        {
+          "a": "ṛṣi",
+          "lang": "sa",
+          "note": "speaker line ‘ṛṣiruvāca’, resolved by agent:claude-code/opus-5.5-dm-012/text-v1 in dm-012",
+          "scope": "dm:12.1..dm:12.38",
+          "t": "speaker"
+        },
+        {
+          "a": "ṛṣi",
+          "lang": "sa",
+          "note": "speaker line ‘ṛṣiruvāca’, resolved by agent:claude-code/opus-5.5-dm-013/text-v1 in dm-013",
+          "scope": "dm:13.1..dm:13.17",
+          "t": "speaker"
+        }
+      ],
+      "id": "devi:person/medhas",
+      "kind": "person",
+      "label": "ṛṣi"
+    },
+    {
+      "aliases": [
+        {
+          "a": "pārvatyā",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "devi:person/parvati",
+      "kind": "person",
+      "label": "Pārvatī"
+    },
+    {
+      "aliases": [
+        {
+          "a": "vaiśya",
+          "lang": "sa",
+          "note": "speaker line ‘vaiśya uvāca’, resolved by agent:claude-code/claude-opus-5-5:dm-a/text-v1 in dm-001",
+          "scope": "dm:1.1..dm:1.78",
+          "t": "speaker"
+        }
+      ],
+      "id": "devi:person/samadhi-vaishya",
+      "kind": "person",
+      "label": "vaiśya"
+    },
+    {
+      "aliases": [
+        {
+          "a": "śeṣāḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "devi:person/shesha",
+      "kind": "person",
+      "label": "Śeṣa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "śivaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śive",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śivā",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "devi:person/shiva",
+      "kind": "person",
+      "label": "Śiva"
+    },
+    {
+      "aliases": [
+        {
+          "a": "śumbha",
+          "lang": "sa",
+          "note": "speaker line ‘śumbha uvāca’, resolved by agent:claude-code/opus-dm-004-005/text-v1 in dm-005",
+          "scope": "dm:5.1..dm:5.79",
+          "t": "speaker"
+        }
+      ],
+      "id": "devi:person/shumbha",
+      "kind": "person",
+      "label": "śumbha"
+    },
+    {
+      "aliases": [
+        {
+          "a": "dūta",
+          "lang": "sa",
+          "note": "speaker line ‘dūta uvāca’, resolved by agent:claude-code/opus-dm-004-005/text-v1 in dm-005",
+          "scope": "dm:5.1..dm:5.79",
+          "t": "speaker"
+        }
+      ],
+      "id": "devi:person/sugriva-duta",
+      "kind": "person",
+      "label": "dūta"
+    },
+    {
+      "aliases": [
+        {
+          "a": "rājā",
+          "lang": "sa",
+          "note": "speaker line ‘rājovāca’, resolved by agent:claude-code/claude-opus-5-5:dm-a/text-v1 in dm-001",
+          "scope": "dm:1.1..dm:1.78",
+          "t": "speaker"
+        },
+        {
+          "a": "rājā",
+          "lang": "sa",
+          "note": "speaker line ‘rājovāca’, resolved by agent:claude-code/opus-5.5-dm-ch9-10/text-v1 in dm-009",
+          "scope": "dm:9.1..dm:9.39",
+          "t": "speaker"
+        }
+      ],
+      "id": "devi:person/suratha",
+      "kind": "person",
+      "label": "rājā"
+    },
+    {
+      "aliases": [
+        {
+          "a": "viṣṇoḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "viṣṇuḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "bhagavān",
+          "lang": "sa",
+          "note": "speaker line ‘bhagavānuvāca’, resolved by agent:claude-code/claude-opus-5-5:dm-a/text-v1 in dm-001",
+          "scope": "dm:1.1..dm:1.78",
+          "t": "speaker"
+        }
+      ],
+      "id": "devi:person/vishnu",
+      "kind": "person",
+      "label": "Viṣṇu"
+    },
+    {
+      "aliases": [
+        {
+          "a": "viśvakarmā",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "devi:person/vishvakarman",
+      "kind": "person",
+      "label": "Viśvakarman"
+    },
+    {
+      "aliases": [
+        {
+          "a": "himavantaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "himavān",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "devi:place/himavat",
+      "kind": "place",
+      "label": "Himavat"
+    },
+    {
+      "aliases": [
+        {
+          "a": "pātālaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "devi:place/patala",
+      "kind": "place",
+      "label": "Pātāla"
+    }
+  ]
+}

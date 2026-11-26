@@ -1,0 +1,31 @@
+{
+  "books": {},
+  "corpus": "ys",
+  "levels": [
+    "pada",
+    "sutra"
+  ],
+  "sections": [],
+  "units": [
+    {
+      "n": 51,
+      "name": "Samādhipāda",
+      "path": "1"
+    },
+    {
+      "n": 55,
+      "name": "Sādhanapāda",
+      "path": "2"
+    },
+    {
+      "n": 55,
+      "name": "Vibhūtipāda",
+      "path": "3"
+    },
+    {
+      "n": 34,
+      "name": "Kaivalyapāda",
+      "path": "4"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "count": 1,
+  "items": [
+    {
+      "locus": "ys:2.4",
+      "node": "yoga:concept/kshetra",
+      "run": "ys-002",
+      "why": "kṣetra here is a metaphor: avidyā is the breeding-ground (soil) of the other kleśas, not the Kṣetra (field/body, or holy land) idea of the hub."
+    }
+  ],
+  "note": "hub tags rejected by an extraction agent (explicit choice in a batch); new-text --refresh and promote honour this list"
+}

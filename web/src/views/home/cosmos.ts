@@ -1,6 +1,6 @@
 // The home mini-cosmos: a hand-projected 3D star field on a plain 2D canvas (no WebGL, no library).
 //
-//   • six clusters, one per Sacred Text, on a tilted ring; each is a small two-armed disc whose radius and star count
+//   • one cluster per Sacred Text on a tilted ring (ring order, as in the atlas and the 3D Cosmos); each is a small two-armed disc whose radius and star count
 //     are √-scaled by that text's entity count (index.json → packs[].counts.entities)
 //   • a golden core at the centre, sized by the hubs the texts share (index.json → bridges.hubs_multi_pack)
 //   • gilt arcs between clusters, weighted by bridges.shared_hubs_by_pair + bridges.textual_by_pair, pulsing softly
@@ -10,7 +10,7 @@
 // sprites rendered once to offscreen canvases; everything is additive ("lighter"), so no depth sort is needed.
 // The React wrapper (MiniCosmos.tsx) owns the lifecycle: it pauses when off-screen or hidden and draws a single
 // static frame under reduced motion.
-import { fold, PACK_ORDER } from "../../lib/format";
+import { fold, ringPacks } from "../../lib/format";
 import type { PackIndexEntry, SiteIndex } from "../../lib/types";
 import { shortTitle } from "./words";
 
@@ -102,8 +102,7 @@ export function compactTitle(p: PackIndexEntry): string {
 }
 
 function buildScene(idx: SiteIndex, colors: Map<string, RGB>, gold: RGB, budget: number): Scene {
-  const packs = PACK_ORDER.map((s) => idx.packs.find((p) => p.slug === s)).filter((p): p is PackIndexEntry => !!p);
-  for (const p of idx.packs) if (!packs.includes(p)) packs.push(p);
+  const packs: PackIndexEntry[] = ringPacks(idx.packs);
   const nmax = Math.max(1, ...packs.map((p) => p.counts.entities));
   const sq = packs.map((p) => Math.sqrt(Math.max(1, p.counts.entities)));
   const sqSum = sq.reduce((a, b) => a + b, 0) || 1;

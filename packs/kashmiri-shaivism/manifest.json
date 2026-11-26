@@ -217,7 +217,9 @@
     "default_view": "focus",
     "featured": [
       "trika:concept/spanda"
-    ]
+    ],
+    "order": 6,
+    "plate": "plate-trika"
   },
   "version": "0.1.0"
 }

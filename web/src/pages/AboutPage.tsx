@@ -21,7 +21,6 @@ interface Photo {
   wide?: boolean;
 }
 const PORTRAIT: Photo = { key: "portrait-main", alt: "Himanshu Mohanty before the temple spires, smiling, in a blue shirt", pos: "55% 0%" };
-const GRATITUDE: Photo = { key: "pilgrimage-shivalinga", alt: "Hands folded in prayer before a Śivaliṅga lit with oil lamps", pos: "62% 30%" };
 const PATH: Photo[] = [
   { key: "pilgrimage-saffron", alt: "In a saffron shawl, hands folded, inside a temple hall", pos: "50% 12%" },
   { key: "pilgrimage-hanuman", alt: "Standing before a towering statue of Hanumān", pos: "50% 0%" },
@@ -30,7 +29,7 @@ const PATH: Photo[] = [
   { key: "pilgrimage-nandi", alt: "Thumbs up beside a statue of Nandī", pos: "50% 55%" },
 ];
 /** every photo on the page, in lightbox order */
-const ALL: Photo[] = [PORTRAIT, GRATITUDE, ...PATH];
+const ALL: Photo[] = [PORTRAIT, ...PATH];
 
 const dims = (key: string) => ASSET_DIMS[`about/${key}`] ?? [1200, 1200];
 
@@ -106,7 +105,6 @@ export default function AboutPage() {
           </blockquote>
           <p className="ab-sign">{CREATOR.name}</p>
         </div>
-        <Frame p={GRATITUDE} className="ab-grat-img" sizes="(max-width: 900px) 92vw, 440px" onOpen={() => show(GRATITUDE.key)} />
       </Reveal>
 
       {/* 3 · moments along the path */}

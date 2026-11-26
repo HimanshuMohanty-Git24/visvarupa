@@ -6,7 +6,7 @@
 
 **The cosmic form of Indian knowledge**
 
-An open-source knowledge graph of six Sacred Texts. Every connection cites the Sanskrit verse it comes from.
+An open-source knowledge graph of nine Sacred Texts, open to the next. Every connection cites the Sanskrit verse it comes from.
 
 [![Code licence: MIT](https://img.shields.io/badge/code-MIT-c9a45c?style=flat-square)](LICENSE)
 [![Data licence: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-c9a45c?style=flat-square)](DATA_LICENSE.md)
@@ -30,22 +30,25 @@ An open-source knowledge graph of six Sacred Texts. Every connection cites the S
 
 ## Overview
 
-Viśvarūpa brings six Sacred Texts into one federated graph:
+Viśvarūpa brings nine Sacred Texts into one federated graph:
 
-- the Mahābhārata
-- the Vālmīki Rāmāyaṇa
 - the Vedic Saṃhitās
 - the Principal Upaniṣads
 - the Bhagavad Gītā
+- the Mahābhārata
+- the Vālmīki Rāmāyaṇa
 - Kashmir Śaivism (Trika)
+- the Aṣṭāvakra Gītā
+- the Devī Māhātmya
+- Patañjali's Yoga Sūtras
 
-You can read any verse and see who speaks it, to whom, and every figure and idea it names. You can also trace a curse, boon or vow across hundreds of chapters, or find the same idea, such as Māyā, Prāṇa or Dharma, in all six traditions at once.
+You can read any verse and see who speaks it, to whom, and every figure and idea it names. You can also trace a curse, boon or vow across hundreds of chapters, or find the same idea, such as Māyā, Śakti, Prāṇa or Samādhi, across every tradition at once.
 
 What sets it apart is **provenance**. Every edge in the graph names at least one verse address, such as `mbh:5.188.2`. Click it to see the verbatim Sanskrit that supports the claim. Eleven automated gates (G0–G10) reject anything that cannot be traced to its source. That covers invented loci, paraphrased "quotes" and unlicensed text.
 
 | Sacred Texts | Verses indexed | Entities | Cited connections | Cross-text hubs | Verse-to-verse links | Karma chains |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **6** | **137,133** | **4,610** | **167,383** | **245** | **1,154** | **268** |
+| **9** | **138,214** | **5,544** | **171,627** | **361** | **1,150** | **280** |
 
 <sub>Figures are from <code>uv run visvarupa stats packs</code> and the compiled site index, November 2026. The live site computes them from the data on every build.</sub>
 
@@ -53,9 +56,9 @@ What sets it apart is **provenance**. Every edge in the graph names at least one
 
 ### 3D Cosmos: the whole canon at once
 
-All six Sacred Texts appear as galaxies around a golden core of the ideas, figures and places they share. Gold arcs carry each entity to its hub, and ribbons join texts that retell one another. You can orbit, zoom, fly to a single text, or click any star to study it.
+Every Sacred Text appears as a galaxy around a golden core of the ideas, figures and places they share. Gold arcs carry each entity to its hub, and ribbons join texts that retell one another. You can orbit, zoom, fly to a single text, or click any star to study it.
 
-<img src="docs/assets/readme/cosmos-3d.webp" width="100%" alt="The 3D Cosmos: six coloured galaxies (Mahābhārata, Rāmāyaṇa, Vedas, Gītā, Upaniṣads, Trika) around a golden core of shared hubs" />
+<img src="docs/assets/readme/cosmos-3d.webp" width="100%" alt="The 3D Cosmos: nine coloured galaxies, one per Sacred Text, around a golden core of shared hubs" />
 
 ### Study graph: every entity of a text, every edge cited
 
@@ -73,11 +76,11 @@ You get Devanāgarī and IAST from fetched sources (never retyped), with speaker
 <tr>
 <td width="50%" valign="top">
 <img src="docs/assets/readme/karma-chain.webp" alt="Karma Chain tracer: Bhīṣma's rejection of Ambā through to the death of Śikhaṇḍin, six hops, each citing a verse" />
-<p><b>Karma Chains</b>: 268 chains of curses, boons, vows and dharma conflicts, traced hop by hop from cause to consequence. Each hop cites a verse and quotes the Sanskrit. Explicit and implied causation are marked apart.</p>
+<p><b>Karma Chains</b>: 280 chains of curses, boons, vows and dharma conflicts, traced hop by hop from cause to consequence. Each hop cites a verse and quotes the Sanskrit. Explicit and implied causation are marked apart.</p>
 </td>
 <td width="50%" valign="top">
-<img src="docs/assets/readme/cross-text-hub.webp" alt="The canon map with the Māyā hub selected, linking a verse in each of the six Sacred Texts" />
-<p><b>Cross-text hubs</b>: 245 shared ideas, figures and places, from Ātman and Dharma to Gaṅgā and Kurukṣetra, each linked to the exact verse in each text. Identities across texts stay in review until they are verified.</p>
+<img src="docs/assets/readme/cross-text-hub.webp" alt="The canon map with the Māyā hub selected, linking a verse in each of the eight Sacred Texts that name it" />
+<p><b>Cross-text hubs</b>: 361 shared ideas, figures and places, from Ātman and Dharma to Gaṅgā and Kurukṣetra, each linked to the exact verse in each text. Identities across texts stay in review until they are verified.</p>
 </td>
 </tr>
 <tr>
@@ -109,22 +112,25 @@ The design is responsive from 390 px phones to wide desktops. It has ink (dark) 
 | Principle | What it means in practice |
 | --- | --- |
 | **Provenance or it doesn't ship** | Every stored edge names ≥ 1 verse in the corpus spine (gate G5). Quotes are verbatim (G6). Loci are never invented or approximated. |
-| **Authentic Indian sources** | Sanskrit primary texts. English only from Indian public-domain translators: K. M. Ganguli and M. N. Dutt. Western translations are rejected by gate G10. |
+| **Authentic Indian sources** | Sanskrit primary texts. English only from Indian public-domain translators: K. M. Ganguli, M. N. Dutt and Swami Vivekananda. Western translations are rejected by gate G10. |
 | **Never retype scripture** | Sanskrit, IAST and Devanāgarī come from fetched sources through deterministic transliteration. |
 | **Licences are data** | Every source records `licence`, `sha256` and `redistribute`. Text that may not be redistributed is cited by address and short quotation only. |
 | **Deterministic first** | Code produces structure, speakers, mentions, alignments, parallels and hubs, using no language model. A model is used only through gated, resumable workqueues run *inside* a contributor's own coding agent. The pipeline has no API keys. |
 | **Ambiguity is never silently merged** | Shared names stay flagged `ambiguous`. Uncertain claims go to `review`, not into the graph as fact. |
 
-## The six Sacred Texts
+## The Sacred Texts
 
 | Sacred Text | Pack | Verses | Entities | Cited edges | Sanskrit source | English |
 | --- | :---: | ---: | ---: | ---: | --- | --- |
 | Mahābhārata | `mbh` | 73,816 | 1,750 | 68,344 | BORI Critical Edition (local only; packs ship loci and short quotes) | K. M. Ganguli, M. N. Dutt |
-| Vālmīki Rāmāyaṇa | `ram` | 42,222 | 463 | 12,082 | IIT Kanpur vulgate (local only); Baroda CE via the Digital Corpus of Sanskrit (CC BY 4.0, shipped) | M. N. Dutt |
+| Vālmīki Rāmāyaṇa | `ram` | 42,222 | 464 | 12,083 | IIT Kanpur vulgate (local only); Baroda CE via the Digital Corpus of Sanskrit (CC BY 4.0, shipped) | M. N. Dutt |
 | Vedic Saṃhitās | `veda` | 18,366 | 1,833 | 80,923 | Ṛgveda (Aufrecht), Atharvaveda (Śaunaka), Śukla Yajurveda (Mādhyandina), with the Anukramaṇīs | n/a |
-| Bhagavad Gītā | `gita` | 701 | 156 | 3,902 | The Gita Initiative (Unlicense) | n/a (Ganguli at Mbh 6.23–40) |
-| Principal Upaniṣads | `upan` | 1,706 | 161 | 1,367 | upanishads.org.in, Sanskrit Wikisource | n/a |
+| Bhagavad Gītā | `gita` | 701 | 157 | 3,907 | The Gita Initiative (Unlicense) | n/a (Ganguli at Mbh 6.23–40) |
+| Principal Upaniṣads | `upan` | 1,706 | 163 | 1,379 | upanishads.org.in, Sanskrit Wikisource | n/a |
 | Kashmir Śaivism (Trika) | `trika` | 322 | 247 | 765 | Śiva Sūtras, Spanda Kārikās, Pratyabhijñāhṛdayam, Vijñāna Bhairava, Bhairava Stava | n/a |
+| Aṣṭāvakra Gītā | `ashta` | 298 | 220 | 1,538 | Sanskrit Wikisource (CC BY-SA 4.0 transcription, shipped) | n/a |
+| Devī Māhātmya | `devi` | 588 | 408 | 1,892 | Mārkaṇḍeya Purāṇa 81–93, Sanskrit Wikisource (shipped; Purāṇa verse numbering) | n/a |
+| Patañjali's Yoga Sūtras | `yoga` | 195 | 302 | 796 | Sanskrit Wikisource (shipped) | Swami Vivekananda, *Rāja Yoga* (1896) |
 
 Each pack's `manifest.json → sources[]` records the full licence, checksum and redistribution flag of every source.
 
@@ -264,9 +270,9 @@ The [skill](skills/add-sacred-text/SKILL.md) runs `visvarupa new-text`. That com
 
 | Layer | Status |
 | --- | --- |
-| 1 · Canonical verse spine | ✅ Complete for all six texts |
-| 2 · Entities, mentions and cross-text atlas | ✅ Complete: 245 multi-text hubs, 1,154 verse-to-verse links |
-| 3 · Deep causal reading | 🟡 Every book covered (18 of 18 parvans, 7 of 7 kāṇḍas). 99 of 2,691 epic chapters deep-read so far, and the rest are open to contributors. |
+| 1 · Canonical verse spine | ✅ Complete for all nine texts |
+| 2 · Entities, mentions and cross-text atlas | ✅ Complete: 361 multi-text hubs, 1,150 textual links |
+| 3 · Deep causal reading | 🟡 Every book covered (18 of 18 parvans, 7 of 7 kāṇḍas). 99 of 2,691 epic chapters deep-read so far, and the rest are open to contributors. The Aṣṭāvakra Gītā, Devī Māhātmya and Yoga Sūtras are read completely: every verse is cited. |
 
 ## Deploy
 

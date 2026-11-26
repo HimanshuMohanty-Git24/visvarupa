@@ -90,7 +90,9 @@
     "default_view": "overview",
     "featured": [
       "mbh:person/bhishma"
-    ]
+    ],
+    "order": 4,
+    "plate": "plate-mahabharata"
   },
   "version": "0.1.0"
 }

@@ -1,0 +1,76 @@
+{
+  "books": {},
+  "corpus": "dm",
+  "levels": [
+    "adhyaya",
+    "shloka"
+  ],
+  "sections": [],
+  "units": [
+    {
+      "n": 78,
+      "name": "Madhukaiṭabhavadha · source ch. 81",
+      "path": "1"
+    },
+    {
+      "n": 70,
+      "name": "Mahiṣāsurasainyavadha · source ch. 82",
+      "path": "2"
+    },
+    {
+      "n": 44,
+      "name": "Mahiṣāsuravadha · source ch. 83",
+      "path": "3"
+    },
+    {
+      "n": 38,
+      "name": "source ch. 84",
+      "path": "4"
+    },
+    {
+      "n": 79,
+      "name": "source ch. 85",
+      "path": "5"
+    },
+    {
+      "n": 20,
+      "name": "Dhūmralocanavadha · source ch. 86",
+      "path": "6"
+    },
+    {
+      "n": 26,
+      "name": "Caṇḍamuṇḍavadha · source ch. 87",
+      "path": "7"
+    },
+    {
+      "n": 61,
+      "name": "Raktabījavadha · source ch. 88",
+      "path": "8"
+    },
+    {
+      "n": 39,
+      "name": "Niśumbhavadha · source ch. 89",
+      "path": "9"
+    },
+    {
+      "n": 27,
+      "name": "Śumbhavadha · source ch. 90",
+      "path": "10"
+    },
+    {
+      "n": 51,
+      "name": "Stuti · source ch. 91",
+      "path": "11"
+    },
+    {
+      "n": 38,
+      "name": "Devīvākya · source ch. 92",
+      "path": "12"
+    },
+    {
+      "n": 17,
+      "name": "Varapradāna · source ch. 93",
+      "path": "13"
+    }
+  ]
+}

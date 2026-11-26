@@ -103,7 +103,12 @@
 
 .obs-stage.is-mid .obs-top { grid-template-columns: minmax(0, 1fr) auto; }
 .obs-stage.is-mid .obs-hud-tr { grid-column: 2; }
-.obs-stage.is-mid .obs-galaxybar { grid-column: 1 / -1; grid-row: 2; }
+.obs-stage.is-mid .obs-galaxybar {
+  grid-column: 1 / -1; grid-row: 2; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none;
+  scroll-snap-type: x proximity; /* one button per Sacred Text: scrolls smoothly when they outgrow the stage */
+}
+.obs-stage.is-mid .obs-galaxybar::-webkit-scrollbar { display: none; }
+.obs-stage.is-mid .obs-galaxybar button { scroll-snap-align: center; }
 
 .obs-stage.is-compact .obs-top { top: 10px; left: 10px; right: 10px; grid-template-columns: minmax(0, 1fr); gap: 10px; }
 .obs-stage.is-compact .obs-galaxybar {

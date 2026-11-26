@@ -44,7 +44,31 @@ function refreshIndex(): Promise<SiteIndex> {
 }
 
 // ---------------------------------------------------------------- site-level
-export const loadIndex = () => getJSON<SiteIndex>("index.json");
+let indexP: Promise<SiteIndex> | null = null;
+/** index.json. On first load every pack's presentation is registered from the data itself – its accent as the
+ *  `--pk-<slug>` colour (when the stylesheet has none) and its plate – so a contributor's new Sacred Text is
+ *  coloured, ordered and illustrated everywhere without touching the app. */
+export const loadIndex = () => (indexP ??= getJSON<SiteIndex>("index.json").then((idx) => {
+  registerPacks(idx.packs);
+  return idx;
+}));
+
+function registerPacks(ps: PackIndexEntry[]): void {
+  for (const p of ps) if (p.plate) PACK_PLATES.set(p.slug, p.plate);
+  if (typeof document === "undefined") return;
+  const root = document.documentElement;
+  const css = getComputedStyle(root);
+  const missing = ps.filter((p) => p.accent && !css.getPropertyValue(`--pk-${p.slug}`).trim());
+  if (!missing.length) return;
+  const rule = (pick: (p: PackIndexEntry) => string | undefined) =>
+    missing.map((p) => `--pk-${p.slug}: ${pick(p) ?? p.accent};`).join(" ");
+  const style = document.createElement("style");
+  style.dataset.packAccents = "";
+  style.textContent = `:root { ${rule((p) => p.accent)} } [data-theme="light"] { ${rule((p) => p.accent_light)} }`;
+  document.head.appendChild(style);
+}
+/** pack slug → plate asset name, filled from index.json (see Asset.tsx plateOf) */
+export const PACK_PLATES = new Map<string, string>();
 export const loadComparator = () => getJSON<Comparator>("comparator.json");
 export const loadCoverage = () => getJSON<GlobalCoverage>("coverage.json");
 export const loadHubs = () => getJSON<Hub[]>("bridges/hubs.json");

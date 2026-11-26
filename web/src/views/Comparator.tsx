@@ -1,7 +1,7 @@
 // Maryādā & Dharma-saṅkaṭa — the Rāmāyaṇa / Mahābhārata comparator.
 // Editorial banner, two large zoomable persons graphs side by side (shared GraphCanvas, precomputed fullgraph
 // positions), paired metric bars with data-derived annotations, ranked brokers/hubs, communities (medians over
-// Louvain seeds, with ranges) and a six-pack context table. Every number on this page is read from comparator.json /
+// Louvain seeds, with ranges) and a context table of every pack. Every number on this page is read from comparator.json /
 // fullgraph.json.
 import { useEffect, useState, type CSSProperties, type ReactNode } from "react";
 import { EntityChip, Loading, SectionHead } from "../components/Bits";

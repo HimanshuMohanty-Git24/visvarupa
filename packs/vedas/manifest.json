@@ -181,7 +181,9 @@
       "veda:person/indra",
       "veda:person/agni",
       "veda:person/soma"
-    ]
+    ],
+    "order": 1,
+    "plate": "plate-vedas"
   },
   "version": "0.1.0"
 }

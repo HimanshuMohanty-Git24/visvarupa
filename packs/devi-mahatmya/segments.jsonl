@@ -1,0 +1,64 @@
+{"corpus":"dm","from":"dm:1.1","id":"seg:devi:1.1","speaker":"devi:person/markandeya","speaker_raw":"mārkaṇḍeya uvāca","to":"dm:1.17"}
+{"corpus":"dm","from":"dm:1.18","id":"seg:devi:1.18","speaker":"devi:person/samadhi-vaishya","speaker_raw":"vaiśya uvāca","to":"dm:1.21"}
+{"corpus":"dm","from":"dm:1.22","id":"seg:devi:1.22","speaker":"devi:person/suratha","speaker_raw":"rājovāca","to":"dm:1.22"}
+{"corpus":"dm","from":"dm:1.23","id":"seg:devi:1.23","speaker":"devi:person/samadhi-vaishya","speaker_raw":"vaiśya uvāca","to":"dm:1.26"}
+{"corpus":"dm","from":"dm:1.27","id":"seg:devi:1.27","speaker":"devi:person/markandeya","speaker_raw":"mārkaṇḍeya uvāca","to":"dm:1.28"}
+{"corpus":"dm","from":"dm:1.29","id":"seg:devi:1.29","speaker":"devi:person/suratha","speaker_raw":"rājauvāca","to":"dm:1.33"}
+{"corpus":"dm","from":"dm:1.34","id":"seg:devi:1.34","speaker":"devi:person/medhas","speaker_raw":"ṛṣiruvāca","to":"dm:1.44"}
+{"corpus":"dm","from":"dm:1.45","id":"seg:devi:1.45","speaker":"devi:person/suratha","speaker_raw":"rājovāca","to":"dm:1.46"}
+{"corpus":"dm","from":"dm:1.47","id":"seg:devi:1.47","speaker":"devi:person/medhas","speaker_raw":"ṛṣiruvāca","to":"dm:1.52"}
+{"corpus":"dm","from":"dm:1.53","id":"seg:devi:1.53","speaker":"devi:person/brahma","speaker_raw":"brahmovāca","to":"dm:1.67"}
+{"corpus":"dm","from":"dm:1.68","id":"seg:devi:1.68","speaker":"devi:person/medhas","speaker_raw":"ṛṣiruvāca","to":"dm:1.73"}
+{"corpus":"dm","from":"dm:1.74","id":"seg:devi:1.74","speaker":"devi:person/vishnu","speaker_raw":"bhagavānuvāca","to":"dm:1.74"}
+{"corpus":"dm","from":"dm:1.75","id":"seg:devi:1.75","speaker":"devi:person/medhas","speaker_raw":"ṛṣiruvāca","to":"dm:1.76"}
+{"corpus":"dm","from":"dm:1.77","id":"seg:devi:1.77","speaker":"devi:person/medhas","speaker_raw":"ṛṣiruvāca","to":"dm:1.78"}
+{"corpus":"dm","from":"dm:10.1","id":"seg:devi:10.1","speaker":"devi:person/medhas","speaker_raw":"ṛṣiruvāca","to":"dm:10.2"}
+{"corpus":"dm","from":"dm:10.3","id":"seg:devi:10.3","speaker":"devi:person/devi","speaker_raw":"śrīdevyuvāca","to":"dm:10.3"}
+{"corpus":"dm","from":"dm:10.4","id":"seg:devi:10.4","speaker":"devi:person/medhas","speaker_raw":"ṛṣiruvāca","to":"dm:10.4"}
+{"corpus":"dm","from":"dm:10.5","id":"seg:devi:10.5","speaker":"devi:person/devi","speaker_raw":"śrīdevyuvāca","to":"dm:10.5"}
+{"corpus":"dm","from":"dm:10.6","id":"seg:devi:10.6","speaker":"devi:person/medhas","speaker_raw":"ṛṣiruvāca","to":"dm:10.27"}
+{"corpus":"dm","from":"dm:11.1","id":"seg:devi:11.1","speaker":"devi:person/medhas","speaker_raw":"ṛṣiruvāca","to":"dm:11.1"}
+{"corpus":"dm","from":"dm:11.2","id":"seg:devi:11.2","speaker":"devi:group/devas","speaker_raw":"devā ūcuḥ","to":"dm:11.35"}
+{"corpus":"dm","from":"dm:11.36","id":"seg:devi:11.36","speaker":"devi:person/devi","speaker_raw":"śrīdevyuvāca","to":"dm:11.36"}
+{"corpus":"dm","from":"dm:11.37","id":"seg:devi:11.37","speaker":"devi:group/devas","speaker_raw":"devā ūcuḥ","to":"dm:11.37"}
+{"corpus":"dm","from":"dm:11.38","id":"seg:devi:11.38","speaker":"devi:person/devi","speaker_raw":"śrīdevyuvāca","to":"dm:11.51"}
+{"corpus":"dm","from":"dm:12.1","id":"seg:devi:12.1","speaker":"devi:person/devi","speaker_raw":"devyuvāca","to":"dm:12.29"}
+{"corpus":"dm","from":"dm:12.30","id":"seg:devi:12.30","speaker":"devi:person/medhas","speaker_raw":"ṛṣiruvāca","to":"dm:12.38"}
+{"corpus":"dm","from":"dm:13.1","id":"seg:devi:13.1","speaker":"devi:person/medhas","speaker_raw":"ṛṣiruvāca","to":"dm:13.3"}
+{"corpus":"dm","from":"dm:13.10","id":"seg:devi:13.10","speaker":"devi:person/devi","speaker_raw":"śrīdevyuvāca","to":"dm:13.10"}
+{"corpus":"dm","from":"dm:13.11","id":"seg:devi:13.11","speaker":"devi:person/markandeya","speaker_raw":"mārkaṇḍeya uvāca","to":"dm:13.12"}
+{"corpus":"dm","from":"dm:13.13","id":"seg:devi:13.13","speaker":"devi:person/devi","speaker_raw":"śrīdevyuvāca","to":"dm:13.15"}
+{"corpus":"dm","from":"dm:13.16","id":"seg:devi:13.16","speaker":"devi:person/markandeya","speaker_raw":"mārkaṇḍeya uvāca","to":"dm:13.17"}
+{"corpus":"dm","from":"dm:13.4","id":"seg:devi:13.4","speaker":"devi:person/markandeya","speaker_raw":"mārkaṇḍeya uvāca","to":"dm:13.9"}
+{"corpus":"dm","from":"dm:2.1","id":"seg:devi:2.1","speaker":"devi:person/medhas","speaker_raw":"ṛṣiruvāca","to":"dm:2.7"}
+{"corpus":"dm","from":"dm:2.8","id":"seg:devi:2.8","speaker":"devi:person/medhas","speaker_raw":"ṛṣiruvāca","to":"dm:2.70"}
+{"corpus":"dm","from":"dm:3.1","id":"seg:devi:3.1","speaker":"devi:person/medhas","speaker_raw":"ṛṣiruvāca","to":"dm:3.36"}
+{"corpus":"dm","from":"dm:3.37","id":"seg:devi:3.37","speaker":"devi:person/devi","speaker_raw":"devyuvāca","to":"dm:3.37"}
+{"corpus":"dm","from":"dm:3.38","id":"seg:devi:3.38","speaker":"devi:person/medhas","speaker_raw":"ṛṣiruvāca","to":"dm:3.44"}
+{"corpus":"dm","from":"dm:4.1","id":"seg:devi:4.1","speaker":"devi:person/medhas","speaker_raw":"ṛṣiruvāca","to":"dm:4.2"}
+{"corpus":"dm","from":"dm:4.28","id":"seg:devi:4.28","speaker":"devi:person/medhas","speaker_raw":"ṛṣīruvāca","to":"dm:4.29"}
+{"corpus":"dm","from":"dm:4.3","id":"seg:devi:4.3","speaker":"devi:group/devas","speaker_raw":"devā ūcuḥ","to":"dm:4.27"}
+{"corpus":"dm","from":"dm:4.30","id":"seg:devi:4.30","speaker":"devi:person/devi","speaker_raw":"devyuvāca","to":"dm:4.31"}
+{"corpus":"dm","from":"dm:4.32","id":"seg:devi:4.32","speaker":"devi:group/devas","speaker_raw":"devā ūcuḥ","to":"dm:4.34"}
+{"corpus":"dm","from":"dm:4.35","id":"seg:devi:4.35","speaker":"devi:person/medhas","speaker_raw":"ṛṣiruvāca","to":"dm:4.38"}
+{"corpus":"dm","from":"dm:5.1","id":"seg:devi:5.1","speaker":"devi:person/medhas","speaker_raw":"ṛṣiruvāca","to":"dm:5.6"}
+{"corpus":"dm","from":"dm:5.40","id":"seg:devi:5.40","speaker":"devi:person/medhas","speaker_raw":"ṛṣirūvāca","to":"dm:5.56"}
+{"corpus":"dm","from":"dm:5.57","id":"seg:devi:5.57","speaker":"devi:person/medhas","speaker_raw":"ṛṣiruvāca","to":"dm:5.57"}
+{"corpus":"dm","from":"dm:5.58","id":"seg:devi:5.58","speaker":"devi:person/shumbha","speaker_raw":"śumbha uvāca","to":"dm:5.59"}
+{"corpus":"dm","from":"dm:5.60","id":"seg:devi:5.60","speaker":"devi:person/sugriva-duta","speaker_raw":"dūta uvāca","to":"dm:5.68"}
+{"corpus":"dm","from":"dm:5.69","id":"seg:devi:5.69","speaker":"devi:person/medhas","speaker_raw":"ṛṣiruvāca","to":"dm:5.69"}
+{"corpus":"dm","from":"dm:5.7","id":"seg:devi:5.7","speaker":"devi:group/devas","speaker_raw":"devā ūcuḥ","to":"dm:5.39"}
+{"corpus":"dm","from":"dm:5.70","id":"seg:devi:5.70","speaker":"devi:person/devi","speaker_raw":"devyuvāca","to":"dm:5.73"}
+{"corpus":"dm","from":"dm:5.74","id":"seg:devi:5.74","speaker":"devi:person/sugriva-duta","speaker_raw":"dūta uvāca","to":"dm:5.77"}
+{"corpus":"dm","from":"dm:5.78","id":"seg:devi:5.78","speaker":"devi:person/devi","speaker_raw":"devyuvāca","to":"dm:5.79"}
+{"corpus":"dm","from":"dm:6.1","id":"seg:devi:6.1","speaker":"devi:person/medhas","speaker_raw":"ṛṣiruvāca","to":"dm:6.4"}
+{"corpus":"dm","from":"dm:6.5","id":"seg:devi:6.5","speaker":"devi:person/medhas","speaker_raw":"ṛṣiruvāca","to":"dm:6.7"}
+{"corpus":"dm","from":"dm:6.8","id":"seg:devi:6.8","speaker":"devi:person/devi","speaker_raw":"śrīdevyuvāca","to":"dm:6.8"}
+{"corpus":"dm","from":"dm:6.9","id":"seg:devi:6.9","speaker":"devi:person/medhas","speaker_raw":"ṛṣiruvāca","to":"dm:6.20"}
+{"corpus":"dm","from":"dm:7.1","id":"seg:devi:7.1","speaker":"devi:person/medhas","speaker_raw":"ṛṣiruvāca","to":"dm:7.24"}
+{"corpus":"dm","from":"dm:7.25","id":"seg:devi:7.25","speaker":"devi:person/medhas","speaker_raw":"ṛṣiruvāca","to":"dm:7.25"}
+{"corpus":"dm","from":"dm:7.26","id":"seg:devi:7.26","speaker":"devi:person/devi","speaker_raw":"śrīdevyuvāca","to":"dm:7.26"}
+{"corpus":"dm","from":"dm:8.1","id":"seg:devi:8.1","speaker":"devi:person/medhas","speaker_raw":"ṛṣiruvāca","to":"dm:8.54"}
+{"corpus":"dm","from":"dm:8.55","id":"seg:devi:8.55","speaker":"devi:person/medhas","speaker_raw":"ṛṣiruvāca","to":"dm:8.61"}
+{"corpus":"dm","from":"dm:9.1","id":"seg:devi:9.1","speaker":"devi:person/suratha","speaker_raw":"rājovāca","to":"dm:9.2"}
+{"corpus":"dm","from":"dm:9.3","id":"seg:devi:9.3","speaker":"devi:person/medhas","speaker_raw":"ṛṣiruvāca","to":"dm:9.39"}

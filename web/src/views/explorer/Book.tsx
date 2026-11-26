@@ -60,7 +60,7 @@ function BookBody({ pack, books, bi, table, hl, epic }: {
 
   return (
     <div className="ex ex-bookpage">
-      <PlateBand slug={slug} compact>
+      <PlateBand slug={slug} title={pack.title} compact>
         <ExBar crumbs={[
           { label: "Canon", to: { view: "explore" } },
           { label: pack.title.en ?? slug, to: { view: "explore", slug } },

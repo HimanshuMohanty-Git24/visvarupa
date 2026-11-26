@@ -1,0 +1,83 @@
+{
+  "contract": "visvarupa.pack/1",
+  "corpora": [
+    {
+      "edition": "Yogasūtram (pādas 1–4), Sanskrit Wikisource (oldids 75719, 31155, 31156, 31157)",
+      "id": "ys",
+      "levels": [
+        "pada",
+        "sutra"
+      ],
+      "passages": "corpus/ys",
+      "sources": [
+        "src:yoga-sutras-text",
+        "src:yoga-sutras-gloss-en"
+      ],
+      "structure": "corpus/ys.structure.json",
+      "title": "Patañjali's Yoga Sūtras"
+    }
+  ],
+  "coverage": {
+    "layers": [
+      "L1 spine",
+      "L2 hub-linked figures and ideas (new-text lexicon)",
+      "PD English gloss (aligned by Sanskrit)"
+    ],
+    "pending": "the text's own figures, relations and teachings (visvarupa queue build yoga-sutras)"
+  },
+  "id": "yoga",
+  "licence": {
+    "graph": "CC-BY-4.0",
+    "text": "TODO – per source, see sources[]"
+  },
+  "maintainers": [],
+  "ontology": "ontology.json",
+  "slug": "yoga-sutras",
+  "sources": [
+    {
+      "id": "src:yoga-sutras-text",
+      "lang": "sa",
+      "licence": "CC BY-SA 4.0 (Wikisource transcription); underlying text public domain",
+      "notes": "ingested by visvarupa new-text from wikisource-1-oldid75719.wiki (sha256 2eef13e85976e423…); wikisource-2-oldid31155.wiki (sha256 8258824a96ae15a8…); wikisource-3-oldid31156.wiki (sha256 844258f65dc8e11d…); wikisource-4-oldid31157.wiki (sha256 cdb628bb9619307a…) (sha256 of the pages concatenated in order); Devanāgarī/IAST by deterministic transliteration",
+      "redistribute": true,
+      "retrieved": "2026-11-26",
+      "role": "primary-text",
+      "sha256": "8d6a8c0bf8f69d84e73d3cd46930e50b9c29453492e733c84bb54b99e4ccd693",
+      "title": "Yogasūtram (pādas 1–4), Sanskrit Wikisource (oldids 75719, 31155, 31156, 31157)",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=75719"
+    },
+    {
+      "author": "Swami Vivekananda",
+      "id": "src:yoga-sutras-gloss-en",
+      "lang": "en",
+      "licence": "Public domain (published 1896; translator d. 1902)",
+      "notes": "ingested by visvarupa new-text (gloss) from raja-yoga-1-oldid12456122.wiki (sha256 3bccc269d1e3f890…); raja-yoga-2-oldid12456123.wiki (sha256 fcc086845c39238a…); raja-yoga-3-oldid12456120.wiki (sha256 af0359cfccb76e5d…); raja-yoga-4-oldid12456116.wiki (sha256 ef044770cd1b7818…); 194 items aligned to verses by their reprinted Sanskrit",
+      "redistribute": true,
+      "retrieved": "2026-11-26",
+      "role": "gloss",
+      "sha256": "22a7ea8341763843d30f59109877c1380d87214c07a6db218783bf7173c24f6a",
+      "title": "Rāja Yoga (1896), Patañjali's Yoga Aphorisms tr. Swami Vivekananda; Complete Works vol. 1, English Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga"
+    }
+  ],
+  "thesis": "Patañjali defines yoga as the stilling of the mind's movements and sets out the eight limbs by which the seer comes to rest in its own nature: kaivalya, the Self alone.",
+  "title": {
+    "en": "Patañjali's Yoga Sūtras",
+    "iast": "yogasūtra",
+    "sa": "योगसूत्र"
+  },
+  "tradition": "darshana-yoga",
+  "ui": {
+    "accent": "#5B82B8",
+    "accent_light": "#3A63A3",
+    "default_view": "focus",
+    "featured": [
+      "yoga:concept/yoga",
+      "yoga:concept/kaivalya"
+    ],
+    "order": 9,
+    "plate": "plate-yoga-sutras",
+    "short": "Yoga Sūtras"
+  },
+  "version": "0.1.0"
+}

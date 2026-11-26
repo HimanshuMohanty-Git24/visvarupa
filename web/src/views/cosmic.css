@@ -1,5 +1,5 @@
 /* ══ Cosmic map (home) ════════════════════════════════════════════════════════════════════════════════
-   Six bookplates on a wide hexagon, hubs on concentric elliptical kind-rings, hairline spokes, gilt textual
+   One bookplate per Sacred Text on a wide ellipse, hubs on concentric elliptical kind-rings, hairline spokes, gilt textual
    bridges. Plates are HTML laid over the SVG and sized in canvas units (--u = 1 viewBox unit, via container
    query units), so they scale exactly with the drawing. Only design tokens from styles.css. Prefix: cm-.
    ════════════════════════════════════════════════════════════════════════════════════════════════════ */

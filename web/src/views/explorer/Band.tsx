@@ -1,21 +1,24 @@
 // Illustrated header band shared by the pack and book pages: the tradition's copperplate blended into the right
 // side with a mask-image fade (no hard edge), drifting by a slow pointer/scroll parallax (transform only).
 import { useRef, type ReactNode } from "react";
-import { Art, PLATE } from "../../components/Asset";
+import { Art, plateOf, TitlePlate } from "../../components/Asset";
 import { fmt } from "../../lib/format";
 import { useCountUp, useInView, useParallax } from "../../lib/motion";
+import type { PackIndexEntry } from "../../lib/types";
 import { pkStyle } from "./common";
 
-export function PlateBand({ slug, compact = false, children }: { slug: string; compact?: boolean; children: ReactNode }) {
+export function PlateBand({ slug, title, compact = false, children }: {
+  slug: string; title?: PackIndexEntry["title"]; compact?: boolean; children: ReactNode;
+}) {
   const artRef = useRef<HTMLDivElement>(null);
   useParallax(artRef, compact ? 6 : 10);
-  const plate = PLATE[slug];
+  const plate = plateOf(slug);
   return (
     <header className={`ex-band${compact ? " compact" : ""}`} style={pkStyle(slug)}>
-      {plate ? (
+      {plate || title ? (
         <div className="ex-band-art" aria-hidden>
           <div className="ex-band-art-in" ref={artRef}>
-            <Art name={plate} priority={!compact} sizes="(max-width: 900px) 100vw, 62vw" />
+            {plate ? <Art name={plate} priority={!compact} sizes="(max-width: 900px) 100vw, 62vw" /> : <TitlePlate title={title!} />}
           </div>
         </div>
       ) : null}

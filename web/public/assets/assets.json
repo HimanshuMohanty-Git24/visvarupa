@@ -62,20 +62,6 @@
   "q": 84,
   "w": 975
  },
- "about/pilgrimage-shivalinga-600.webp": {
-  "bytes": 44144,
-  "h": 600,
-  "ok": true,
-  "q": 84,
-  "w": 338
- },
- "about/pilgrimage-shivalinga.webp": {
-  "bytes": 117668,
-  "h": 1200,
-  "ok": true,
-  "q": 84,
-  "w": 675
- },
  "about/pilgrimage-tilak-600.webp": {
   "bytes": 39844,
   "h": 450,
@@ -334,6 +320,20 @@
   "q": 84,
   "w": 256
  },
+ "plate-ashtavakra-480.webp": {
+  "bytes": 19836,
+  "h": 360,
+  "ok": true,
+  "q": 84,
+  "w": 480
+ },
+ "plate-ashtavakra.webp": {
+  "bytes": 79194,
+  "h": 675,
+  "ok": true,
+  "q": 84,
+  "w": 900
+ },
  "plate-gita-480.webp": {
   "bytes": 38628,
   "h": 320,
@@ -416,6 +416,20 @@
   "h": 600,
   "ok": true,
   "q": 76,
+  "w": 900
+ },
+ "plate-yoga-sutras-480.webp": {
+  "bytes": 40404,
+  "h": 360,
+  "ok": true,
+  "q": 64,
+  "w": 480
+ },
+ "plate-yoga-sutras.webp": {
+  "bytes": 122374,
+  "h": 675,
+  "ok": true,
+  "q": 52,
   "w": 900
  },
  "visvarupa-emblem-160.webp": {

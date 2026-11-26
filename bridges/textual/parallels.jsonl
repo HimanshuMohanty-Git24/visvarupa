@@ -216,11 +216,8 @@
 {"basis": "text", "coverage": 0.512, "kind": "parallel", "letters": 43, "method": "shingle-align", "p": "PARALLEL", "s": "vr:3.14.19", "t": "mbh:1.60.56"}
 {"basis": "text", "coverage": 0.718, "kind": "parallel", "letters": 56, "method": "shingle-align", "p": "PARALLEL", "s": "vr:3.14.21", "t": "mbh:1.60.58"}
 {"basis": "text", "coverage": 0.519, "kind": "parallel", "letters": 41, "method": "shingle-align", "p": "PARALLEL", "s": "vr:3.14.24", "t": "mbh:1.60.62"}
-{"basis": "text", "coverage": 0.512, "kind": "parallel", "letters": 41, "method": "shingle-align", "p": "PARALLEL", "s": "vr:3.26.9", "t": "mbh:6.49.28"}
-{"basis": "text", "coverage": 0.512, "kind": "parallel", "letters": 41, "method": "shingle-align", "p": "PARALLEL", "s": "vr:3.26.9", "t": "mbh:6.109.16"}
 {"basis": "text", "coverage": 0.714, "kind": "parallel", "letters": 55, "method": "shingle-align", "p": "PARALLEL", "s": "vr:3.28.29", "t": "mbh:4.52.21"}
 {"basis": "text", "coverage": 0.671, "kind": "parallel", "letters": 53, "method": "shingle-align", "p": "PARALLEL", "s": "vr:3.28.32", "t": "mbh:4.52.24"}
-{"basis": "text", "coverage": 0.562, "kind": "parallel", "letters": 45, "method": "shingle-align", "p": "PARALLEL", "s": "vr:3.28.32", "t": "mbh:6.49.28"}
 {"basis": "text", "coverage": 0.608, "kind": "parallel", "letters": 48, "method": "shingle-align", "p": "PARALLEL", "s": "vr:3.37.2", "t": "mbh:2.57.17"}
 {"basis": "text", "coverage": 1.0, "kind": "identical", "letters": 79, "method": "shingle-align", "p": "PARALLEL", "s": "vr:3.37.2", "t": "mbh:5.37.14"}
 {"basis": "text", "coverage": 0.562, "kind": "parallel", "letters": 41, "method": "shingle-align", "p": "PARALLEL", "s": "vr:3.68.9", "t": "mbh:3.258.2"}
@@ -351,7 +348,6 @@
 {"basis": "text", "coverage": 0.622, "kind": "parallel", "letters": 51, "method": "shingle-align", "p": "PARALLEL", "s": "vr-ce:3.13.25", "t": "mbh:1.60.62"}
 {"basis": "text", "coverage": 0.74, "kind": "parallel", "letters": 57, "method": "shingle-align", "p": "PARALLEL", "s": "vr-ce:3.27.27", "t": "mbh:4.52.21"}
 {"basis": "text", "coverage": 0.671, "kind": "parallel", "letters": 53, "method": "shingle-align", "p": "PARALLEL", "s": "vr-ce:3.27.29", "t": "mbh:4.52.24"}
-{"basis": "text", "coverage": 0.562, "kind": "parallel", "letters": 45, "method": "shingle-align", "p": "PARALLEL", "s": "vr-ce:3.27.29", "t": "mbh:6.49.28"}
 {"basis": "text", "coverage": 0.582, "kind": "parallel", "letters": 46, "method": "shingle-align", "p": "PARALLEL", "s": "vr-ce:3.35.2", "t": "mbh:2.57.17"}
 {"basis": "text", "coverage": 0.975, "kind": "identical", "letters": 77, "method": "shingle-align", "p": "PARALLEL", "s": "vr-ce:3.35.2", "t": "mbh:5.37.14"}
 {"basis": "text", "coverage": 0.562, "kind": "parallel", "letters": 41, "method": "shingle-align", "p": "PARALLEL", "s": "vr-ce:3.64.9", "t": "mbh:3.258.2"}
