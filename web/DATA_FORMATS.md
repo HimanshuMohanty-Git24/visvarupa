@@ -14,6 +14,8 @@ Use the loaders in `src/lib/data.ts`; types are in `src/lib/types.ts`.
 | `bridges/hubs.json` | `loadHubs()` | `Hub[]`: `{id: "canon:concept/dharma", label, kind, origin, members: [{pack, id, locus}]}` |
 | `bridges/textual/<a>~<b>.json` | `loadTextual(pair)` | `TextualLink[]` (`s`, `s_to`, `p`, `t`, `t_to`, `props`, `why`, `status`, `cite`) |
 | `bridges/summary.json` | (inside the index) | counts per pack pair |
+| `api-index.json` | `api/_lib/canon.js` (`Canon`) | **The cross-canon API index** (`pipeline/visvarupa/apiindex.py`; ~400 KB gz, budget 600 KB) read by the MCP server, the OG cards and the crawler meta tags: `packs[]` (manifest summary, `offset`/`n` into `ents`, sources + `redistribute`), `totals`, `ents[g] = [id, label, kindIdx, rank 0–1000, firstLocus, hubIdx, citedEdges, "aka keys"]` (each pack in its entities.json order), `hubs[]` (`m: [[entityIdx, locus, status]]`, `status` verified/auto/review, curated `note` / `homonym` / `split`), `verses[]`, `adj: [a, b, predIdx, cost, locus, flags]` over nodes entities · hubs · verses (flags 1 review, 2 cross-text; costs in tenths; co-citation ties are `CO_CITED`), `textual[]`, `chains[]` (steps + hops with loci), `episodes[]`. |
+| `../llms.txt` | – | the [llms.txt](https://llmstxt.org) summary of the canon, live counts, the MCP endpoint and tools, the licence (written beside `data/`) |
 
 **Pack ids vs. slugs**
 

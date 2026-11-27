@@ -1,9 +1,38 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
-  "installCommand": "echo 'deps installed by web/scripts/build.sh'",
+  "installCommand": "npm ci --omit=dev --no-audit --no-fund",
   "buildCommand": "bash web/scripts/build.sh",
   "outputDirectory": "web/dist",
+  "functions": {
+    "api/og.js": {
+      "includeFiles": "{api/_og/**,node_modules/@resvg/resvg-wasm/index_bg.wasm,node_modules/harfbuzzjs/dist/harfbuzz.wasm}",
+      "maxDuration": 20
+    },
+    "api/mcp.js": {
+      "maxDuration": 20
+    },
+    "api/meta.js": {
+      "maxDuration": 10
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/((?!api/|data/|assets/|build/).*)",
+      "has": [
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*(facebookexternalhit|Facebot|Twitterbot|LinkedInBot|Discordbot|Slackbot|Slack-ImgProxy|TelegramBot|WhatsApp|Pinterestbot|redditbot|Applebot|SkypeUriPreview|Embedly|Iframely|vkShare|Mastodon|Bluesky|Googlebot|bingbot|DuckDuckBot).*"
+        }
+      ],
+      "destination": "/api/meta?path=/$1"
+    },
+    {
+      "source": "/((?!api/|data/|assets/|build/).*)",
+      "destination": "/index.html"
+    }
+  ],
   "headers": [
     {
       "source": "/data/index.json",
@@ -56,6 +85,36 @@
         {
           "key": "Cache-Control",
           "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/data/api-index.json",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        },
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    },
+    {
+      "source": "/llms.txt",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/plain; charset=utf-8"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        },
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
         }
       ]
     }

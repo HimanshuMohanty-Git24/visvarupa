@@ -1,4 +1,9 @@
-// Tiny hash router (static hosting friendly – no server rewrites needed).
+// Clean-path router (History API): /, /cosmos, /explore/<slug>/read/<unit>?v=<locus>, /renaissance, /about …
+// Vercel rewrites every app path to index.html (vercel.json) while /api, /data, /assets and /build pass straight
+// through. Links stay plain <a href={href(route)}>: one document-level click handler turns same-origin app links
+// into pushState navigations, so middle-click / ⌘-click / "copy link" keep working with real URLs.
+// Legacy #/… links (every link shared before Phase 10) are rewritten in place before the first paint (index.html)
+// and again on hashchange, so they keep landing where they always did.
 import { useEffect, useState } from "react";
 
 /** Pack workspace tabs: the 2D studio graph (default), the Sacred Text inside the 3D Cosmos, books & shelf, and
@@ -8,18 +13,28 @@ export type PackTab = "graph" | "3d" | "shelf" | "chains";
 export type Route =
   | { view: "map"; hub?: string }
   | { view: "explore"; slug?: string; book?: string; focus?: string; read?: string; locus?: string; tab?: PackTab; sel?: string; chain?: string }
-  /** the 3D Cosmos (#/cosmos; the old #/observatory links still parse to it) */
+  /** the 3D Cosmos (/cosmos; the old /observatory links still parse to it) */
   | { view: "observatory"; slug?: string; focus?: string }
   | { view: "compare" }
   | { view: "chains"; slug?: string; chain?: string }
   | { view: "renaissance" }
-  /** the maker's colophon (#/about) */
+  /** the maker's colophon (/about) */
   | { view: "about" };
 
-export function parse(hash: string): Route {
-  const [path, query = ""] = hash.replace(/^#/, "").split("?");
-  const seg = path.split("/").filter(Boolean).map(decodeURIComponent);
-  const q = new URLSearchParams(query);
+/** Production origin for links that leave the browser (Copy Link, share cards, MCP snippets). */
+export const SITE_URL = (import.meta.env.VITE_SITE_URL as string | undefined)?.replace(/\/$/, "") || "https://visvarupa.vercel.app";
+
+/** paths the router never handles: the server owns them (functions, shards, art, hashed bundles, llms.txt) */
+const SERVER_PATH = /^\/(?:api|data|assets|build)(?:\/|$)|^\/(?:llms\.txt|og\.jpg|favicon\.png|apple-touch-icon\.png|robots\.txt)$/;
+
+/** "#/explore/x?v=…" → "/explore/x?v=…" (null when the hash is an in-page anchor, not a legacy route) */
+export function legacyHashPath(hash: string): string | null {
+  return hash.startsWith("#/") ? hash.slice(1) || "/" : null;
+}
+
+export function parse(loc: { pathname: string; search: string }): Route {
+  const seg = loc.pathname.split("/").filter(Boolean).map(safeDecode);
+  const q = new URLSearchParams(loc.search);
   switch (seg[0]) {
     case "explore": {
       const r: Route = { view: "explore", slug: seg[1] };
@@ -52,11 +67,19 @@ export function parse(hash: string): Route {
   }
 }
 
+function safeDecode(s: string): string {
+  try {
+    return decodeURIComponent(s);
+  } catch {
+    return s;
+  }
+}
+
 export function href(r: Route): string {
   const e = encodeURIComponent;
   switch (r.view) {
     case "explore": {
-      let h = "#/explore";
+      let h = "/explore";
       if (r.slug) h += `/${e(r.slug)}`;
       if (r.book) h += `/book/${e(r.book)}`;
       if (r.focus) h += `/focus/${e(r.focus)}`;
@@ -70,42 +93,90 @@ export function href(r: Route): string {
       return qs ? `${h}?${qs}` : h;
     }
     case "observatory":
-      return `#/cosmos${r.slug ? `/${e(r.slug)}` : ""}${r.focus ? `?focus=${e(r.focus)}` : ""}`;
+      return `/cosmos${r.slug ? `/${e(r.slug)}` : ""}${r.focus ? `?focus=${e(r.focus)}` : ""}`;
     case "compare":
-      return "#/compare";
+      return "/compare";
     case "chains":
-      return `#/chains${r.slug ? `/${e(r.slug)}` : ""}${r.chain ? `/${e(r.chain)}` : ""}`;
+      return `/chains${r.slug ? `/${e(r.slug)}` : ""}${r.chain ? `/${e(r.chain)}` : ""}`;
     case "renaissance":
-      return "#/renaissance";
+      return "/renaissance";
     case "about":
-      return "#/about";
+      return "/about";
     default:
-      return r.view === "map" && r.hub ? `#/?hub=${e(r.hub)}` : "#/";
+      return r.view === "map" && r.hub ? `/?hub=${e(r.hub)}` : "/";
   }
 }
 
+/** Absolute production URL of a route (what Copy Link and share cards carry). */
+export const canonicalUrl = (r: Route): string => SITE_URL + href(r);
+
+/** the current app location as href() writes it (path + query) */
+export const here = (): string => location.pathname + location.search;
+
+const NAV_EVENT = "vr:navigate";
+const notify = () => window.dispatchEvent(new Event(NAV_EVENT));
+
 /** Navigate; `replace` swaps the history entry (selection / tab state that should not pile up in Back). */
 export function navigate(r: Route, opts: { replace?: boolean } = {}): void {
+  go(href(r), opts.replace);
+}
+
+/** Swap the URL without telling the router (views that own a selection and must not re-render or scroll). */
+export function replaceQuietly(r: Route): void {
   const h = href(r);
-  if (location.hash === h) return;
-  if (opts.replace) {
-    history.replaceState(null, "", h);
-    window.dispatchEvent(new HashChangeEvent("hashchange"));
-  } else location.hash = h;
+  if (here() !== h) history.replaceState(history.state, "", h);
+}
+
+function go(to: string, replace?: boolean): void {
+  if (here() === to) return;
+  if (replace) history.replaceState(null, "", to);
+  else history.pushState(null, "", to);
+  notify();
+}
+
+/** a same-origin app link the router should take over (not a file, function, new tab or in-page anchor) */
+function appTarget(e: MouseEvent): URL | null {
+  if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return null;
+  const a = (e.target as Element | null)?.closest?.("a");
+  const raw = a?.getAttribute("href");
+  if (!a || raw == null || (a.target && a.target !== "_self") || a.hasAttribute("download")) return null;
+  const legacy = legacyHashPath(raw);
+  if (raw.startsWith("#") && !legacy) return null; // in-page anchor
+  const url = new URL(legacy ?? raw, location.href);
+  if (url.origin !== location.origin || SERVER_PATH.test(url.pathname)) return null;
+  return url;
 }
 
 export function useRoute(): Route {
-  const [route, setRoute] = useState<Route>(() => parse(location.hash));
+  const [route, setRoute] = useState<Route>(() => parse(location));
   useEffect(() => {
-    let lastPath = location.hash.split("?")[0];
-    const on = () => {
-      setRoute(parse(location.hash));
-      const path = location.hash.split("?")[0];
-      if (path !== lastPath) window.scrollTo({ top: 0 }); // query-only changes (?v=verse, ?hub=, ?tab=) keep scroll
-      lastPath = path;
+    let lastPath = location.pathname;
+    const sync = () => {
+      setRoute(parse(location));
+      if (location.pathname !== lastPath) window.scrollTo({ top: 0 }); // query-only changes (?v=, ?hub=, ?tab=) keep scroll
+      lastPath = location.pathname;
     };
-    window.addEventListener("hashchange", on);
-    return () => window.removeEventListener("hashchange", on);
+    const onHash = () => {
+      const p = legacyHashPath(location.hash);
+      if (p) history.replaceState(null, "", p); // a pasted #/… link in an open tab
+      sync();
+    };
+    const onClick = (e: MouseEvent) => {
+      const url = appTarget(e);
+      if (!url) return;
+      e.preventDefault();
+      go(url.pathname + url.search);
+    };
+    window.addEventListener("popstate", sync);
+    window.addEventListener(NAV_EVENT, sync);
+    window.addEventListener("hashchange", onHash);
+    document.addEventListener("click", onClick);
+    return () => {
+      window.removeEventListener("popstate", sync);
+      window.removeEventListener(NAV_EVENT, sync);
+      window.removeEventListener("hashchange", onHash);
+      document.removeEventListener("click", onClick);
+    };
   }, []);
   return route;
 }

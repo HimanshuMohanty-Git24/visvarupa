@@ -97,7 +97,8 @@ uv run visvarupa promote [mahabharata ramayana | <pack-slug>] # gated outputs �
 uv run visvarupa expand-itihasa [mahabharata ramayana]      # deterministic scale-up (0 LLM tokens): MENTIONS edges, names attested in Sanskrit + aligned PD English, concept lexicon, episodes → expanded-*
 uv run visvarupa build-bridges                  # bridges/hubs.json + bridges/links.json (hubs + textual bridges)
 uv run visvarupa validate bridges               # every bridge endpoint resolves to a real node/verse
-uv run visvarupa compile                        # packs + bridges + comparator + fullgraph/universe-3d → web/public/data/ (budget-enforced)
+uv run visvarupa compile                        # packs + bridges + comparator + fullgraph/universe-3d + api-index.json → web/public/data/, llms.txt → web/public/ (budget-enforced)
+npm ci; npm test                                # api/ serverless functions (MCP server, OG cards): node --test against the compiled data
 uv run visvarupa schemas                        # regenerate schemas/
 uv run python pipeline/scripts/process_assets.py   # web/public/images/* (source art, not shipped) → web/public/assets/**.webp
 cd web; pnpm dev | pnpm build | pnpm preview     # the Web Explorer (Vite + React; three.js lazy)

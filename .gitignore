@@ -11,6 +11,7 @@ workqueue/*/
 # --- compiled artefacts are built by CI ---
 web/public/packs/
 web/public/data/
+web/public/llms.txt
 build/
 
 # --- raw generated artwork (~34 MB PNG) is the SOURCE for pipeline/scripts/process_assets.py; only the

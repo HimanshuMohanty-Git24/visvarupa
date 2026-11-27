@@ -22,7 +22,7 @@ let corpus: Promise<Item[]> | null = null;
 
 /** Site pages, searchable at once (no shard to wait for): one entry per keyword, collapsed to one result. */
 const PAGES: Item[] = ABOUT_KEYWORDS.map((k) => ({
-  kind: "page", key: fold(k), label: `About · ${CREATOR.name}`, meta: "the maker's colophon · #/about", color: "var(--gilt)",
+  kind: "page", key: fold(k), label: `About · ${CREATOR.name}`, meta: "the maker’s colophon · /about", color: "var(--gilt)",
   glyph: "✦", glyphColor: "var(--gilt)", rank: 950, go: () => navigate({ view: "about" }),
 }));
 

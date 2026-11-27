@@ -16,6 +16,7 @@ const Chains = lazy(() => import("./views/Chains"));
 const Renaissance = lazy(() => import("./views/Renaissance"));
 const Scholar = lazy(() => import("./views/Scholar"));
 const AboutPage = lazy(() => import("./pages/AboutPage"));
+const McpModal = lazy(() => import("./components/McpModal")); // "Connect Viśvarūpa to your AI" (remote MCP server)
 
 // Four pillars and the colophon. The Comparator (#/compare) and Karma Chains (#/chains/…) stay reachable by link;
 // the chains themselves now live inside the Mahābhārata / Rāmāyaṇa study workspace (tab "Karma Chains").
@@ -29,12 +30,12 @@ const NAV: { view: Route["view"]; label: string; route: Route; also?: Route["vie
 
 function Shell() {
   const route = useRoute();
-  const { setPaletteOpen, scholarOpen, setScholarOpen, theme, toggleTheme } = useUI();
+  const { setPaletteOpen, scholarOpen, setScholarOpen, mcpOpen, setMcpOpen, theme, toggleTheme } = useUI();
   const fullBleed = route.view === "observatory";
   return (
     <>
       <nav className="topnav">
-        <a className="wordmark" href="#/"><Emblem size={28} /><b>Viśvarūpa</b><span>The cosmic form of Indian knowledge</span></a>
+        <a className="wordmark" href="/"><Emblem size={28} /><b>Viśvarūpa</b><span>The cosmic form of Indian knowledge</span></a>
         <div className="navlinks">
           {NAV.map((n) => (
             <a key={n.view} href={href(n.route)} className={route.view === n.view || n.also?.includes(route.view) ? "on" : ""}>
@@ -43,10 +44,16 @@ function Shell() {
           ))}
         </div>
         <div className="navactions">
-          <button className="btn" onClick={() => setPaletteOpen(true)} title="Search (Ctrl/⌘ K)">
-            Search <span className="kbd">⌘K</span>
+          <button className="btn nav-search" onClick={() => setPaletteOpen(true)} title="Search (Ctrl/⌘ K)" aria-label="Search">
+            <svg className="nav-search-ico" viewBox="0 0 16 16" width="14" height="14" aria-hidden>
+              <circle cx="6.8" cy="6.8" r="4.6" fill="none" stroke="currentColor" strokeWidth="1.5" />
+              <path d="M10.3 10.3 14 14" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
+            </svg>
+            <span className="nav-search-t">Search</span> <span className="kbd">⌘K</span>
           </button>
           <button className={`btn ${scholarOpen ? "solid" : "gilt"}`} onClick={() => setScholarOpen(!scholarOpen)}>Scholar</button>
+          <button className={`btn mcp-pill ${mcpOpen ? "solid" : "gilt"}`} onClick={() => setMcpOpen(true)}
+            title="Connect Viśvarūpa to your AI (remote MCP server)" aria-haspopup="dialog">MCP</button>
           <button className="btn icon" onClick={toggleTheme} title="Toggle ink / parchment">{theme === "dark" ? "☾" : "☼"}</button>
         </div>
       </nav>
@@ -76,6 +83,7 @@ function Shell() {
       {scholarOpen ? <Suspense fallback={null}><Scholar /></Suspense> : null}
       <Drawer />
       <CommandPalette />
+      {mcpOpen ? <Suspense fallback={null}><McpModal /></Suspense> : null}
       <SiteAnalytics route={route} />
     </>
   );

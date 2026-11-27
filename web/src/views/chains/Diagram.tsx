@@ -4,7 +4,11 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties } from "react";
 import { Icon, Medallion } from "../../components/Asset";
 import { EntityChip, Pill } from "../../components/Bits";
+import { ShareActions } from "../../components/ShareCard";
+import { packAccent } from "../../lib/bookplateCard";
+import { packBySlug } from "../../lib/data";
 import { humanPred } from "../../lib/format";
+import { canonicalUrl } from "../../lib/router";
 import { reducedMotion } from "../../lib/motion";
 import { useUI } from "../../lib/store";
 import type { Chain, ChainLink, ChainStep } from "../../lib/types";
@@ -104,6 +108,14 @@ export function ChainDiagram({ chain, slug, bookName, entity, compact }: {
           {hops - explicitN ? <Pill kind="implied">{hops - explicitN} implied</Pill> : null}
           {reviewN ? <Pill kind="review">{reviewN} in review</Pill> : null}
           {ms.map((m) => <span key={m} className="kc-mech-tag"><Icon name={m} size={20} />{m}</span>)}
+          <span className="spacer" />
+          <ShareActions what="chain" url={canonicalUrl({ view: "explore", slug, tab: "chains", chain: chain.id })}
+            spec={async () => ({
+              type: "chain", id: chain.id, slug, accent: packAccent(slug),
+              packTitle: (await packBySlug(slug).catch(() => null))?.title.en ?? slug,
+              title: chain.title, hops, explicit: explicitN, books: chain.books.map(bookName),
+              steps: chain.steps.map((s) => ({ label: s.label, locus: s.locus, kind: s.kind })),
+            })} />
         </div>
       </header>
 

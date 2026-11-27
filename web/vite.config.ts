@@ -1,7 +1,46 @@
 import { existsSync, readFileSync, rmSync } from "node:fs";
+import type { IncomingMessage, ServerResponse } from "node:http";
 import { resolve } from "node:path";
+import { pathToFileURL } from "node:url";
 import react from "@vitejs/plugin-react";
-import { defineConfig, type Plugin } from "vite";
+import { defineConfig, type Connect, type Plugin } from "vite";
+
+// `pnpm dev` / `pnpm preview` serve the serverless functions of ../api (the MCP server, the OG cards, the crawler
+// meta tags) with the very Web-standard handlers Vercel runs, so the MCP modal's live test works locally too.
+// The handlers are imported lazily on the first /api request: `vite build` never touches the root node_modules.
+const HOP = new Set(["connection", "content-length", "host", "transfer-encoding", "keep-alive", "upgrade", "expect"]);
+const localApi = (): Plugin => {
+  const mount = (mw: Connect.Server, dataDir: string) => {
+    mw.use(async (req: IncomingMessage, res: ServerResponse, next: () => void) => {
+      const m = /^\/api\/(mcp|og|meta)(?=[/?]|$)/.exec(req.url ?? "");
+      if (!m) return next();
+      try {
+        process.env.VISVARUPA_DATA_DIR ??= dataDir;
+        const mod = await import(pathToFileURL(resolve(__dirname, `../api/${m[1]}.js`)).href);
+        const method = (req.method ?? "GET").toUpperCase();
+        const handler = mod[method] ?? mod.GET;
+        const chunks: Buffer[] = [];
+        if (method !== "GET" && method !== "HEAD") for await (const c of req) chunks.push(c as Buffer);
+        const headers = new Headers();
+        for (const [k, v] of Object.entries(req.headers)) if (v !== undefined && !HOP.has(k)) headers.set(k, Array.isArray(v) ? v.join(", ") : v);
+        const response: Response = await handler(new Request(`http://${req.headers.host ?? "localhost"}${req.url}`,
+          { method, headers, body: chunks.length ? Buffer.concat(chunks) : undefined }));
+        res.statusCode = response.status;
+        response.headers.forEach((v, k) => res.setHeader(k, v));
+        res.end(Buffer.from(await response.arrayBuffer()));
+      } catch (e) {
+        res.statusCode = 500;
+        res.setHeader("content-type", "text/plain; charset=utf-8");
+        res.end(`local /api error: ${e instanceof Error ? e.stack ?? e.message : String(e)}`);
+      }
+    });
+  };
+  return {
+    name: "visvarupa-local-api",
+    configureServer(server) { mount(server.middlewares, resolve(__dirname, "public/data")); },
+    configurePreviewServer(server) { mount(server.middlewares, resolve(__dirname, "dist/data")); },
+  };
+};
 
 // The raw generated artwork (public/images/*.png, ~34 MB) is the *source* for pipeline/scripts/process_assets.py;
 // only the optimised WebP in public/assets ships. Vite copies all of public/ into dist/, so drop the originals.
@@ -28,12 +67,12 @@ const textsPhrase = nTexts ? `${NUM[nTexts] ?? String(nTexts)} Sacred Texts` : "
 process.env.VITE_SACRED_TEXTS ??= textsPhrase;
 process.env.VITE_SACRED_TEXTS_LC ??= nTexts && NUM[nTexts] ? textsPhrase.replace(/^\w/, (c) => c.toLowerCase()) : "the Sacred Texts";
 
-// Static SPA (hash routing) – deployable to Cloudflare Pages / Vercel / GitHub Pages with no server.
+// Static SPA with clean paths (/explore/…, base "/"): the host rewrites app paths to index.html (vercel.json).
 // Data lives in public/data (built by `uv run visvarupa compile`) and is fetched lazily, shard by shard.
 // three.js is reachable only through dynamic import() from the 3D Observatory, so it lands in its own lazy chunk.
 export default defineConfig({
-  base: "./",
-  plugins: [react(), dropRawImages()],
+  base: "/",
+  plugins: [react(), dropRawImages(), localApi()],
   build: {
     // hashed JS/CSS → dist/build/ (immutable). dist/assets/ holds the un-hashed copperplate WebP (revalidated).
     assetsDir: "build",

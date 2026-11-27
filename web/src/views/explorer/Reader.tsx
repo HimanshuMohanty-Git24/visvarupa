@@ -11,12 +11,14 @@
 import { useEffect, useMemo, useRef, useState, type RefObject } from "react";
 import { EntityChip, Loading, LocusBadge, Pill } from "../../components/Bits";
 import { CrossText } from "../../components/CrossText";
+import { ShareActions } from "../../components/ShareCard";
+import { packAccent, type BookplateSpec } from "../../lib/bookplateCard";
 import {
   entityTable, loadBooks, loadChains, loadFrames, loadGloss, loadIndex, loadManifest, loadText, loadTextual, packBySlug,
   readRoute, sortKey, cmp, unitOf, type EntityTable,
 } from "../../lib/data";
 import { fmt, fold, humanPred, packColor } from "../../lib/format";
-import { href, navigate } from "../../lib/router";
+import { canonicalUrl, href, navigate } from "../../lib/router";
 import { useUI } from "../../lib/store";
 import type { Chain, ChainLink, FrameRow, GlossSection, PackIndexEntry, Passage, SiteIndex, TextualLink } from "../../lib/types";
 import {
@@ -83,6 +85,15 @@ const EDITIONS: Record<string, string> = {
   mbh: "The Sanskrit of the BORI Critical Edition is not reproduced here",
   ram: "The Sanskrit of the Vālmīki Rāmāyaṇa (RSVP / IIT Kanpur) is not reproduced here",
 };
+/** the verse-level English's translator for a share card: "… tr. Swami Vivekananda; …" → "Swami Vivekananda (tr.)" */
+function translatorOf(sources: SourceRef[] | undefined, p: Passage | undefined): string | undefined {
+  const src = (p as { gloss?: { src?: string } } | undefined)?.gloss?.src;
+  if (!src) return undefined;
+  if (TRANSLATOR[src]) return `${TRANSLATOR[src]} (tr.)`;
+  const t = sources?.find((x) => x.id === src)?.title;
+  const m = t ? /\btr\.\s+([^;,()]+)/.exec(t) : null;
+  return m ? `${m[1].trim()} (tr.)` : t;
+}
 
 function ReaderBody({ pack, books, table, manifest, index, read, locus }: {
   pack: PackIndexEntry; books: Books; table: EntityTable; manifest: ManifestX; index: SiteIndex; read: string; locus?: string;
@@ -214,6 +225,14 @@ function ReaderBody({ pack, books, table, manifest, index, read, locus }: {
   const edition = corpus === books.corpus || !multi ? EDITIONS[pack.id] : EDITIONS[pack.id] ? `The Sanskrit of the ${cTitle} is not reproduced here` : undefined;
   const glossList = gloss.data?.filter((g): g is GlossSection => !!g) ?? [];
   const eyebrow = [multi && cTitle !== bookLabel ? cTitle : null, bookLabel].filter(Boolean).join(" · ");
+  // a verse row's bookplate card (Save Card): only the data on the page – the verse, its speaker and its parallels
+  const verseCard = (l: string, v: Passage): BookplateSpec => ({
+    type: "verse", locus: l, slug, packTitle: pack.title.en ?? slug, accent: packAccent(slug),
+    dev: v.dev, iast: v.sa, en: v.en, enBy: v.en ? translatorOf(manifest.sources, v) : undefined,
+    speaker: v.speaker ? (v.speaker.includes("/") ? table.label(v.speaker) : v.speaker) : segs.find((x) => inSeg(l, x))?.speaker ?? undefined,
+    unitLabel: [title, bookLabel !== title ? bookLabel : null].filter(Boolean).join(" · "),
+    bridges: pars.byVerse.get(l)?.map((x) => x.other),
+  });
   // Rāmāyaṇa: a vulgate sarga (cited, not reproduced) points to the Baroda CE sargas its English also translates –
   // where the Sanskrit itself can be read (CE text, CC BY 4.0) – and a CE sarga points back to its vulgate sarga.
   const seen = new Set<string>();
@@ -279,7 +298,7 @@ function ReaderBody({ pack, books, table, manifest, index, read, locus }: {
               target={target} levels={levels} unitLvl={unitLvl} unitName={urow?.[2] ?? null} bookName={book?.name ?? null}
               count={urow?.[1] ?? null} passage={text.data?.[target]} textLoading={text.loading}
               frame={segs.find((s) => inSeg(target, s)) ?? null} gloss={glossList} glossLoading={gloss.loading}
-              chains={chains.data?.chains ?? []} hl={hl}
+              chains={chains.data?.chains ?? []} hl={hl} parallels={pars.byVerse.get(target)?.map((x) => x.other)}
               onClear={() => navigate(unitRoute(slug, books, corpus, unit), { replace: true })} />
           ) : null}
 
@@ -298,6 +317,7 @@ function ReaderBody({ pack, books, table, manifest, index, read, locus }: {
                     <div className="ex-verse-addr">
                       <LocusBadge locus={l} />
                       {v.meter ? <span className="ex-meter">{v.meter}</span> : null}
+                      <ShareActions compact what="verse" spec={() => verseCard(l, v)} url={canonicalUrl(readRoute(slug, l))} />
                     </div>
                     <div className="ex-verse-body">
                       {showSpeaker ? <div className="ex-verse-speaker">{v.speaker!.includes("/") ? table.label(v.speaker!) : v.speaker} said</div> : null}
@@ -447,11 +467,13 @@ const LEDGER: [string, string][] = [
 const LEDGER_P = new Map(LEDGER);
 
 function VerseFocus({ cardRef, pack, table, manifest, corpus, unit, target, levels, unitLvl, unitName, bookName, count,
-  passage, textLoading, frame, gloss, glossLoading, chains, hl, onClear }: {
+  passage, textLoading, frame, gloss, glossLoading, chains, hl, onClear, parallels }: {
   cardRef: RefObject<HTMLElement | null>; pack: PackIndexEntry; table: EntityTable; manifest: ManifestX;
   corpus: string; unit: string; target: string; levels: string[]; unitLvl: string; unitName: string | null; bookName: string | null;
   count: number | null; passage?: Passage; textLoading: boolean; frame: Seg | null; gloss: GlossSection[]; glossLoading: boolean;
   chains: Chain[]; hl: Highlight; onClear: () => void;
+  /** loci of this verse's parallels in other Sacred Texts (the card's bridge line) */
+  parallels?: string[];
 }) {
   const slug = pack.slug;
   const last = target.split(".").pop() ?? "";
@@ -502,6 +524,19 @@ function VerseFocus({ cardRef, pack, table, manifest, corpus, unit, target, leve
   const hasText = !!(passage?.dev || passage?.sa || passage?.en);
   const nothing = !textLoading && !hasText && !ledger.length && !groups.length && !chainHits.length && !firstHere.length && !gloss.length && !glossLoading;
   const unitWords = [unitName ?? `${unitLvl} ${unit}`, bookName && bookName !== unitName ? bookName : null].filter(Boolean).join(" · ");
+  // Save Card: the verse as it is compiled – Sanskrit and English only where the pack carries them; an epic verse
+  // (cited by address) shows its speaker frame and the entities it is linked to instead
+  const card = (): BookplateSpec => {
+    const sa = !!(passage?.dev || passage?.sa);
+    const ids = [...new Set([...ledger.flatMap(([, x]) => x), ...groups.flatMap(([, it]) => it.map(([i]) => i))])];
+    return {
+      type: "verse", locus: target, slug, packTitle: pack.title.en ?? slug, accent: packAccent(slug),
+      dev: passage?.dev, iast: passage?.sa, en: passage?.en, enBy: passage?.en ? translatorOf(manifest.sources, passage) : undefined,
+      speaker: frame?.speaker ?? speaker ?? undefined, addressee: frame?.addressee ?? undefined, unitLabel: unitWords, bridges: parallels,
+      linked: sa ? undefined : ids.map((i) => table.rows[i]?.[1]).filter((x): x is string => !!x).slice(0, 10),
+      note: sa ? undefined : `${EDITIONS[pack.id] ?? "The Sanskrit is not bundled with this pack"}; the verse is cited by its address.`,
+    };
+  };
 
   return (
     <section ref={cardRef} className="ex-vfocus plate" aria-label={`Cited verse ${target}`}>
@@ -510,6 +545,7 @@ function VerseFocus({ cardRef, pack, table, manifest, corpus, unit, target, leve
           <span className="eyebrow">Cited verse</span>
           <LocusBadge locus={target} />
         </div>
+        <span className="ex-vfocus-share"><ShareActions what="verse" spec={card} url={canonicalUrl(readRoute(slug, target))} /></span>
         <nav className="ex-vfocus-nav" aria-label="Verse navigation">
           {prevL ? <a className="btn icon" href={href(readRoute(slug, prevL))} title={`Previous ${vLvl.toLowerCase()} · ${prevL}`} aria-label={`Previous ${vLvl.toLowerCase()}`}>←</a> : null}
           {nextL ? <a className="btn icon" href={href(readRoute(slug, nextL))} title={`Next ${vLvl.toLowerCase()} · ${nextL}`} aria-label={`Next ${vLvl.toLowerCase()}`}>→</a> : null}

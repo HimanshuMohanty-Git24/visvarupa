@@ -6,10 +6,12 @@
 import { useEffect, useMemo, useRef, useState, type KeyboardEvent, type ReactNode, type RefObject } from "react";
 import { Icon } from "../components/Asset";
 import { Loading, Pill, SectionHead } from "../components/Bits";
+import { MCP_URL } from "../lib/mcp";
 import { loadCoverage, loadHubs, loadIndex } from "../lib/data";
 import { fmt, layerLabel, layerVar, PACK_ORDER, packColor } from "../lib/format";
 import { Reveal } from "../lib/motion";
 import { href } from "../lib/router";
+import { useUI } from "../lib/store";
 import type { EpicCoverage, EpicCoverageBook, GlobalCoverage, Hub, SiteIndex } from "../lib/types";
 import { EditorialBanner } from "./compare/Banner";
 import "./renaissance.css";
@@ -80,6 +82,8 @@ export default function Renaissance() {
 
       <ThreeLayers idx={idx} cov={cov} onAdd={() => openStudio("add")} onDeepen={() => openStudio("deepen")} />
 
+      <McpCard idx={idx} />
+
       {err ? <div className="empty">Could not load coverage.json ({err}).</div> : null}
 
       <section className="rn-section rn-studio" id="rn-studio" aria-labelledby="rn-studio-h">
@@ -118,6 +122,44 @@ export default function Renaissance() {
         {cov ? <PacksTable cov={cov} idx={idx} /> : !err ? <Loading h={280} /> : null}
       </Reveal>
     </div>
+  );
+}
+
+// ── the remote MCP server: Viśvarūpa as a citation backend for any AI (opens the "Connect" modal) ─────────────────
+const MCP_TOOLS = ["search_canon", "get_verse", "get_entity_network", "compare_concept", "trace_karma_chain", "find_sutra_path"];
+function McpCard({ idx }: { idx: SiteIndex | null }) {
+  const { setMcpOpen } = useUI();
+  const [copied, setCopied] = useState(false);
+  const cmd = `claude mcp add --transport http visvarupa ${MCP_URL}`;
+  useEffect(() => {
+    if (!copied) return;
+    const t = setTimeout(() => setCopied(false), 1600);
+    return () => clearTimeout(t);
+  }, [copied]);
+  const texts = idx ? countWord(idx.packs.length).toLowerCase() : "all the";
+  return (
+    <section className="rn-mcp obsidian" aria-labelledby="rn-mcp-h">
+      <div className="rn-mcp-copy">
+        <span className="eyebrow">Remote MCP server · no key · no install</span>
+        <h2 className="display-2" id="rn-mcp-h">Let any AI cite the canon</h2>
+        <p>
+          Plug Viśvarūpa into Claude Code, Claude Desktop, Cursor, Codex, OpenCode or Windsurf. Six grounded tools search {texts} Sacred
+          Texts, read verses, compare concepts, trace karma chains and find the verse-cited thread between any two figures, and every
+          answer carries the exact verse locus and link.
+        </p>
+        <div className="rn-mcp-cmd">
+          <code className="mono">{cmd}</code>
+          <button type="button" className={`btn${copied ? " gilt" : ""}`} onClick={async () => setCopied(await copyText(cmd))}>{copied ? "Copied ✓" : "Copy"}</button>
+        </div>
+        <div className="row rn-mcp-cta">
+          <button type="button" className="btn solid" onClick={() => setMcpOpen(true)}>Connect your AI · test a live call</button>
+          <a className="btn" href="/llms.txt" target="_blank" rel="noopener">llms.txt ↗</a>
+        </div>
+      </div>
+      <ol className="rn-mcp-tools" aria-label="The six tools">
+        {MCP_TOOLS.map((t, i) => <li key={t}><span className="rn-mcp-n">{String(i + 1).padStart(2, "0")}</span><span className="mono">{t}</span></li>)}
+      </ol>
+    </section>
   );
 }
 

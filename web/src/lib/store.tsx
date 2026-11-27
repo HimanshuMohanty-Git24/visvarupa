@@ -17,6 +17,9 @@ interface UI {
   setPaletteOpen: (v: boolean) => void;
   scholarOpen: boolean;
   setScholarOpen: (v: boolean) => void;
+  /** "Connect Viśvarūpa to your AI" – the remote MCP server modal (nav pill, Open Renaissance card) */
+  mcpOpen: boolean;
+  setMcpOpen: (v: boolean) => void;
   theme: "dark" | "light";
   toggleTheme: () => void;
 }
@@ -28,6 +31,7 @@ export function UIProvider({ children }: { children: ReactNode }) {
   const [highlight, setHighlight] = useState<string[]>([]);
   const [paletteOpen, setPaletteOpen] = useState(false);
   const [scholarOpen, setScholarOpen] = useState(false);
+  const [mcpOpen, setMcpOpen] = useState(false);
   const [theme, setTheme] = useState<"dark" | "light">(
     () => (document.documentElement.dataset.theme as "dark" | "light") || "dark",
   );
@@ -51,6 +55,7 @@ export function UIProvider({ children }: { children: ReactNode }) {
       } else if (e.key === "Escape") {
         setPaletteOpen(false);
         setDrawer(null);
+        setMcpOpen(false);
       }
     };
     window.addEventListener("keydown", onKey);
@@ -59,9 +64,9 @@ export function UIProvider({ children }: { children: ReactNode }) {
   const value = useMemo<UI>(
     () => ({
       drawer, openDrawer: setDrawer, closeDrawer: () => setDrawer(null), highlight, setHighlight,
-      paletteOpen, setPaletteOpen, scholarOpen, setScholarOpen, theme, toggleTheme,
+      paletteOpen, setPaletteOpen, scholarOpen, setScholarOpen, mcpOpen, setMcpOpen, theme, toggleTheme,
     }),
-    [drawer, highlight, paletteOpen, scholarOpen, theme, toggleTheme],
+    [drawer, highlight, paletteOpen, scholarOpen, mcpOpen, theme, toggleTheme],
   );
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
 }

@@ -9,6 +9,8 @@ web/public/data/
   bridges/textual/<a>~<b>.json       verse-level textual bridges per pack pair
   bridges/summary.json               counts per pack pair / predicate
   comparator.json                    Rāmāyaṇa vs Mahābhārata (and all packs) topology, precomputed
+  api-index.json                     the compact cross-canon index of the MCP server / OG cards (apiindex.py)
+web/public/llms.txt                  the llms.txt summary of the canon and the MCP endpoint (apiindex.py)
 """
 
 from __future__ import annotations
@@ -19,6 +21,7 @@ from pathlib import Path
 
 import orjson
 
+from .apiindex import API_INDEX_BUDGET, build_api_index, collect_pack, textual_loci, write_api_index
 from .compile import BUDGETS, compile_pack, layer_labels
 from .contract import load_pack
 from .gates import merge_ontology
@@ -222,6 +225,10 @@ def compile_all(pack_dirs: list[Path], out: Path) -> dict:
     index, over, comparator, sizes = [], [], {}, {}
     corpus_owner: dict[str, str] = {}
     packs3d: dict[str, dict] = {}
+    api_packs: dict[str, dict] = {}
+    links_p = root / "bridges/links.json"
+    links_all = read_json(links_p)["links"] if links_p.exists() else []
+    need_loci = textual_loci(links_all)
     for d in pack_dirs:
         pack = load_pack(d)
         merge_ontology(pack)
@@ -241,6 +248,7 @@ def compile_all(pack_dirs: list[Path], out: Path) -> dict:
             packs3d[m.slug] = {"slug": m.slug, "id": m.id, "title": m.title.get("en"), "fg": orjson.loads(fg),
                                "verses": metrics.get("spine_verses"), "short": m.ui.get("short"),
                                "eidx": {r[0]: k for k, r in enumerate(ents)}}
+        api_packs[m.slug] = collect_pack(pack, {f.name: f.data for f in res.files}, need_loci)
         latest = read_json(dest / "latest.json")["hash"]
         summ = res.summary()
         sizes[m.slug] = {"first_load_gz": summ["first_load_gz"],
@@ -270,10 +278,11 @@ def compile_all(pack_dirs: list[Path], out: Path) -> dict:
     if bdir.exists():
         shutil.rmtree(bdir)
     bsum: dict = {}
-    links_p = root / "bridges/links.json"
+    hubs_out: list[dict] = []
+    textual: dict[str, list] = {}
     if links_p.exists():
         hubs = read_json(root / "bridges/hubs.json")["hubs"]
-        links = read_json(links_p)["links"]
+        links = links_all
         members = defaultdict(list)
         textual = defaultdict(list)
         pair_counts: dict[str, Counter] = defaultdict(Counter)
@@ -293,6 +302,7 @@ def compile_all(pack_dirs: list[Path], out: Path) -> dict:
                 pair_counts[f"{a}~{b}"][lk["p"]] += 1
         hubs_out = [{"id": h["id"], "label": h["label"], "kind": h["kind"], "origin": h["origin"],
                      "members": members.get(h["id"], [])} for h in hubs]
+        raw_hub = {h["id"]: h for h in hubs}  # curated split / desc notes travel to the API index only
         files = {"hubs.json": hubs_out}
         for pair, recs in textual.items():
             files[f"textual/{pair}.json"] = recs
@@ -367,5 +377,15 @@ def compile_all(pack_dirs: list[Path], out: Path) -> dict:
                                     "comparator": "comparator.json", "universe": "universe-3d.json",
                                     "epigraph": _epigraph(pack_dirs), "repo": _repo_url(root)}, pretty=False)
     sizes["index_gz"] = gz_size((out / "index.json").read_bytes())
+    # ---- the cross-canon API index (MCP server, OG cards) + llms.txt ---------------------------------
+    api_hubs = [{**h, **{k: raw_hub[h["id"]][k] for k in ("split", "desc") if raw_hub.get(h["id"], {}).get(k)}}
+                for h in hubs_out] if hubs_out else []
+    api = build_api_index(index, api_packs, api_hubs, [r for recs in textual.values() for r in recs], bsum,
+                          repo=_repo_url(root))
+    raw, gz = write_api_index(out, api)
+    sizes["api_index"] = {"bytes": raw, "gz": gz, "entities": len(api["ents"]), "hubs": len(api["hubs"]),
+                          "adjacency": len(api["adj"]), "verses": len(api["verses"]), "chains": len(api["chains"])}
+    if gz > API_INDEX_BUDGET:
+        over.append(["api", "api-index.json", gz, API_INDEX_BUDGET])
     sizes["comparator_gz"] = gz_size((out / "comparator.json").read_bytes())
     return {"out": out.as_posix(), "packs": len(index), "sizes": sizes, "over_budget": over}

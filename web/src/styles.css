@@ -195,6 +195,8 @@ button { font: inherit; color: inherit; }
 .navlinks a:hover { color: var(--text); }
 .navlinks a.on { color: var(--text); border-bottom-color: var(--gilt); }
 .navactions { display: flex; align-items: center; gap: 8px; }
+.nav-search-ico { display: none; }
+.btn.mcp-pill { font: 600 11.5px/1 var(--f-mono); letter-spacing: .08em; padding: 0 11px; }
 /* the subtitle yields first, so the four pillars never clip (≈1100–1280 px) */
 @media (max-width: 1280px) { .wordmark span { display: none; } .topnav { gap: 18px; } }
 .page { max-width: var(--maxw); margin: 0 auto; padding: 40px var(--gutter) 96px; }
@@ -438,7 +440,15 @@ svg.title-plate { display: block; width: 100%; height: 100%; aspect-ratio: 3 / 2
   .navlinks a { padding: 8px 5px; font-size: 11.5px; letter-spacing: 0; }
   .wordmark span { display: none; }
   .g2, .g3, .g4 { grid-template-columns: 1fr; }
+  /* Search · Scholar · MCP · theme beside the wordmark on a 360–480 px phone: Search becomes its icon */
+  .navactions { gap: 6px; }
+  .navactions .btn { padding: 0 9px; }
+  .navactions .btn.icon { padding: 0; }
+  .btn.nav-search { width: 32px; padding: 0; justify-content: center; }
+  .nav-search-t { display: none; }
+  .nav-search-ico { display: block; }
 }
+@media (max-width: 350px) { .wordmark b { font-size: 21px; } .navactions .btn { padding: 0 7px; } }
 @media (max-width: 350px) { .navlinks a { padding: 8px 3px; font-size: 11px; } }
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; }

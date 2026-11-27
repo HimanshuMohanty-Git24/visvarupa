@@ -20,7 +20,7 @@ import { EntityChip, Loading, LocusBadge, Pill } from "../components/Bits";
 import { cmp, entityTable, loadHubs, loadIndex, loadTextual, prettyId, sortKey, unitOf } from "../lib/data";
 import { fmt, humanPred, kindVar, orderPacks, packColor, ringPacks } from "../lib/format";
 import { DrawRule, Reveal, reducedMotion } from "../lib/motion";
-import { href, type Route } from "../lib/router";
+import { href, replaceQuietly, type Route } from "../lib/router";
 import { useUI } from "../lib/store";
 import type { BridgesSummary, Hub, PackIndexEntry, SiteIndex, TextualLink } from "../lib/types";
 import Gallery from "./home/Gallery";
@@ -512,12 +512,11 @@ export default function CosmicMap({ route }: { route: Route }) {
   /** select a hub: same URL as navigate({view:"map", hub}) but without the router's scroll-to-top */
   const selectHub = (id: string | null) => {
     setSel(id ? { type: "hub", id } : null);
-    const h = href(id ? { view: "map", hub: id } : { view: "map" });
-    if (location.hash !== h) history.replaceState(null, "", h);
+    replaceQuietly(id ? { view: "map", hub: id } : { view: "map" });
   };
   const selectBridge = (id: string | null) => {
     setSel(id ? { type: "bridge", id } : null);
-    if (location.hash !== "#/" && location.hash !== "") history.replaceState(null, "", href({ view: "map" }));
+    replaceQuietly({ view: "map" });
   };
   const toggleAuto = (on: boolean) => {
     setShowAuto(on);

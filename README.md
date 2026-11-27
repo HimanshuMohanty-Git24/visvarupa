@@ -105,6 +105,8 @@ The design is responsive from 390 px phones to wide desktops. It has ink (dark) 
 
 - **Shelf and books**: the full verse structure of each text, with coverage per book. Examples: 18 parvans, 7 kāṇḍas, the Ṛgveda maṇḍalas.
 - **Scholar** (optional): a reading companion you run with your own key. Your Groq or OpenRouter key stays in your browser's local storage and is never proxied or stored. The Scholar only reads; it never writes to the graph.
+- **Connect your AI (MCP)**: a remote, keyless, read-only MCP server at `https://visvarupa.vercel.app/api/mcp`. Add it to Claude Code with `claude mcp add --transport http visvarupa https://visvarupa.vercel.app/api/mcp` (snippets for Cursor, Claude Desktop, Codex, OpenCode and Windsurf are behind the **MCP** button). Six grounded tools (`search_canon`, `get_verse`, `get_entity_network`, `compare_concept`, `trace_karma_chain`, `find_sutra_path`) return structured JSON, Markdown, exact verse loci and canonical links. [`/llms.txt`](https://visvarupa.vercel.app/llms.txt) summarises the canon for language models.
+- **Share cards**: every verse, Karma Chain and entity exports a copperplate bookplate PNG (4:5 story or 1.91:1 landscape), and every deep link unfurls with its own Open Graph card (`/api/og`).
 - **Fast by construction**: a static SPA with content-hashed, budget-checked data shards. Layouts are computed at compile time, and the browser never runs a force simulation. three.js loads only when you open the 3D Cosmos.
 
 ## Principles
@@ -276,12 +278,12 @@ The [skill](skills/add-sacred-text/SKILL.md) runs `visvarupa new-text`. That com
 
 ## Deploy
 
-The site is static. It needs no server, no database and no `data/raw/`.
+The site is static, with three small stateless functions beside it. It needs no database, no paid service and no `data/raw/`.
 
-- **Vercel:** [`vercel.json`](vercel.json) is ready to use: build command `bash web/scripts/build.sh`, output directory `web/dist`, plus cache headers.
-- **Cloudflare Pages:** use the same build command, with `web/dist` as the output directory.
+- **Vercel:** [`vercel.json`](vercel.json) is ready to use: build command `bash web/scripts/build.sh`, output directory `web/dist`, cache headers, the SPA rewrite for clean URLs, and the functions in [`api/`](api) (`/api/mcp` MCP server, `/api/og` share cards, `/api/meta` crawler tags). The functions read the compiled shards from the deployment's own CDN and need only the root `npm ci` (resvg + HarfBuzz for the cards).
+- **Cloudflare Pages:** use the same build command, with `web/dist` as the output directory. Clean URLs work through Pages' SPA fallback; the `api/` functions are Vercel-only.
 
-The build script compiles the committed packs, installs the web dependencies and builds the app. Routing uses the URL hash, so no rewrites are needed.
+The build script compiles the committed packs, installs the web dependencies and builds the app. Old `#/…` links are redirected to their clean paths before the first paint. Locally, `pnpm dev` and `pnpm preview` serve the same `api/` handlers, and `npm test` runs their tests against the compiled data.
 
 ## Related projects
 

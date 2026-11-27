@@ -8,11 +8,13 @@
 import { lazy, Suspense, useLayoutEffect, useMemo, useRef, useState, type CSSProperties } from "react";
 import { Loading, LocusBadge, Pill } from "../../components/Bits";
 import { CrossText } from "../../components/CrossText";
+import { ShareActions } from "../../components/ShareCard";
+import { packAccent } from "../../lib/bookplateCard";
 import {
   entityTable, loadBooks, loadEgo, loadHubs, loadManifest, packBySlug, packs, prettyId, readRoute, unitOf, type EntityTable,
 } from "../../lib/data";
 import { fmt, humanPred, kindGlyph, kindVar, layerKey, layerLabel, layerVar, packColor } from "../../lib/format";
-import { href, navigate } from "../../lib/router";
+import { canonicalUrl, href, navigate } from "../../lib/router";
 import { useUI } from "../../lib/store";
 import type { Books, EgoRecord, Hub, PackIndexEntry, PackManifest } from "../../lib/types";
 import {
@@ -199,6 +201,12 @@ function FocusBody({ pack, table, ego, books, manifest, id, hubs, hubsReady, all
               <a className="btn" href={href(readRoute(slug, ctx.first))}>Read first appearance</a>
             ) : null}
             <a className="btn" href={href({ view: "explore", slug, sel: id })}>Find in pack graph</a>
+            <ShareActions what="entity" url={canonicalUrl({ view: "explore", slug, focus: id })}
+              spec={() => ({
+                type: "entity", id, slug, label: ctx.label, kind: ctx.kind, packTitle: pack.title.en ?? slug, accent: packAccent(slug),
+                cited: ctx.degree, first: ctx.first,
+                texts: [...new Set(hubViews.flatMap((h) => h.others.filter((o) => !o.same).map((o) => o.packTitle)))],
+              })} />
           </div>
         </header>
         <div className="ex-focus-xt"><CrossText entity={id} max={6} /></div>

@@ -89,6 +89,23 @@ def test_new_text_validates_bridges_and_compiles(sandbox):
     index = json.loads((sandbox / "web/public/data/index.json").read_text(encoding="utf-8"))
     assert {p["slug"] for p in index["packs"]} == {"test-text-a", "test-text-b"}
 
+    # the cross-canon API index (MCP server / OG cards) and llms.txt come out of the same compile
+    from visvarupa.ids import is_locus
+
+    api = json.loads((sandbox / "web/public/data/api-index.json").read_text(encoding="utf-8"))
+    assert api["totals"]["texts"] == 2 and api["totals"]["entities"] == len(api["ents"]) > 0
+    assert sum(p["n"] for p in api["packs"]) == len(api["ents"])
+    n_nodes = len(api["ents"]) + len(api["hubs"]) + len(api["verses"])
+    for a, b, p, cost, locus, flags in api["adj"]:
+        assert 0 <= a < n_nodes and 0 <= b < n_nodes and 0 <= p < len(api["preds"]) and cost > 0
+        assert locus == "" or is_locus(locus), locus  # every path hop stands on a verse
+    joined = [h for h in api["hubs"] if len({str(m[0] if isinstance(m[0], str) else api["ents"][m[0]][0]).split(":")[0]
+                                            for m in h["m"]}) >= 2]
+    assert joined, "a hub shared by both texts reaches the API index"
+    assert out["sizes"]["api_index"]["gz"] < 600_000
+    llms = (sandbox / "web/public/llms.txt").read_text(encoding="utf-8")
+    assert llms.startswith("# Viśvarūpa\n\n> ") and "/api/mcp" in llms and "Test Text A" in llms
+
 
 def test_new_text_parses_tsv_and_jsonl(sandbox):
     from visvarupa.newtext import parse_text

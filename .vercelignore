@@ -13,6 +13,7 @@ workqueue/*/
 # compiled artefacts: rebuilt on Vercel by web/scripts/build.sh
 web/public/packs/
 web/public/data/
+web/public/llms.txt
 web/dist/
 build/
 
