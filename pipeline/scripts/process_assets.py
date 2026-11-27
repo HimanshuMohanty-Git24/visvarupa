@@ -194,7 +194,11 @@ def main() -> int:
             h = round(im.width * 0.75)
             top = round((im.height - h) * 0.42)
             im = im.crop((0, top, im.width, top + h))
-        save(fit_width(im, 900), f"{stem}.webp", BUDGET["plate"])
+        # very finely engraved art can miss the budget even at the quality floor: narrow it a little, never overshoot
+        for w in (900, 860, 820, 780):
+            save(fit_width(im, w), f"{stem}.webp", BUDGET["plate"])
+            if manifest[f"{stem}.webp"]["ok"]:
+                break
         save(fit_width(im, 480), f"{stem}-480.webp", BUDGET["plate"] // 3)
 
     # 6. personal photos for the #/about colophon: orientation from EXIF first (portraits never lie sideways), then

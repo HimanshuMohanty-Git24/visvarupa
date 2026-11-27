@@ -47,9 +47,11 @@ export async function routeMeta(canon, pathname, params) {
         return { title: `${d.label} · Viśvarūpa`, description: clip(`${who}${words}${d.parallels.length ? ` · ↔ ${d.parallels.slice(0, 2).map((x) => x.other).join(", ")}` : ""}`, 200),
           image: canon.ogUrl({ type: "verse", locus: d.locus }), url };
       }
+      // an entity id is pack:kind/slug; the platform may decode its %2F before the rewrite, so rejoin the two halves
       const fi = seg.indexOf("focus");
-      if (fi > 0 && seg[fi + 1] && canon.entIx.has(seg[fi + 1])) {
-        const e = canon.entity(canon.entIx.get(seg[fi + 1]));
+      const eid = fi > 0 ? [seg[fi + 1], `${seg[fi + 1]}/${seg[fi + 2]}`].find((x) => x && canon.entIx.has(x)) : undefined;
+      if (eid) {
+        const e = canon.entity(canon.entIx.get(eid));
         const hub = e.hub ? canon.hubDetail(canon.hubIx.get(e.hub)) : null;
         const also = hub ? [...new Set(hub.members.map((m) => m.text).filter((x) => x && x !== p.title))] : [];
         return { title: `${e.label} · ${p.title} · Viśvarūpa`,
