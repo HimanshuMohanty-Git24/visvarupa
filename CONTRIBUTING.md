@@ -5,7 +5,7 @@ Thank you for helping graph the canon. Every contribution lands as a pull reques
 ## Ground rules (non-negotiable)
 
 1. **Provenance or it doesn't ship.** Every edge names ≥ 1 verse locus present in the spine. Never invent or approximate a locus.
-2. **Authentic Indian sources only.** Sanskrit primary texts; English only from Indian public-domain translators (K. M. Ganguli, M. N. Dutt). No Western translations (gate G10).
+2. **Authentic Indian sources only.** Sanskrit primary texts; English only from Indian public-domain translators (K. M. Ganguli, M. N. Dutt, Swami Vivekananda, Swami Swarupananda). Where none aligns verse by verse, a labelled *Study rendering · Viśvarūpa* may be written from the committed Sanskrit through the gloss workqueue (`visvarupa gloss …`); it never replaces a translator. No Western translations (gate G10).
 3. **Never retype scripture.** Sanskrit, IAST and Devanāgarī come from fetched sources by deterministic transliteration. Quotes are verbatim.
 4. **No external LLM APIs in the pipeline.** Extraction runs inside *your* coding agent through the workqueue.
 5. **Ambiguity is never silently merged.** Shared names are flagged `ambiguous`; uncertain claims go to `review`.
