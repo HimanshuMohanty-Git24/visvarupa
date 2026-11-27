@@ -113,7 +113,7 @@ export interface PackManifest {
   frame_books: string[];
   gloss_sections: number;
   /** source archives; `corpora` = the corpus ids each source serves (Reader citation links) */
-  sources?: { id: string; title: string; url: string | null; licence: string; redistribute: boolean; role: string; corpora?: string[] }[];
+  sources?: { id: string; title: string; url: string | null; licence: string; redistribute: boolean; role: string; corpora?: string[]; author?: string }[];
 }
 
 /** overview.nodes rows: [entityIdx, x, y, community, label, kindIdx]; edges rows: [aIdx, bIdx, weight] */
@@ -195,11 +195,22 @@ export interface GlossSection {
   text: string;
   src: string;
 }
+/** the source of a verse's English: `src` = a manifest source id; `kind: "study"` (or src:visvarupa-study-en) marks a
+ *  study rendering written from the committed Sanskrit (always labelled so, CC BY 4.0, under review) */
+export interface PassageGloss {
+  src?: string;
+  kind?: "translation" | "study";
+  status?: "auto" | "review";
+  /** [first, last] locus when the translator renders several verses as one sentence (each verse carries it) */
+  span?: [string, string];
+  [k: string]: unknown;
+}
 /** text shard: locus → passage (+ links [predicate, entityIdx, review]) */
 export interface Passage {
   sa?: string;
   dev?: string;
   en?: string;
+  gloss?: PassageGloss;
   speaker?: string;
   meter?: string;
   props?: Record<string, unknown>;

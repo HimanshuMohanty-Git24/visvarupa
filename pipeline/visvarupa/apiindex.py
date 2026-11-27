@@ -31,7 +31,7 @@ import orjson
 
 from .compile import _GROUP_WEIGHT
 from .ids import is_locus
-from .translit import dev_to_iast, match_key
+from .translit import dev_to_iast, iast_to_dev, match_key
 from .util import dumps, gz_size
 
 API_INDEX_BUDGET = 600_000  # gzip bytes
@@ -42,6 +42,7 @@ VERSE_ENTS = 3  # entities attached to each parallel verse (highest-ranked first
 COCITE_MAX = 12  # a verse naming more entities than this is a list, not a tie
 AKA_MAX = 8  # alias search keys per entity
 _DEVA = re.compile(r"[\u0900-\u097F]")
+_IAST_NAME = re.compile(r"^[A-Za-z\u0100\u0101\u012A\u012B\u016A\u016B\u1E5A\u1E5B\u1E5C\u1E5D\u1E36\u1E37\u1E42\u1E43\u1E24\u1E25\u1E44\u1E45\u00D1\u00F1\u1E6C\u1E6D\u1E0C\u1E0D\u1E46\u1E47\u015A\u015B\u1E62\u1E63' -]+$")  # a plain IAST name: no English gloss, no parentheses
 # path costs in tenths: cost = round(60 / strength); review ×1.5; hubs and parallels are cheap identities
 HUB_COST = {("SAME_AS", "approved"): 10, ("SAME_AS", "auto"): 15, ("INSTANCE_OF", "approved"): 12,
             ("INSTANCE_OF", "auto"): 18}
@@ -190,7 +191,7 @@ def build_api_index(index_rows: list[dict], api_packs: dict[str, dict], hubs_out
             "hash": r["hash"], "has_passages": r["has_passages"], "ego_buckets": r["ego_buckets"],
             "accent": r.get("accent"), "order": r.get("order"), "counts": r["counts"], "offset": offset,
             "n": len(ap["ents"]),
-            "sources": [{k: s.get(k) for k in ("id", "title", "url", "licence", "redistribute", "role", "corpora")}
+            "sources": [{k: s.get(k) for k in ("id", "title", "url", "licence", "redistribute", "role", "corpora", "author")}
                         for s in ap["sources"]],
         })
         offset += len(ap["ents"])
@@ -218,6 +219,11 @@ def build_api_index(index_rows: list[dict], api_packs: dict[str, dict], hubs_out
                        if (d := ap["dev"].get(mm["id"])) and match_key(dev_to_iast(d)) == key)
         if devs:
             rec["dev"] = min(devs.items(), key=lambda kv: (-kv[1], kv[0]))[0]
+        elif _IAST_NAME.match(h["label"]):
+            # no member spells the name (Śakti's members carry शक्तितत्त्व …): transliterate the hub's own IAST label
+            # deterministically (translit.iast_to_dev), marked as such
+            rec["dev"] = iast_to_dev(h["label"])
+            rec["dev_src"] = "translit"
         if HUB_VERIFIED.get(h["id"]) or h.get("desc"):
             rec["note"] = HUB_VERIFIED.get(h["id"]) or h.get("desc")
         if h["id"] in HUB_HOMONYMS:
@@ -376,8 +382,10 @@ def render_llms_txt(api: dict) -> str:
         "",
         ("Viśvarūpa is a reference, not a commentary: every edge carries a verse locus (`corpus:path`, e.g. "
          "`bg:2.47`, `mbh:6.24.47`, `vr:2.64.53`, `up:katha.1.2.19`, `rv:1.164.20`), Sanskrit is never retyped, and "
-         "English comes only from Indian public-domain translators (K. M. Ganguli, M. N. Dutt, Swami Vivekananda). "
-         "Ambiguous names are never silently merged: homonyms (the Vedic Sītā and the Rāmāyaṇa's Sītā) stay separate "
+         "translations come only from Indian public-domain translators (K. M. Ganguli, M. N. Dutt, Swami Vivekananda, "
+         "Swami Swarupananda). Where no such translation aligns verse by verse, a clearly labelled study rendering "
+         "(“Study rendering · Viśvarūpa”, CC BY 4.0, under review) is written from the committed Sanskrit; it never "
+         "replaces a translator. Ambiguous names are never silently merged: homonyms (the Vedic Sītā and the Rāmāyaṇa's Sītā) stay separate "
          "and are flagged."),
         "",
         "## Remote MCP server (no key, no install)",
@@ -412,7 +420,9 @@ def render_llms_txt(api: dict) -> str:
         "",
         (f"- Graph data: CC BY 4.0. Cite as “Viśvarūpa ({host})” with the verse locus and the page link. Each source "
          "text keeps its own licence; where a source cannot be redistributed (the BORI Critical Edition of the "
-         "Mahābhārata), only verse addresses and short quotations are given."),
+         "Mahābhārata), only verse addresses and short quotations are given. The Vedic Saṃhitās' and Kashmir Śaivism's Sanskrit comes from Sanskrit Wikisource (CC BY-SA 4.0), aligned verse by verse to the spine. `get_verse` returns each verse's "
+         "Devanāgarī, IAST and English with the translator (or study-rendering label) and licence; quote them with "
+         "that attribution."),
         "",
         "## Optional",
         "",

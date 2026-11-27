@@ -11,7 +11,8 @@
       "passages": "corpus/ys",
       "sources": [
         "src:yoga-sutras-text",
-        "src:yoga-sutras-gloss-en"
+        "src:yoga-sutras-gloss-en",
+        "src:visvarupa-study-en"
       ],
       "structure": "corpus/ys.structure.json",
       "title": "Patañjali's Yoga Sūtras"
@@ -58,6 +59,16 @@
       "sha256": "22a7ea8341763843d30f59109877c1380d87214c07a6db218783bf7173c24f6a",
       "title": "Rāja Yoga (1896), Patañjali's Yoga Aphorisms tr. Swami Vivekananda; Complete Works vol. 1, English Wikisource",
       "url": "https://en.wikisource.org/wiki/The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga"
+    },
+    {
+      "author": "Viśvarūpa study rendering",
+      "id": "src:visvarupa-study-en",
+      "lang": "en",
+      "licence": "CC BY 4.0",
+      "notes": "English written fresh from this pack's committed Sanskrit by in-agent subagents (workqueue/GLOSS_SPEC.md); every verse is status review. Shown only where no public-domain Indian translation is aligned to the verse, and never as a translator's work.",
+      "redistribute": true,
+      "role": "gloss",
+      "title": "Study rendering · Viśvarūpa (written from the committed Sanskrit through the gloss workqueue)"
     }
   ],
   "thesis": "Patañjali defines yoga as the stilling of the mind's movements and sets out the eight limbs by which the seer comes to rest in its own nature: kaivalya, the Self alone.",

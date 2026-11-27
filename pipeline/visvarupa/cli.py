@@ -113,10 +113,16 @@ def stats(paths: Annotated[list[Path], typer.Argument()]) -> None:
 
     for d in _pack_dirs(paths):
         p = load_pack(d, with_passages=True)
+        ps = list(p.passages.values())
+        kind = Counter((x.gloss or {}).get("kind") or "translation" for x in ps if x.en)
         emit({"pack": d.name, "nodes": len(p.nodes), "edges": len(p.edges), "passages": len(p.passages),
               "segments": len(p.segments), "kinds": dict(Counter(n.kind for *_, n in p.nodes)),
               "predicates": dict(Counter(e.p for *_, e in p.edges)),
-              "spine_verses": sum(len(u.verse_set()) for s in p.spines.values() for u in s.units)})
+              "spine_verses": sum(len(u.verse_set()) for s in p.spines.values() for u in s.units),
+              # the reading layers each verse carries (verse-level English: a PD translator's, or a study rendering)
+              "layers": {"devanagari": sum(1 for x in ps if x.dev), "iast": sum(1 for x in ps if x.sa),
+                         "english": sum(1 for x in ps if x.en), "english_translation": kind.get("translation", 0),
+                         "english_study": kind.get("study", 0)}})
 
 
 @app.command("new-pack")
@@ -297,6 +303,41 @@ def find_parallels_cmd(
     emit(run(vedagraph))
 
 
+@app.command("fetch-wikisource")
+def fetch_wikisource_cmd(
+    groups: Annotated[list[str], typer.Argument(help="vedas | trika")],
+    refresh: Annotated[bool, typer.Option(help="fetch every page again (default: only pages not yet on disk)")] = False,
+) -> None:
+    """Sanskrit Wikisource pages (CC BY-SA 4.0) for the Vedic Saṃhitās / Trika texts → data/raw/wikisource/<text>/
+    with FETCH.json (title, oldid, sha256). Polite and resumable."""
+    from .wikisource import GROUPS, fetch
+
+    bad = [g for g in groups if g not in GROUPS]
+    if bad:
+        raise typer.BadParameter(f"unknown group(s) {bad}; choose from {sorted(GROUPS)}")
+    emit({g: fetch(g, refresh) for g in groups})
+
+
+@app.command("ingest-wikisource")
+def ingest_wikisource_cmd(
+    groups: Annotated[list[str], typer.Argument(help="vedas | trika")],
+    no_xcheck: Annotated[bool, typer.Option("--no-xcheck", help="align by verse numbers only (skip the text check "
+                                                               "against the spine's own edition)")] = False,
+    vedagraph: Annotated[Path | None, typer.Option(help="VedaGraph checkout (read-only): the Vedas' spine edition")]
+    = None,
+    trikakosh: Annotated[Path | None, typer.Option(help="Trikakosh checkout (read-only): the Trika spine edition")]
+    = None,
+) -> None:
+    """Offline, deterministic: fetched Wikisource pages → Devanāgarī + IAST passages for every spine verse that
+    aligns exactly (packs/vedas, packs/kashmiri-shaivism); withheld units → TODO_REPAIR.json."""
+    from .wikisource import GROUPS, ingest
+
+    bad = [g for g in groups if g not in GROUPS]
+    if bad:
+        raise typer.BadParameter(f"unknown group(s) {bad}; choose from {sorted(GROUPS)}")
+    emit({g: ingest(g, not no_xcheck, vedagraph, trikakosh) for g in groups})
+
+
 @app.command("build-bridges")
 def build_bridges_cmd() -> None:
     """Hub nodes + verified cross-pack links → bridges/hubs.json, bridges/links.json."""
@@ -362,6 +403,66 @@ def queue_complete(epic: str, batch: str) -> None:
     from .itihasa.workqueue import complete
 
     emit(complete(epic, batch))
+
+
+# ---- gloss: verse-level English (public-domain overlays + the study-rendering workqueue, Phase 11) ------------
+gloss_app = typer.Typer(no_args_is_help=True, help="Verse-level English: PD translator overlays and the in-agent "
+                                                   "study-rendering workqueue (workqueue/GLOSS_SPEC.md).")
+app.add_typer(gloss_app, name="gloss")
+
+
+@gloss_app.command("build")
+def gloss_build(slugs: Annotated[list[str], typer.Argument(help="pack slug(s), e.g. devi-mahatmya")],
+                loci_file: Annotated[Path | None, typer.Option(help="only these loci (one per line / comma-"
+                                                                    "separated; # comments)")] = None) -> None:
+    """Batch every verse with Sanskrit but no English (after the overlay merge) into workqueue/gloss-<slug>/.
+    Re-running keeps claimed, done and needs-fix batches. Never run it while workers are active."""
+    from .glossqueue import build
+
+    emit({s: build(s, loci_file) for s in slugs})
+
+
+@gloss_app.command("status")
+def gloss_status(slug: str) -> None:
+    from .glossqueue import status
+
+    emit(status(slug))
+
+
+@gloss_app.command("claim")
+def gloss_claim(slug: str, n: int = 1, agent: str = "agent",
+                ids: Annotated[str | None, typer.Option(help="comma-separated batch ids to claim exactly")] = None,
+                ) -> None:
+    """Atomically claim the next N pending gloss batches (or exactly --ids) and print their file paths."""
+    from .glossqueue import claim
+
+    emit(claim(slug, n, agent, [x.strip() for x in ids.split(",") if x.strip()] if ids else None))
+
+
+@gloss_app.command("complete")
+def gloss_complete(slug: str, batch: str) -> None:
+    """Gate out/<batch>.json (workqueue/gloss.schema.json + loci, English-only and length checks): done | needs-fix."""
+    from .glossqueue import complete
+
+    emit(complete(slug, batch))
+
+
+@gloss_app.command("promote")
+def gloss_promote(slug: str) -> None:
+    """Done batches → packs/<slug>/english/visvarupa-study/<corpus>.jsonl + the study source in the manifest."""
+    from .glossqueue import promote
+
+    emit(promote(slug))
+
+
+@gloss_app.command("swarupananda")
+def gloss_swarupananda(no_fetch: Annotated[bool, typer.Option(help="parse only the pages already in "
+                                                                   "data/raw/swarupananda-1909/")] = False) -> None:
+    """Swami Swarupananda's Gītā (1909, public domain) → packs/bhagavad-gita/english/swarupananda-1909/bg.jsonl,
+    aligned by chapter + verse number (notes and word-glosses never imported)."""
+    from .swarupananda import run
+
+    emit(run(do_fetch=not no_fetch))
 
 
 if __name__ == "__main__":

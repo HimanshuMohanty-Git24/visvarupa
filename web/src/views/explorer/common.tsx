@@ -13,7 +13,7 @@ import type { BookInfo as BookInfo0, Books as Books0, FullGraph, PackIndexEntry,
 /** books[].corpus – books of secondary corpora have n = "<corpus>:<book>" and units relative to that corpus */
 export type BookInfo = BookInfo0 & { corpus?: string };
 export type Books = Omit<Books0, "books"> & { books: BookInfo[] };
-export interface SourceRef { id: string; title: string; url: string | null; licence?: string; redistribute?: boolean; role?: string; corpora?: string[] }
+export interface SourceRef { id: string; title: string; url: string | null; licence?: string; redistribute?: boolean; role?: string; corpora?: string[]; author?: string }
 export type ManifestX = PackManifest & { sources?: SourceRef[] };
 /** fullgraph stats: entity_edges (cited records between two entities), mention_edges (verse → entity records) */
 export type FullGraphStats = FullGraph["stats"] & { entity_edges?: number; mention_edges?: number; edges_represented?: number };

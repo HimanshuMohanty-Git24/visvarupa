@@ -11,7 +11,8 @@ Tradition Pack `yoga` (folder `packs/yoga-sutras/`, corpus `ys`, loci `ys:<pāda
   public-domain text. (The Digital Corpus of Sanskrit's Yogasūtra, CC BY 4.0, lacks several sūtras, so the complete
   Wikisource text is the primary source.) Passages ship (`redistribute: true`).
 - **English:** Swami Vivekananda, *Rāja Yoga* (1896), public domain – each aphorism aligned to the sūtra whose
-  Sanskrit it reprints (`new-text --gloss`), not by his numbering. His edition has no 4.16; that sūtra has no English.
+  Sanskrit it reprints (`new-text --gloss`), not by his numbering. His edition has no 4.16; that sūtra carries a study rendering
+  (“Study rendering · Viśvarūpa”, CC BY 4.0, review), never presented as Vivekananda's.
 - **Graph:** every sūtra's definitions and teachings, and the system between them: the vṛttis and kleśas as kinds
   (ASPECT_OF), the eight limbs, the means (MEANS_TO), what each attainment yields (LEADS_TO) and what hinders or
   removes what (OBSTACLE_TO, REMOVES).

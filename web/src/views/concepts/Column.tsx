@@ -1,8 +1,10 @@
 // One Sacred Text's plate on the Concept Evolution tapestry: the hub's entity there, the verse it is anchored to, its
 // strongest ties in that text, and the curated doctrinal resonances that reach another column.
-import { useState, type CSSProperties } from "react";
+import { useEffect, useState, type CSSProperties } from "react";
 import { LocusBadge, Pill } from "../../components/Bits";
+import { englishBy, type EnglishBy } from "../../lib/attribution";
 import { localPath, type Canon, type ConceptResult, type Resonance } from "../../lib/canon";
+import { loadManifest, loadText, unitOf } from "../../lib/data";
 import { kindGlyph, kindVar, packColor } from "../../lib/format";
 
 type PackRow = Canon["packs"][number];
@@ -15,8 +17,8 @@ export interface Col { key: string; pack: PackRow; apps: Appearance[]; res: ColR
 const ADDRESS_ONLY: Record<string, string> = {
   mbh: "The BORI Critical Edition is cited by verse address and short quotation only.",
   ram: "The vulgate Vālmīki Rāmāyaṇa is cited by verse address only.",
-  veda: "The Saṃhitā text is not bundled with this pack; the verse is cited by its address.",
-  trika: "The Trika texts are cited by sūtra address; the pack carries their doctrine, not their text.",
+  veda: "This verse's Saṃhitā text is withheld (its Wikisource page does not match the spine here); it is cited by its address.",
+  trika: "This verse's Sanskrit is withheld (its Wikisource page does not match the spine here); it is cited by its address.",
 };
 /** packs whose public-domain English is a section-aligned gloss (Ganguli, Dutt) */
 const SECTION_GLOSS = new Set(["mbh", "ram"]);
@@ -76,8 +78,25 @@ export function Column({ col, n, canon, concept, lit, onGo, verseLines }: {
   );
 }
 
+/** who a verse's English is by: the gloss source in the verse's text shard, named through the pack manifest (both
+ *  lazy and cached; nothing is shown until it is known, so a study rendering is never mislabelled) */
+function useEnglishBy(slug: string, locus: string | null, on: boolean): EnglishBy | null {
+  const [by, setBy] = useState<{ key: string; by: EnglishBy | null } | null>(null);
+  const key = on && locus ? `${slug}|${locus}` : null;
+  useEffect(() => {
+    if (!key || !locus) return;
+    let live = true;
+    Promise.all([loadManifest(slug), loadText(slug, locus.split(":")[0], unitOf(locus))])
+      .then(([m, t]) => { if (live) setBy({ key, by: englishBy(t[locus]?.gloss, m.sources) }); })
+      .catch(() => { if (live) setBy({ key, by: null }); });
+    return () => { live = false; };
+  }, [key, slug, locus]);
+  return by?.key === key ? by.by : null;
+}
+
 function AppearanceView({ a, pack, canon, verseLines }: { a: Appearance; pack: PackRow; canon: Canon; verseLines: (s: string) => string }) {
   const st = a.status === "approved" ? "verified" : a.status;
+  const by = useEnglishBy(pack.slug, a.locus, !!a.verse?.english);
   return (
     <section className="cv-app">
       <div className="cv-ent">
@@ -96,7 +115,10 @@ function AppearanceView({ a, pack, canon, verseLines }: { a: Appearance; pack: P
           </div>
           {a.verse?.devanagari ? <p className="deva cv-dev" lang="sa">{verseLines(a.verse.devanagari)}</p> : null}
           {a.verse?.iast ? <p className="iast cv-iast" lang="sa-Latn">{verseLines(a.verse.iast)}</p> : null}
-          {a.verse?.english ? <p className="cv-en">{a.verse.english}<span className="cv-en-by">public-domain English</span></p> : null}
+          {a.verse?.english ? (
+            <p className="cv-en" lang="en">{a.verse.english}
+              {by ? <span className={`cv-en-by${by.study ? " study" : ""}`} title={by.title}>{by.label}</span> : null}</p>
+          ) : null}
           {!a.verse ? (
             <>
               <p className="cv-addr">{ADDRESS_ONLY[pack.id] ?? "This verse is cited by its address."}</p>

@@ -15,3 +15,10 @@ uv run visvarupa fetch; uv run visvarupa stage; uv run visvarupa align; uv run v
 3. Gate each result with `queue complete`.
 
 Promotion of gated claims into `packs/*/edges/` is Phase 2 (`visvarupa promote`).
+
+## Gloss workqueues (study renderings, Phase 11)
+
+`uv run visvarupa gloss build <pack-slug>` batches the verses that have Sanskrit but no English (after the
+public-domain overlays in `packs/<slug>/english/`) into the gitignored `workqueue/gloss-<slug>/`. One subagent per
+batch follows [`GLOSS_SPEC.md`](GLOSS_SPEC.md) and writes `out/<batch>.json` ([`gloss.schema.json`](gloss.schema.json));
+`gloss complete` gates it and `gloss promote` writes `packs/<slug>/english/visvarupa-study/<corpus>.jsonl`.

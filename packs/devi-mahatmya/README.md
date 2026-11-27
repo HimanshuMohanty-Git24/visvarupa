@@ -20,7 +20,8 @@ Tradition Pack `devi` (folder `packs/devi-mahatmya/`, corpus `dm`, loci `dm:<adh
 
 ## Known gaps
 
-- **No English.** No translation by an Indian translator that is clearly public domain worldwide was found.
+- **No public-domain translation.** No translation by an Indian translator that is clearly public domain worldwide
+  was found. Every verse carries a study rendering instead: study renderings written from the committed Sanskrit through the gloss workqueue (`visvarupa gloss`), labelled “Study rendering · Viśvarūpa” (CC BY 4.0) and in `review`.
 - The edition carries no dhyāna verses or the Saptaśatī's aṅgas (Kavaca, Argalā, Kīlaka, Rahasyas).
 - Source notes from the extraction agents: dm:9.10 repeats 9.9 in this edition.
 

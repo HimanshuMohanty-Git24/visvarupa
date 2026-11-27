@@ -117,7 +117,7 @@ The design is responsive from 390 px phones to wide desktops. It has ink (dark) 
 | Principle | What it means in practice |
 | --- | --- |
 | **Provenance or it doesn't ship** | Every stored edge names ≥ 1 verse in the corpus spine (gate G5). Quotes are verbatim (G6). Loci are never invented or approximated. |
-| **Authentic Indian sources** | Sanskrit primary texts. English only from Indian public-domain translators: K. M. Ganguli, M. N. Dutt and Swami Vivekananda. Western translations are rejected by gate G10. |
+| **Authentic Indian sources** | Sanskrit primary texts. Translations only from Indian public-domain translators: K. M. Ganguli, M. N. Dutt, Swami Vivekananda and Swami Swarupananda. Where none aligns verse by verse, a clearly labelled *Study rendering · Viśvarūpa* (CC BY 4.0, under review) is written from the committed Sanskrit through a gated workqueue; it never replaces a translator. Western translations are rejected by gate G10. |
 | **Never retype scripture** | Sanskrit, IAST and Devanāgarī come from fetched sources through deterministic transliteration. |
 | **Licences are data** | Every source records `licence`, `sha256` and `redistribute`. Text that may not be redistributed is cited by address and short quotation only. |
 | **Deterministic first** | Code produces structure, speakers, mentions, alignments, parallels and hubs, using no language model. A model is used only through gated, resumable workqueues run *inside* a contributor's own coding agent. The pipeline has no API keys. |
@@ -129,13 +129,13 @@ The design is responsive from 390 px phones to wide desktops. It has ink (dark) 
 | --- | :---: | ---: | ---: | ---: | --- | --- |
 | Mahābhārata | `mbh` | 73,816 | 1,750 | 68,344 | BORI Critical Edition (local only; packs ship loci and short quotes) | K. M. Ganguli, M. N. Dutt |
 | Vālmīki Rāmāyaṇa | `ram` | 42,222 | 464 | 12,083 | IIT Kanpur vulgate (local only); Baroda CE via the Digital Corpus of Sanskrit (CC BY 4.0, shipped) | M. N. Dutt |
-| Vedic Saṃhitās | `veda` | 18,366 | 1,833 | 80,923 | Ṛgveda (Aufrecht), Atharvaveda (Śaunaka), Śukla Yajurveda (Mādhyandina), with the Anukramaṇīs | n/a |
-| Bhagavad Gītā | `gita` | 701 | 157 | 3,907 | The Gita Initiative (Unlicense) | n/a (Ganguli at Mbh 6.23–40) |
-| Principal Upaniṣads | `upan` | 1,706 | 163 | 1,379 | upanishads.org.in, Sanskrit Wikisource | n/a |
-| Kashmir Śaivism (Trika) | `trika` | 322 | 247 | 765 | Śiva Sūtras, Spanda Kārikās, Pratyabhijñāhṛdayam, Vijñāna Bhairava, Bhairava Stava | n/a |
-| Aṣṭāvakra Gītā | `ashta` | 298 | 220 | 1,538 | Sanskrit Wikisource (CC BY-SA 4.0 transcription, shipped) | n/a |
-| Devī Māhātmya | `devi` | 588 | 408 | 1,892 | Mārkaṇḍeya Purāṇa 81–93, Sanskrit Wikisource (shipped; Purāṇa verse numbering) | n/a |
-| Patañjali's Yoga Sūtras | `yoga` | 195 | 302 | 796 | Sanskrit Wikisource (shipped) | Swami Vivekananda, *Rāja Yoga* (1896) |
+| Vedic Saṃhitās | `veda` | 18,366 | 1,833 | 80,923 | Ṛgveda (Aufrecht), Atharvaveda (Śaunaka), Śukla Yajurveda (Mādhyandina), with the Anukramaṇīs; Devanāgarī from Sanskrit Wikisource (CC BY-SA 4.0, shipped for 16,973 verses) | Study renderings for 452 key mantras; an Anukramaṇī line (seer · deity · metre) for the rest |
+| Bhagavad Gītā | `gita` | 701 | 157 | 3,907 | The Gita Initiative (Unlicense) | Swami Swarupananda (1909), verse by verse; Ganguli at Mbh 6.23–40 |
+| Principal Upaniṣads | `upan` | 1,706 | 163 | 1,379 | upanishads.org.in, Sanskrit Wikisource | Study renderings (all 1,706 verses) |
+| Kashmir Śaivism (Trika) | `trika` | 322 | 247 | 765 | Śiva Sūtras, Spanda Kārikās, Pratyabhijñāhṛdayam, Vijñāna Bhairava, Bhairava Stava; Sanskrit Wikisource (CC BY-SA 4.0, shipped for 256 of 322) | Study renderings (all 256 shipped verses) |
+| Aṣṭāvakra Gītā | `ashta` | 298 | 220 | 1,538 | Sanskrit Wikisource (CC BY-SA 4.0 transcription, shipped) | Study renderings (all 298 verses) |
+| Devī Māhātmya | `devi` | 588 | 408 | 1,892 | Mārkaṇḍeya Purāṇa 81–93, Sanskrit Wikisource (shipped; Purāṇa verse numbering) | Study renderings (all 588 verses) |
+| Patañjali's Yoga Sūtras | `yoga` | 195 | 302 | 796 | Sanskrit Wikisource (shipped) | Swami Vivekananda, *Rāja Yoga* (1896); a study rendering for 4.16 |
 
 Each pack's `manifest.json → sources[]` records the full licence, checksum and redistribution flag of every source.
 
@@ -325,7 +325,7 @@ If you use Viśvarūpa in research or teaching, please cite it:
 This project stands on the work of the editors, translators and digitisers who made these texts available:
 
 - the **Bhandarkar Oriental Research Institute** (Mahābhārata Critical Edition);
-- **Kisari Mohan Ganguli** and **Manmatha Nath Dutt**, whose public-domain English translations are the project's glosses;
+- **Kisari Mohan Ganguli**, **Manmatha Nath Dutt**, **Swami Vivekananda** and **Swami Swarupananda**, whose public-domain English translations are the project's glosses;
 - Oliver Hellwig's **Digital Corpus of Sanskrit**;
 - **GRETIL**;
 - **The Gita Initiative**;

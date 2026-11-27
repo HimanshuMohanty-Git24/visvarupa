@@ -16,6 +16,7 @@ from rapidfuzz import fuzz
 
 from .compile import compile_pack
 from .contract import Pack, load_pack
+from .english import DEVANAGARI_RE, ONLY_ELLIPSIS_RE, is_study_source, study_source_problems
 from .ids import IdError, is_entity, is_locus, parse_entity, parse_locus
 from .translit import match_key
 from .util import read_json
@@ -40,6 +41,9 @@ WESTERN_TRANSLATORS = {
     "bloomfield", "eggeling", "oldenberg", "macdonell", "olivelle", "brockington",
 }
 PLACEHOLDER_RE = re.compile(r"(\bverse \d+\s*$|lorem ipsum|\bTODO\b|\bTBD\b|^\s*\.\.\.\s*$)", re.IGNORECASE)
+# IAST Sanskrit has a real word 'todo' (todaḥ before a voiced sound, e.g. Ṛgveda 6.12.3): in a passage's `sa` only
+# an upper-case TODO / TBD is a marker
+SA_PLACEHOLDER_RE = re.compile(r"((?i:\bverse \d+\s*$|lorem ipsum)|\bTODO\b|\bTBD\b|^\s*\.\.\.\s*$)")
 
 
 # ---------------------------------------------------------------------------------------------- ontology
@@ -343,10 +347,11 @@ def run_gates(pack: Pack, corpus_owner: dict[str, set[str]] | None = None,
     for loc, ps in pack.passages.items():
         for fld in ("sa", "dev", "en"):
             v = getattr(ps, fld)
-            if isinstance(v, str) and PLACEHOLDER_RE.search(v):
+            if isinstance(v, str) and (SA_PLACEHOLDER_RE if fld == "sa" else PLACEHOLDER_RE).search(v):
                 add(Issue("G10", "error", "placeholder", f"passage {loc}.{fld} is placeholder text: {v[:50]!r}"))
         if not spine.has(loc):
             add(Issue("G5", "error", "passage-locus", f"passage {loc} not in spine"))
+    _english_gates(pack, add)
 
     # G9 budgets -------------------------------------------------------------------------------------
     if budgets and not any(i.severity == "error" and i.gate in ("G0", "G1") for i in issues):
@@ -360,6 +365,77 @@ def run_gates(pack: Pack, corpus_owner: dict[str, set[str]] | None = None,
     return issues, stats
 
 
+def _english_gates(pack: Pack, add) -> None:
+    """G10 for English overlays (packs/<slug>/english/<key>/<corpus>.jsonl): every record sits on an existing
+    passage that carries Sanskrit, names a declared, redistributable gloss source with a named translator (never a
+    Western one – checked on the source above), is real English (no Devanāgarī, no placeholder) and appears once
+    per source. A study-rendering source must be labelled as one (CC BY 4.0, its author and title marks)."""
+    m = pack.manifest
+    srcs = {s.id: s for s in m.sources}
+    corpora = {c.id for c in m.corpora}
+    for s in m.sources:
+        if is_study_source(s):
+            for msg in study_source_problems(s):
+                add(Issue("G10", "error", "study-source", f"{s.id}: study-rendering source {msg}", "manifest.json"))
+    seen: Counter[tuple[str, str]] = Counter()
+    bad_src: set[str] = set()
+    for f, ln, r in pack.english:
+        seen[(r.src, r.locus)] += 1
+        fc = Path(f).stem
+        if fc not in corpora:
+            add(Issue("G10", "error", "overlay-corpus", f"overlay file for undeclared corpus {fc!r}", f, ln))
+        try:
+            L = parse_locus(r.locus)
+        except IdError as exc:
+            add(Issue("G10", "error", "overlay-locus", str(exc), f, ln))
+            continue
+        if L.corpus != fc:
+            add(Issue("G10", "error", "overlay-corpus", f"{r.locus} is not in corpus {fc!r} (file name)", f, ln))
+        ps = pack.passages.get(r.locus)
+        if ps is None:
+            add(Issue("G10", "error", "overlay-locus", f"{r.locus}: no committed passage for this locus", f, ln))
+        elif not (ps.sa or ps.dev):
+            add(Issue("G10", "error", "overlay-no-sanskrit", f"{r.locus}: passage carries no Sanskrit", f, ln))
+        s = srcs.get(r.src)
+        if s is None:
+            if r.src not in bad_src:
+                add(Issue("G10", "error", "overlay-src", f"{r.src} is not a declared manifest source", f, ln))
+            bad_src.add(r.src)
+        elif s.role != "gloss" or not s.redistribute or not (s.author or "").strip():
+            if r.src not in bad_src:
+                add(Issue("G10", "error", "overlay-src",
+                          f"{r.src} must be a redistributable role:gloss source with a named author", f, ln))
+            bad_src.add(r.src)
+        en = r.en.strip()
+        if not en or ONLY_ELLIPSIS_RE.match(en):
+            add(Issue("G10", "error", "overlay-empty", f"{r.locus}: empty English", f, ln))
+        elif DEVANAGARI_RE.search(en):
+            add(Issue("G10", "error", "overlay-devanagari", f"{r.locus}: English contains Devanāgarī", f, ln))
+        elif PLACEHOLDER_RE.search(en):
+            add(Issue("G10", "error", "placeholder", f"{r.locus}: overlay looks like placeholder text: {en[:50]!r}",
+                      f, ln))
+        if r.span:
+            try:
+                a, b = (parse_locus(x) for x in r.span)
+                ok = a.corpus == b.corpus == L.corpus and a.sort_key <= L.sort_key <= b.sort_key \
+                    and all(x in pack.passages for x in r.span)
+            except IdError:
+                ok = False
+            if not ok:
+                add(Issue("G10", "error", "overlay-span", f"{r.locus}: span {r.span} must enclose it", f, ln))
+    for (src, loc), c in seen.items():
+        if c > 1:
+            add(Issue("G10", "error", "overlay-duplicate", f"{loc} rendered {c}× by {src}"))
+    n_study = sum(n for s, n in pack.english_merged.items() if s in srcs and is_study_source(srcs[s]))
+    if n_study:
+        add(Issue("G10", "review", "study-rendering",
+                  f"{n_study} verses shown with a study rendering (status review, not a translator's work)"))
+    shadowed = len(pack.english) - sum(pack.english_merged.values())
+    if shadowed > 0:
+        add(Issue("G10", "info", "overlay-shadowed",
+                  f"{shadowed} overlay verses not shown (a translator's English already covers them, or rejected)"))
+
+
 def _passage_text(pack: Pack, locus: str, to: str | None, lookup) -> str | None:
     L = parse_locus(locus).without_pada()
     keys = [str(L)]
@@ -370,8 +446,9 @@ def _passage_text(pack: Pack, locus: str, to: str | None, lookup) -> str | None:
     texts = []
     for k in keys:
         ps = pack.passages.get(k)
-        if ps:
-            texts.append(" ".join(x for x in (ps.sa, ps.dev, ps.en) if x))
+        if ps:  # a study rendering is our own English: it never grounds a quote
+            en = None if (ps.gloss or {}).get("kind") == "study" else ps.en
+            texts.append(" ".join(x for x in (ps.sa, ps.dev, en) if x))
         elif lookup:
             t = lookup(k)
             if t:

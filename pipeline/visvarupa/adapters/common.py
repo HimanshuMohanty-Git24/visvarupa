@@ -1,7 +1,8 @@
 """PackBuilder: accumulate nodes/edges/spines/passages and write a pack deterministically.
 
 Guarantees: one edge per (s, p, t) with merged, de-duplicated provenance; JSONL sorted by id with sorted keys;
-the output directory is rebuilt from scratch (only ever inside this repo's packs/ folder).
+the output directory is rebuilt from scratch (only ever inside this repo's packs/ folder), except english/
+overlays and the gloss sources declaring them, which are carried over.
 """
 
 from __future__ import annotations
@@ -16,6 +17,24 @@ from typing import Any
 from ..ids import is_locus, parse_locus
 from ..translit import slugify
 from ..util import repo_root, sha256_file, write_json, write_jsonl
+
+
+def _english_overlays(out: Path, manifest: dict) -> tuple[dict[str, bytes], list[dict]]:
+    """English overlays (packs/<slug>/english/**) and the gloss sources the old manifest declares for them: kept
+    across the rebuild, which otherwise starts from an empty folder."""
+    from ..english import ENGLISH_DIR
+
+    d = out / ENGLISH_DIR
+    files = {p.relative_to(out).as_posix(): p.read_bytes() for p in sorted(d.rglob("*.jsonl"))} if d.is_dir() else {}
+    old = out / "manifest.json"
+    if not files or not old.exists():
+        return files, []
+    import orjson
+
+    have = {s["id"] for s in manifest.get("sources", [])}
+    srcs = [s for s in orjson.loads(old.read_bytes()).get("sources", []) if s.get("role") == "gloss"
+            and s["id"] not in have]
+    return files, srcs
 
 
 def git_commit(path: Path) -> str | None:
@@ -123,9 +142,17 @@ class PackBuilder:
         packs_dir = (root / "packs").resolve()
         if packs_dir not in out.parents:
             raise RuntimeError(f"refusing to write outside {packs_dir}: {out}")
+        keep_en, keep_src = _english_overlays(out, self.manifest)
         if out.exists():
             shutil.rmtree(out)
         out.mkdir(parents=True)
+        for rel, data in keep_en.items():  # verse-level English overlays survive a re-adapt (english.py)
+            (out / rel).parent.mkdir(parents=True, exist_ok=True)
+            (out / rel).write_bytes(data)
+        if keep_src:
+            self.manifest["sources"] = [*self.manifest.get("sources", []), *keep_src]
+            for c in self.manifest.get("corpora", []):
+                c["sources"] = [*c.get("sources", []), *(s["id"] for s in keep_src if s["id"] not in c.get("sources", []))]
 
         # sort provenance by locus for stable diffs
         def _pkey(p: dict) -> tuple:

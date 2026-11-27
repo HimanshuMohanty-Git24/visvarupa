@@ -14,7 +14,8 @@
       "sources": [
         "src:upanishads-org-in",
         "src:sa-wikisource",
-        "src:upasarathi"
+        "src:upasarathi",
+        "src:visvarupa-study-en"
       ],
       "structure": "corpus/up.structure.json",
       "title": "The Thirteen Principal Upaniṣads"
@@ -81,6 +82,16 @@
       "sha256": "55d9027654fa3c714e0d66a000711a41d5f78f8048f75d511cd0d7bc2d1face9",
       "title": "UpaSārathi knowledge graph (curated concepts, dilemmas, stories, parallels, Veda lineage, guided paths, takeaways)",
       "url": "local:D:/UpanishadGanga/upasarathi"
+    },
+    {
+      "author": "Viśvarūpa study rendering",
+      "id": "src:visvarupa-study-en",
+      "lang": "en",
+      "licence": "CC BY 4.0",
+      "notes": "English written fresh from this pack's committed Sanskrit by in-agent subagents (workqueue/GLOSS_SPEC.md); every verse is status review. Shown only where no public-domain Indian translation is aligned to the verse, and never as a translator's work.",
+      "redistribute": true,
+      "role": "gloss",
+      "title": "Study rendering · Viśvarūpa (written from the committed Sanskrit through the gloss workqueue)"
     }
   ],
   "thesis": "Thirteen Upaniṣads on the choice that comes to every person: the good that lasts (śreyas) or the pleasant that pleases now (preyas). The wise examine both and choose the good.",

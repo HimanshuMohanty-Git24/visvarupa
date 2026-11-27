@@ -75,7 +75,7 @@ describe("/api/mcp", { skip: !HAVE_DATA && "run `uv run visvarupa compile` first
     assert.ok(chains.structuredContent.results.length > 0 && chains.structuredContent.results.every((x) => x.type === "chain"));
   });
 
-  test("get_verse bg:2.19: Sanskrit, speaker, the Mahābhārata parallel, Ganguli's English, deep link", async () => {
+  test("get_verse bg:2.19: Sanskrit, speaker, the Mahābhārata parallel, Swarupananda's verse + Ganguli's section, deep link", async () => {
     const r = await call("get_verse", { locus: "bg:2.19" });
     const d = r.structuredContent;
     assert.equal(r.isError, false);
@@ -83,8 +83,12 @@ describe("/api/mcp", { skip: !HAVE_DATA && "run `uv run visvarupa compile` first
     assert.match(d.sanskrit.devanagari, /[ऀ-ॿ]/);
     assert.ok(d.sanskrit.iast.length > 10);
     assert.ok(d.parallels.some((p) => p.other === "mbh:6.24.19"), "parallel mbh:6.24.19");
-    assert.equal(d.english.translator, "K. M. Ganguli");
-    assert.equal(d.english.alignment, "section");
+    assert.equal(d.english.translator, "Swami Swarupananda");
+    assert.equal(d.english.alignment, "verse");
+    assert.equal(d.english.kind, "translation");
+    assert.match(d.english.licence ?? "", /public domain/i);
+    assert.equal(d.english_section?.translator, "K. M. Ganguli", "Ganguli's Bhīṣmaparvan section is kept beside it");
+    assert.equal(d.english_section?.alignment, "section");
     assert.ok(d.speaker?.speaker);
     assert.equal(d.url, `${SITE}/explore/bhagavad-gita/read/2?v=bg:2.19`);
     assert.ok(d.linked_entities.length > 0 && d.linked_entities.every((e) => e.id && e.url.startsWith(SITE)));
@@ -95,6 +99,33 @@ describe("/api/mcp", { skip: !HAVE_DATA && "run `uv run visvarupa compile` first
     assert.equal(d.english.alignment, "verse");
     assert.ok(d.english.text.length > 10);
     assert.ok(d.sanskrit.devanagari && d.sanskrit.iast);
+  });
+
+  test("get_verse: Devanāgarī + IAST + attributed English across the nine Sacred Texts", async () => {
+    const want = {
+      "rv:1.1.1": "study", "yv:1.1": "study", "ks:ph.1": "study", "bg:2.19": "Swami Swarupananda",
+      "up:katha.1.2.18": "study", "ag:1.3": "study", "dm:5.37": "study", "ys:1.2": "Swami Vivekananda",
+    };
+    for (const [locus, by] of Object.entries(want)) {
+      const r = await call("get_verse", { locus });
+      const d = r.structuredContent;
+      assert.equal(r.isError, false, locus);
+      assert.match(d.sanskrit?.devanagari ?? "", /[ऀ-ॿ]/, `${locus} Devanāgarī`);
+      assert.match(d.sanskrit?.iast ?? "", /[a-zāīūṛṃḥṅñṭḍṇśṣ]{3}/, `${locus} IAST`);
+      assert.ok(d.english?.text?.length > 10, `${locus} English`);
+      assert.equal(d.english.alignment, "verse", locus);
+      assert.ok(d.english.licence, `${locus} licence`);
+      if (by === "study") {
+        assert.equal(d.english.kind, "study", locus);
+        assert.equal(d.english.translator, "Study rendering · Viśvarūpa", locus);
+        assert.equal(d.english.status, "review", locus);
+        assert.match(d.english.licence, /CC BY 4\.0/, locus);
+        assert.match(r.content[0].text, /Study rendering · Viśvarūpa/, `${locus} markdown label`);
+      } else {
+        assert.equal(d.english.kind, "translation", locus);
+        assert.equal(d.english.translator, by, locus);
+      }
+    }
   });
 
   test("get_verse on the BORI Mahābhārata cites by address, never reproduces the text", async () => {
@@ -136,6 +167,12 @@ describe("/api/mcp", { skip: !HAVE_DATA && "run `uv run visvarupa compile` first
       assert.ok(d.appearances.length >= 2);
       for (const a of d.appearances) assert.ok(isLocus(a.locus), a.locus);
     }
+    // the hub's Devanāgarī headword: attested forms only when they transliterate back to the label, else the label's
+    // own deterministic transliteration (never a compound such as शक्तितत्त्व or a joined pair such as ऋत धर्म)
+    const dev = Object.fromEntries((await getCanon()).hubs.map((h) => [h.id, h.dev]));
+    assert.equal(dev["canon:concept/shakti"], "शक्ति");
+    assert.equal(dev["canon:concept/maya"], "माया");
+    assert.equal(dev["canon:concept/rita"], "ऋत");
     const maya = (await call("compare_concept", { concept: "maya" })).structuredContent;
     assert.ok(new Set(maya.appearances.map((a) => a.text_id)).size >= 5);
     assert.ok(maya.appearances.some((a) => a.verse?.devanagari), "Sanskrit for a text with passages");

@@ -10,7 +10,8 @@
       ],
       "passages": "corpus/ag",
       "sources": [
-        "src:ashtavakra-gita-text"
+        "src:ashtavakra-gita-text",
+        "src:visvarupa-study-en"
       ],
       "structure": "corpus/ag.structure.json",
       "title": "Aṣṭāvakra Gītā"
@@ -44,6 +45,16 @@
       "sha256": "8f602dcd38f954a9ee4dbd2c3d59c21eff63f035b4802745fef4ec293b0c877c",
       "title": "Aṣṭāvakragītā, Sanskrit Wikisource (oldid 302658)",
       "url": "https://sa.wikisource.org/w/index.php?oldid=302658"
+    },
+    {
+      "author": "Viśvarūpa study rendering",
+      "id": "src:visvarupa-study-en",
+      "lang": "en",
+      "licence": "CC BY 4.0",
+      "notes": "English written fresh from this pack's committed Sanskrit by in-agent subagents (workqueue/GLOSS_SPEC.md); every verse is status review. Shown only where no public-domain Indian translation is aligned to the verse, and never as a translator's work.",
+      "redistribute": true,
+      "role": "gloss",
+      "title": "Study rendering · Viśvarūpa (written from the committed Sanskrit through the gloss workqueue)"
     }
   ],
   "thesis": "A single dialogue in which the sage Aṣṭāvakra teaches King Janaka that the Self is the one witness, already free, and Janaka answers from that freedom: Advaita stated verse by verse, without ritual or argument.",

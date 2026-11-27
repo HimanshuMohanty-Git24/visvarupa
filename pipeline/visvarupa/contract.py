@@ -3,6 +3,7 @@
 Source layout (docs/ARCHITECTURE.md §3):
   packs/<slug>/manifest.json · ontology.json · corpus/<corpus>.structure.json · corpus/<corpus>/*.jsonl (passages)
   nodes/*.jsonl · edges/*.jsonl · alias_registry.json · segments.jsonl (opt) · paths.json (opt) · TODO_REPAIR.json (opt)
+  english/<source-key>/<corpus>.jsonl (opt): verse-level English overlays, merged into passages (see english.py)
 """
 
 from __future__ import annotations
@@ -14,6 +15,7 @@ from typing import Any, Literal
 from pydantic import BaseModel, ConfigDict, Field, model_validator
 
 from . import ALIAS_CONTRACT, CONTRACT
+from .english import gloss_meta, is_study_source, overlay_files
 from .util import read_json, read_jsonl
 
 Basis = Literal["text", "commentary", "editorial", "derived", "adapter"]
@@ -189,6 +191,15 @@ class Passage(_Strict):
     props: dict[str, Any] = {}
 
 
+class EnglishLine(_Strict):
+    """One verse of an English overlay (packs/<slug>/english/<source-key>/<corpus>.jsonl). `span` = [first, last]
+    locus when the translator renders several verses as one sentence (each verse of the span carries it)."""
+    locus: str
+    en: str
+    src: str = Field(pattern=r"^src:[a-z0-9][a-z0-9._-]*$")
+    span: list[str] | None = Field(default=None, min_length=2, max_length=2)
+
+
 # ----------------------------------------------------------------------------------------------------
 @dataclass
 class LoadError:
@@ -208,6 +219,8 @@ class Pack:
     aliases: AliasRegistry | None = None
     segments: list[Segment] = field(default_factory=list)
     passages: dict[str, Passage] = field(default_factory=dict)
+    english: list[tuple[str, int, EnglishLine]] = field(default_factory=list)  # overlay records (file, line, rec)
+    english_merged: dict[str, int] = field(default_factory=dict)  # src → verses it supplied after precedence
     errors: list[LoadError] = field(default_factory=list)
 
     @property
@@ -278,6 +291,10 @@ def load_pack(root: str | Path, with_passages: bool = True) -> Pack:
                 _load_jsonl(pack, f, Passage, plist, with_pos=False)
             for p in plist:
                 pack.passages[p.locus] = p
+    if with_passages:
+        for f in overlay_files(root):
+            _load_jsonl(pack, f, EnglishLine, pack.english)
+        _merge_english(pack)
 
     for f in sorted((root / "nodes").glob("*.jsonl")):
         _load_jsonl(pack, f, Node, pack.nodes)
@@ -295,6 +312,21 @@ def load_pack(root: str | Path, with_passages: bool = True) -> Pack:
     return pack
 
 
+def _merge_english(pack: Pack) -> None:
+    """Overlay English into passages: only a passage that exists, carries Sanskrit and has no `en` yet. Translator
+    overlays merge before study renderings, so a public-domain translator wins every verse it covers. Records the
+    gates reject (unknown or non-gloss source) are not merged."""
+    srcs = {s.id: s for s in pack.manifest.sources} if pack.manifest else {}
+    recs = sorted(pack.english, key=lambda x: is_study_source(srcs.get(x[2].src) or {"id": x[2].src}))
+    for _, _, r in recs:  # stable sort: file order kept within each group
+        ps, src = pack.passages.get(r.locus), srcs.get(r.src)
+        if ps is None or not (ps.sa or ps.dev) or ps.en or src is None or src.role != "gloss" or not r.en.strip():
+            continue
+        ps.en = r.en
+        ps.gloss = {"src": r.src, **gloss_meta(src), **({"span": list(r.span)} if r.span else {})}
+        pack.english_merged[r.src] = pack.english_merged.get(r.src, 0) + 1
+
+
 def json_schemas() -> dict[str, dict]:
     """JSON Schemas for non-Python tooling (written to schemas/ by `visvarupa schemas`)."""
     return {
@@ -305,4 +337,5 @@ def json_schemas() -> dict[str, dict]:
         "alias_registry": AliasRegistry.model_json_schema(by_alias=True),
         "segment": Segment.model_json_schema(by_alias=True),
         "passage": Passage.model_json_schema(by_alias=True),
+        "english": EnglishLine.model_json_schema(by_alias=True),
     }

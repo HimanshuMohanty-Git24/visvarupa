@@ -5664,7 +5664,7 @@
       "p": "INSTANCE_OF",
       "prov": [
         {
-          "locus": "ks:bs.5"
+          "locus": "ks:ph.17"
         }
       ],
       "s": "trika:concept/ananda",
@@ -5679,7 +5679,7 @@
       "p": "INSTANCE_OF",
       "prov": [
         {
-          "locus": "ks:bs.1"
+          "locus": "ks:ph.10"
         }
       ],
       "s": "trika:concept/anugraha",
@@ -5709,7 +5709,7 @@
       "p": "INSTANCE_OF",
       "prov": [
         {
-          "locus": "ks:bs.6"
+          "locus": "ks:sk.1.3"
         }
       ],
       "s": "trika:concept/bhava",
@@ -5784,7 +5784,7 @@
       "p": "INSTANCE_OF",
       "prov": [
         {
-          "locus": "ks:bs.9"
+          "locus": "ks:ph.18"
         }
       ],
       "s": "trika:concept/guru",
@@ -5799,7 +5799,7 @@
       "p": "INSTANCE_OF",
       "prov": [
         {
-          "locus": "ks:bs.1"
+          "locus": "ks:ph.1"
         }
       ],
       "s": "trika:concept/hridaya",
@@ -5844,7 +5844,7 @@
       "p": "INSTANCE_OF",
       "prov": [
         {
-          "locus": "ks:bs.4"
+          "locus": "ks:ph.15"
         }
       ],
       "s": "trika:concept/jivanmukti",
@@ -5949,7 +5949,7 @@
       "p": "INSTANCE_OF",
       "prov": [
         {
-          "locus": "ks:bs.1"
+          "locus": "ks:ph.1"
         }
       ],
       "s": "trika:concept/prakasha",
@@ -5994,7 +5994,7 @@
       "p": "INSTANCE_OF",
       "prov": [
         {
-          "locus": "ks:bs.2"
+          "locus": "ks:ph.1"
         }
       ],
       "s": "trika:concept/prithivi-tattva",
@@ -6009,7 +6009,7 @@
       "p": "INSTANCE_OF",
       "prov": [
         {
-          "locus": "ks:bs.3"
+          "locus": "ks:ph.12"
         }
       ],
       "s": "trika:concept/purusha-tattva",
@@ -6099,7 +6099,7 @@
       "p": "INSTANCE_OF",
       "prov": [
         {
-          "locus": "ks:bs.4"
+          "locus": "ks:ph.1"
         }
       ],
       "s": "trika:concept/shakti-tattva",
@@ -6159,7 +6159,7 @@
       "p": "INSTANCE_OF",
       "prov": [
         {
-          "locus": "ks:bs.2"
+          "locus": "ks:ph.1"
         }
       ],
       "s": "trika:concept/svachchanda",
@@ -6189,7 +6189,7 @@
       "p": "INSTANCE_OF",
       "prov": [
         {
-          "locus": "ks:bs.1"
+          "locus": "ks:ph.1"
         }
       ],
       "s": "trika:concept/svarupa",
@@ -6264,7 +6264,7 @@
       "p": "INSTANCE_OF",
       "prov": [
         {
-          "locus": "ks:bs.8"
+          "locus": "ks:ph.9"
         }
       ],
       "s": "trika:concept/vidya-tattva",
@@ -6294,7 +6294,7 @@
       "p": "INSTANCE_OF",
       "prov": [
         {
-          "locus": "ks:bs.4"
+          "locus": "ks:ph.1"
         }
       ],
       "s": "trika:concept/vimarsha",
@@ -13584,7 +13584,7 @@
       "p": "SAME_AS",
       "prov": [
         {
-          "locus": "ks:bs.1"
+          "locus": "ks:ph.1"
         }
       ],
       "s": "trika:concept/shiva-tattva",
@@ -14154,7 +14154,7 @@
       "p": "SAME_AS",
       "prov": [
         {
-          "locus": "yv:11.43"
+          "locus": "yv:11.44"
         }
       ],
       "s": "veda:person/trita",
@@ -14304,7 +14304,7 @@
       "p": "SAME_AS",
       "prov": [
         {
-          "locus": "yv:8.36"
+          "locus": "yv:8.37"
         }
       ],
       "s": "veda:person/vivasvan",

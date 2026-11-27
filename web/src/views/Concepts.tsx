@@ -71,7 +71,8 @@ export default function Concepts({ route }: { route: Extract<Route, { view: "con
 function Tapestry({ data }: { data: Loaded }) {
   const { canon, result, slug } = data;
   const hub = result.hub;
-  // the Devanāgarī name the hub's member nodes carry in the packs (compiled, never retyped); absent → not shown
+  // the hub's Devanāgarī headword: a form its member nodes carry that spells the label back, else the label's own
+  // deterministic transliteration (api-index `dev`, never retyped); absent → not shown
   const dev = (canon.hubs[data.hubIdx] as { dev?: string | null } | undefined)?.dev ?? null;
   const cols = useMemo<Col[]>(() => buildColumns(canon, result), [canon, result]);
   const attested = cols.filter((c) => c.apps.length);

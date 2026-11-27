@@ -17,8 +17,9 @@ Tradition Pack `ashta` (folder `packs/ashtavakra-gita/`, corpus `ag`, loci `ag:<
 
 ## Known gaps
 
-- **No English.** No translation by an Indian translator that is clearly public domain worldwide was found
-  (Swami Nityaswarupananda 1940; Hari Prasad Shastri 1949). Readers get the Sanskrit and the cited graph.
+- **No public-domain translation.** No translation by an Indian translator that is clearly public domain worldwide
+  was found (Swami Nityaswarupananda 1940; Hari Prasad Shastri 1949). Every verse carries a study rendering instead:
+  study renderings written from the committed Sanskrit through the gloss workqueue (`visvarupa gloss`), labelled “Study rendering · Viśvarūpa” (CC BY 4.0) and in `review`. They are never presented as a translator's work.
 - Review queue: low-confidence doctrinal readings (`validate packs/ashtavakra-gita --human`).
 
 ## How it was built

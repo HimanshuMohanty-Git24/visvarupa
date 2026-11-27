@@ -9,10 +9,13 @@
         "sukta",
         "rc"
       ],
+      "passages": "corpus/rv",
       "sources": [
         "src:gretil-rv-aufrecht",
         "src:wsc2023-anukramani",
-        "src:vedagraph"
+        "src:vedagraph",
+        "src:wikisource-sa-rv",
+        "src:visvarupa-study-en"
       ],
       "structure": "corpus/rv.structure.json",
       "title": "Ṛgveda-Saṃhitā"
@@ -25,10 +28,13 @@
         "sukta",
         "mantra"
       ],
+      "passages": "corpus/av",
       "sources": [
         "src:gretil-avs",
         "src:whitney-av-anukramani",
-        "src:vedagraph"
+        "src:vedagraph",
+        "src:wikisource-sa-avs",
+        "src:visvarupa-study-en"
       ],
       "structure": "corpus/av.structure.json",
       "title": "Atharvaveda-Saṃhitā"
@@ -40,10 +46,12 @@
         "adhyaya",
         "mantra"
       ],
+      "passages": "corpus/yv",
       "sources": [
         "src:wikisource-sa-vsm",
         "src:wikisource-sa-vsm-rsisuci",
-        "src:vedagraph"
+        "src:vedagraph",
+        "src:visvarupa-study-en"
       ],
       "structure": "corpus/yv.structure.json",
       "title": "Vājasaneyi-Saṃhitā (Śukla Yajurveda)"
@@ -66,7 +74,40 @@
     },
     "mentions_devata": "DEITY_CERTAIN + DEITY_PROBABLE only; ambiguous referents quarantined",
     "not_imported": "sv corpus, SemanticAssertion, Lemma/MENTIONS_LEMMA, TextVersion/Translation, QualityVerdict/DerivedMetric/Formula, cross-Veda parallels, domain/ritual layers (see QUARANTINE.json)",
-    "passages": "none (redistribute:false); translations not imported (Western)",
+    "passages": {
+      "av": {
+        "pages_used": 759,
+        "spine_units": 731,
+        "spine_verses": 5839,
+        "units_aligned": 575,
+        "units_missing": 2,
+        "units_partial": 5,
+        "units_unaligned": 149,
+        "verses_shipped": 4721
+      },
+      "rv": {
+        "pages_used": 1028,
+        "spine_units": 1028,
+        "spine_verses": 10552,
+        "units_aligned": 1028,
+        "units_missing": 0,
+        "units_partial": 0,
+        "units_unaligned": 0,
+        "verses_shipped": 10552
+      },
+      "source": "Sanskrit Wikisource (CC BY-SA 4.0 transcriptions of public-domain texts); visvarupa ingest-wikisource",
+      "text_check": "verse text compared with the spine's own edition at the same locus (similarity ≥ 0.85)",
+      "yv": {
+        "pages_used": 40,
+        "spine_units": 40,
+        "spine_verses": 1975,
+        "units_aligned": 19,
+        "units_missing": 0,
+        "units_partial": 16,
+        "units_unaligned": 5,
+        "verses_shipped": 1700
+      }
+    },
     "spine_verses": {
       "av": 5839,
       "rv": 10552,
@@ -76,7 +117,7 @@
   "id": "veda",
   "licence": {
     "graph": "CC-BY-4.0",
-    "text": "none committed (loci only)"
+    "text": "Sanskrit passages: CC BY-SA 4.0 (Sanskrit Wikisource transcriptions; underlying texts public domain), see sources[]; GRETIL e-texts are reference-only and not committed"
   },
   "maintainers": [],
   "ontology": "ontology.json",
@@ -86,9 +127,9 @@
       "id": "src:gretil-rv-aufrecht",
       "lang": "sa",
       "licence": "CC BY-NC-SA",
-      "notes": "Loci only; no passages or quotes committed.",
+      "notes": "The edition the spine (loci) was built from; reference only, its text is not redistributed. Shipped Sanskrit comes from Sanskrit Wikisource (see the src:wikisource-sa-* sources).",
       "redistribute": false,
-      "role": "primary-text",
+      "role": "reference",
       "title": "Ṛgveda-Saṃhitā, ed. Aufrecht (GRETIL TEI / VedaWeb)",
       "url": "https://gretil.sub.uni-goettingen.de/"
     },
@@ -96,21 +137,24 @@
       "id": "src:gretil-avs",
       "lang": "sa",
       "licence": "Reference only (rights unknown per VedaGraph)",
-      "notes": "Loci only.",
+      "notes": "The edition the spine (loci) was built from; reference only, its text is not redistributed. Shipped Sanskrit comes from Sanskrit Wikisource (see the src:wikisource-sa-* sources).",
       "redistribute": false,
-      "role": "primary-text",
+      "role": "reference",
       "title": "Atharvaveda-Saṃhitā, Śaunaka (GRETIL e-text)",
       "url": "https://gretil.sub.uni-goettingen.de/"
     },
     {
+      "author": "Sanskrit Wikisource contributors",
       "id": "src:wikisource-sa-vsm",
       "lang": "sa",
-      "licence": "CC BY-SA 4.0",
-      "notes": "Not committed: share-alike would bind the CC-BY-4.0 graph. Loci only.",
-      "redistribute": false,
+      "licence": "CC BY-SA 4.0 (Wikisource transcription); underlying text public domain",
+      "notes": "40 pages via the MediaWiki API (revids 290640–415486); per-unit title, oldid and sha256 in corpus/yv.wikisource.jsonl. Verse text only (mantras, sūtras, kārikās): commentary, headers, notes, headings and speaker lines excluded by code. Aligned to the spine (number + text checked against the spine's edition): 1700 of 1975 spine verses ship; withheld units are listed in TODO_REPAIR.json. IAST = translit.dev_to_iast(strip_svara(dev)).",
+      "redistribute": true,
+      "retrieved": "2026-11-27",
       "role": "primary-text",
-      "title": "शुक्लयजुर्वेदः माध्यन्दिनसंहिता (Sanskrit Wikisource)",
-      "url": "https://sa.wikisource.org/"
+      "sha256": "c914fbd41d6b8134c7f0eba91c578fbf510bd2545c00db3847dcf8dcfb3a11cb",
+      "title": "Vājasaneyi-Saṃhitā (Mādhyandina), adhyāya pages (Sanskrit Wikisource)",
+      "url": "https://sa.wikisource.org/wiki/शुक्लयजुर्वेदः"
     },
     {
       "commit": "05b5987d6d8d6ec7228926eb68d6a21117c9b1f2",
@@ -165,6 +209,42 @@
       "sha256": "9702622f868ecb2e1783e823ab8de272231410fc3da71407ff26c81d580f6eaf",
       "title": "VedaGraph live-graph logical JSONL export (MENTIONS_DEVATA layer only)",
       "url": "local:D:/VedaGraph/data/staging/samaveda_music_002_final/backup"
+    },
+    {
+      "author": "Sanskrit Wikisource contributors",
+      "id": "src:wikisource-sa-rv",
+      "lang": "sa",
+      "licence": "CC BY-SA 4.0 (Wikisource transcription); underlying text public domain",
+      "notes": "1028 pages via the MediaWiki API (revids 182812–410218); per-unit title, oldid and sha256 in corpus/rv.wikisource.jsonl. Verse text only (mantras, sūtras, kārikās): commentary, headers, notes, headings and speaker lines excluded by code. Aligned to the spine (number + text checked against the spine's edition): 10552 of 10552 spine verses ship; withheld units are listed in TODO_REPAIR.json. IAST = translit.dev_to_iast(strip_svara(dev)).",
+      "redistribute": true,
+      "retrieved": "2026-11-27",
+      "role": "primary-text",
+      "sha256": "6afd1a02e2ef14d395ac89a1cb164a2f0cb7c4a2a78be70a4762a6b838dc05ce",
+      "title": "Ṛgveda-Saṃhitā, sūkta pages (Sanskrit Wikisource)",
+      "url": "https://sa.wikisource.org/wiki/ऋग्वेदः"
+    },
+    {
+      "author": "Sanskrit Wikisource contributors",
+      "id": "src:wikisource-sa-avs",
+      "lang": "sa",
+      "licence": "CC BY-SA 4.0 (Wikisource transcription); underlying text public domain",
+      "notes": "779 pages via the MediaWiki API (revids 109991–404364); per-unit title, oldid and sha256 in corpus/av.wikisource.jsonl. Verse text only (mantras, sūtras, kārikās): commentary, headers, notes, headings and speaker lines excluded by code. Aligned to the spine (number + text checked against the spine's edition): 4721 of 5839 spine verses ship; withheld units are listed in TODO_REPAIR.json. IAST = translit.dev_to_iast(strip_svara(dev)).",
+      "redistribute": true,
+      "retrieved": "2026-11-27",
+      "role": "primary-text",
+      "sha256": "7963b3d4593cb227f52b346038813ea56ed9b107233750d1984de454f6b8ff7d",
+      "title": "Atharvaveda-Saṃhitā (Śaunaka), sūkta pages (Sanskrit Wikisource)",
+      "url": "https://sa.wikisource.org/wiki/अथर्ववेदः"
+    },
+    {
+      "author": "Viśvarūpa study rendering",
+      "id": "src:visvarupa-study-en",
+      "lang": "en",
+      "licence": "CC BY 4.0",
+      "notes": "English written fresh from this pack's committed Sanskrit by in-agent subagents (workqueue/GLOSS_SPEC.md); every verse is status review. Shown only where no public-domain Indian translation is aligned to the verse, and never as a translator's work.",
+      "redistribute": true,
+      "role": "gloss",
+      "title": "Study rendering · Viśvarūpa (written from the committed Sanskrit through the gloss workqueue)"
     }
   ],
   "thesis": "Who saw each mantra, whom it addresses and in what metre: the Anukramaṇīs, verse by verse.",

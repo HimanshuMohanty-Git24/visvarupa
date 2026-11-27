@@ -1,5 +1,5 @@
 {
-  "count": 80,
+  "count": 84,
   "items": [
     {
       "id": "trika:concept/niyati-tattva",
@@ -1031,6 +1031,151 @@
         "src:etext-sk",
         "src:etext-vbt",
         "src:etext-bs"
+      ]
+    },
+    {
+      "corpus": "ks",
+      "detail": {
+        "duplicates": [],
+        "extra": [
+          46
+        ],
+        "missing": [],
+        "out_of_order": false,
+        "printed": 46,
+        "spine_verses": 45,
+        "text_differs_at": [
+          1,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33
+        ]
+      },
+      "kind": "wikisource-unaligned",
+      "note": "withheld whole: never renumbered or guessed. Align by hand against the spine edition or fix the Wikisource page, then re-run fetch-wikisource + ingest-wikisource. per-unit detail and page oldids: corpus/ks.wikisource.jsonl",
+      "reason": "verse numbering differs from the spine",
+      "text": "ss",
+      "units": [
+        "ss.3"
+      ]
+    },
+    {
+      "corpus": "ks",
+      "kind": "wikisource-partial",
+      "note": "the other verses of these units ship; each withheld verse's text differs from the spine edition's verse of the same number (similarity < MIN_SIM) or cannot be read back (editorial bracket, legacy-font residue). per-unit detail and page oldids: corpus/ks.wikisource.jsonl",
+      "text": "sk",
+      "units": [
+        "sk.1",
+        "sk.3"
+      ],
+      "withheld": [
+        {
+          "locus": "ks:sk.1.24",
+          "reason": "legacy-font or mixed-script residue"
+        },
+        {
+          "locus": "ks:sk.3.8",
+          "reason": "legacy-font or mixed-script residue"
+        }
+      ]
+    },
+    {
+      "corpus": "ks",
+      "kind": "wikisource-partial",
+      "note": "the other verses of these units ship; each withheld verse's text differs from the spine edition's verse of the same number (similarity < MIN_SIM) or cannot be read back (editorial bracket, legacy-font residue). per-unit detail and page oldids: corpus/ks.wikisource.jsonl",
+      "text": "vbt",
+      "units": [
+        "vbt"
+      ],
+      "withheld": [
+        {
+          "locus": "ks:vbt.23",
+          "similarity": 0.794
+        },
+        {
+          "locus": "ks:vbt.24",
+          "similarity": 0.748
+        },
+        {
+          "locus": "ks:vbt.97",
+          "reason": "legacy-font or mixed-script residue"
+        },
+        {
+          "locus": "ks:vbt.106",
+          "reason": "legacy-font or mixed-script residue"
+        },
+        {
+          "locus": "ks:vbt.107",
+          "reason": "legacy-font or mixed-script residue"
+        },
+        {
+          "locus": "ks:vbt.155",
+          "similarity": 0.675
+        },
+        {
+          "locus": "ks:vbt.160",
+          "similarity": 0.822
+        },
+        {
+          "locus": "ks:vbt.161",
+          "similarity": 0.42
+        },
+        {
+          "locus": "ks:vbt.162",
+          "similarity": 0.506
+        }
+      ]
+    },
+    {
+      "corpus": "ks",
+      "detail": {
+        "failed": 8,
+        "first": [
+          {
+            "locus": "ks:bs.3",
+            "similarity": 0.836
+          },
+          {
+            "locus": "ks:bs.4",
+            "similarity": 0.498
+          },
+          {
+            "locus": "ks:bs.5",
+            "similarity": 0.495
+          },
+          {
+            "locus": "ks:bs.6",
+            "similarity": 0.475
+          },
+          {
+            "locus": "ks:bs.7",
+            "similarity": 0.679
+          }
+        ],
+        "of": 10
+      },
+      "kind": "wikisource-unaligned",
+      "note": "withheld whole: never renumbered or guessed. Align by hand against the spine edition or fix the Wikisource page, then re-run fetch-wikisource + ingest-wikisource. per-unit detail and page oldids: corpus/ks.wikisource.jsonl",
+      "reason": "most verses differ from the spine's text at the same number (a different verse division)",
+      "text": "bs",
+      "units": [
+        "bs"
       ]
     }
   ]

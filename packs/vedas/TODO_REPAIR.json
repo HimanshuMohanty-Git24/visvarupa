@@ -1,5 +1,5 @@
 {
-  "count": 60,
+  "count": 70,
   "items": [
     {
       "corpus": "av",
@@ -476,6 +476,497 @@
     {
       "kind": "meter-normalisation",
       "reason": "metre names are merged only when their visarga-folded match keys are identical; pausal variants (triṣṭup~triṣṭubh, anuṣṭup~anuṣṭubh, virāṭ~virāj, kakup~kakubh) and the AV compound descriptions stay separate entities pending a reviewed metre lexicon"
+    },
+    {
+      "corpus": "av",
+      "kind": "wikisource-missing",
+      "note": "no Sanskrit Wikisource page found for these spine units; no passage ships",
+      "text": "av",
+      "units": [
+        "7.47",
+        "7.71"
+      ]
+    },
+    {
+      "corpus": "av",
+      "kind": "wikisource-unaligned",
+      "note": "withheld whole: never renumbered or guessed. Align by hand against the spine edition or fix the Wikisource page, then re-run fetch-wikisource + ingest-wikisource. per-unit detail and page oldids: corpus/av.wikisource.jsonl",
+      "reason": "verse numbering differs from the spine",
+      "text": "av",
+      "units": [
+        "2.36",
+        "6.56",
+        "7.6",
+        "7.7",
+        "7.9",
+        "7.10",
+        "7.12",
+        "7.13",
+        "7.14",
+        "7.15",
+        "7.17",
+        "7.18",
+        "7.19",
+        "7.20",
+        "7.21",
+        "7.22",
+        "7.23",
+        "7.25",
+        "7.26",
+        "7.27",
+        "7.29",
+        "7.30",
+        "7.35",
+        "7.36",
+        "7.38",
+        "7.39",
+        "7.40",
+        "7.43",
+        "7.45",
+        "7.46",
+        "7.48",
+        "7.50",
+        "7.51",
+        "7.52",
+        "7.53",
+        "7.55",
+        "7.56",
+        "7.57",
+        "7.58",
+        "7.59",
+        "7.60",
+        "7.61",
+        "7.62",
+        "7.63",
+        "7.64",
+        "7.65",
+        "7.66",
+        "7.67",
+        "7.68",
+        "7.70",
+        "7.72",
+        "7.73",
+        "7.74",
+        "7.76",
+        "7.77",
+        "7.78",
+        "7.79",
+        "7.81",
+        "7.82",
+        "7.83",
+        "7.84",
+        "7.85",
+        "7.86",
+        "7.87",
+        "7.88",
+        "7.89",
+        "7.90",
+        "7.94",
+        "7.97",
+        "7.100",
+        "7.102",
+        "7.108",
+        "7.109",
+        "7.110",
+        "7.112",
+        "7.114",
+        "7.115",
+        "7.116",
+        "7.117",
+        "7.118",
+        "8.5",
+        "8.10",
+        "9.6",
+        "9.7",
+        "9.8",
+        "9.9",
+        "9.10",
+        "11.3",
+        "11.4",
+        "11.5",
+        "11.6",
+        "11.7",
+        "11.8",
+        "11.9",
+        "11.10",
+        "12.5",
+        "13.3",
+        "13.4",
+        "15.2",
+        "15.6",
+        "15.7",
+        "15.10",
+        "19.39",
+        "20.13",
+        "20.31",
+        "20.83",
+        "20.96",
+        "20.131"
+      ]
+    },
+    {
+      "corpus": "av",
+      "kind": "wikisource-unaligned",
+      "note": "withheld whole: never renumbered or guessed. Align by hand against the spine edition or fix the Wikisource page, then re-run fetch-wikisource + ingest-wikisource. per-unit detail and page oldids: corpus/av.wikisource.jsonl",
+      "reason": "page title and {{header}} section name different units",
+      "text": "av",
+      "units": [
+        "4.1",
+        "4.11"
+      ]
+    },
+    {
+      "corpus": "av",
+      "kind": "wikisource-unaligned",
+      "note": "withheld whole: never renumbered or guessed. Align by hand against the spine edition or fix the Wikisource page, then re-run fetch-wikisource + ingest-wikisource. per-unit detail and page oldids: corpus/av.wikisource.jsonl",
+      "reason": "most verses differ from the spine's text at the same number (a different verse division)",
+      "text": "av",
+      "units": [
+        "7.8",
+        "7.11",
+        "7.16",
+        "7.24",
+        "7.28",
+        "7.31",
+        "7.32",
+        "7.33",
+        "7.34",
+        "7.37",
+        "7.41",
+        "7.42",
+        "7.44",
+        "7.49",
+        "7.54",
+        "7.69",
+        "7.75",
+        "7.80",
+        "7.91",
+        "7.92",
+        "7.93",
+        "7.95",
+        "7.96",
+        "7.98",
+        "7.99",
+        "7.101",
+        "7.103",
+        "7.104",
+        "7.105",
+        "7.106",
+        "7.107",
+        "7.111",
+        "7.113",
+        "16.5"
+      ]
+    },
+    {
+      "corpus": "av",
+      "kind": "wikisource-unaligned",
+      "note": "withheld whole: never renumbered or guessed. Align by hand against the spine edition or fix the Wikisource page, then re-run fetch-wikisource + ingest-wikisource. per-unit detail and page oldids: corpus/av.wikisource.jsonl",
+      "reason": "unit not in the spine",
+      "text": "av",
+      "units": [
+        "7.119",
+        "7.120",
+        "7.121",
+        "7.122",
+        "7.123",
+        "8.11",
+        "8.12",
+        "8.13",
+        "8.14",
+        "9.11",
+        "9.12",
+        "9.13",
+        "9.14",
+        "9.15",
+        "11.11",
+        "11.12",
+        "12.6",
+        "12.7",
+        "12.8",
+        "12.9",
+        "12.10",
+        "12.11",
+        "13.5",
+        "13.6",
+        "13.7",
+        "13.8",
+        "13.9"
+      ]
+    },
+    {
+      "corpus": "av",
+      "kind": "wikisource-unaligned",
+      "note": "withheld whole: never renumbered or guessed. Align by hand against the spine edition or fix the Wikisource page, then re-run fetch-wikisource + ingest-wikisource. per-unit detail and page oldids: corpus/av.wikisource.jsonl",
+      "reason": "no mantra text found on the page",
+      "text": "av",
+      "units": [
+        "10.5",
+        "15.4",
+        "15.5"
+      ]
+    },
+    {
+      "corpus": "av",
+      "kind": "wikisource-unaligned",
+      "note": "withheld whole: never renumbered or guessed. Align by hand against the spine edition or fix the Wikisource page, then re-run fetch-wikisource + ingest-wikisource. per-unit detail and page oldids: corpus/av.wikisource.jsonl",
+      "reason": "markup or stray numbers left in the verse text",
+      "text": "av",
+      "units": [
+        "20.135",
+        "20.137"
+      ]
+    },
+    {
+      "corpus": "av",
+      "kind": "wikisource-partial",
+      "note": "the other verses of these units ship; each withheld verse's text differs from the spine edition's verse of the same number (similarity < MIN_SIM) or cannot be read back (editorial bracket, legacy-font residue). per-unit detail and page oldids: corpus/av.wikisource.jsonl",
+      "text": "av",
+      "units": [
+        "9.5",
+        "14.2",
+        "15.14",
+        "18.4",
+        "20.130"
+      ],
+      "withheld": [
+        {
+          "locus": "av:9.5.31",
+          "similarity": 0.846
+        },
+        {
+          "locus": "av:9.5.32",
+          "similarity": 0.703
+        },
+        {
+          "locus": "av:9.5.33",
+          "similarity": 0.686
+        },
+        {
+          "locus": "av:9.5.34",
+          "similarity": 0.707
+        },
+        {
+          "locus": "av:9.5.35",
+          "similarity": 0.689
+        },
+        {
+          "locus": "av:9.5.36",
+          "similarity": 0.726
+        },
+        {
+          "locus": "av:14.2.1",
+          "reason": "editorial bracket (supplied text, expansion or variant)"
+        },
+        {
+          "locus": "av:15.14.2",
+          "reason": "editorial bracket (supplied text, expansion or variant)"
+        },
+        {
+          "locus": "av:15.14.10",
+          "reason": "editorial bracket (supplied text, expansion or variant)"
+        },
+        {
+          "locus": "av:18.4.5",
+          "similarity": 0.77
+        },
+        {
+          "locus": "av:20.130.5",
+          "similarity": 0.833
+        }
+      ]
+    },
+    {
+      "corpus": "yv",
+      "kind": "wikisource-unaligned",
+      "note": "withheld whole: never renumbered or guessed. Align by hand against the spine edition or fix the Wikisource page, then re-run fetch-wikisource + ingest-wikisource. per-unit detail and page oldids: corpus/yv.wikisource.jsonl",
+      "reason": "verse numbering differs from the spine",
+      "text": "yv",
+      "units": [
+        "4",
+        "10",
+        "13",
+        "19",
+        "39"
+      ]
+    },
+    {
+      "corpus": "yv",
+      "kind": "wikisource-partial",
+      "note": "the other verses of these units ship; each withheld verse's text differs from the spine edition's verse of the same number (similarity < MIN_SIM) or cannot be read back (editorial bracket, legacy-font residue). per-unit detail and page oldids: corpus/yv.wikisource.jsonl",
+      "text": "yv",
+      "units": [
+        "1",
+        "2",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "11",
+        "14",
+        "17",
+        "26",
+        "28",
+        "32",
+        "33",
+        "34",
+        "38"
+      ],
+      "withheld": [
+        {
+          "locus": "yv:1.26",
+          "reason": "private-use glyph"
+        },
+        {
+          "locus": "yv:2.3",
+          "reason": "legacy-font or mixed-script residue"
+        },
+        {
+          "locus": "yv:5.15",
+          "reason": "private-use glyph"
+        },
+        {
+          "locus": "yv:5.35",
+          "reason": "private-use glyph"
+        },
+        {
+          "locus": "yv:6.11",
+          "reason": "private-use glyph"
+        },
+        {
+          "locus": "yv:7.3",
+          "reason": "private-use glyph"
+        },
+        {
+          "locus": "yv:7.29",
+          "reason": "private-use glyph"
+        },
+        {
+          "locus": "yv:8.15",
+          "reason": "private-use glyph"
+        },
+        {
+          "locus": "yv:8.19",
+          "reason": "private-use glyph"
+        },
+        {
+          "locus": "yv:8.27",
+          "reason": "private-use glyph"
+        },
+        {
+          "locus": "yv:8.30",
+          "reason": "private-use glyph"
+        },
+        {
+          "locus": "yv:8.36",
+          "reason": "private-use glyph"
+        },
+        {
+          "locus": "yv:8.41",
+          "reason": "editorial bracket (supplied text, expansion or variant)"
+        },
+        {
+          "locus": "yv:8.42",
+          "similarity": 0.785
+        },
+        {
+          "locus": "yv:9.16",
+          "reason": "private-use glyph"
+        },
+        {
+          "locus": "yv:9.27",
+          "reason": "private-use glyph"
+        },
+        {
+          "locus": "yv:9.39",
+          "reason": "private-use glyph"
+        },
+        {
+          "locus": "yv:9.40",
+          "reason": "private-use glyph"
+        },
+        {
+          "locus": "yv:11.6",
+          "reason": "private-use glyph"
+        },
+        {
+          "locus": "yv:11.31",
+          "reason": "private-use glyph"
+        },
+        {
+          "locus": "yv:11.43",
+          "reason": "private-use glyph"
+        },
+        {
+          "locus": "yv:11.58",
+          "reason": "private-use glyph"
+        },
+        {
+          "locus": "yv:14.10",
+          "reason": "editorial bracket (supplied text, expansion or variant)"
+        },
+        {
+          "locus": "yv:14.22",
+          "similarity": 0.432
+        },
+        {
+          "locus": "yv:14.31",
+          "reason": "editorial bracket (supplied text, expansion or variant)"
+        },
+        {
+          "locus": "yv:17.86",
+          "similarity": 0.788
+        },
+        {
+          "locus": "yv:26.26",
+          "reason": "editorial bracket (supplied text, expansion or variant)"
+        },
+        {
+          "locus": "yv:28.23",
+          "reason": "editorial bracket (supplied text, expansion or variant)"
+        },
+        {
+          "locus": "yv:28.46",
+          "reason": "editorial bracket (supplied text, expansion or variant)"
+        },
+        {
+          "locus": "yv:32.16",
+          "reason": "editorial bracket (supplied text, expansion or variant)"
+        },
+        {
+          "locus": "yv:33.21",
+          "reason": "editorial bracket (supplied text, expansion or variant)"
+        },
+        {
+          "locus": "yv:33.47",
+          "reason": "editorial bracket (supplied text, expansion or variant)"
+        },
+        {
+          "locus": "yv:33.56",
+          "similarity": 0.634
+        },
+        {
+          "locus": "yv:33.58",
+          "reason": "editorial bracket (supplied text, expansion or variant)"
+        },
+        {
+          "locus": "yv:33.73",
+          "reason": "editorial bracket (supplied text, expansion or variant)"
+        },
+        {
+          "locus": "yv:33.97",
+          "reason": "editorial bracket (supplied text, expansion or variant)"
+        },
+        {
+          "locus": "yv:34.58",
+          "reason": "editorial bracket (supplied text, expansion or variant)"
+        },
+        {
+          "locus": "yv:38.17",
+          "similarity": 0.777
+        }
+      ]
     }
   ]
 }

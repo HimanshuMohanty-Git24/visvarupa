@@ -11,7 +11,9 @@
       "passages": "corpus/bg/",
       "sources": [
         "src:gita-gita",
-        "src:gitagraph"
+        "src:gitagraph",
+        "src:swarupananda-1909",
+        "src:visvarupa-study-en"
       ],
       "structure": "corpus/bg.structure.json",
       "title": "Bhagavad Gītā"
@@ -19,7 +21,7 @@
   ],
   "coverage": {
     "commentary": "not imported (33.7 MB; link-out)",
-    "translations": "not imported (licence review pending)",
+    "translations": "Swami Swarupananda (1909, public domain): verse-aligned English overlay english/swarupananda-1909/; no other translation imported",
     "verses": "700 + 13.1"
   },
   "id": "gita",
@@ -50,6 +52,29 @@
       "sha256": "7b4cd386efbb272ef5676fe54f8dd73a3d501154e832b4705eecd120738e12db",
       "title": "GitaGraph / GitaViśva knowledge graph (curated ontology, threads, dilemmas)",
       "url": "local:D:/GitaGraph"
+    },
+    {
+      "author": "Swami Swarupananda",
+      "id": "src:swarupananda-1909",
+      "lang": "en",
+      "licence": "Public domain (published 1909)",
+      "notes": "The verse-by-verse translation only: Swarupananda's notes, commentary and word-glosses are not imported. Aligned to the bg: spine by chapter + verse number by `visvarupa gloss swarupananda` (data/raw/swarupananda-1909/FETCH.json; sha256 = sha256 over the eighteen chapter pages' sha256 in chapter order). sacred-texts.com records a debate over whether Sister Nivedita (Margaret Noble) wrote this translation under Swarupananda's byline.",
+      "redistribute": true,
+      "retrieved": "2026-11-27",
+      "role": "gloss",
+      "sha256": "a8807f631ebe9bee78407d7c920978b5d578169765d4395e4df6dd1c6713eb2c",
+      "title": "Srimad-Bhagavad-Gita, tr. Swami Swarupananda (Advaita Ashrama, 1909); etext sacred-texts.com",
+      "url": "https://sacred-texts.com/hin/sbg/"
+    },
+    {
+      "author": "Viśvarūpa study rendering",
+      "id": "src:visvarupa-study-en",
+      "lang": "en",
+      "licence": "CC BY 4.0",
+      "notes": "English written fresh from this pack's committed Sanskrit by in-agent subagents (workqueue/GLOSS_SPEC.md); every verse is status review. Shown only where no public-domain Indian translation is aligned to the verse, and never as a translator's work.",
+      "redistribute": true,
+      "role": "gloss",
+      "title": "Study rendering · Viśvarūpa (written from the committed Sanskrit through the gloss workqueue)"
     }
   ],
   "thesis": "Seven hundred verses on acting rightly when every option costs something.",

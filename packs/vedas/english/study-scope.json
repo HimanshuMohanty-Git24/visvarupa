@@ -1,0 +1,1831 @@
+{
+ "contract": "visvarupa.study-scope/1",
+ "target": 450,
+ "count": 452,
+ "hymns": {
+  "rv:1.1": "the first hymn of the Ṛgveda (to Agni)",
+  "rv:1.89": "'bhadraṃ karṇebhiḥ' – a śānti hymn",
+  "rv:1.164": "Dīrghatamas' riddle hymn (the two birds, 'ekaṃ sad viprā bahudhā vadanti')",
+  "rv:3.62": "the Gāyatrī (Sāvitrī) mantra, 3.62.10",
+  "rv:7.59": "the Mahāmṛtyuñjaya mantra, 7.59.12",
+  "rv:10.90": "the Puruṣa Sūkta",
+  "rv:10.121": "the Hiraṇyagarbha Sūkta",
+  "rv:10.125": "the Devī Sūkta (Vāk Āmbhṛṇī)",
+  "rv:10.129": "the Nāsadīya Sūkta (hymn of creation)",
+  "yv:1": "Vājasaneyi Saṃhitā, adhyāya 1 (the opening of the Yajurveda)",
+  "yv:31": "the Vājasaneyi Puruṣa Sūkta",
+  "yv:36": "'dyauḥ śāntiḥ' – the Śānti adhyāya",
+  "yv:40": "the Īśā Upaniṣad (Vājasaneyi Saṃhitā 40)",
+  "av:12.1": "the Bhūmi Sūkta (hymn to the Earth)"
+ },
+ "loci": [
+  {
+   "locus": "av:1.2.1",
+   "why": "among the most-linked Vedic verses"
+  },
+  {
+   "locus": "av:1.4.1",
+   "why": "among the most-linked Vedic verses"
+  },
+  {
+   "locus": "av:1.4.3",
+   "why": "among the most-linked Vedic verses"
+  },
+  {
+   "locus": "av:1.4.4",
+   "why": "among the most-linked Vedic verses"
+  },
+  {
+   "locus": "av:1.10.1",
+   "why": "among the most-linked Vedic verses"
+  },
+  {
+   "locus": "av:1.30.3",
+   "why": "among the most-linked Vedic verses"
+  },
+  {
+   "locus": "av:1.33.1",
+   "why": "among the most-linked Vedic verses"
+  },
+  {
+   "locus": "av:1.35.1",
+   "why": "among the most-linked Vedic verses"
+  },
+  {
+   "locus": "av:2.3.6",
+   "why": "among the most-linked Vedic verses"
+  },
+  {
+   "locus": "av:2.11.1",
+   "why": "anchors Śukra in a cross-text hub"
+  },
+  {
+   "locus": "av:2.26.4",
+   "why": "among the most-linked Vedic verses"
+  },
+  {
+   "locus": "av:3.11.4",
+   "why": "among the most-linked Vedic verses"
+  },
+  {
+   "locus": "av:3.11.8",
+   "why": "among the most-linked Vedic verses"
+  },
+  {
+   "locus": "av:3.15.4",
+   "why": "among the most-linked Vedic verses"
+  },
+  {
+   "locus": "av:3.16.1",
+   "why": "among the most-linked Vedic verses"
+  },
+  {
+   "locus": "av:3.23.6",
+   "why": "among the most-linked Vedic verses"
+  },
+  {
+   "locus": "av:3.26.1",
+   "why": "among the most-linked Vedic verses"
+  },
+  {
+   "locus": "av:3.29.1",
+   "why": "anchors Uddālaka in a cross-text hub"
+  },
+  {
+   "locus": "av:4.8.1",
+   "why": "among the most-linked Vedic verses"
+  },
+  {
+   "locus": "av:4.20.1",
+   "why": "among the most-linked Vedic verses"
+  },
+  {
+   "locus": "av:4.33.1",
+   "why": "among the most-linked Vedic verses"
+  },
+  {
+   "locus": "av:4.39.1",
+   "why": "among the most-linked Vedic verses"
+  },
+  {
+   "locus": "av:4.39.2",
+   "why": "among the most-linked Vedic verses"
+  },
+  {
+   "locus": "av:5.25.5",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "av:6.20.2",
+   "why": "among the most-linked Vedic verses"
+  },
+  {
+   "locus": "av:6.22.1",
+   "why": "among the most-linked Vedic verses"
+  },
+  {
+   "locus": "av:6.22.2",
+   "why": "among the most-linked Vedic verses"
+  },
+  {
+   "locus": "av:6.38.1",
+   "why": "among the most-linked Vedic verses"
+  },
+  {
+   "locus": "av:6.49.1",
+   "why": "anchors Gārgya in a cross-text hub"
+  },
+  {
+   "locus": "av:6.132.2",
+   "why": "among the most-linked Vedic verses"
+  },
+  {
+   "locus": "av:10.2.1",
+   "why": "among the most-linked Vedic verses"
+  },
+  {
+   "locus": "av:10.4.2",
+   "why": "among the most-linked Vedic verses"
+  },
+  {
+   "locus": "av:10.7.12",
+   "why": "among the most-linked Vedic verses"
+  },
+  {
+   "locus": "av:10.8.9",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "av:10.8.27",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "av:11.1.2",
+   "why": "among the most-linked Vedic verses"
+  },
+  {
+   "locus": "av:12.1.1",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.2",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.3",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.4",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.5",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.6",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.7",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.8",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.9",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.10",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.11",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.12",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.13",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.14",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.15",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.16",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.17",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.18",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.19",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.20",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.21",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.22",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.23",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.24",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.25",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.26",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.27",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.28",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.29",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.30",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.31",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.32",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.33",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.34",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.35",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.36",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.37",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.38",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.39",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.40",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.41",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.42",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.43",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.44",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.45",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.46",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.47",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.48",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.49",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.50",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.51",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.52",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.53",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.54",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.55",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.56",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.57",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.58",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.59",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.60",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.61",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.62",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:12.1.63",
+   "why": "the Bhūmi Sūkta (hymn to the Earth)"
+  },
+  {
+   "locus": "av:13.1.13",
+   "why": "among the most-linked Vedic verses"
+  },
+  {
+   "locus": "av:13.2.37",
+   "why": "among the most-linked Vedic verses"
+  },
+  {
+   "locus": "av:17.1.13",
+   "why": "among the most-linked Vedic verses"
+  },
+  {
+   "locus": "av:18.4.83",
+   "why": "among the most-linked Vedic verses"
+  },
+  {
+   "locus": "av:19.1.1",
+   "why": "among the most-linked Vedic verses"
+  },
+  {
+   "locus": "av:19.6.1",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "av:19.44.5",
+   "why": "among the most-linked Vedic verses"
+  },
+  {
+   "locus": "av:19.47.1",
+   "why": "among the most-linked Vedic verses"
+  },
+  {
+   "locus": "rv:1.1.1",
+   "why": "anchors Yajña in a cross-text hub"
+  },
+  {
+   "locus": "rv:1.1.2",
+   "why": "the first hymn of the Ṛgveda (to Agni)"
+  },
+  {
+   "locus": "rv:1.1.3",
+   "why": "the first hymn of the Ṛgveda (to Agni)"
+  },
+  {
+   "locus": "rv:1.1.4",
+   "why": "the first hymn of the Ṛgveda (to Agni)"
+  },
+  {
+   "locus": "rv:1.1.5",
+   "why": "the first hymn of the Ṛgveda (to Agni)"
+  },
+  {
+   "locus": "rv:1.1.6",
+   "why": "anchors Satya in a cross-text hub"
+  },
+  {
+   "locus": "rv:1.1.7",
+   "why": "the first hymn of the Ṛgveda (to Agni)"
+  },
+  {
+   "locus": "rv:1.1.8",
+   "why": "anchors Ṛta in a cross-text hub"
+  },
+  {
+   "locus": "rv:1.1.9",
+   "why": "the first hymn of the Ṛgveda (to Agni)"
+  },
+  {
+   "locus": "rv:1.2.1",
+   "why": "anchors Vāyu in a cross-text hub"
+  },
+  {
+   "locus": "rv:1.2.5",
+   "why": "anchors Indra in a cross-text hub"
+  },
+  {
+   "locus": "rv:1.4.10",
+   "why": "anchors Sakhya in a cross-text hub"
+  },
+  {
+   "locus": "rv:1.5.4",
+   "why": "anchors Śatru in a cross-text hub"
+  },
+  {
+   "locus": "rv:1.10.11",
+   "why": "anchors Āyus in a cross-text hub"
+  },
+  {
+   "locus": "rv:1.13.10",
+   "why": "anchors Tvāṣṭrī in a cross-text hub"
+  },
+  {
+   "locus": "rv:1.16.9",
+   "why": "anchors Kāma in a cross-text hub"
+  },
+  {
+   "locus": "rv:1.20.2",
+   "why": "anchors Manas in a cross-text hub"
+  },
+  {
+   "locus": "rv:1.22.13",
+   "why": "anchors Pṛthivī in a cross-text hub"
+  },
+  {
+   "locus": "rv:1.22.16",
+   "why": "anchors Viṣṇu in a cross-text hub"
+  },
+  {
+   "locus": "rv:1.23.12",
+   "why": "anchors Janman in a cross-text hub"
+  },
+  {
+   "locus": "rv:1.23.13",
+   "why": "anchors Paśu in a cross-text hub"
+  },
+  {
+   "locus": "rv:1.24.1",
+   "why": "anchors Aditi in a cross-text hub"
+  },
+  {
+   "locus": "rv:1.24.8",
+   "why": "anchors Adhvan in a cross-text hub"
+  },
+  {
+   "locus": "rv:1.27.10",
+   "why": "anchors Śiva in a cross-text hub"
+  },
+  {
+   "locus": "rv:1.28.9",
+   "why": "anchors Soma in a cross-text hub"
+  },
+  {
+   "locus": "rv:1.29.4",
+   "why": "anchors Dāna in a cross-text hub"
+  },
+  {
+   "locus": "rv:1.32.4",
+   "why": "anchors Māyā in a cross-text hub"
+  },
+  {
+   "locus": "rv:1.38.9",
+   "why": "anchors Tamas in a cross-text hub"
+  },
+  {
+   "locus": "rv:1.39.2",
+   "why": "anchors Āyudha in a cross-text hub"
+  },
+  {
+   "locus": "rv:1.50.10",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "rv:1.66.1",
+   "why": "anchors Prāṇa in a cross-text hub"
+  },
+  {
+   "locus": "rv:1.89.1",
+   "why": "'bhadraṃ karṇebhiḥ' – a śānti hymn"
+  },
+  {
+   "locus": "rv:1.89.2",
+   "why": "'bhadraṃ karṇebhiḥ' – a śānti hymn"
+  },
+  {
+   "locus": "rv:1.89.3",
+   "why": "'bhadraṃ karṇebhiḥ' – a śānti hymn"
+  },
+  {
+   "locus": "rv:1.89.4",
+   "why": "'bhadraṃ karṇebhiḥ' – a śānti hymn"
+  },
+  {
+   "locus": "rv:1.89.5",
+   "why": "'bhadraṃ karṇebhiḥ' – a śānti hymn"
+  },
+  {
+   "locus": "rv:1.89.6",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "rv:1.89.7",
+   "why": "'bhadraṃ karṇebhiḥ' – a śānti hymn"
+  },
+  {
+   "locus": "rv:1.89.8",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "rv:1.89.9",
+   "why": "'bhadraṃ karṇebhiḥ' – a śānti hymn"
+  },
+  {
+   "locus": "rv:1.89.10",
+   "why": "'bhadraṃ karṇebhiḥ' – a śānti hymn"
+  },
+  {
+   "locus": "rv:1.90.6",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "rv:1.90.7",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "rv:1.90.8",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "rv:1.90.9",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "rv:1.100.18",
+   "why": "anchors Kṣetra in a cross-text hub"
+  },
+  {
+   "locus": "rv:1.114.8",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "rv:1.116.12",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "rv:1.117.22",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "rv:1.124.11",
+   "why": "anchors Asat in a cross-text hub"
+  },
+  {
+   "locus": "rv:1.164.1",
+   "why": "Dīrghatamas' riddle hymn (the two birds, 'ekaṃ sad viprā bahudhā vadanti')"
+  },
+  {
+   "locus": "rv:1.164.2",
+   "why": "Dīrghatamas' riddle hymn (the two birds, 'ekaṃ sad viprā bahudhā vadanti')"
+  },
+  {
+   "locus": "rv:1.164.3",
+   "why": "Dīrghatamas' riddle hymn (the two birds, 'ekaṃ sad viprā bahudhā vadanti')"
+  },
+  {
+   "locus": "rv:1.164.4",
+   "why": "Dīrghatamas' riddle hymn (the two birds, 'ekaṃ sad viprā bahudhā vadanti')"
+  },
+  {
+   "locus": "rv:1.164.5",
+   "why": "Dīrghatamas' riddle hymn (the two birds, 'ekaṃ sad viprā bahudhā vadanti')"
+  },
+  {
+   "locus": "rv:1.164.6",
+   "why": "Dīrghatamas' riddle hymn (the two birds, 'ekaṃ sad viprā bahudhā vadanti')"
+  },
+  {
+   "locus": "rv:1.164.7",
+   "why": "Dīrghatamas' riddle hymn (the two birds, 'ekaṃ sad viprā bahudhā vadanti')"
+  },
+  {
+   "locus": "rv:1.164.8",
+   "why": "Dīrghatamas' riddle hymn (the two birds, 'ekaṃ sad viprā bahudhā vadanti')"
+  },
+  {
+   "locus": "rv:1.164.9",
+   "why": "Dīrghatamas' riddle hymn (the two birds, 'ekaṃ sad viprā bahudhā vadanti')"
+  },
+  {
+   "locus": "rv:1.164.10",
+   "why": "Dīrghatamas' riddle hymn (the two birds, 'ekaṃ sad viprā bahudhā vadanti')"
+  },
+  {
+   "locus": "rv:1.164.11",
+   "why": "Dīrghatamas' riddle hymn (the two birds, 'ekaṃ sad viprā bahudhā vadanti')"
+  },
+  {
+   "locus": "rv:1.164.12",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "rv:1.164.13",
+   "why": "Dīrghatamas' riddle hymn (the two birds, 'ekaṃ sad viprā bahudhā vadanti')"
+  },
+  {
+   "locus": "rv:1.164.14",
+   "why": "Dīrghatamas' riddle hymn (the two birds, 'ekaṃ sad viprā bahudhā vadanti')"
+  },
+  {
+   "locus": "rv:1.164.15",
+   "why": "Dīrghatamas' riddle hymn (the two birds, 'ekaṃ sad viprā bahudhā vadanti')"
+  },
+  {
+   "locus": "rv:1.164.16",
+   "why": "Dīrghatamas' riddle hymn (the two birds, 'ekaṃ sad viprā bahudhā vadanti')"
+  },
+  {
+   "locus": "rv:1.164.17",
+   "why": "Dīrghatamas' riddle hymn (the two birds, 'ekaṃ sad viprā bahudhā vadanti')"
+  },
+  {
+   "locus": "rv:1.164.18",
+   "why": "Dīrghatamas' riddle hymn (the two birds, 'ekaṃ sad viprā bahudhā vadanti')"
+  },
+  {
+   "locus": "rv:1.164.19",
+   "why": "Dīrghatamas' riddle hymn (the two birds, 'ekaṃ sad viprā bahudhā vadanti')"
+  },
+  {
+   "locus": "rv:1.164.20",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "rv:1.164.21",
+   "why": "Dīrghatamas' riddle hymn (the two birds, 'ekaṃ sad viprā bahudhā vadanti')"
+  },
+  {
+   "locus": "rv:1.164.22",
+   "why": "Dīrghatamas' riddle hymn (the two birds, 'ekaṃ sad viprā bahudhā vadanti')"
+  },
+  {
+   "locus": "rv:1.164.23",
+   "why": "Dīrghatamas' riddle hymn (the two birds, 'ekaṃ sad viprā bahudhā vadanti')"
+  },
+  {
+   "locus": "rv:1.164.24",
+   "why": "Dīrghatamas' riddle hymn (the two birds, 'ekaṃ sad viprā bahudhā vadanti')"
+  },
+  {
+   "locus": "rv:1.164.25",
+   "why": "Dīrghatamas' riddle hymn (the two birds, 'ekaṃ sad viprā bahudhā vadanti')"
+  },
+  {
+   "locus": "rv:1.164.26",
+   "why": "Dīrghatamas' riddle hymn (the two birds, 'ekaṃ sad viprā bahudhā vadanti')"
+  },
+  {
+   "locus": "rv:1.164.27",
+   "why": "Dīrghatamas' riddle hymn (the two birds, 'ekaṃ sad viprā bahudhā vadanti')"
+  },
+  {
+   "locus": "rv:1.164.28",
+   "why": "Dīrghatamas' riddle hymn (the two birds, 'ekaṃ sad viprā bahudhā vadanti')"
+  },
+  {
+   "locus": "rv:1.164.29",
+   "why": "Dīrghatamas' riddle hymn (the two birds, 'ekaṃ sad viprā bahudhā vadanti')"
+  },
+  {
+   "locus": "rv:1.164.30",
+   "why": "Dīrghatamas' riddle hymn (the two birds, 'ekaṃ sad viprā bahudhā vadanti')"
+  },
+  {
+   "locus": "rv:1.164.31",
+   "why": "Dīrghatamas' riddle hymn (the two birds, 'ekaṃ sad viprā bahudhā vadanti')"
+  },
+  {
+   "locus": "rv:1.164.32",
+   "why": "Dīrghatamas' riddle hymn (the two birds, 'ekaṃ sad viprā bahudhā vadanti')"
+  },
+  {
+   "locus": "rv:1.164.33",
+   "why": "Dīrghatamas' riddle hymn (the two birds, 'ekaṃ sad viprā bahudhā vadanti')"
+  },
+  {
+   "locus": "rv:1.164.34",
+   "why": "Dīrghatamas' riddle hymn (the two birds, 'ekaṃ sad viprā bahudhā vadanti')"
+  },
+  {
+   "locus": "rv:1.164.35",
+   "why": "Dīrghatamas' riddle hymn (the two birds, 'ekaṃ sad viprā bahudhā vadanti')"
+  },
+  {
+   "locus": "rv:1.164.36",
+   "why": "Dīrghatamas' riddle hymn (the two birds, 'ekaṃ sad viprā bahudhā vadanti')"
+  },
+  {
+   "locus": "rv:1.164.37",
+   "why": "Dīrghatamas' riddle hymn (the two birds, 'ekaṃ sad viprā bahudhā vadanti')"
+  },
+  {
+   "locus": "rv:1.164.38",
+   "why": "Dīrghatamas' riddle hymn (the two birds, 'ekaṃ sad viprā bahudhā vadanti')"
+  },
+  {
+   "locus": "rv:1.164.39",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "rv:1.164.40",
+   "why": "Dīrghatamas' riddle hymn (the two birds, 'ekaṃ sad viprā bahudhā vadanti')"
+  },
+  {
+   "locus": "rv:1.164.41",
+   "why": "Dīrghatamas' riddle hymn (the two birds, 'ekaṃ sad viprā bahudhā vadanti')"
+  },
+  {
+   "locus": "rv:1.164.42",
+   "why": "Dīrghatamas' riddle hymn (the two birds, 'ekaṃ sad viprā bahudhā vadanti')"
+  },
+  {
+   "locus": "rv:1.164.43",
+   "why": "Dīrghatamas' riddle hymn (the two birds, 'ekaṃ sad viprā bahudhā vadanti')"
+  },
+  {
+   "locus": "rv:1.164.44",
+   "why": "anchors Keśin in a cross-text hub"
+  },
+  {
+   "locus": "rv:1.164.45",
+   "why": "Dīrghatamas' riddle hymn (the two birds, 'ekaṃ sad viprā bahudhā vadanti')"
+  },
+  {
+   "locus": "rv:1.164.46",
+   "why": "Dīrghatamas' riddle hymn (the two birds, 'ekaṃ sad viprā bahudhā vadanti')"
+  },
+  {
+   "locus": "rv:1.164.47",
+   "why": "Dīrghatamas' riddle hymn (the two birds, 'ekaṃ sad viprā bahudhā vadanti')"
+  },
+  {
+   "locus": "rv:1.164.48",
+   "why": "Dīrghatamas' riddle hymn (the two birds, 'ekaṃ sad viprā bahudhā vadanti')"
+  },
+  {
+   "locus": "rv:1.164.49",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "rv:1.164.50",
+   "why": "Dīrghatamas' riddle hymn (the two birds, 'ekaṃ sad viprā bahudhā vadanti')"
+  },
+  {
+   "locus": "rv:1.164.51",
+   "why": "Dīrghatamas' riddle hymn (the two birds, 'ekaṃ sad viprā bahudhā vadanti')"
+  },
+  {
+   "locus": "rv:1.164.52",
+   "why": "Dīrghatamas' riddle hymn (the two birds, 'ekaṃ sad viprā bahudhā vadanti')"
+  },
+  {
+   "locus": "rv:1.179.1",
+   "why": "anchors Rati in a cross-text hub"
+  },
+  {
+   "locus": "rv:1.189.1",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "rv:2.32.4",
+   "why": "anchors Rākā in a cross-text hub"
+  },
+  {
+   "locus": "rv:3.29.2",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "rv:3.33.4",
+   "why": "anchors Viśvāmitra in a cross-text hub"
+  },
+  {
+   "locus": "rv:3.62.1",
+   "why": "the Gāyatrī (Sāvitrī) mantra, 3.62.10"
+  },
+  {
+   "locus": "rv:3.62.2",
+   "why": "the Gāyatrī (Sāvitrī) mantra, 3.62.10"
+  },
+  {
+   "locus": "rv:3.62.3",
+   "why": "the Gāyatrī (Sāvitrī) mantra, 3.62.10"
+  },
+  {
+   "locus": "rv:3.62.4",
+   "why": "the Gāyatrī (Sāvitrī) mantra, 3.62.10"
+  },
+  {
+   "locus": "rv:3.62.5",
+   "why": "the Gāyatrī (Sāvitrī) mantra, 3.62.10"
+  },
+  {
+   "locus": "rv:3.62.6",
+   "why": "the Gāyatrī (Sāvitrī) mantra, 3.62.10"
+  },
+  {
+   "locus": "rv:3.62.7",
+   "why": "the Gāyatrī (Sāvitrī) mantra, 3.62.10"
+  },
+  {
+   "locus": "rv:3.62.8",
+   "why": "the Gāyatrī (Sāvitrī) mantra, 3.62.10"
+  },
+  {
+   "locus": "rv:3.62.9",
+   "why": "the Gāyatrī (Sāvitrī) mantra, 3.62.10"
+  },
+  {
+   "locus": "rv:3.62.10",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "rv:3.62.11",
+   "why": "the Gāyatrī (Sāvitrī) mantra, 3.62.10"
+  },
+  {
+   "locus": "rv:3.62.12",
+   "why": "the Gāyatrī (Sāvitrī) mantra, 3.62.10"
+  },
+  {
+   "locus": "rv:3.62.13",
+   "why": "the Gāyatrī (Sāvitrī) mantra, 3.62.10"
+  },
+  {
+   "locus": "rv:3.62.14",
+   "why": "the Gāyatrī (Sāvitrī) mantra, 3.62.10"
+  },
+  {
+   "locus": "rv:3.62.15",
+   "why": "the Gāyatrī (Sāvitrī) mantra, 3.62.10"
+  },
+  {
+   "locus": "rv:3.62.16",
+   "why": "the Gāyatrī (Sāvitrī) mantra, 3.62.10"
+  },
+  {
+   "locus": "rv:3.62.17",
+   "why": "the Gāyatrī (Sāvitrī) mantra, 3.62.10"
+  },
+  {
+   "locus": "rv:3.62.18",
+   "why": "the Gāyatrī (Sāvitrī) mantra, 3.62.10"
+  },
+  {
+   "locus": "rv:4.26.1",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "rv:4.27.1",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "rv:4.40.5",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "rv:4.42.1",
+   "why": "anchors Ātman in a cross-text hub"
+  },
+  {
+   "locus": "rv:4.57.4",
+   "why": "anchors Śvan in a cross-text hub"
+  },
+  {
+   "locus": "rv:5.1.1",
+   "why": "among the most-linked Vedic verses"
+  },
+  {
+   "locus": "rv:5.78.7",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "rv:5.81.1",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "rv:6.5.4",
+   "why": "anchors Tapas in a cross-text hub"
+  },
+  {
+   "locus": "rv:6.47.18",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "rv:6.75.19",
+   "why": "anchors Brahman in a cross-text hub"
+  },
+  {
+   "locus": "rv:7.33.10",
+   "why": "anchors Vasiṣṭha in a cross-text hub"
+  },
+  {
+   "locus": "rv:7.59.1",
+   "why": "the Mahāmṛtyuñjaya mantra, 7.59.12"
+  },
+  {
+   "locus": "rv:7.59.2",
+   "why": "the Mahāmṛtyuñjaya mantra, 7.59.12"
+  },
+  {
+   "locus": "rv:7.59.3",
+   "why": "the Mahāmṛtyuñjaya mantra, 7.59.12"
+  },
+  {
+   "locus": "rv:7.59.4",
+   "why": "the Mahāmṛtyuñjaya mantra, 7.59.12"
+  },
+  {
+   "locus": "rv:7.59.5",
+   "why": "the Mahāmṛtyuñjaya mantra, 7.59.12"
+  },
+  {
+   "locus": "rv:7.59.6",
+   "why": "the Mahāmṛtyuñjaya mantra, 7.59.12"
+  },
+  {
+   "locus": "rv:7.59.7",
+   "why": "the Mahāmṛtyuñjaya mantra, 7.59.12"
+  },
+  {
+   "locus": "rv:7.59.8",
+   "why": "the Mahāmṛtyuñjaya mantra, 7.59.12"
+  },
+  {
+   "locus": "rv:7.59.9",
+   "why": "the Mahāmṛtyuñjaya mantra, 7.59.12"
+  },
+  {
+   "locus": "rv:7.59.10",
+   "why": "the Mahāmṛtyuñjaya mantra, 7.59.12"
+  },
+  {
+   "locus": "rv:7.59.11",
+   "why": "the Mahāmṛtyuñjaya mantra, 7.59.12"
+  },
+  {
+   "locus": "rv:7.59.12",
+   "why": "the Mahāmṛtyuñjaya mantra, 7.59.12"
+  },
+  {
+   "locus": "rv:8.6.30",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "rv:8.45.1",
+   "why": "among the most-linked Vedic verses"
+  },
+  {
+   "locus": "rv:10.13.1",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "rv:10.71.1",
+   "why": "anchors Jñāna in a cross-text hub"
+  },
+  {
+   "locus": "rv:10.81.1",
+   "why": "anchors Viśvakarman in a cross-text hub"
+  },
+  {
+   "locus": "rv:10.81.3",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "rv:10.88.15",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "rv:10.90.1",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "rv:10.90.2",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "rv:10.90.3",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "rv:10.90.4",
+   "why": "the Puruṣa Sūkta"
+  },
+  {
+   "locus": "rv:10.90.5",
+   "why": "the Puruṣa Sūkta"
+  },
+  {
+   "locus": "rv:10.90.6",
+   "why": "the Puruṣa Sūkta"
+  },
+  {
+   "locus": "rv:10.90.7",
+   "why": "the Puruṣa Sūkta"
+  },
+  {
+   "locus": "rv:10.90.8",
+   "why": "the Puruṣa Sūkta"
+  },
+  {
+   "locus": "rv:10.90.9",
+   "why": "the Puruṣa Sūkta"
+  },
+  {
+   "locus": "rv:10.90.10",
+   "why": "the Puruṣa Sūkta"
+  },
+  {
+   "locus": "rv:10.90.11",
+   "why": "the Puruṣa Sūkta"
+  },
+  {
+   "locus": "rv:10.90.12",
+   "why": "the Puruṣa Sūkta"
+  },
+  {
+   "locus": "rv:10.90.13",
+   "why": "the Puruṣa Sūkta"
+  },
+  {
+   "locus": "rv:10.90.14",
+   "why": "the Puruṣa Sūkta"
+  },
+  {
+   "locus": "rv:10.90.15",
+   "why": "the Puruṣa Sūkta"
+  },
+  {
+   "locus": "rv:10.90.16",
+   "why": "the Puruṣa Sūkta"
+  },
+  {
+   "locus": "rv:10.95.2",
+   "why": "anchors Purūravas in a cross-text hub"
+  },
+  {
+   "locus": "rv:10.121.1",
+   "why": "the Hiraṇyagarbha Sūkta"
+  },
+  {
+   "locus": "rv:10.121.2",
+   "why": "the Hiraṇyagarbha Sūkta"
+  },
+  {
+   "locus": "rv:10.121.3",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "rv:10.121.4",
+   "why": "the Hiraṇyagarbha Sūkta"
+  },
+  {
+   "locus": "rv:10.121.5",
+   "why": "the Hiraṇyagarbha Sūkta"
+  },
+  {
+   "locus": "rv:10.121.6",
+   "why": "the Hiraṇyagarbha Sūkta"
+  },
+  {
+   "locus": "rv:10.121.7",
+   "why": "the Hiraṇyagarbha Sūkta"
+  },
+  {
+   "locus": "rv:10.121.8",
+   "why": "the Hiraṇyagarbha Sūkta"
+  },
+  {
+   "locus": "rv:10.121.9",
+   "why": "the Hiraṇyagarbha Sūkta"
+  },
+  {
+   "locus": "rv:10.121.10",
+   "why": "the Hiraṇyagarbha Sūkta"
+  },
+  {
+   "locus": "rv:10.124.4",
+   "why": "among the most-linked Vedic verses"
+  },
+  {
+   "locus": "rv:10.125.1",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "rv:10.125.2",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "rv:10.125.3",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "rv:10.125.4",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "rv:10.125.5",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "rv:10.125.6",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "rv:10.125.7",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "rv:10.125.8",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "rv:10.129.1",
+   "why": "the Nāsadīya Sūkta (hymn of creation)"
+  },
+  {
+   "locus": "rv:10.129.2",
+   "why": "the Nāsadīya Sūkta (hymn of creation)"
+  },
+  {
+   "locus": "rv:10.129.3",
+   "why": "the Nāsadīya Sūkta (hymn of creation)"
+  },
+  {
+   "locus": "rv:10.129.4",
+   "why": "the Nāsadīya Sūkta (hymn of creation)"
+  },
+  {
+   "locus": "rv:10.129.5",
+   "why": "the Nāsadīya Sūkta (hymn of creation)"
+  },
+  {
+   "locus": "rv:10.129.6",
+   "why": "the Nāsadīya Sūkta (hymn of creation)"
+  },
+  {
+   "locus": "rv:10.129.7",
+   "why": "the Nāsadīya Sūkta (hymn of creation)"
+  },
+  {
+   "locus": "rv:10.177.1",
+   "why": "among the most-linked Vedic verses"
+  },
+  {
+   "locus": "rv:10.178.1",
+   "why": "anchors Tārkṣya in a cross-text hub"
+  },
+  {
+   "locus": "rv:10.183.1",
+   "why": "among the most-linked Vedic verses"
+  },
+  {
+   "locus": "rv:10.184.1",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "rv:10.184.2",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "yv:1.1",
+   "why": "Vājasaneyi Saṃhitā, adhyāya 1 (the opening of the Yajurveda)"
+  },
+  {
+   "locus": "yv:1.2",
+   "why": "Vājasaneyi Saṃhitā, adhyāya 1 (the opening of the Yajurveda)"
+  },
+  {
+   "locus": "yv:1.3",
+   "why": "Vājasaneyi Saṃhitā, adhyāya 1 (the opening of the Yajurveda)"
+  },
+  {
+   "locus": "yv:1.4",
+   "why": "Vājasaneyi Saṃhitā, adhyāya 1 (the opening of the Yajurveda)"
+  },
+  {
+   "locus": "yv:1.5",
+   "why": "Vājasaneyi Saṃhitā, adhyāya 1 (the opening of the Yajurveda)"
+  },
+  {
+   "locus": "yv:1.6",
+   "why": "Vājasaneyi Saṃhitā, adhyāya 1 (the opening of the Yajurveda)"
+  },
+  {
+   "locus": "yv:1.7",
+   "why": "Vājasaneyi Saṃhitā, adhyāya 1 (the opening of the Yajurveda)"
+  },
+  {
+   "locus": "yv:1.8",
+   "why": "Vājasaneyi Saṃhitā, adhyāya 1 (the opening of the Yajurveda)"
+  },
+  {
+   "locus": "yv:1.9",
+   "why": "Vājasaneyi Saṃhitā, adhyāya 1 (the opening of the Yajurveda)"
+  },
+  {
+   "locus": "yv:1.10",
+   "why": "Vājasaneyi Saṃhitā, adhyāya 1 (the opening of the Yajurveda)"
+  },
+  {
+   "locus": "yv:1.11",
+   "why": "Vājasaneyi Saṃhitā, adhyāya 1 (the opening of the Yajurveda)"
+  },
+  {
+   "locus": "yv:1.12",
+   "why": "Vājasaneyi Saṃhitā, adhyāya 1 (the opening of the Yajurveda)"
+  },
+  {
+   "locus": "yv:1.13",
+   "why": "Vājasaneyi Saṃhitā, adhyāya 1 (the opening of the Yajurveda)"
+  },
+  {
+   "locus": "yv:1.14",
+   "why": "Vājasaneyi Saṃhitā, adhyāya 1 (the opening of the Yajurveda)"
+  },
+  {
+   "locus": "yv:1.15",
+   "why": "Vājasaneyi Saṃhitā, adhyāya 1 (the opening of the Yajurveda)"
+  },
+  {
+   "locus": "yv:1.16",
+   "why": "Vājasaneyi Saṃhitā, adhyāya 1 (the opening of the Yajurveda)"
+  },
+  {
+   "locus": "yv:1.17",
+   "why": "Vājasaneyi Saṃhitā, adhyāya 1 (the opening of the Yajurveda)"
+  },
+  {
+   "locus": "yv:1.18",
+   "why": "Vājasaneyi Saṃhitā, adhyāya 1 (the opening of the Yajurveda)"
+  },
+  {
+   "locus": "yv:1.19",
+   "why": "Vājasaneyi Saṃhitā, adhyāya 1 (the opening of the Yajurveda)"
+  },
+  {
+   "locus": "yv:1.20",
+   "why": "Vājasaneyi Saṃhitā, adhyāya 1 (the opening of the Yajurveda)"
+  },
+  {
+   "locus": "yv:1.21",
+   "why": "Vājasaneyi Saṃhitā, adhyāya 1 (the opening of the Yajurveda)"
+  },
+  {
+   "locus": "yv:1.22",
+   "why": "Vājasaneyi Saṃhitā, adhyāya 1 (the opening of the Yajurveda)"
+  },
+  {
+   "locus": "yv:1.23",
+   "why": "Vājasaneyi Saṃhitā, adhyāya 1 (the opening of the Yajurveda)"
+  },
+  {
+   "locus": "yv:1.24",
+   "why": "Vājasaneyi Saṃhitā, adhyāya 1 (the opening of the Yajurveda)"
+  },
+  {
+   "locus": "yv:1.25",
+   "why": "Vājasaneyi Saṃhitā, adhyāya 1 (the opening of the Yajurveda)"
+  },
+  {
+   "locus": "yv:1.27",
+   "why": "Vājasaneyi Saṃhitā, adhyāya 1 (the opening of the Yajurveda)"
+  },
+  {
+   "locus": "yv:1.28",
+   "why": "Vājasaneyi Saṃhitā, adhyāya 1 (the opening of the Yajurveda)"
+  },
+  {
+   "locus": "yv:1.29",
+   "why": "Vājasaneyi Saṃhitā, adhyāya 1 (the opening of the Yajurveda)"
+  },
+  {
+   "locus": "yv:1.30",
+   "why": "Vājasaneyi Saṃhitā, adhyāya 1 (the opening of the Yajurveda)"
+  },
+  {
+   "locus": "yv:1.31",
+   "why": "Vājasaneyi Saṃhitā, adhyāya 1 (the opening of the Yajurveda)"
+  },
+  {
+   "locus": "yv:2.17",
+   "why": "anchors Devala in a cross-text hub"
+  },
+  {
+   "locus": "yv:3.20",
+   "why": "anchors Yājñavalkya in a cross-text hub"
+  },
+  {
+   "locus": "yv:5.14",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "yv:5.36",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "yv:6.37",
+   "why": "anchors Gautama in a cross-text hub"
+  },
+  {
+   "locus": "yv:7.9",
+   "why": "anchors Gṛtsamada in a cross-text hub"
+  },
+  {
+   "locus": "yv:7.43",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "yv:8.37",
+   "why": "anchors Vivasvān in a cross-text hub"
+  },
+  {
+   "locus": "yv:11.1",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "yv:11.2",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "yv:11.3",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "yv:11.4",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "yv:11.5",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "yv:11.44",
+   "why": "anchors Trita in a cross-text hub"
+  },
+  {
+   "locus": "yv:12.14",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "yv:12.30",
+   "why": "anchors Virūpākṣa in a cross-text hub"
+  },
+  {
+   "locus": "yv:12.66",
+   "why": "anchors Viśvāvasu in a cross-text hub"
+  },
+  {
+   "locus": "yv:12.70",
+   "why": "among the most-linked Vedic verses"
+  },
+  {
+   "locus": "yv:12.102",
+   "why": "anchors Hiraṇyagarbha in a cross-text hub"
+  },
+  {
+   "locus": "yv:15.1",
+   "why": "anchors Parameṣṭhī in a cross-text hub"
+  },
+  {
+   "locus": "yv:16.2",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "yv:16.3",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "yv:16.16",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "yv:17.19",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "yv:18.54",
+   "why": "anchors Gālava in a cross-text hub"
+  },
+  {
+   "locus": "yv:20.21",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "yv:20.50",
+   "why": "anchors Garga in a cross-text hub"
+  },
+  {
+   "locus": "yv:22.23",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "yv:23.3",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "yv:23.10",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "yv:23.46",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "yv:25.11",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "yv:25.19",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "yv:25.21",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "yv:26.19",
+   "why": "anchors Mudgala in a cross-text hub"
+  },
+  {
+   "locus": "yv:27.10",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "yv:27.31",
+   "why": "anchors Ajamīḍha in a cross-text hub"
+  },
+  {
+   "locus": "yv:31.1",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "yv:31.2",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "yv:31.3",
+   "why": "the Vājasaneyi Puruṣa Sūkta"
+  },
+  {
+   "locus": "yv:31.4",
+   "why": "the Vājasaneyi Puruṣa Sūkta"
+  },
+  {
+   "locus": "yv:31.5",
+   "why": "the Vājasaneyi Puruṣa Sūkta"
+  },
+  {
+   "locus": "yv:31.6",
+   "why": "the Vājasaneyi Puruṣa Sūkta"
+  },
+  {
+   "locus": "yv:31.7",
+   "why": "the Vājasaneyi Puruṣa Sūkta"
+  },
+  {
+   "locus": "yv:31.8",
+   "why": "the Vājasaneyi Puruṣa Sūkta"
+  },
+  {
+   "locus": "yv:31.9",
+   "why": "the Vājasaneyi Puruṣa Sūkta"
+  },
+  {
+   "locus": "yv:31.10",
+   "why": "the Vājasaneyi Puruṣa Sūkta"
+  },
+  {
+   "locus": "yv:31.11",
+   "why": "the Vājasaneyi Puruṣa Sūkta"
+  },
+  {
+   "locus": "yv:31.12",
+   "why": "the Vājasaneyi Puruṣa Sūkta"
+  },
+  {
+   "locus": "yv:31.13",
+   "why": "the Vājasaneyi Puruṣa Sūkta"
+  },
+  {
+   "locus": "yv:31.14",
+   "why": "the Vājasaneyi Puruṣa Sūkta"
+  },
+  {
+   "locus": "yv:31.15",
+   "why": "the Vājasaneyi Puruṣa Sūkta"
+  },
+  {
+   "locus": "yv:31.16",
+   "why": "the Vājasaneyi Puruṣa Sūkta"
+  },
+  {
+   "locus": "yv:31.17",
+   "why": "the Vājasaneyi Puruṣa Sūkta"
+  },
+  {
+   "locus": "yv:31.18",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "yv:31.19",
+   "why": "the Vājasaneyi Puruṣa Sūkta"
+  },
+  {
+   "locus": "yv:31.20",
+   "why": "the Vājasaneyi Puruṣa Sūkta"
+  },
+  {
+   "locus": "yv:31.21",
+   "why": "the Vājasaneyi Puruṣa Sūkta"
+  },
+  {
+   "locus": "yv:31.22",
+   "why": "the Vājasaneyi Puruṣa Sūkta"
+  },
+  {
+   "locus": "yv:32.1",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "yv:32.4",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "yv:33.11",
+   "why": "anchors Parāśara in a cross-text hub"
+  },
+  {
+   "locus": "yv:33.59",
+   "why": "anchors Kuśika in a cross-text hub"
+  },
+  {
+   "locus": "yv:33.72",
+   "why": "anchors Dakṣa in a cross-text hub"
+  },
+  {
+   "locus": "yv:34.18",
+   "why": "among the most-linked Vedic verses"
+  },
+  {
+   "locus": "yv:35.14",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "yv:35.19",
+   "why": "anchors Damana in a cross-text hub"
+  },
+  {
+   "locus": "yv:36.1",
+   "why": "'dyauḥ śāntiḥ' – the Śānti adhyāya"
+  },
+  {
+   "locus": "yv:36.2",
+   "why": "'dyauḥ śāntiḥ' – the Śānti adhyāya"
+  },
+  {
+   "locus": "yv:36.3",
+   "why": "'dyauḥ śāntiḥ' – the Śānti adhyāya"
+  },
+  {
+   "locus": "yv:36.4",
+   "why": "'dyauḥ śāntiḥ' – the Śānti adhyāya"
+  },
+  {
+   "locus": "yv:36.5",
+   "why": "'dyauḥ śāntiḥ' – the Śānti adhyāya"
+  },
+  {
+   "locus": "yv:36.6",
+   "why": "'dyauḥ śāntiḥ' – the Śānti adhyāya"
+  },
+  {
+   "locus": "yv:36.7",
+   "why": "'dyauḥ śāntiḥ' – the Śānti adhyāya"
+  },
+  {
+   "locus": "yv:36.8",
+   "why": "'dyauḥ śāntiḥ' – the Śānti adhyāya"
+  },
+  {
+   "locus": "yv:36.9",
+   "why": "'dyauḥ śāntiḥ' – the Śānti adhyāya"
+  },
+  {
+   "locus": "yv:36.10",
+   "why": "'dyauḥ śāntiḥ' – the Śānti adhyāya"
+  },
+  {
+   "locus": "yv:36.11",
+   "why": "'dyauḥ śāntiḥ' – the Śānti adhyāya"
+  },
+  {
+   "locus": "yv:36.12",
+   "why": "'dyauḥ śāntiḥ' – the Śānti adhyāya"
+  },
+  {
+   "locus": "yv:36.13",
+   "why": "'dyauḥ śāntiḥ' – the Śānti adhyāya"
+  },
+  {
+   "locus": "yv:36.14",
+   "why": "'dyauḥ śāntiḥ' – the Śānti adhyāya"
+  },
+  {
+   "locus": "yv:36.15",
+   "why": "'dyauḥ śāntiḥ' – the Śānti adhyāya"
+  },
+  {
+   "locus": "yv:36.16",
+   "why": "'dyauḥ śāntiḥ' – the Śānti adhyāya"
+  },
+  {
+   "locus": "yv:36.17",
+   "why": "'dyauḥ śāntiḥ' – the Śānti adhyāya"
+  },
+  {
+   "locus": "yv:36.18",
+   "why": "'dyauḥ śāntiḥ' – the Śānti adhyāya"
+  },
+  {
+   "locus": "yv:36.19",
+   "why": "'dyauḥ śāntiḥ' – the Śānti adhyāya"
+  },
+  {
+   "locus": "yv:36.20",
+   "why": "'dyauḥ śāntiḥ' – the Śānti adhyāya"
+  },
+  {
+   "locus": "yv:36.21",
+   "why": "'dyauḥ śāntiḥ' – the Śānti adhyāya"
+  },
+  {
+   "locus": "yv:36.22",
+   "why": "'dyauḥ śāntiḥ' – the Śānti adhyāya"
+  },
+  {
+   "locus": "yv:36.23",
+   "why": "'dyauḥ śāntiḥ' – the Śānti adhyāya"
+  },
+  {
+   "locus": "yv:36.24",
+   "why": "'dyauḥ śāntiḥ' – the Śānti adhyāya"
+  },
+  {
+   "locus": "yv:37.2",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "yv:38.5",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "yv:38.24",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "yv:40.1",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "yv:40.2",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "yv:40.3",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "yv:40.4",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "yv:40.5",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "yv:40.6",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "yv:40.7",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "yv:40.8",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "yv:40.9",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "yv:40.10",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "yv:40.11",
+   "why": "the Īśā Upaniṣad (Vājasaneyi Saṃhitā 40)"
+  },
+  {
+   "locus": "yv:40.12",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "yv:40.13",
+   "why": "the Īśā Upaniṣad (Vājasaneyi Saṃhitā 40)"
+  },
+  {
+   "locus": "yv:40.14",
+   "why": "the Īśā Upaniṣad (Vājasaneyi Saṃhitā 40)"
+  },
+  {
+   "locus": "yv:40.15",
+   "why": "the Īśā Upaniṣad (Vājasaneyi Saṃhitā 40)"
+  },
+  {
+   "locus": "yv:40.16",
+   "why": "named by a textual bridge or doctrinal resonance"
+  },
+  {
+   "locus": "yv:40.17",
+   "why": "named by a textual bridge or doctrinal resonance"
+  }
+ ]
+}

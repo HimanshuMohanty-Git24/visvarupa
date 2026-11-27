@@ -180,13 +180,17 @@ function mdVerse(d) {
     if (d.sanskrit.iast) out.push(`> *${d.sanskrit.iast.replace(/\n/g, "*\n> *")}*`);
     if (d.sanskrit.source) out.push(`<sub>Sanskrit: ${d.sanskrit.source}${d.sanskrit.licence ? ` (${d.sanskrit.licence})` : ""}</sub>`);
   } else if (d.sanskrit_note) out.push(`*${d.sanskrit_note}*`);
+  const section = (e) => `**English** (${e.translator}, public domain; ${e.note}${e.via ? ` Reached through the parallel ${e.via.label}.` : ""})`
+    + `\n${e.section ? `*${e.section}* — ` : ""}${e.excerpt} ${link("read the section", e.url)}`;
   if (d.english) {
-    if (d.english.alignment === "verse") out.push(`**English** (${d.english.translator}, public domain): ${d.english.text}`);
-    else {
-      out.push(`**English** (${d.english.translator}, public domain; ${d.english.note}${d.english.via ? ` Reached through the parallel ${d.english.via.label}.` : ""})`
-        + `\n${d.english.section ? `*${d.english.section}* — ` : ""}${d.english.excerpt} ${link("read the section", d.english.url)}`);
-    }
+    if (d.english.alignment === "verse") {
+      const by = d.english.kind === "study"
+        ? "Study rendering · Viśvarūpa: written from the Sanskrit above through Viśvarūpa's gloss workqueue, CC BY 4.0, under review"
+        : `${d.english.translator}${d.english.licence ? `, ${d.english.licence}` : ", public domain"}`;
+      out.push(`**English** (${by}): ${d.english.text}`);
+    } else out.push(section(d.english));
   }
+  if (d.english_section) out.push(section(d.english_section));
   if (d.linked_entities.length) {
     const by = new Map();
     for (const e of d.linked_entities) (by.get(e.predicate) ?? by.set(e.predicate, []).get(e.predicate)).push(link(e.label, e.url) + (e.review ? " *(review)*" : ""));

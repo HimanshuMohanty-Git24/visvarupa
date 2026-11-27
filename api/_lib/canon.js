@@ -432,10 +432,15 @@ export class Canon {
     }
     const restricted = corpusSources.find((s) => s.redistribute === false);
     const bno = book ? (book.n.includes(":") ? book.n.slice(book.n.indexOf(":") + 1) : book.n) : L.parts[0];
-    const [speaker, english] = await Promise.all([
+    const [speaker, section] = await Promise.all([
       this.frameAt(p, manifest, L, bno, rec),
-      this.englishFor(p, books, L, rec),
+      this.sectionEnglish(p, books, L),
     ]);
+    // verse-level English leads; a section-aligned public-domain gloss (Ganguli's Bhīṣmaparvan for a Gītā verse) stays
+    // beside it as the epic's English
+    const verseEn = this.verseEnglish(p, rec);
+    const english = verseEn ?? section;
+    const englishSection = verseEn ? section : null;
     const linked = [];
     for (const [pred, li, rv] of rec?.links ?? []) {
       const g = p.offset + li;
@@ -462,7 +467,7 @@ export class Canon {
       sanskrit_note: sanskrit ? null : restricted
         ? `${restricted.title} is not redistributable (${restricted.licence ?? "licence restricted"}); the verse is cited by address and short quotation only.`
         : "This verse's Sanskrit is not bundled with the pack; it is cited by address.",
-      english, speaker, linked_entities: linked, parallels, karma_chains: chains, first_cited_here: firstHere,
+      english, english_section: englishSection, speaker, linked_entities: linked, parallels, karma_chains: chains, first_cited_here: firstHere,
       url: this.verseUrl(L.locus), og_image: this.ogUrl({ type: "verse", locus: L.locus }),
     };
   }
@@ -486,13 +491,27 @@ export class Canon {
     return g === undefined ? String(id).split("/").pop().replace(/-/g, " ") : this.ents[g][1];
   }
 
+  /** verse-level English: a public-domain translator, or a study rendering written from the committed Sanskrit
+   *  through the gloss workqueue (always labelled as such, status review, CC BY 4.0) */
+  verseEnglish(p, rec) {
+    if (!rec?.en) return null;
+    const src = p.sources.find((s) => s.id === rec.gloss?.src);
+    const study = rec.gloss?.kind === "study" || src?.id === "src:visvarupa-study-en";
+    return {
+      text: rec.en, alignment: "verse", source: rec.gloss?.src ?? null, source_title: src?.title ?? null,
+      translator: study ? "Study rendering · Viśvarūpa" : src?.author ?? src?.title ?? "public-domain translation",
+      kind: study ? "study" : "translation", licence: src?.licence ?? null,
+      status: rec.gloss?.status ?? (study ? "review" : "auto"),
+    };
+  }
+
   async englishFor(p, books, L, rec) {
-    if (rec?.en) {
-      const src = p.sources.find((s) => s.id === rec.gloss?.src);
-      return { text: rec.en, translator: src?.title ?? "public-domain translation", alignment: "verse", source: rec.gloss?.src ?? null };
-    }
-    // section-level public-domain gloss: the pack's own (Ganguli for the Mahābhārata, Dutt for the Rāmāyaṇa), else
-    // through an identical parallel verse in another pack (the Gītā through Bhīṣmaparvan 6.23–40)
+    return this.verseEnglish(p, rec) ?? this.sectionEnglish(p, books, L);
+  }
+
+  /** section-level public-domain gloss: the pack's own (Ganguli for the Mahābhārata, Dutt for the Rāmāyaṇa), else
+   *  through an identical parallel verse in another pack (the Gītā through Bhīṣmaparvan 6.23–40) */
+  async sectionEnglish(p, books, L) {
     const tries = [[p, books, L.locus, null]];
     for (const t of this.textAt.get(L.locus) ?? []) {
       if (t[2] !== this.preds.indexOf("PARALLEL") || t[3] || t[4]) continue;

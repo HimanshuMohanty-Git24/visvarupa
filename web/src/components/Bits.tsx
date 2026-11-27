@@ -20,12 +20,14 @@ export function LocusBadge({ locus, to, onClick }: { locus: string; to?: string;
 }
 
 /** Entity chip: glyph coloured by kind, optional pack dot. Click → focus view; alt-click → drawer. */
-export function EntityChip({ slug, id, label, kind, pack, onClick }: {
+export function EntityChip({ slug, id, label, kind, pack, onClick, title }: {
   slug: string; id: string; label: string; kind: string; pack?: boolean; onClick?: () => void;
+  /** tooltip (default: the entity id) */
+  title?: string;
 }) {
   const { openDrawer } = useUI();
   return (
-    <button className="chip" title={id} onClick={(e) => {
+    <button className="chip" title={title ?? id} onClick={(e) => {
       e.stopPropagation();
       if (onClick) return onClick();
       if (e.altKey) openDrawer({ type: "node", slug, id });

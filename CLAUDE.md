@@ -30,12 +30,17 @@ Navaratna (Phase 9): nine Sacred Texts, with `new-text`, `queue` and `promote` w
    - Never invent or "approximate" a locus.
 3. **Authentic Indian sources only.**
    - Sanskrit primary text.
-   - English glosses only from Indian public-domain translators (K.M. Ganguli, M.N. Dutt).
+   - English glosses only from Indian public-domain translators (K.M. Ganguli, M.N. Dutt, Swami Vivekananda, Swami Swarupananda).
+   - **Amended (Phase 11):** where no public-domain Indian translation can be aligned verse by verse, a **study rendering**
+     may be shown: English written from the committed Sanskrit by an in-agent subagent through the gloss workqueue
+     (`visvarupa gloss …`), labelled *"Study rendering · Viśvarūpa (CC BY 4.0)"*, `status: review`. It sits beside a
+     public-domain translation, never replaces one (the translator wins on every verse it covers), and it is never
+     presented as a translator's work.
    - Western translations (Griffith, van Buitenen, Goldman, Hume, Whitney…) are rejected by gate G10.
 4. **Never retype scripture.**
    - Sanskrit, IAST and Devanāgarī come from fetched sources through deterministic transliteration.
    - Quotes must be verbatim. Gate G6 and `queue complete` verify them.
-5. **Deterministic first.** Structure, speakers, aliases, mentions, alignments and triggers are produced by code. An LLM is used only through the workqueue (§5).
+5. **Deterministic first.** Structure, speakers, aliases, mentions, alignments and triggers are produced by code. An LLM is used only through a workqueue: extraction (§5) or study renderings (`visvarupa gloss build|status|claim|complete|promote <pack>`, spec `workqueue/GLOSS_SPEC.md`).
 6. **Never read raw corpora into your context.**
    - Don't `cat` files in `data/raw/`, `data/staged/` or `workqueue/*/batches/` in the main session.
    - **Report numbers only from CLI output.**
@@ -108,6 +113,10 @@ uv run visvarupa new-text <slug> --refresh       # replay packs/<slug>/ingest.js
 uv run visvarupa export-gloss | export-passages # PD English glosses / licence-gated Sanskrit (Baroda CE Rāmāyaṇa) → packs/
 uv run visvarupa find-parallels                 # verse↔verse parallels found in the Sanskrit → bridges/textual/parallels.jsonl (loci only; needs local corpora)
 uv run visvarupa align ram-episodes             # canonical Rāmāyaṇa episodes located in the text → vr spine sections → story nodes
+uv run visvarupa fetch-wikisource vedas trika   # Sanskrit Wikisource pages (CC BY-SA 4.0) → data/raw/wikisource/ (title, oldid, sha256); resumable
+uv run visvarupa ingest-wikisource vedas trika  # offline: Devanāgarī + IAST for every spine verse that aligns by number AND text; withheld units → TODO_REPAIR.json (re-run after `adapt vedagraph|trikakosh`)
+uv run visvarupa gloss swarupananda             # Swami Swarupananda's Gītā (1909, PD) → packs/bhagavad-gita/english/swarupananda-1909/ (verse-aligned overlay)
+uv run visvarupa gloss build|status|claim|complete|promote <pack-slug>  # study renderings (workqueue/GLOSS_SPEC.md); build [--loci-file f.json] → claim → one subagent per batch → complete (gate) → promote → packs/<slug>/english/visvarupa-study/
 ```
 
 **Adding a Sacred Text:** follow [`skills/add-sacred-text/SKILL.md`](skills/add-sacred-text/SKILL.md). One prompt is

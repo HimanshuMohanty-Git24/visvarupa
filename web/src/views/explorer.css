@@ -633,6 +633,53 @@ button.ex-card-main:hover .ex-card-label { color: var(--gilt-2); }
 .ex-iast { margin: 0; font-size: 16px; line-height: 1.65; color: var(--text-2); white-space: pre-line; }
 .ex-en { margin: 0; font: 400 16px/1.65 var(--f-serif); color: var(--text-2); }
 .ex-takeaway { max-width: 64ch; margin: 0; padding-left: 12px; border-left: 2px solid var(--gilt-line); font: 400 14.5px/1.6 var(--f-serif); color: var(--text-2); }
+/* the sacred reading block (Reader.tsx · SacredText): Devanāgarī · IAST · English + who the English is by */
+.ex-sacred { display: grid; min-width: 0; --iast-ink: color-mix(in srgb, var(--gilt) 34%, var(--text-2)); }
+.ex-sacred .ex-dev { font-family: var(--f-deva); font-size: 23px; line-height: 1.9; letter-spacing: .005em; color: var(--text); text-wrap: pretty; }
+.ex-sacred .ex-iast { margin-top: 6px; font: italic 400 16px/1.7 var(--f-serif); color: var(--iast-ink); text-wrap: pretty; }
+.ex-sacred > :first-child { margin-top: 0; }
+.ex-en-block { margin-top: 18px; max-width: 62ch; }
+.ex-sacred > .ex-en-block:first-child { margin-top: 0; }
+.ex-sacred > .ex-en-block:not(:first-child)::before {
+  content: ""; display: block; width: 28px; height: 1px; margin-bottom: 14px; background: var(--gilt-line);
+}
+.ex-sacred .ex-en {
+  font: 400 16.5px/1.72 var(--f-serif); color: color-mix(in srgb, var(--text) 52%, var(--text-2)); text-wrap: pretty; hyphens: auto;
+}
+.ex-en-by {
+  display: inline-block; margin-top: 8px; font: 500 9.5px/1.4 var(--f-sans); letter-spacing: .16em; text-transform: uppercase;
+  color: var(--text-3);
+}
+.ex-en-by::before { content: "— "; letter-spacing: 0; color: var(--text-4); }
+.ex-en-later { font: italic 400 14px/1.5 var(--f-serif); color: var(--text-3); text-decoration: none; border-bottom: 1px dotted var(--line-3); }
+.ex-en-later:hover { color: var(--text); }
+.ex-en-by.study { cursor: help; text-decoration: underline dotted var(--line-3); text-underline-offset: 3px; }
+/* the Anukramaṇī line under the IAST of a verse without English: devatā · ṛṣi · chandas · concepts */
+.ex-anuk { margin: 10px 0 0; font: 400 14px/1.6 var(--f-serif); color: var(--text-3); }
+/* each part wraps as a unit: a line never breaks inside "Seen by …" unless that part alone is wider than the line */
+.ex-anuk-part { display: inline-block; max-width: 100%; }
+.ex-sacred > .ex-anuk:first-child, .ex-vrow-body > .ex-anuk { margin-top: 0; }
+.ex-anuk-n { color: var(--text-2); }
+.ex-anuk-n.i { font-style: italic; color: var(--iast-ink, var(--text-2)); }
+.ex-anuk-sep { margin: 0 .3em; color: var(--gilt-line); }
+.ex-vrow-body { display: grid; gap: 8px; min-width: 0; --iast-ink: color-mix(in srgb, var(--gilt) 34%, var(--text-2)); }
+/* the reading-layer toggle at the top of a chapter */
+.ex-layers {
+  display: flex; align-items: center; justify-content: flex-end; flex-wrap: wrap; gap: 8px 14px; margin: 0 0 22px;
+}
+.ex-layers-seg { display: inline-flex; gap: 2px; padding: 3px; border: 1px solid var(--line-2); border-radius: 999px; background: var(--surface); }
+.ex-layers-seg button {
+  display: inline-flex; align-items: center; gap: 7px; height: 28px; padding: 0 13px 0 11px; border: 0; border-radius: 999px;
+  background: transparent; font: 500 12px/1 var(--f-sans); letter-spacing: .02em; color: var(--text-3); cursor: pointer;
+  transition: background-color .18s, color .18s;
+}
+.ex-layers-seg button:hover:not(:disabled) { color: var(--text); }
+.ex-layers-seg button[aria-pressed="true"] { background: var(--gilt-soft); color: var(--text); }
+.ex-layers-seg button.last { cursor: default; }
+.ex-layers-seg button:disabled { opacity: .38; cursor: default; }
+.ex-layers-seg button:focus-visible { outline: 1px solid var(--gilt); outline-offset: 1px; }
+.ex-layers-tick { width: 7px; height: 7px; border-radius: 50%; border: 1px solid var(--line-3); transition: background-color .18s, border-color .18s; }
+.ex-layers-seg button[aria-pressed="true"] .ex-layers-tick { background: var(--gilt); border-color: var(--gilt); }
 .ex-links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; }
 .ex-links-g { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px; min-width: 0; }
 .ex-links-p, .ex-pars-p { font: 500 10px/1.2 var(--f-sans); letter-spacing: .14em; text-transform: uppercase; color: var(--text-3); }
@@ -672,7 +719,8 @@ button.ex-card-main:hover .ex-card-label { color: var(--gilt-2); }
 .ex-vfocus-frame { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 8px; font-size: 15px; color: var(--text); }
 .ex-vfocus-frame .eyebrow { margin-right: 4px; }
 .ex-vfocus-text { display: grid; gap: 8px; padding: 4px 0 2px 14px; border-left: 1px solid var(--gilt-line); }
-.ex-vfocus-text .ex-dev { font-size: 20px; }
+.ex-vfocus-text .ex-dev { font-size: 22px; }
+.ex-vfocus-text.bare .ex-anuk { font-size: 15.5px; }
 .ex-vfocus-ledger { display: grid; gap: 8px; margin: 0; padding: 12px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .ex-vfocus-ledger > div { display: grid; grid-template-columns: 84px minmax(0, 1fr); align-items: center; gap: 12px; }
 .ex-vfocus-ledger dt { font: 600 17px/1.1 var(--f-display); color: var(--gilt); }
@@ -765,7 +813,9 @@ button.ex-card-main:hover .ex-card-label { color: var(--gilt-2); }
   .ex-verse-addr { flex-direction: row; align-items: center; }
   .ex-vrow { grid-template-columns: minmax(0, 1fr); gap: 8px; }
   .ex-units.named .ex-unit { grid-template-columns: 92px minmax(0, 1fr) 40px; gap: 10px; }
-  .ex-dev { font-size: 19px; }
+  .ex-dev, .ex-sacred .ex-dev, .ex-vfocus-text .ex-dev { font-size: 19.5px; line-height: 1.85; }
+  .ex-sacred .ex-iast { font-size: 15.5px; }
+  .ex-sacred .ex-en { font-size: 16px; }
   .ex-prose { font-size: 16px; }
 
   /* header band: the plate becomes a faded banner behind the title */

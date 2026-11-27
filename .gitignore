@@ -7,6 +7,9 @@ workqueue/*/
 !workqueue/README.md
 !workqueue/EXTRACTION_SPEC.md
 !workqueue/claims.schema.json
+# gloss workqueues (workqueue/gloss-<slug>/) embed the Sanskrit too; their spec + schema are committed
+!workqueue/GLOSS_SPEC.md
+!workqueue/gloss.schema.json
 
 # --- compiled artefacts are built by CI ---
 web/public/packs/

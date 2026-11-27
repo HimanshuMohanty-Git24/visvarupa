@@ -10,7 +10,8 @@
       ],
       "passages": "corpus/dm",
       "sources": [
-        "src:devi-mahatmya-text"
+        "src:devi-mahatmya-text",
+        "src:visvarupa-study-en"
       ],
       "structure": "corpus/dm.structure.json",
       "title": "Devī Māhātmya"
@@ -44,6 +45,16 @@
       "sha256": "91f4c79e31b2b6c46cad691dbc20482ecbc36b8249eb9df07b73fb5ff1d482d6",
       "title": "Devīmāhātmya = Mārkaṇḍeya Purāṇa 81–93, Sanskrit Wikisource (oldids 410281, 363171, 363170)",
       "url": "https://sa.wikisource.org/w/index.php?oldid=410281"
+    },
+    {
+      "author": "Viśvarūpa study rendering",
+      "id": "src:visvarupa-study-en",
+      "lang": "en",
+      "licence": "CC BY 4.0",
+      "notes": "English written fresh from this pack's committed Sanskrit by in-agent subagents (workqueue/GLOSS_SPEC.md); every verse is status review. Shown only where no public-domain Indian translation is aligned to the verse, and never as a translator's work.",
+      "redistribute": true,
+      "role": "gloss",
+      "title": "Study rendering · Viśvarūpa (written from the committed Sanskrit through the gloss workqueue)"
     }
   ],
   "thesis": "The Goddess, born of the gods' pooled radiance, slays the asuras who overturned the order of the worlds, and is praised as the Śakti and Māyā on which all existence rests.",

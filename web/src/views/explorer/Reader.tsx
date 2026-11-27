@@ -8,10 +8,11 @@
 // chandas for the Vedas, tattva · upāya for Trika), karma-chain quotations, the public-domain gloss section it falls
 // in and the source archive – and, when the verse has a row on the page, scrolls to it and pulses it once in gold.
 // Multi-corpus packs (Vedas rv/av/yv, Rāmāyaṇa vr/vr-ce) resolve the corpus from the verse or from "av:1.1" reads.
-import { useEffect, useMemo, useRef, useState, type RefObject } from "react";
+import { Fragment, useEffect, useMemo, useRef, useState, type RefObject } from "react";
 import { EntityChip, Loading, LocusBadge, Pill } from "../../components/Bits";
 import { CrossText } from "../../components/CrossText";
 import { ShareActions } from "../../components/ShareCard";
+import { englishBy, spanOf, TRANSLATOR, type EnglishBy } from "../../lib/attribution";
 import { packAccent, type BookplateSpec } from "../../lib/bookplateCard";
 import {
   entityTable, loadBooks, loadChains, loadFrames, loadGloss, loadIndex, loadManifest, loadText, loadTextual, packBySlug,
@@ -27,6 +28,7 @@ import {
   verseLevelName, verseLines, type BookInfo, type Books, type Crumb, type Highlight, type ManifestX, type SourceRef,
 } from "./common";
 import { dedupeSections } from "./Shelf";
+import { anukramani, dedupeSeers, seerTitle, type AnukPart, type Seer } from "./vedic";
 
 export default function Reader({ slug, unit, locus }: { slug: string; unit: string; locus?: string }) {
   const base = useLoad(`reader|${slug}`, () =>
@@ -80,19 +82,16 @@ const SOURCES: Record<string, string> = {
   "src:mnd-ram-en": "M. N. Dutt’s English translation (public domain)",
   "src:mnd-mbh-en": "M. N. Dutt’s English translation (public domain)",
 };
-const TRANSLATOR: Record<string, string> = { "src:kmg-en": "K. M. Ganguli", "src:mnd-ram-en": "M. N. Dutt", "src:mnd-mbh-en": "M. N. Dutt" };
 const EDITIONS: Record<string, string> = {
   mbh: "The Sanskrit of the BORI Critical Edition is not reproduced here",
   ram: "The Sanskrit of the Vālmīki Rāmāyaṇa (RSVP / IIT Kanpur) is not reproduced here",
 };
-/** the verse-level English's translator for a share card: "… tr. Swami Vivekananda; …" → "Swami Vivekananda (tr.)" */
+/** the verse-level English's attribution for a share card: a study rendering reads "Study rendering · Viśvarūpa";
+ *  a translation, its translator ("… tr. Swami Vivekananda; …" or the source's author → "Swami Vivekananda (tr.)") */
 function translatorOf(sources: SourceRef[] | undefined, p: Passage | undefined): string | undefined {
-  const src = (p as { gloss?: { src?: string } } | undefined)?.gloss?.src;
-  if (!src) return undefined;
-  if (TRANSLATOR[src]) return `${TRANSLATOR[src]} (tr.)`;
-  const t = sources?.find((x) => x.id === src)?.title;
-  const m = t ? /\btr\.\s+([^;,()]+)/.exec(t) : null;
-  return m ? `${m[1].trim()} (tr.)` : t;
+  const by = englishBy(p?.gloss, sources);
+  if (!by) return undefined;
+  return by.study || !by.translator ? by.name : `${by.name} (tr.)`;
 }
 
 function ReaderBody({ pack, books, table, manifest, index, read, locus }: {
@@ -138,7 +137,18 @@ function ReaderBody({ pack, books, table, manifest, index, read, locus }: {
     if (!t) return [] as [string, Passage][];
     return Object.entries(t).sort((a, b) => cmp(sortKey(a[0]), sortKey(b[0])));
   }, [text.data]);
+  const verseSet = useMemo(() => new Set(verses.map(([l]) => l)), [verses]);
   const full = verses.some(([, v]) => v.dev || v.sa);
+  // the reading layers this chapter carries (its verses and the cited verse), and the reader's choice among them
+  const avail = useMemo<Layers>(() => {
+    const ps = verses.map(([, v]) => v);
+    const fp = target ? text.data?.[target] : undefined;
+    if (fp) ps.push(fp);
+    return { dev: ps.some((v) => !!v.dev), sa: ps.some((v) => !!v.sa), en: ps.some((v) => !!v.en) };
+  }, [verses, text.data, target]);
+  const [chosen, setChosen] = useReadingLayers();
+  const shown = effectiveLayers(chosen, avail);
+  const hasLayers = LAYERS.some((k) => avail[k]);
 
   const segs = useMemo<Seg[]>(() => {
     if (frames.data) {
@@ -165,7 +175,14 @@ function ReaderBody({ pack, books, table, manifest, index, read, locus }: {
   const topLinked = useMemo(() => {
     const c = new Map<number, number>();
     for (const [, v] of verses) for (const [, i] of v.links ?? []) c.set(i, (c.get(i) ?? 0) + 1);
-    return [...c.entries()].filter(([i]) => table.rows[i]).sort((a, b) => b[1] - a[1] || a[0] - b[0]).slice(0, 14);
+    // one seer recorded under two names counts once (the better-ranked entity; both ids in its tooltip)
+    const seers = new Map<number, Seer>();
+    for (const s of dedupeSeers([...c.keys()].filter((i) => table.rows[i]?.[3] === "rishi"), table)) {
+      for (const a of s.also) { c.set(s.i, Math.max(c.get(s.i) ?? 0, c.get(a) ?? 0)); c.delete(a); }
+      if (s.also.length) seers.set(s.i, s);
+    }
+    return [...c.entries()].filter(([i]) => table.rows[i]).sort((a, b) => b[1] - a[1] || a[0] - b[0]).slice(0, 14)
+      .map(([i, n]) => [i, n, seers.get(i)] as const);
   }, [verses, table]);
   const sections = useMemo(() => dedupeSections(books.sections).filter((s) =>
     s.from.startsWith(`${corpus}:`) && unitInRange(unit, unitOf(s.from), unitOf(s.to))), [books, corpus, unit]);
@@ -293,8 +310,9 @@ function ReaderBody({ pack, books, table, manifest, index, read, locus }: {
         ) : null}
 
         <div className="ex-text">
+          {hasLayers ? <LayerToggle avail={avail} shown={shown} onToggle={(k) => setChosen(toggled(chosen, avail, k))} /> : null}
           {target ? (
-            <VerseFocus cardRef={cardRef} pack={pack} table={table} manifest={manifest} corpus={corpus} unit={unit}
+            <VerseFocus cardRef={cardRef} pack={pack} table={table} manifest={manifest} corpus={corpus} unit={unit} shown={shown}
               target={target} levels={levels} unitLvl={unitLvl} unitName={urow?.[2] ?? null} bookName={book?.name ?? null}
               count={urow?.[1] ?? null} passage={text.data?.[target]} textLoading={text.loading}
               frame={segs.find((s) => inSeg(target, s)) ?? null} gloss={glossList} glossLoading={gloss.loading}
@@ -322,9 +340,8 @@ function ReaderBody({ pack, books, table, manifest, index, read, locus }: {
                     <div className="ex-verse-body">
                       {showSpeaker ? <div className="ex-verse-speaker">{v.speaker!.includes("/") ? table.label(v.speaker!) : v.speaker} said</div> : null}
                       {typeof v.props?.name === "string" ? <div className="ex-verse-speaker">{v.props.name as string}</div> : null}
-                      {v.dev ? <p className="deva ex-dev" lang="sa">{verseLines(v.dev)}</p> : null}
-                      {v.sa ? <p className="iast ex-iast" lang="sa-Latn">{verseLines(v.sa)}</p> : null}
-                      {v.en ? <p className="ex-en">{v.en}</p> : null}
+                      <SacredText p={v} shown={shown} by={v.en ? englishBy(v.gloss, manifest.sources) : null}
+                        anuk={v.en ? null : anukramani(v.links, table)} span={spanIn(l, v, verseSet)} />
                       {typeof v.props?.takeaway === "string" ? (
                         <p className="ex-takeaway">{v.props.takeaway as string}
                           {typeof v.props.takeaway_basis === "string" ? <span className="muted"> · {v.props.takeaway_basis as string}</span> : null}</p>
@@ -346,7 +363,7 @@ function ReaderBody({ pack, books, table, manifest, index, read, locus }: {
             </>
           ) : (
             <>
-              {edition || !pack.has_passages ? (
+              {edition || (!pack.has_passages && !text.loading) ? (
                 <p className="ex-licence">
                   {edition
                     ? `${edition}; verses are cited by address and short quotation on each edge.`
@@ -362,12 +379,18 @@ function ReaderBody({ pack, books, table, manifest, index, read, locus }: {
               {verses.length ? (
                 <section className="ex-linked" id="ex-linked">
                   <div className="eyebrow ex-linked-hd">{verseLevelName(levels, true)} linked in the graph · {verses.length}</div>
-                  {verses.map(([l, v]) => (
-                    <div key={l} id={`v-${l}`} className={`ex-vrow${active === l ? " on" : ""}${pulse === l ? " ex-pulse" : ""}${hl.has(l) ? " hl" : ""}`}>
-                      <LocusBadge locus={l} />
-                      <Links slug={slug} links={v.links} table={table} hl={hl} />
-                    </div>
-                  ))}
+                  {verses.map(([l, v]) => {
+                    const anuk = v.en ? null : anukramani(v.links, table);
+                    return (
+                      <div key={l} id={`v-${l}`} className={`ex-vrow${active === l ? " on" : ""}${pulse === l ? " ex-pulse" : ""}${hl.has(l) ? " hl" : ""}`}>
+                        <LocusBadge locus={l} />
+                        <div className="ex-vrow-body">
+                          {anuk ? <AnukLine parts={anuk} /> : null}
+                          <Links slug={slug} links={v.links} table={table} hl={hl} />
+                        </div>
+                      </div>
+                    );
+                  })}
                 </section>
               ) : null}
               {!text.loading && !gloss.loading && !verses.length && !glossList.length ? (
@@ -391,11 +414,11 @@ function ReaderBody({ pack, books, table, manifest, index, read, locus }: {
             <section className="ex-canon-sec ex-canon-extra">
               <div className="eyebrow ex-canon-hd">Most linked in this {unitLvl.toLowerCase()}</div>
               <ol className="ex-canon-top">
-                {topLinked.map(([i, n]) => {
+                {topLinked.map(([i, n, seer]) => {
                   const r = table.rows[i];
                   return (
                     <li key={i} className={hl.has(r[0]) ? "hl" : ""}>
-                      <EntityChip slug={slug} id={r[0]} label={r[1]} kind={r[2]} />
+                      <EntityChip slug={slug} id={r[0]} label={r[1]} kind={r[2]} title={seer ? seerTitle(seer, table) : undefined} />
                       <span className="mono muted" title={`${verseLevelName(levels, true).toLowerCase()} linking it here`}>{fmt(n)}</span>
                     </li>
                   );
@@ -467,8 +490,8 @@ const LEDGER: [string, string][] = [
 const LEDGER_P = new Map(LEDGER);
 
 function VerseFocus({ cardRef, pack, table, manifest, corpus, unit, target, levels, unitLvl, unitName, bookName, count,
-  passage, textLoading, frame, gloss, glossLoading, chains, hl, onClear, parallels }: {
-  cardRef: RefObject<HTMLElement | null>; pack: PackIndexEntry; table: EntityTable; manifest: ManifestX;
+  passage, textLoading, frame, gloss, glossLoading, chains, hl, onClear, parallels, shown }: {
+  cardRef: RefObject<HTMLElement | null>; pack: PackIndexEntry; table: EntityTable; manifest: ManifestX; shown: Layers;
   corpus: string; unit: string; target: string; levels: string[]; unitLvl: string; unitName: string | null; bookName: string | null;
   count: number | null; passage?: Passage; textLoading: boolean; frame: Seg | null; gloss: GlossSection[]; glossLoading: boolean;
   chains: Chain[]; hl: Highlight; onClear: () => void;
@@ -501,13 +524,21 @@ function VerseFocus({ cardRef, pack, table, manifest, corpus, unit, target, leve
       }
     }
     const order = [...new Set(LEDGER.map(([, l]) => l))];
+    // one seer recorded under two names (yv:1.1) shows as one chip; the other id stays in its tooltip
+    const items = (l: string, ids: number[]): Seer[] => (l === "Ṛṣi" ? dedupeSeers(ids, table) : ids.map((i) => ({ i, also: [] })));
     return {
-      ledger: order.filter((l) => led.has(l)).map((l) => [l, led.get(l)!] as const),
+      ledger: order.filter((l) => led.has(l)).map((l) => [l, items(l, led.get(l)!)] as const),
       groups: [...grp.entries()].sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0])),
     };
   }, [passage, table]);
   const speaker = passage?.speaker ? (passage.speaker.includes("/") ? table.label(passage.speaker) : passage.speaker) : null;
-  const firstHere = useMemo(() => table.rows.filter((r) => r[6] && normLocus(r[6]) === target).slice(0, 12), [table, target]);
+  // entities first cited at this verse; one seer recorded under two names shows once here too
+  const firstHere = useMemo(() => {
+    const ix = table.rows.flatMap((r, i) => (r[6] && normLocus(r[6]) === target ? [i] : [])).slice(0, 12);
+    const seers = dedupeSeers(ix.filter((i) => table.rows[i][3] === "rishi"), table);
+    const folded = new Set(seers.flatMap((s) => s.also));
+    return ix.filter((i) => !folded.has(i)).map((i) => seers.find((s) => s.i === i) ?? { i, also: [] });
+  }, [table, target]);
   // chain links standing on this verse (one card per link; a link shared by several chains lists them all)
   const chainHits = useMemo(() => {
     const by = new Map<string, { cs: Chain[]; l: ChainLink }>();
@@ -522,13 +553,15 @@ function VerseFocus({ cardRef, pack, table, manifest, corpus, unit, target, leve
   }, [chains, target]);
   const sources = useMemo(() => pickSources(manifest.sources ?? [], pack, corpus, target), [manifest, pack, corpus, target]);
   const hasText = !!(passage?.dev || passage?.sa || passage?.en);
+  const anuk = useMemo(() => (passage && !passage.en ? anukramani(passage.links, table) : null), [passage, table]);
+  const by = passage?.en ? englishBy(passage.gloss, manifest.sources) : null;
   const nothing = !textLoading && !hasText && !ledger.length && !groups.length && !chainHits.length && !firstHere.length && !gloss.length && !glossLoading;
   const unitWords = [unitName ?? `${unitLvl} ${unit}`, bookName && bookName !== unitName ? bookName : null].filter(Boolean).join(" · ");
   // Save Card: the verse as it is compiled – Sanskrit and English only where the pack carries them; an epic verse
   // (cited by address) shows its speaker frame and the entities it is linked to instead
   const card = (): BookplateSpec => {
     const sa = !!(passage?.dev || passage?.sa);
-    const ids = [...new Set([...ledger.flatMap(([, x]) => x), ...groups.flatMap(([, it]) => it.map(([i]) => i))])];
+    const ids = [...new Set([...ledger.flatMap(([, x]) => x.map((s) => s.i)), ...groups.flatMap(([, it]) => it.map(([i]) => i))])];
     return {
       type: "verse", locus: target, slug, packTitle: pack.title.en ?? slug, accent: packAccent(slug),
       dev: passage?.dev, iast: passage?.sa, en: passage?.en, enBy: passage?.en ? translatorOf(manifest.sources, passage) : undefined,
@@ -569,22 +602,25 @@ function VerseFocus({ cardRef, pack, table, manifest, corpus, unit, target, leve
         </div>
       ) : null}
 
-      {hasText ? (
-        <div className="ex-vfocus-text">
-          {passage?.dev ? <p className="deva ex-dev" lang="sa">{verseLines(passage.dev)}</p> : null}
-          {passage?.sa ? <p className="iast ex-iast" lang="sa-Latn">{verseLines(passage.sa)}</p> : null}
-          {passage?.en ? <p className="ex-en">{passage.en}</p> : null}
+      {hasText || anuk ? (
+        <div className={`ex-vfocus-text${hasText ? "" : " bare"}`}>
+          {passage ? <SacredText p={passage} shown={shown} by={by} anuk={anuk} span={spanFocus(passage)} /> : null}
         </div>
       ) : null}
 
       {ledger.length ? (
         <dl className="ex-vfocus-ledger">
-          {ledger.map(([lab, ids]) => (
+          {ledger.map(([lab, seers]) => (
             <div key={lab}>
               <dt>{lab}</dt>
-              <dd>{ids.map((i) => {
-                const r = table.rows[i];
-                return <span key={i} className={`ex-chipwrap${hl.has(r[0]) ? " hl" : ""}`}><EntityChip slug={slug} id={r[0]} label={r[1]} kind={r[2]} /></span>;
+              <dd>{seers.map((s) => {
+                const r = table.rows[s.i];
+                const also = s.also.some((i) => hl.has(table.rows[i][0]));
+                return (
+                  <span key={s.i} className={`ex-chipwrap${hl.has(r[0]) || also ? " hl" : ""}`}>
+                    <EntityChip slug={slug} id={r[0]} label={r[1]} kind={r[2]} title={seerTitle(s, table)} />
+                  </span>
+                );
               })}</dd>
             </div>
           ))}
@@ -636,7 +672,10 @@ function VerseFocus({ cardRef, pack, table, manifest, corpus, unit, target, leve
         <div className="ex-vfocus-g">
           <span className="ex-links-p">first cited here</span>
           <span className="ex-vfocus-chips">
-            {firstHere.map((r) => <EntityChip key={r[0]} slug={slug} id={r[0]} label={r[1]} kind={r[2]} />)}
+            {firstHere.map((s) => {
+              const r = table.rows[s.i];
+              return <EntityChip key={r[0]} slug={slug} id={r[0]} label={r[1]} kind={r[2]} title={seerTitle(s, table)} />;
+            })}
           </span>
         </div>
       ) : null}
@@ -715,7 +754,12 @@ function Links({ slug, links, table, hl }: { slug: string; links?: [string, numb
       if (!m.has(p)) m.set(p, []);
       m.get(p)!.push([i, rv]);
     }
-    return [...m.entries()];
+    // a seer recorded under two names in this verse shows once (both ids in the chip's tooltip)
+    return [...m.entries()].map(([p, items]) => {
+      if (p !== "HAS_RISHI") return [p, items.map(([i, rv]) => ({ i, rv, also: [] as number[] }))] as const;
+      const rv = new Map(items.map(([i, r]) => [i, r]));
+      return [p, dedupeSeers(items.map(([i]) => i), table).map((s) => ({ ...s, rv: rv.get(s.i) ?? 0 }))] as const;
+    });
   }, [links, table]);
   if (!groups.length) return null;
   return (
@@ -723,17 +767,152 @@ function Links({ slug, links, table, hl }: { slug: string; links?: [string, numb
       {groups.map(([p, items]) => (
         <span key={p} className="ex-links-g">
           <span className="ex-links-p">{humanPred(p)}</span>
-          {items.map(([i, rv]) => {
-            const r = table.rows[i];
+          {items.map((s) => {
+            const r = table.rows[s.i];
             return (
-              <span key={i} className={`ex-chipwrap${rv ? " rv" : ""}${hl.has(r[0]) ? " hl" : ""}`} title={rv ? "review-flagged link" : undefined}>
-                <EntityChip slug={slug} id={r[0]} label={r[1]} kind={r[2]} />
+              <span key={s.i} className={`ex-chipwrap${s.rv ? " rv" : ""}${hl.has(r[0]) ? " hl" : ""}`} title={s.rv ? "review-flagged link" : undefined}>
+                <EntityChip slug={slug} id={r[0]} label={r[1]} kind={r[2]} title={seerTitle(s, table)} />
               </span>
             );
           })}
         </span>
       ))}
     </div>
+  );
+}
+
+// ---------------------------------------------------------------- the sacred reading block
+// Three tiers for every verse row and the "Cited verse" card: Devanāgarī, IAST, English (with who it is by). The
+// reader chooses which tiers show (remembered per viewer); a verse with Sanskrit but no English reads its own
+// Anukramaṇī links as one line under the IAST.
+type LayerKey = "dev" | "sa" | "en";
+type Layers = Record<LayerKey, boolean>;
+const LAYERS: LayerKey[] = ["dev", "sa", "en"];
+const ALL_LAYERS: Layers = { dev: true, sa: true, en: true };
+const LAYERS_KEY = "vr-reader-layers";
+const LAYER_LABEL: [LayerKey, string, string][] = [
+  ["dev", "Devanāgarī", "Sanskrit in Devanāgarī"], ["sa", "IAST", "Sanskrit in IAST transliteration"], ["en", "English", "English"],
+];
+
+function readLayers(): Layers {
+  try {
+    const s = localStorage.getItem(LAYERS_KEY);
+    if (s) {
+      const on = new Set(s.split(","));
+      const l = { dev: on.has("dev"), sa: on.has("sa"), en: on.has("en") };
+      if (LAYERS.some((k) => l[k])) return l;
+    }
+  } catch { /* storage blocked: every layer shows */ }
+  return ALL_LAYERS;
+}
+function useReadingLayers(): [Layers, (l: Layers) => void] {
+  const [l, setL] = useState<Layers>(readLayers);
+  const set = (n: Layers) => {
+    setL(n);
+    try { localStorage.setItem(LAYERS_KEY, LAYERS.filter((k) => n[k]).join(",")); } catch { /* not remembered */ }
+  };
+  return [l, set];
+}
+/** the chosen layers this chapter carries; when it carries none of them, everything it has shows */
+function effectiveLayers(chosen: Layers, avail: Layers): Layers {
+  const e = { dev: chosen.dev && avail.dev, sa: chosen.sa && avail.sa, en: chosen.en && avail.en };
+  return LAYERS.some((k) => e[k]) ? e : { ...avail };
+}
+/** flip one layer; at least one layer stays on, and layers this chapter lacks keep the reader's earlier choice */
+function toggled(chosen: Layers, avail: Layers, k: LayerKey): Layers {
+  const e = effectiveLayers(chosen, avail);
+  const n = { ...e, [k]: !e[k] };
+  if (!LAYERS.some((x) => n[x] && avail[x])) return chosen;
+  return { dev: avail.dev ? n.dev : chosen.dev, sa: avail.sa ? n.sa : chosen.sa, en: avail.en ? n.en : chosen.en };
+}
+
+function LayerToggle({ avail, shown, onToggle }: { avail: Layers; shown: Layers; onToggle: (k: LayerKey) => void }) {
+  const on = LAYERS.filter((k) => avail[k] && shown[k]);
+  return (
+    <div className="ex-layers">
+      <span className="eyebrow">Show</span>
+      <div className="ex-layers-seg" role="group" aria-label="Reading layers">
+        {LAYER_LABEL.map(([k, label, what]) => {
+          const pressed = avail[k] && shown[k];
+          const last = pressed && on.length === 1;
+          return (
+            <button key={k} type="button" aria-pressed={pressed} disabled={!avail[k]} aria-disabled={last || undefined}
+              className={last ? "last" : undefined} onClick={() => { if (!last) onToggle(k); }}
+              title={!avail[k] ? `No ${what} is compiled for this chapter` : last ? "At least one layer stays on" : `${pressed ? "Hide" : "Show"} the ${what}`}>
+              <span className="ex-layers-tick" aria-hidden />{label}
+            </button>
+          );
+        })}
+      </div>
+    </div>
+  );
+}
+
+/** how a translator's grouped rendering shows here: "later" = given once, under the group's last verse (this row
+ *  points to it); "group" = this row carries it for the whole group; "focus" = a single verse read on its own */
+interface SpanShow { mode: "later" | "group" | "focus"; label: string; last: string }
+
+/** in a chapter: the group's English is shown once, under its last verse, when that verse is on the page */
+function spanIn(locus: string, v: Passage, onPage: ReadonlySet<string>): SpanShow | null {
+  const sp = v.en ? spanOf(v.gloss) : null;
+  if (!sp || !onPage.has(sp.first) || !onPage.has(sp.last)) return null;
+  return { mode: locus === sp.last ? "group" : "later", label: sp.label, last: sp.last };
+}
+function spanFocus(v: Passage): SpanShow | null {
+  const sp = v.en ? spanOf(v.gloss) : null;
+  return sp ? { mode: "focus", label: sp.label, last: sp.last } : null;
+}
+
+function SacredText({ p, shown, by, anuk, span }: { p: Passage; shown: Layers; by: EnglishBy | null; anuk: AnukPart[] | null; span?: SpanShow | null }) {
+  // a verse that carries none of the chosen layers shows what it has: a row is never left empty
+  const s = (shown.dev && p.dev) || (shown.sa && p.sa) || (shown.en && p.en) ? shown : ALL_LAYERS;
+  const dev = s.dev ? p.dev : undefined;
+  const sa = s.sa ? p.sa : undefined;
+  const en = s.en ? p.en : undefined;
+  if (!dev && !sa && !en && !anuk) return null;
+  const later = !!en && span?.mode === "later";
+  return (
+    <div className="ex-sacred">
+      {dev ? <p className="deva ex-dev" lang="sa">{verseLines(dev)}</p> : null}
+      {sa ? <p className="iast ex-iast" lang="sa-Latn">{verseLines(sa)}</p> : null}
+      {anuk && !p.en ? <AnukLine parts={anuk} /> : null}
+      {later ? (
+        <div className="ex-en-block ex-en-span">
+          <a className="ex-en-later" href={`#v-${span!.last}`} onClick={(e) => {
+            const el = document.getElementById(`v-${span!.last}`);
+            if (el) { e.preventDefault(); el.scrollIntoView({ behavior: "smooth", block: "center" }); }
+          }}>English for {span!.label}, rendered together, follows {span!.last.slice(span!.last.indexOf(":") + 1)} ↓</a>
+        </div>
+      ) : en ? (
+        <div className="ex-en-block">
+          <p className="ex-en" lang="en">{en}</p>
+          {by ? <span className={`ex-en-by${by.study ? " study" : ""}`} title={by.title}>{by.label}{span ? ` · ${span.label} together` : ""}</span> : null}
+        </div>
+      ) : null}
+    </div>
+  );
+}
+
+/** "Hymn to Agni · Seen by Vaiśvāmitro Madhucchandāḥ · Gāyatrī metre · on yajña and hotṛ" */
+function AnukLine({ parts }: { parts: AnukPart[] }) {
+  return (
+    <p className="ex-anuk" title="Read from this verse's Anukramaṇī links: devatā · ṛṣi · chandas · concepts">
+      {parts.map((x, k) => (
+        <Fragment key={x.key}>
+        {k ? <> <span className="ex-anuk-sep" aria-hidden>·</span> </> : null}
+        <span className="ex-anuk-part">
+          {x.lead ? <span className="ex-anuk-lead">{x.lead} </span> : null}
+          {x.names.map((n, j) => (
+            <Fragment key={j}>
+              {j ? <span className="ex-anuk-lead">{j === x.names.length - 1 ? " and " : ", "}</span> : null}
+              <span className={`ex-anuk-n${x.italic ? " i" : ""}`} lang={x.italic ? "sa-Latn" : undefined}>{n}</span>
+            </Fragment>
+          ))}
+          {x.tail ? <span className="ex-anuk-lead"> {x.tail}</span> : null}
+        </span>
+        </Fragment>
+      ))}
+    </p>
   );
 }
 

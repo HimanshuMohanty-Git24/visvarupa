@@ -241,12 +241,43 @@ def _packs() -> dict[str, dict]:
                         names[ae.id].add(a.a)
         out[pk.manifest.id] = {"slug": pk.manifest.slug, "nodes": {n.id: n for _, _, n in pk.nodes},
                                "spine": SpineIndex(pk), "corpora": {c.id for c in pk.manifest.corpora},
-                               "names": names, "edges": [e for _, _, e in pk.edges]}
+                               "names": names, "edges": [e for _, _, e in pk.edges], "texted": _texted_loci(mp.parent),
+                               "edge_loci": _edge_loci(e for _, _, e in pk.edges)}
     return out
 
 
 def _first_locus(node) -> str | None:
     return next((p.locus for p in node.prov if p.locus), None)
+
+
+def _anchor_locus(node, pk: dict) -> str | None:
+    """The verse a hub member is anchored at (Concept Evolution, Sūtra Path hops): the first of the node's own cited
+    verses whose text the pack ships, else the first such verse among the edges that cite the node (non-review edges
+    first, in file order), else the node's first cited verse. Always a verse that cites the entity, never invented."""
+    texted = pk["texted"]
+    own = next((p.locus for p in node.prov if p.locus in texted), None)
+    if own or not texted:
+        return own or _first_locus(node)
+    return next((x for x in pk["edge_loci"].get(node.id, ()) if x in texted), None) or _first_locus(node)
+
+
+def _edge_loci(edges) -> dict[str, list[str]]:
+    """node id → the loci of the edges that cite it: non-review edges first, then review ones, in file order"""
+    first: dict[str, list[str]] = defaultdict(list)
+    later: dict[str, list[str]] = defaultdict(list)
+    for e in edges:
+        bucket = later if e.status == "review" else first
+        for end in (e.s, e.t):
+            bucket[end].extend(p.locus for p in e.prov if p.locus)
+    return {k: first.get(k, []) + later.get(k, []) for k in set(first) | set(later)}
+
+
+def _texted_loci(root) -> set[str]:
+    """Loci with committed Sanskrit in a pack (corpus/<corpus>/*.jsonl), read without loading the passages."""
+    out: set[str] = set()
+    for f in sorted((root / "corpus").glob("*/*.jsonl")):
+        out.update(r["locus"] for r in read_jsonl(f) if r.get("locus") and (r.get("sa") or r.get("dev")))
+    return out
 
 
 def build_bridges() -> dict:
@@ -279,7 +310,7 @@ def build_bridges() -> dict:
                      "packs": sorted({p for p, _ in mem})}
         for pid, nid in mem:
             n = packs[pid]["nodes"][nid]
-            loc = _first_locus(n)
+            loc = _anchor_locus(n, packs[pid])
             if not loc:
                 continue
             links.append({"s": nid, "p": "INSTANCE_OF" if kind == "concept" else "SAME_AS", "t": hid,
@@ -340,7 +371,7 @@ def build_bridges() -> dict:
         covered = HUB_VERIFIED_PACKS.get(hid, ORIGINAL_CANON)
         for pid in sorted(per):
             nid = per[pid][0][0]
-            loc = _first_locus(packs[pid]["nodes"][nid])
+            loc = _anchor_locus(packs[pid]["nodes"][nid], packs[pid])
             if not loc:
                 continue
             st, wy = status, why

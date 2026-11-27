@@ -638,7 +638,8 @@ def compile_pack(pack: Pack, out_dir: Path | None = None, with_topology: bool = 
         "text_shards": len(shards), "frame_books": sorted(frame_files), "gloss_sections": len(gloss_files),
         # source archives (the Reader's citation view links here when a text cannot be redistributed)
         "sources": [{"id": s.id, "title": s.title, "url": s.url, "licence": s.licence, "redistribute": s.redistribute,
-                     "role": s.role, "corpora": [c.id for c in m.corpora if s.id in c.sources]}
+                     "role": s.role, "corpora": [c.id for c in m.corpora if s.id in c.sources],
+                     **({"author": s.author} if s.author and s.role == "gloss" else {})}  # who an English layer is by
                     for s in (m.sources if m else [])],
     }
     add("manifest.json", "manifest", man)
