@@ -16,7 +16,9 @@ import "./scholar.css";
 type Provider = "groq" | "openrouter";
 const PROVIDERS: Record<Provider, { label: string; endpoint: string; model: string; keyStore: string; modelStore: string; keysUrl: string }> = {
   groq: {
-    label: "Groq", endpoint: "https://api.groq.com/openai/v1/chat/completions", model: "llama-3.3-70b-versatile",
+    // Groq shut down llama-3.3-70b-versatile and llama-3.1-8b-instant on 16 August 2026 (console.groq.com/docs/
+    // deprecations) and recommends openai/gpt-oss-120b in their place
+    label: "Groq", endpoint: "https://api.groq.com/openai/v1/chat/completions", model: "openai/gpt-oss-120b",
     keyStore: "vr-groq-key", modelStore: "vr-groq-model", keysUrl: "https://console.groq.com/keys",
   },
   openrouter: {
@@ -44,7 +46,11 @@ interface Grounding {
   chars: number;
 }
 type Phase = "index" | "retrieve" | "ask" | "done" | "empty" | "error";
-interface Turn { id: number; q: string; phase: Phase; provider: Provider; model: string; answer?: string; error?: string; grounding?: Grounding; ms?: number }
+interface Turn {
+  id: number; q: string; phase: Phase; provider: Provider; model: string; answer?: string; error?: string; grounding?: Grounding; ms?: number;
+  /** the configured model was retired and this answer came from another one */
+  note?: string;
+}
 
 const session = { turns: [] as Turn[], seq: 0, listeners: new Set<() => void>(), inflight: null as AbortController | null };
 function setTurns(fn: (t: Turn[]) => Turn[]): void {
@@ -253,6 +259,34 @@ const SYSTEM = [
 ].join(" ");
 
 class ScholarError extends Error {}
+/** the provider no longer serves this model (retired, renamed, or not on this key's tier) */
+class ModelGone extends ScholarError {}
+
+/** current chat models, best first: what the Scholar falls back to when a provider retires the configured one */
+const FALLBACK: Record<Provider, string[]> = {
+  groq: ["openai/gpt-oss-120b", "openai/gpt-oss-20b", "qwen/qwen3.8-27b"],
+  openrouter: ["meta-llama/llama-3.3-70b-instruct", "openai/gpt-oss-120b"],
+};
+const MODELS_URL: Record<Provider, string> = {
+  groq: "https://api.groq.com/openai/v1/models",
+  openrouter: "https://openrouter.ai/api/v1/models",
+};
+const NOT_CHAT = /whisper|tts|orpheus|guard|safeguard|embed|distil|playai/i;
+
+/** the chat models this key can use right now (OpenAI-compatible GET /models); null when the list is unavailable */
+async function listModels(provider: Provider, key: string, signal?: AbortSignal): Promise<string[] | null> {
+  try {
+    const res = await fetch(MODELS_URL[provider], { headers: { Authorization: `Bearer ${key}` }, signal });
+    if (!res.ok) return null;
+    const j = (await res.json()) as { data?: { id?: string; active?: boolean }[] };
+    return (j.data ?? []).filter((m) => m.id && m.active !== false && !NOT_CHAT.test(m.id)).map((m) => m.id!).sort();
+  } catch {
+    return null;
+  }
+}
+/** the best current model this key can use, other than the one that failed */
+const nextModel = (provider: Provider, failed: string, avail: string[]): string | null =>
+  FALLBACK[provider].find((m) => m !== failed && avail.includes(m)) ?? avail.find((m) => m !== failed) ?? null;
 
 async function callModel(provider: Provider, key: string, model: string, question: string, g: Grounding, signal: AbortSignal): Promise<string> {
   const P = PROVIDERS[provider];
@@ -290,17 +324,18 @@ async function callModel(provider: Provider, key: string, model: string, questio
     }
     if (res.status === 402) throw new ScholarError(`${P.label} reports insufficient credit (402). Pick a free model (on OpenRouter, ids ending “:free”).${tail}`);
     if (res.status === 404 || (res.status === 400 && /model/i.test(detail))) {
-      throw new ScholarError(`${P.label} does not recognise the model “${model}”. Check the model id in the settings.${tail}`);
+      throw new ModelGone(`${P.label} does not recognise the model “${model}”. Check the model id in the settings.${tail}`);
     }
     throw new ScholarError(`${P.label} returned an error (${res.status}).${tail}`);
   }
   const j = (await res.json()) as { choices?: { message?: { content?: string } }[] };
-  const text = j.choices?.[0]?.message?.content?.trim();
+  const text = j.choices?.[0]?.message?.content?.replace(/<think>[\s\S]*?<\/think>/g, "").trim();
   if (!text) throw new ScholarError(`${P.label} returned an empty answer. Try again, or another model.`);
   return text;
 }
 
-async function ask(question: string, provider: Provider, key: string, model: string): Promise<void> {
+async function ask(question: string, provider: Provider, key: string, model: string,
+  onModel?: (provider: Provider, model: string) => void): Promise<void> {
   const id = ++session.seq;
   const fallback = [...session.turns].reverse().find((t) => t.grounding?.entities.length)?.grounding?.entities;
   setTurns((ts) => [...ts, { id, q: question, phase: "index", provider, model }]);
@@ -316,7 +351,20 @@ async function ask(question: string, provider: Provider, key: string, model: str
       return;
     }
     patchTurn(id, { phase: "ask", grounding: g });
-    const answer = await callModel(provider, key, model, question, g, ctl.signal);
+    let answer: string;
+    try {
+      answer = await callModel(provider, key, model, question, g, ctl.signal);
+    } catch (e) {
+      if (!(e instanceof ModelGone)) throw e;
+      // the provider retired this model: ask once more with the best one this key can use, and keep it
+      const avail = await listModels(provider, key, ctl.signal);
+      const next = avail ? nextModel(provider, model, avail) : null;
+      if (!next) throw e;
+      const label = PROVIDERS[provider].label;
+      patchTurn(id, { model: next, note: `${label} no longer serves “${model}”, so this answer used “${next}”, now your model.` });
+      onModel?.(provider, next);
+      answer = await callModel(provider, key, next, question, g, ctl.signal);
+    }
     patchTurn(id, { phase: "done", answer, ms: performance.now() - t0 });
   } catch (e) {
     patchTurn(id, { phase: "error", error: e instanceof ScholarError ? e.message : `Retrieval failed: ${String(e)}` });
@@ -451,13 +499,26 @@ export default function Scholar() {
     setModels((m) => ({ ...m, [provider]: v }));
     lsSet(P.modelStore, v.trim() && v.trim() !== P.model ? v.trim() : "");
   };
+  /** a retired model was replaced while answering: keep the replacement (stored only when it is not the default) */
+  const switchModel = useCallback((p: Provider, m: string) => {
+    setModels((ms) => ({ ...ms, [p]: m }));
+    lsSet(PROVIDERS[p].modelStore, m !== PROVIDERS[p].model ? m : "");
+  }, []);
+  // the model field suggests the chat models this key can use (fetched when the settings open)
+  const [avail, setAvail] = useState<Partial<Record<Provider, string[]>>>({});
+  useEffect(() => {
+    if (!showSettings || !key || avail[provider]) return;
+    let live = true;
+    void listModels(provider, key).then((l) => { if (live && l?.length) setAvail((a) => ({ ...a, [provider]: l })); });
+    return () => { live = false; };
+  }, [showSettings, key, provider, avail]);
 
   const submit = useCallback((text?: string) => {
     const question = (text ?? q).trim();
     if (!question || !key || busy) return;
     setQ("");
-    void ask(question, provider, key, model);
-  }, [q, key, busy, provider, model]);
+    void ask(question, provider, key, model, switchModel);
+  }, [q, key, busy, provider, model, switchModel]);
 
   // focus on open; Esc closes the panel unless the drawer / palette has it
   useEffect(() => {
@@ -534,7 +595,11 @@ export default function Scholar() {
             <label className="stack" style={{ gap: 6 }}>
               <span className="eyebrow">Model</span>
               <span className="sc-keyrow">
-                <input className="field mono" value={models[provider]} spellCheck={false} onChange={(e) => setModel(e.target.value)} />
+                <input className="field mono" value={models[provider]} spellCheck={false} onChange={(e) => setModel(e.target.value)}
+                  list={avail[provider]?.length ? `sc-models-${provider}` : undefined} />
+                {avail[provider]?.length ? (
+                  <datalist id={`sc-models-${provider}`}>{avail[provider]!.map((m) => <option key={m} value={m} />)}</datalist>
+                ) : null}
                 {models[provider].trim() !== P.model ? <button className="btn" type="button" onClick={() => setModel(P.model)}>Default</button> : null}
               </span>
             </label>
@@ -610,6 +675,7 @@ function TurnView({ t, onHighlight }: { t: Turn; onHighlight: (g: Grounding) => 
         </div>
       ) : null}
       {t.answer ? <AnswerText text={t.answer} known={known} /> : null}
+      {t.note ? <p className="small muted sc-note" role="status">{t.note}</p> : null}
       {t.phase === "empty" ? (
         <p className="empty">No figure, place or concept in the Sacred Texts matched this question. Name one – Bhīṣma, Kaikeyī,
           dharma, ātman, Indra – or a text such as the Gītā.</p>
