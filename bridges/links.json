@@ -38794,6 +38794,1317 @@
       "why": "“It stirs; it stirs not”: the motionless that moves, the paradox Trika names spanda, consciousness's subtle throb"
     },
     {
+      "basis": "editorial",
+      "kind": "textual",
+      "method": "curated-resonance",
+      "p": "RESONATES_WITH",
+      "props": {
+        "id": "res-026",
+        "kind": "doctrinal",
+        "relation": "doctrinal_resonance"
+      },
+      "prov": [
+        {
+          "locus": "ag:1.11",
+          "quote": "yā matiḥ sā gatirbhavet"
+        },
+        {
+          "locus": "bg:8.6",
+          "quote": "smaranbhāvaṃ"
+        }
+      ],
+      "s": "ag:1.11",
+      "status": "review",
+      "t": "bg:8.6",
+      "why": "One who thinks 'I am free' is free, one who thinks 'I am bound' is bound: as the thought, so the end; the Gītā: whatever state one remembers on leaving the body, to that one goes."
+    },
+    {
+      "basis": "editorial",
+      "kind": "textual",
+      "method": "curated-resonance",
+      "p": "RESONATES_WITH",
+      "props": {
+        "hubs": [
+          "canon:concept/brahman"
+        ],
+        "id": "res-027",
+        "kind": "doctrinal",
+        "relation": "doctrinal_resonance"
+      },
+      "prov": [
+        {
+          "locus": "ag:1.11",
+          "quote": "yā matiḥ sā gatirbhavet"
+        },
+        {
+          "locus": "up:chandogya.3.14.1",
+          "quote": "yathākratur"
+        }
+      ],
+      "s": "ag:1.11",
+      "status": "review",
+      "t": "up:chandogya.3.14.1",
+      "why": "As the thought, so the destiny; the Śāṇḍilya teaching: a person is made of resolve; as one's resolve is in this world, so one becomes on departing."
+    },
+    {
+      "basis": "editorial",
+      "kind": "textual",
+      "method": "curated-resonance",
+      "p": "RESONATES_WITH",
+      "props": {
+        "hubs": [
+          "canon:concept/atman"
+        ],
+        "id": "res-028",
+        "kind": "doctrinal",
+        "relation": "doctrinal_resonance"
+      },
+      "prov": [
+        {
+          "locus": "ag:1.12",
+          "quote": "ātmā sākṣī vibhuḥ"
+        },
+        {
+          "locus": "up:katha.1.2.18",
+          "quote": "na jāyate mriyate"
+        }
+      ],
+      "s": "ag:1.12",
+      "status": "review",
+      "t": "up:katha.1.2.18",
+      "why": "The Self is witness, all-pervading, full, one, free, consciousness, actionless; the Kaṭha's knowing Self is not born and does not die, unborn, eternal, everlasting."
+    },
+    {
+      "basis": "editorial",
+      "kind": "textual",
+      "method": "curated-resonance",
+      "p": "RESONATES_WITH",
+      "props": {
+        "hubs": [
+          "canon:concept/atman"
+        ],
+        "id": "res-024",
+        "kind": "doctrinal",
+        "relation": "doctrinal_resonance"
+      },
+      "prov": [
+        {
+          "locus": "ag:1.3",
+          "quote": "sākṣiṇamātmānaṃ"
+        },
+        {
+          "locus": "bg:2.23",
+          "quote": "nainaṃ chindanti"
+        }
+      ],
+      "s": "ag:1.3",
+      "status": "review",
+      "t": "bg:2.23",
+      "why": "The Self is none of the elements; the Gītā: weapons do not cut it, fire does not burn it, water does not wet it, wind does not dry it."
+    },
+    {
+      "basis": "editorial",
+      "kind": "textual",
+      "method": "curated-resonance",
+      "p": "RESONATES_WITH",
+      "props": {
+        "hubs": [
+          "canon:concept/atman"
+        ],
+        "id": "res-023",
+        "kind": "doctrinal",
+        "relation": "doctrinal_resonance"
+      },
+      "prov": [
+        {
+          "locus": "ag:1.3",
+          "quote": "sākṣiṇamātmānaṃ"
+        },
+        {
+          "locus": "up:shvetashvatara.6.11",
+          "quote": "sākṣī cetā kevalo"
+        }
+      ],
+      "s": "ag:1.3",
+      "status": "review",
+      "t": "up:shvetashvatara.6.11",
+      "why": "You are neither earth nor water nor fire nor air nor ether: know the Self as their witness, of the form of consciousness; the Śvetāśvatara's one God hidden in all beings is witness, consciousness, alone, beyond the guṇas."
+    },
+    {
+      "basis": "editorial",
+      "kind": "textual",
+      "method": "curated-resonance",
+      "p": "RESONATES_WITH",
+      "props": {
+        "hubs": [
+          "canon:concept/chaitanya"
+        ],
+        "id": "res-034",
+        "kind": "doctrinal",
+        "relation": "doctrinal_resonance"
+      },
+      "prov": [
+        {
+          "locus": "ag:1.4",
+          "quote": "citi viśrāmya"
+        },
+        {
+          "locus": "ks:ph.1"
+        }
+      ],
+      "s": "ag:1.4",
+      "status": "review",
+      "t": "ks:ph.1",
+      "why": "Rest in Citi, consciousness, apart from the body, and be happy and free now; the Pratyabhijñāhṛdayam's first sūtra names the same Citi, free, the cause of the universe's coming to be."
+    },
+    {
+      "basis": "editorial",
+      "kind": "textual",
+      "method": "curated-resonance",
+      "p": "RESONATES_WITH",
+      "props": {
+        "hubs": [
+          "canon:concept/atman"
+        ],
+        "id": "res-025",
+        "kind": "doctrinal",
+        "relation": "doctrinal_resonance"
+      },
+      "prov": [
+        {
+          "locus": "ag:1.7",
+          "quote": "eko draṣṭāsi"
+        },
+        {
+          "locus": "up:mundaka.3.1.1",
+          "quote": "svādvattyanaśnannanyo"
+        }
+      ],
+      "s": "ag:1.7",
+      "status": "review",
+      "t": "up:mundaka.3.1.1",
+      "why": "The one seer of all; the Muṇḍaka's two birds on one tree: one eats the sweet fruit, the other, not eating, only looks on."
+    },
+    {
+      "basis": "editorial",
+      "kind": "textual",
+      "method": "curated-resonance",
+      "p": "RESONATES_WITH",
+      "props": {
+        "hubs": [
+          "canon:concept/jivanmukti"
+        ],
+        "id": "res-032",
+        "kind": "doctrinal",
+        "relation": "doctrinal_resonance"
+      },
+      "prov": [
+        {
+          "locus": "ag:18.13",
+          "quote": "jīvanmuktasya"
+        },
+        {
+          "locus": "ks:ph.16"
+        }
+      ],
+      "s": "ag:18.13",
+      "status": "review",
+      "t": "ks:ph.16",
+      "why": "The jīvanmukta yogin, with nothing left to do and no attachment in the heart; the Pratyabhijñāhṛdayam: firm recognition of oneness with consciousness even while body and the rest are experienced is jīvanmukti."
+    },
+    {
+      "basis": "editorial",
+      "kind": "textual",
+      "method": "curated-resonance",
+      "p": "RESONATES_WITH",
+      "props": {
+        "id": "res-030",
+        "kind": "doctrinal",
+        "relation": "doctrinal_resonance"
+      },
+      "prov": [
+        {
+          "locus": "ag:2.23",
+          "quote": "cittavāte samudyate"
+        },
+        {
+          "locus": "ks:sk.1.1"
+        }
+      ],
+      "s": "ag:2.23",
+      "s_to": "ag:2.25",
+      "status": "review",
+      "t": "ks:sk.1.1",
+      "why": "Worlds of waves rise in the boundless ocean of the Self when the wind of mind blows and sink when it calms; the Spanda Kārikā praises Śaṅkara by whose opening and closing of the eye (unmeṣa, nimeṣa) the worlds arise and dissolve."
+    },
+    {
+      "basis": "editorial",
+      "kind": "textual",
+      "method": "curated-resonance",
+      "p": "RESONATES_WITH",
+      "props": {
+        "hubs": [
+          "canon:concept/brahman"
+        ],
+        "id": "res-029",
+        "kind": "doctrinal",
+        "relation": "doctrinal_resonance"
+      },
+      "prov": [
+        {
+          "locus": "ag:2.4",
+          "quote": "toyato bhinnāstaraṃgāḥ"
+        },
+        {
+          "locus": "up:chandogya.6.1.4",
+          "quote": "vācārambhaṇaṃ"
+        }
+      ],
+      "s": "ag:2.4",
+      "status": "review",
+      "t": "up:chandogya.6.1.4",
+      "why": "Waves, foam and bubbles are not other than water, so the world is not other than the Self; Uddālaka: from one lump of clay all clay is known, the modification a name taken up in speech, clay alone the truth."
+    },
+    {
+      "basis": "editorial",
+      "kind": "textual",
+      "method": "curated-resonance",
+      "p": "RESONATES_WITH",
+      "props": {
+        "id": "res-033",
+        "kind": "doctrinal",
+        "relation": "doctrinal_resonance"
+      },
+      "prov": [
+        {
+          "locus": "ag:5.4",
+          "quote": "samaduḥkhasukhaḥ"
+        },
+        {
+          "locus": "bg:2.55",
+          "quote": "sthitaprajñastadocyate"
+        }
+      ],
+      "s": "ag:5.4",
+      "status": "review",
+      "t": "bg:2.55",
+      "t_to": "bg:2.72",
+      "why": "Even in sorrow and joy, full, the same in hope and despair, in life and death; the Gītā's portrait of the sthitaprajña (2.55–72), untroubled in sorrow, without craving in joy."
+    },
+    {
+      "basis": "editorial",
+      "kind": "textual",
+      "method": "curated-resonance",
+      "p": "RESONATES_WITH",
+      "props": {
+        "hubs": [
+          "canon:concept/atman"
+        ],
+        "id": "res-031",
+        "kind": "doctrinal",
+        "relation": "doctrinal_resonance"
+      },
+      "prov": [
+        {
+          "locus": "ag:6.1",
+          "quote": "ākāśavadananto'haṃ"
+        },
+        {
+          "locus": "bg:13.33",
+          "quote": "saukṣmyādākāśaṃ nopalipyate"
+        }
+      ],
+      "s": "ag:6.1",
+      "status": "review",
+      "t": "bg:13.33",
+      "why": "I am boundless like space, the world like a pot; the Gītā: as all-pervading space is not tainted, being subtle, so the Self seated in every body is not tainted."
+    },
+    {
+      "basis": "editorial",
+      "kind": "textual",
+      "method": "curated-resonance",
+      "p": "RESONATES_WITH",
+      "props": {
+        "hubs": [
+          "canon:concept/maya"
+        ],
+        "id": "res-036",
+        "kind": "doctrinal",
+        "relation": "doctrinal_resonance"
+      },
+      "prov": [
+        {
+          "locus": "dm:1.42",
+          "quote": "jñānināmapi cetāṃsi"
+        },
+        {
+          "locus": "bg:7.14",
+          "quote": "daivī hyeṣā"
+        }
+      ],
+      "s": "dm:1.42",
+      "status": "review",
+      "t": "bg:7.14",
+      "why": "Mahāmāyā forcibly draws even the minds of the wise into delusion; Kṛṣṇa's divine Māyā of the guṇas is hard to cross; only those who take refuge in him cross it."
+    },
+    {
+      "basis": "editorial",
+      "kind": "textual",
+      "method": "curated-resonance",
+      "p": "RESONATES_WITH",
+      "props": {
+        "id": "res-038",
+        "kind": "doctrinal",
+        "relation": "doctrinal_resonance"
+      },
+      "prov": [
+        {
+          "locus": "dm:1.47",
+          "quote": "jaganmūrtistayā sarvamidaṃ tatam"
+        },
+        {
+          "locus": "bg:9.4",
+          "quote": "mayā tatamidaṃ"
+        }
+      ],
+      "s": "dm:1.47",
+      "status": "review",
+      "t": "bg:9.4",
+      "why": "She is eternal, the world her form, and by her all this is pervaded (tatam idaṃ sarvam); Kṛṣṇa: by me, of unmanifest form, all this world is pervaded, the same words."
+    },
+    {
+      "basis": "editorial",
+      "kind": "textual",
+      "method": "curated-resonance",
+      "p": "RESONATES_WITH",
+      "props": {
+        "id": "res-047",
+        "kind": "doctrinal",
+        "relation": "doctrinal_resonance"
+      },
+      "prov": [
+        {
+          "locus": "dm:1.55",
+          "quote": "ardhamātrā"
+        },
+        {
+          "locus": "up:mandukya.12",
+          "quote": "amātraścaturtho’vyavahāryaḥ"
+        }
+      ],
+      "s": "dm:1.55",
+      "status": "review",
+      "t": "up:mandukya.12",
+      "why": "The Devī as the eternal half-measure beyond the syllable, not to be uttered; the Māṇḍūkya's fourth, without measure, beyond dealings, the cessation of the world, peaceful, non-dual."
+    },
+    {
+      "basis": "editorial",
+      "kind": "textual",
+      "method": "curated-resonance",
+      "p": "RESONATES_WITH",
+      "props": {
+        "hubs": [
+          "canon:concept/maya",
+          "canon:concept/prakriti"
+        ],
+        "id": "res-037",
+        "kind": "doctrinal",
+        "relation": "doctrinal_resonance"
+      },
+      "prov": [
+        {
+          "locus": "dm:1.59",
+          "quote": "prakṛtistvañca sarvasya"
+        },
+        {
+          "locus": "up:shvetashvatara.4.10",
+          "quote": "māyāṃ tu prakṛtiṃ"
+        }
+      ],
+      "s": "dm:1.59",
+      "status": "review",
+      "t": "up:shvetashvatara.4.10",
+      "why": "You are the Prakṛti of all, unfolding the three guṇas; the Śvetāśvatara: know Māyā to be Prakṛti, and the great Lord the wielder of Māyā."
+    },
+    {
+      "basis": "editorial",
+      "kind": "textual",
+      "method": "curated-resonance",
+      "p": "RESONATES_WITH",
+      "props": {
+        "hubs": [
+          "canon:concept/brahman"
+        ],
+        "id": "res-040",
+        "kind": "doctrinal",
+        "relation": "doctrinal_resonance"
+      },
+      "prov": [
+        {
+          "locus": "dm:10.3",
+          "quote": "ekaivāhaṃ"
+        },
+        {
+          "locus": "up:chandogya.6.2.1",
+          "quote": "ekam evādvitīyam"
+        }
+      ],
+      "s": "dm:10.3",
+      "status": "review",
+      "t": "up:chandogya.6.2.1",
+      "why": "'I alone exist in the world; who else is there besides me?' as the goddesses re-enter her; Uddālaka: in the beginning this was Being alone, one only, without a second."
+    },
+    {
+      "basis": "editorial",
+      "kind": "textual",
+      "method": "curated-resonance",
+      "p": "RESONATES_WITH",
+      "props": {
+        "hubs": [
+          "canon:concept/shakti"
+        ],
+        "id": "res-043",
+        "kind": "doctrinal",
+        "relation": "doctrinal_resonance"
+      },
+      "prov": [
+        {
+          "locus": "dm:11.10",
+          "quote": "sṛṣṭisthitivināśānāṃ"
+        },
+        {
+          "locus": "ks:ph.10"
+        }
+      ],
+      "s": "dm:11.10",
+      "status": "review",
+      "t": "ks:ph.10",
+      "why": "The Śakti of creation, preservation and destruction, eternal; the Pratyabhijñāhṛdayam: even bound, consciousness performs the five acts (pañcakṛtya) of emission, maintenance, withdrawal, concealment and grace."
+    },
+    {
+      "basis": "editorial",
+      "kind": "textual",
+      "method": "curated-resonance",
+      "p": "RESONATES_WITH",
+      "props": {
+        "hubs": [
+          "canon:concept/dharma"
+        ],
+        "id": "res-039",
+        "kind": "doctrinal",
+        "relation": "doctrinal_resonance"
+      },
+      "prov": [
+        {
+          "locus": "dm:11.51",
+          "quote": "yadā yadā bādhā"
+        },
+        {
+          "locus": "bg:4.7",
+          "quote": "yadā yadā hi dharmasya"
+        }
+      ],
+      "s": "dm:11.51",
+      "status": "review",
+      "t": "bg:4.7",
+      "t_to": "bg:4.8",
+      "why": "Whenever affliction born of the dānavas arises, then I shall descend and destroy the foes; whenever dharma declines, Kṛṣṇa says, I send myself forth, age after age: the descent promised in the same form."
+    },
+    {
+      "basis": "editorial",
+      "kind": "textual",
+      "method": "curated-resonance",
+      "p": "RESONATES_WITH",
+      "props": {
+        "hubs": [
+          "canon:concept/brahman",
+          "canon:person/indra"
+        ],
+        "id": "res-045",
+        "kind": "doctrinal",
+        "relation": "doctrinal_resonance"
+      },
+      "prov": [
+        {
+          "locus": "dm:2.12",
+          "quote": "sarvadevaśarīrajam"
+        },
+        {
+          "locus": "up:kena.3.12",
+          "quote": "bahuśobhamānāmumāṃ haimavatīṃ"
+        }
+      ],
+      "s": "dm:2.12",
+      "status": "review",
+      "t": "up:kena.3.12",
+      "t_to": "up:kena.4.1",
+      "why": "The gods' radiances, born of all their bodies, become one woman (2.12); in the Kena, Agni and Vāyu find their powers are not their own, and Umā Haimavatī appears to Indra to teach that the victory was Brahman's."
+    },
+    {
+      "basis": "editorial",
+      "kind": "textual",
+      "method": "curated-resonance",
+      "p": "RESONATES_WITH",
+      "props": {
+        "hubs": [
+          "canon:concept/shakti"
+        ],
+        "id": "res-046",
+        "kind": "doctrinal",
+        "relation": "doctrinal_resonance"
+      },
+      "prov": [
+        {
+          "locus": "dm:5.12",
+          "quote": "viṣṇumāyeti śabditā"
+        },
+        {
+          "locus": "rv:10.125.1"
+        }
+      ],
+      "s": "dm:5.12",
+      "s_to": "dm:5.37",
+      "status": "review",
+      "t": "rv:10.125.1",
+      "t_to": "rv:10.125.8",
+      "why": "The hymn to the Devī who abides in all beings as Viṣṇumāyā, consciousness, intellect, power, peace and Citi (5.12–37); the Ṛgveda's hymn of Vāk Āmbhṛṇī (10.125), the Devī Sūkta, in which she moves with all the gods and pervades heaven and earth, recited with the Devī Māhātmya in its traditional recitation."
+    },
+    {
+      "basis": "editorial",
+      "kind": "textual",
+      "method": "curated-resonance",
+      "p": "RESONATES_WITH",
+      "props": {
+        "hubs": [
+          "canon:concept/maya",
+          "canon:concept/prakriti"
+        ],
+        "id": "res-035",
+        "kind": "doctrinal",
+        "relation": "doctrinal_resonance"
+      },
+      "prov": [
+        {
+          "locus": "dm:5.12",
+          "quote": "viṣṇumāyeti śabditā"
+        },
+        {
+          "locus": "up:shvetashvatara.4.5",
+          "quote": "ajām ekāṃ"
+        }
+      ],
+      "s": "dm:5.12",
+      "status": "review",
+      "t": "up:shvetashvatara.4.5",
+      "why": "The Devī abiding in all beings as Viṣṇumāyā; the Śvetāśvatara's one unborn she, red, white and black, who brings forth many creatures like herself: Māyā as the guṇa-woven mother of beings."
+    },
+    {
+      "basis": "editorial",
+      "kind": "textual",
+      "method": "curated-resonance",
+      "p": "RESONATES_WITH",
+      "props": {
+        "hubs": [
+          "canon:concept/chaitanya"
+        ],
+        "id": "res-044",
+        "kind": "doctrinal",
+        "relation": "doctrinal_resonance"
+      },
+      "prov": [
+        {
+          "locus": "dm:5.13",
+          "quote": "cetanetyabhidhīyate"
+        },
+        {
+          "locus": "ks:ss.1.1"
+        }
+      ],
+      "s": "dm:5.13",
+      "status": "review",
+      "t": "ks:ss.1.1",
+      "why": "The Devī who in all beings is called consciousness (cetanā); the first Śiva Sūtra: consciousness (caitanya) is the Self."
+    },
+    {
+      "basis": "editorial",
+      "kind": "textual",
+      "method": "curated-resonance",
+      "p": "RESONATES_WITH",
+      "props": {
+        "hubs": [
+          "canon:concept/shakti"
+        ],
+        "id": "res-042",
+        "kind": "doctrinal",
+        "relation": "doctrinal_resonance"
+      },
+      "prov": [
+        {
+          "locus": "dm:5.18",
+          "quote": "śaktirūpeṇa saṃsthitā"
+        },
+        {
+          "locus": "ks:ph.2"
+        }
+      ],
+      "s": "dm:5.18",
+      "status": "review",
+      "t": "ks:ph.2",
+      "why": "The Devī abiding in all beings as Śakti; the Pratyabhijñāhṛdayam: by her own will consciousness unfolds the universe on her own screen (the Śakti-tattva of this pack's tagging of the sūtra)."
+    },
+    {
+      "basis": "editorial",
+      "kind": "textual",
+      "method": "curated-resonance",
+      "p": "RESONATES_WITH",
+      "props": {
+        "hubs": [
+          "canon:concept/chaitanya",
+          "canon:concept/shakti"
+        ],
+        "id": "res-041",
+        "kind": "doctrinal",
+        "relation": "doctrinal_resonance"
+      },
+      "prov": [
+        {
+          "locus": "dm:5.37",
+          "quote": "citirūpeṇa"
+        },
+        {
+          "locus": "ks:ph.1"
+        }
+      ],
+      "s": "dm:5.37",
+      "status": "review",
+      "t": "ks:ph.1",
+      "why": "The Devī who, in the form of Citi, pervades this whole world; the Pratyabhijñāhṛdayam: Citi, free, is the cause of the universe."
+    },
+    {
+      "basis": "editorial",
+      "kind": "textual",
+      "method": "curated-resonance",
+      "p": "RESONATES_WITH",
+      "props": {
+        "hubs": [
+          "canon:concept/abhyasa",
+          "canon:concept/vairagya"
+        ],
+        "id": "res-003",
+        "kind": "doctrinal",
+        "relation": "doctrinal_resonance"
+      },
+      "prov": [
+        {
+          "locus": "ys:1.12",
+          "quote": "abhyāsavairāgyābhyāṃ"
+        },
+        {
+          "locus": "bg:6.35",
+          "quote": "abhyāsena tu"
+        }
+      ],
+      "s": "ys:1.12",
+      "status": "review",
+      "t": "bg:6.35",
+      "why": "Practice and dispassion: Patañjali restrains the mind's turnings by abhyāsa and vairāgya; Kṛṣṇa answers Arjuna that the restless mind is held by abhyāsa and vairāgya, the same pair in the same order."
+    },
+    {
+      "basis": "editorial",
+      "kind": "textual",
+      "method": "curated-resonance",
+      "p": "RESONATES_WITH",
+      "props": {
+        "hubs": [
+          "canon:concept/yoga"
+        ],
+        "id": "res-001",
+        "kind": "doctrinal",
+        "relation": "doctrinal_resonance"
+      },
+      "prov": [
+        {
+          "locus": "ys:1.2",
+          "quote": "yogaścittavṛttinirodhaḥ"
+        },
+        {
+          "locus": "bg:6.20",
+          "quote": "niruddhaṃ yogasevayā"
+        }
+      ],
+      "s": "ys:1.2",
+      "status": "review",
+      "t": "bg:6.20",
+      "t_to": "bg:6.23",
+      "why": "Yoga as the stilling of the mind: Patañjali defines it as citta-vṛtti-nirodha; the Gītā's yogin rests where the mind, restrained (niruddham) by yoga, falls quiet, and calls that state the unyoking from sorrow (6.23)."
+    },
+    {
+      "basis": "editorial",
+      "kind": "textual",
+      "method": "curated-resonance",
+      "p": "RESONATES_WITH",
+      "props": {
+        "hubs": [
+          "canon:concept/yoga"
+        ],
+        "id": "res-002",
+        "kind": "doctrinal",
+        "relation": "doctrinal_resonance"
+      },
+      "prov": [
+        {
+          "locus": "ys:1.2",
+          "quote": "yogaścittavṛttinirodhaḥ"
+        },
+        {
+          "locus": "up:katha.2.3.11",
+          "quote": "sthirāmindriyadhāraṇām"
+        }
+      ],
+      "s": "ys:1.2",
+      "status": "review",
+      "t": "up:katha.2.3.10",
+      "t_to": "up:katha.2.3.11",
+      "why": "The Kaṭha's definition of yoga: when the five senses and the mind stand still and the intellect does not stir, 'that steady holding of the senses they call yoga', the stilling Patañjali names nirodha."
+    },
+    {
+      "basis": "editorial",
+      "kind": "textual",
+      "method": "curated-resonance",
+      "p": "RESONATES_WITH",
+      "props": {
+        "hubs": [
+          "canon:concept/ishvara"
+        ],
+        "id": "res-004",
+        "kind": "doctrinal",
+        "relation": "doctrinal_resonance"
+      },
+      "prov": [
+        {
+          "locus": "ys:1.27",
+          "quote": "vācakaḥ praṇavaḥ"
+        },
+        {
+          "locus": "bg:8.13",
+          "quote": "omityekākṣaraṃ"
+        }
+      ],
+      "s": "ys:1.23",
+      "s_to": "ys:1.28",
+      "status": "review",
+      "t": "bg:8.13",
+      "why": "Surrender to Īśvara, whose expression is the praṇava, repeated with meditation on its meaning (1.23–28); the Gītā's yogin departs uttering Om, the one-syllabled Brahman, while remembering the Lord."
+    },
+    {
+      "basis": "editorial",
+      "kind": "textual",
+      "method": "curated-resonance",
+      "p": "RESONATES_WITH",
+      "props": {
+        "hubs": [
+          "canon:concept/ishvara"
+        ],
+        "id": "res-005",
+        "kind": "doctrinal",
+        "relation": "doctrinal_resonance"
+      },
+      "prov": [
+        {
+          "locus": "ys:1.27",
+          "quote": "vācakaḥ praṇavaḥ"
+        },
+        {
+          "locus": "up:mandukya.1",
+          "quote": "oṃ ityetadakṣaramidaṃ sarvaṃ"
+        }
+      ],
+      "s": "ys:1.27",
+      "status": "review",
+      "t": "up:mandukya.1",
+      "why": "The praṇava as the word for Īśvara; the Māṇḍūkya opens: the syllable Om is all this, past, present and future."
+    },
+    {
+      "basis": "editorial",
+      "kind": "textual",
+      "method": "curated-resonance",
+      "p": "RESONATES_WITH",
+      "props": {
+        "id": "res-006",
+        "kind": "doctrinal",
+        "relation": "doctrinal_resonance"
+      },
+      "prov": [
+        {
+          "locus": "ys:1.33",
+          "quote": "maitrīkaruṇāmuditopekṣaṇāṃsukhaduḥkhapuṇyāpuṇyaviṣayāṇāṃ"
+        },
+        {
+          "locus": "bg:12.13",
+          "quote": "maitraḥ karuṇa eva ca"
+        }
+      ],
+      "s": "ys:1.33",
+      "status": "review",
+      "t": "bg:12.13",
+      "why": "Friendliness and compassion as the mind's clarifying dispositions; the devotee dear to Kṛṣṇa is without hatred, friendly and compassionate (maitraḥ karuṇa eva ca)."
+    },
+    {
+      "basis": "editorial",
+      "kind": "textual",
+      "method": "curated-resonance",
+      "p": "RESONATES_WITH",
+      "props": {
+        "hubs": [
+          "canon:concept/tapas"
+        ],
+        "id": "res-007",
+        "kind": "doctrinal",
+        "relation": "doctrinal_resonance"
+      },
+      "prov": [
+        {
+          "locus": "ys:2.1",
+          "quote": "tapaḥsvādhyāyeśvarapraṇidhānāni"
+        },
+        {
+          "locus": "bg:17.15",
+          "quote": "svādhyāyābhyasanaṃ"
+        }
+      ],
+      "s": "ys:2.1",
+      "status": "review",
+      "t": "bg:17.14",
+      "t_to": "bg:17.16",
+      "why": "Kriyā-yoga is austerity, self-study and surrender to Īśvara; the Gītā's threefold tapas of body, speech and mind counts svādhyāya among the austerities of speech (17.15)."
+    },
+    {
+      "basis": "editorial",
+      "kind": "textual",
+      "method": "curated-resonance",
+      "p": "RESONATES_WITH",
+      "props": {
+        "hubs": [
+          "canon:concept/prakriti",
+          "canon:concept/purusha"
+        ],
+        "id": "res-010",
+        "kind": "doctrinal",
+        "relation": "doctrinal_resonance"
+      },
+      "prov": [
+        {
+          "locus": "ys:2.17",
+          "quote": "draṣṭṛdṛśyayoḥ saṃyogo"
+        },
+        {
+          "locus": "bg:13.27",
+          "quote": "kṣetrakṣetrajñasaṃyogāttadviddhi"
+        }
+      ],
+      "s": "ys:2.17",
+      "status": "review",
+      "t": "bg:13.27",
+      "why": "The conjunction of the seer and the seen is the cause of what is to be avoided; whatever is born, the Gītā says, arises from the union of the field and the knower of the field."
+    },
+    {
+      "basis": "editorial",
+      "kind": "textual",
+      "method": "curated-resonance",
+      "p": "RESONATES_WITH",
+      "props": {
+        "hubs": [
+          "canon:concept/purusha"
+        ],
+        "id": "res-012",
+        "kind": "doctrinal",
+        "relation": "doctrinal_resonance"
+      },
+      "prov": [
+        {
+          "locus": "ys:2.20",
+          "quote": "draṣṭā dṛśimātraḥ"
+        },
+        {
+          "locus": "ag:1.7",
+          "quote": "eko draṣṭāsi"
+        }
+      ],
+      "s": "ys:2.20",
+      "status": "review",
+      "t": "ag:1.7",
+      "why": "The seer as pure seeing; Aṣṭāvakra to Janaka: you are the one seer of all, ever free; your only bondage is seeing the seer as another."
+    },
+    {
+      "basis": "editorial",
+      "kind": "textual",
+      "method": "curated-resonance",
+      "p": "RESONATES_WITH",
+      "props": {
+        "hubs": [
+          "canon:concept/purusha"
+        ],
+        "id": "res-011",
+        "kind": "doctrinal",
+        "relation": "doctrinal_resonance"
+      },
+      "prov": [
+        {
+          "locus": "ys:2.20",
+          "quote": "draṣṭā dṛśimātraḥ"
+        },
+        {
+          "locus": "bg:13.23",
+          "quote": "upadraṣṭā’numantā"
+        }
+      ],
+      "s": "ys:2.20",
+      "status": "review",
+      "t": "bg:13.23",
+      "why": "The seer is seeing alone; the Gītā's highest Person in the body is the onlooker and consenter (upadraṣṭā, anumantā)."
+    },
+    {
+      "basis": "editorial",
+      "kind": "textual",
+      "method": "curated-resonance",
+      "p": "RESONATES_WITH",
+      "props": {
+        "hubs": [
+          "canon:concept/avidya"
+        ],
+        "id": "res-009",
+        "kind": "doctrinal",
+        "relation": "doctrinal_resonance"
+      },
+      "prov": [
+        {
+          "locus": "ys:2.3",
+          "quote": "avidyāsmitārāgadveṣābhiniveśāḥ"
+        },
+        {
+          "locus": "bg:3.34",
+          "quote": "rāgadveṣau"
+        }
+      ],
+      "s": "ys:2.3",
+      "status": "review",
+      "t": "bg:3.34",
+      "why": "Attraction and aversion (rāga, dveṣa) stand among the five afflictions; the Gītā: attraction and aversion lie in wait in every sense-object; do not come under their sway, for they are one's foes."
+    },
+    {
+      "basis": "editorial",
+      "kind": "textual",
+      "method": "curated-resonance",
+      "p": "RESONATES_WITH",
+      "props": {
+        "hubs": [
+          "canon:concept/ahimsa",
+          "canon:concept/satya"
+        ],
+        "id": "res-013",
+        "kind": "doctrinal",
+        "relation": "doctrinal_resonance"
+      },
+      "prov": [
+        {
+          "locus": "ys:2.30",
+          "quote": "ahiṃsāsatyāsteyabrahmacaryāparigrahā"
+        },
+        {
+          "locus": "bg:16.2",
+          "quote": "ahiṃsā satyamakrodhastyāgaḥ"
+        }
+      ],
+      "s": "ys:2.30",
+      "status": "review",
+      "t": "bg:16.2",
+      "why": "The yamas open with non-injury and truthfulness; so does the Gītā's list of the divine endowments."
+    },
+    {
+      "basis": "editorial",
+      "kind": "textual",
+      "method": "curated-resonance",
+      "p": "RESONATES_WITH",
+      "props": {
+        "hubs": [
+          "canon:concept/ahimsa",
+          "canon:concept/satya"
+        ],
+        "id": "res-014",
+        "kind": "doctrinal",
+        "relation": "doctrinal_resonance"
+      },
+      "prov": [
+        {
+          "locus": "ys:2.30",
+          "quote": "ahiṃsāsatyāsteyabrahmacaryāparigrahā"
+        },
+        {
+          "locus": "up:chandogya.3.17.4",
+          "quote": "ahiṃsā satyavacanam"
+        }
+      ],
+      "s": "ys:2.30",
+      "status": "review",
+      "t": "up:chandogya.3.17.4",
+      "why": "Non-injury and truth as the first restraints; the Chāndogya counts austerity, giving, uprightness, non-injury and truthful speech as the sacrificial fees of a life lived as sacrifice."
+    },
+    {
+      "basis": "editorial",
+      "kind": "textual",
+      "method": "curated-resonance",
+      "p": "RESONATES_WITH",
+      "props": {
+        "hubs": [
+          "canon:concept/yoga"
+        ],
+        "id": "res-015",
+        "kind": "doctrinal",
+        "relation": "doctrinal_resonance"
+      },
+      "prov": [
+        {
+          "locus": "ys:2.46",
+          "quote": "sthirasukhaṃ"
+        },
+        {
+          "locus": "bg:6.11",
+          "quote": "sthiramāsanamātmanaḥ"
+        }
+      ],
+      "s": "ys:2.46",
+      "status": "review",
+      "t": "bg:6.11",
+      "why": "Posture is steady and easeful; the Gītā's yogin sets a steady seat in a clean place, neither too high nor too low."
+    },
+    {
+      "basis": "editorial",
+      "kind": "textual",
+      "method": "curated-resonance",
+      "p": "RESONATES_WITH",
+      "props": {
+        "hubs": [
+          "canon:concept/prana",
+          "canon:concept/pranayama"
+        ],
+        "id": "res-016",
+        "kind": "doctrinal",
+        "relation": "doctrinal_resonance"
+      },
+      "prov": [
+        {
+          "locus": "ys:2.49",
+          "quote": "śvāsapraśvāsayorgativicchedaḥ"
+        },
+        {
+          "locus": "bg:4.29",
+          "quote": "apāne juhvati"
+        }
+      ],
+      "s": "ys:2.49",
+      "status": "review",
+      "t": "bg:4.29",
+      "why": "Prāṇāyāma is the arrest of the in- and out-breath; the Gītā's breath-sacrificers offer prāṇa into apāna and apāna into prāṇa, intent on prāṇāyāma."
+    },
+    {
+      "basis": "editorial",
+      "kind": "textual",
+      "method": "curated-resonance",
+      "p": "RESONATES_WITH",
+      "props": {
+        "hubs": [
+          "canon:concept/prana"
+        ],
+        "id": "res-018",
+        "kind": "doctrinal",
+        "relation": "doctrinal_resonance"
+      },
+      "prov": [
+        {
+          "locus": "ys:2.49",
+          "quote": "śvāsapraśvāsayorgativicchedaḥ"
+        },
+        {
+          "locus": "ks:vbt.24"
+        }
+      ],
+      "s": "ys:2.49",
+      "status": "review",
+      "t": "ks:vbt.24",
+      "why": "Breath held between in- and out-going; the Vijñāna Bhairava's first dhāraṇā fixes attention where prāṇa rises and apāna falls, at their two points of rest (prāṇa-samācāra in this pack's tagging of the verse)."
+    },
+    {
+      "basis": "editorial",
+      "kind": "textual",
+      "method": "curated-resonance",
+      "p": "RESONATES_WITH",
+      "props": {
+        "hubs": [
+          "canon:concept/prana",
+          "canon:concept/pranayama"
+        ],
+        "id": "res-017",
+        "kind": "doctrinal",
+        "relation": "doctrinal_resonance"
+      },
+      "prov": [
+        {
+          "locus": "ys:2.49",
+          "quote": "śvāsapraśvāsayorgativicchedaḥ"
+        },
+        {
+          "locus": "up:shvetashvatara.2.9",
+          "quote": "prāṇān prapīḍyeha"
+        }
+      ],
+      "s": "ys:2.49",
+      "status": "review",
+      "t": "up:shvetashvatara.2.8",
+      "t_to": "up:shvetashvatara.2.10",
+      "why": "The Śvetāśvatara's yoga: the body held erect with its three parts upright, the breath restrained, in a level, clean place free of gravel and fire: prāṇāyāma and āsana before Patañjali named them."
+    },
+    {
+      "basis": "editorial",
+      "kind": "textual",
+      "method": "curated-resonance",
+      "p": "RESONATES_WITH",
+      "props": {
+        "hubs": [
+          "canon:concept/avidya"
+        ],
+        "id": "res-008",
+        "kind": "doctrinal",
+        "relation": "doctrinal_resonance"
+      },
+      "prov": [
+        {
+          "locus": "ys:2.5",
+          "quote": "anityāśuciduḥkhānātmasu"
+        },
+        {
+          "locus": "up:katha.1.2.5",
+          "quote": "avidyāyāmantare"
+        }
+      ],
+      "s": "ys:2.5",
+      "status": "review",
+      "t": "up:katha.1.2.5",
+      "why": "Avidyā is taking the transient, impure, painful and non-self for the eternal, pure, joyful Self; the Kaṭha's fools, dwelling in the midst of avidyā and thinking themselves wise, wander like the blind led by the blind."
+    },
+    {
+      "basis": "editorial",
+      "kind": "textual",
+      "method": "curated-resonance",
+      "p": "RESONATES_WITH",
+      "props": {
+        "hubs": [
+          "canon:concept/manas"
+        ],
+        "id": "res-019",
+        "kind": "doctrinal",
+        "relation": "doctrinal_resonance"
+      },
+      "prov": [
+        {
+          "locus": "ys:2.54",
+          "quote": "ivendriyāṇāṃpratyāhāraḥ"
+        },
+        {
+          "locus": "bg:2.58",
+          "quote": "kūrmo’ṅgānīva"
+        }
+      ],
+      "s": "ys:2.54",
+      "status": "review",
+      "t": "bg:2.58",
+      "why": "Pratyāhāra, the senses withdrawn from their objects; the Gītā's steady sage draws in the senses as a tortoise draws in its limbs."
+    },
+    {
+      "basis": "editorial",
+      "kind": "textual",
+      "method": "curated-resonance",
+      "p": "RESONATES_WITH",
+      "props": {
+        "hubs": [
+          "canon:concept/manas"
+        ],
+        "id": "res-020",
+        "kind": "doctrinal",
+        "relation": "doctrinal_resonance"
+      },
+      "prov": [
+        {
+          "locus": "ys:2.54",
+          "quote": "ivendriyāṇāṃpratyāhāraḥ"
+        },
+        {
+          "locus": "up:katha.2.1.1",
+          "quote": "parāñci khāni"
+        }
+      ],
+      "s": "ys:2.54",
+      "status": "review",
+      "t": "up:katha.2.1.1",
+      "why": "The senses withdrawn; the Kaṭha: the Self-born pierced the senses outward, so one looks out, not within; a wise one, seeking immortality, turned the gaze inward and saw the inner Self."
+    },
+    {
+      "basis": "editorial",
+      "kind": "textual",
+      "method": "curated-resonance",
+      "p": "RESONATES_WITH",
+      "props": {
+        "hubs": [
+          "canon:concept/dhyana"
+        ],
+        "id": "res-021",
+        "kind": "doctrinal",
+        "relation": "doctrinal_resonance"
+      },
+      "prov": [
+        {
+          "locus": "ys:3.2",
+          "quote": "pratyayaikatānatā"
+        },
+        {
+          "locus": "bg:6.19",
+          "quote": "yathā dīpo nivātastho"
+        }
+      ],
+      "s": "ys:3.2",
+      "status": "review",
+      "t": "bg:6.19",
+      "why": "Dhyāna is the unbroken extension of one cognition; the Gītā's restrained mind is like a lamp in a windless place that does not flicker."
+    },
+    {
+      "basis": "editorial",
+      "kind": "textual",
+      "method": "curated-resonance",
+      "p": "RESONATES_WITH",
+      "props": {
+        "hubs": [
+          "canon:concept/samadhi"
+        ],
+        "id": "res-022",
+        "kind": "doctrinal",
+        "relation": "doctrinal_resonance"
+      },
+      "prov": [
+        {
+          "locus": "ys:3.3",
+          "quote": "svarūpaśūnyaṃ iva samādhiḥ"
+        },
+        {
+          "locus": "bg:2.53",
+          "quote": "samādhāvacalā"
+        }
+      ],
+      "s": "ys:3.3",
+      "status": "review",
+      "t": "bg:2.53",
+      "t_to": "bg:2.54",
+      "why": "Samādhi, the object alone shining as if empty of its own form; the Gītā's intellect stands unmoving in samādhi, and Arjuna asks the mark of one so established (samādhistha, 2.54)."
+    },
+    {
       "basis": "text",
       "kind": "textual",
       "method": "name-density",

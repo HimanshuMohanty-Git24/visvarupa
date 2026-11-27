@@ -4,7 +4,8 @@ import {
   entityTable, frameAt, loadBooks, loadGloss, loadHubs, loadProv, loadText, packOfId, packOfLocus, packs, unitOf,
 } from "../lib/data";
 import { humanPred, kindGlyph, kindVar, layerOf, packColor } from "../lib/format";
-import { navigate } from "../lib/router";
+import { conceptRoute, multiText } from "../lib/concepts";
+import { href, navigate } from "../lib/router";
 import { readRoute } from "../lib/data";
 import { useUI, type DrawerState } from "../lib/store";
 import type { FrameRow, GlossSection, Hub, PackIndexEntry, Passage, ProvRecord } from "../lib/types";
@@ -218,11 +219,13 @@ function LocusPanel({ locus }: { locus: string }) {
 }
 
 function HubPanel({ id }: { id: string }) {
+  const { closeDrawer } = useUI();
   const [hub, setHub] = useState<Hub | null>(null);
+  const [hubs, setHubs] = useState<Hub[]>([]);
   const [all, setAll] = useState<PackIndexEntry[]>([]);
   const [labels, setLabels] = useState<Record<string, string>>({});
   useEffect(() => {
-    loadHubs().then((hs) => setHub(hs.find((h) => h.id === id) ?? null));
+    loadHubs().then((hs) => { setHubs(hs); setHub(hs.find((h) => h.id === id) ?? null); });
     packs().then(setAll);
   }, [id]);
   useEffect(() => {
@@ -256,6 +259,11 @@ function HubPanel({ id }: { id: string }) {
         })}
       </div>
       {hub.members[0]?.why ? <p className="small muted" style={{ margin: 0 }}>{hub.members[0].why}</p> : null}
+      {multiText(hub) ? (
+        <a className="btn gilt" style={{ alignSelf: "flex-start" }} href={href(conceptRoute(hub.id, hubs))} onClick={closeDrawer}>
+          View Concept Evolution →
+        </a>
+      ) : null}
     </>
   );
 }

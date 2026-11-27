@@ -11,7 +11,8 @@ the browser can all load in one fetch:
                (identity verified · homonym · split: "the Vedic Sītā is the Furrow …")
   verses[]     the verses the path graph stands on (textual-bridge endpoints)
   adj[]        weighted, verse-cited adjacency for shortest paths: [a, b, predIdx, cost, locus, flags]
-               nodes 0…E-1 entities · E…E+H-1 hubs · E+H… verses; flags 1 = review, 2 = cross-text
+               nodes 0…E-1 entities · E…E+H-1 hubs · E+H… verses; flags 1 = review, 2 = cross-text,
+               4 = causal layer, 8 = structural layer, 16 = doctrinal / semantic layer
   textual[]    every textual bridge (parallels, quotations, containment, retellings, doctrinal links)
   chains[]     every Karma Chain: steps (label, kind, locus, entity) and hops (predicate, causal, locus, status)
   episodes[]   named spine sections (upaparvans, kāṇḍa episodes, embedded texts)
@@ -22,6 +23,7 @@ byte-identical, and it is gzip-budgeted like every other compiled file.
 
 from __future__ import annotations
 
+import re
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -29,7 +31,7 @@ import orjson
 
 from .compile import _GROUP_WEIGHT
 from .ids import is_locus
-from .translit import match_key
+from .translit import dev_to_iast, match_key
 from .util import dumps, gz_size
 
 API_INDEX_BUDGET = 600_000  # gzip bytes
@@ -39,26 +41,45 @@ ADJ_PER_NODE = 10  # strongest verse-cited ties kept per entity for path finding
 VERSE_ENTS = 3  # entities attached to each parallel verse (highest-ranked first)
 COCITE_MAX = 12  # a verse naming more entities than this is a list, not a tie
 AKA_MAX = 8  # alias search keys per entity
+_DEVA = re.compile(r"[\u0900-\u097F]")
 # path costs in tenths: cost = round(60 / strength); review ×1.5; hubs and parallels are cheap identities
 HUB_COST = {("SAME_AS", "approved"): 10, ("SAME_AS", "auto"): 15, ("INSTANCE_OF", "approved"): 12,
             ("INSTANCE_OF", "auto"): 18}
 HUB_COST_REVIEW = 30
 MENTION_COST = 30
-PARALLEL_COST = {"PARALLEL": 10, "QUOTES": 10}
-F_REVIEW, F_CROSS = 1, 2
+PARALLEL_COST = {"PARALLEL": 10, "QUOTES": 10, "RESONATES_WITH": 18}  # verse ↔ verse (a resonance is a reading)
+F_REVIEW, F_CROSS, F_CAUSAL, F_STRUCTURAL, F_DOCTRINAL = 1, 2, 4, 8, 16
+LAYER_FLAG = {"causal": F_CAUSAL, "structural": F_STRUCTURAL, "co-cited": F_STRUCTURAL}  # anything else: doctrinal
 
 
 def _cost(strength: float) -> int:
     return max(10, min(240, round(60 / max(strength, 0.25))))
 
 
+def _path_pair(lk: dict) -> bool:
+    """a verse ↔ verse bridge the path graph walks: single-verse parallels / quotations, and doctrinal resonances
+    (which may name a range; the path stands on its first verse)"""
+    if lk.get("kind") == "hub" or lk.get("p") not in PARALLEL_COST:
+        return False
+    if not (is_locus(lk.get("s", "")) and is_locus(lk.get("t", ""))):
+        return False
+    return lk["p"] == "RESONATES_WITH" or (not lk.get("s_to") and not lk.get("t_to"))
+
+
 def textual_loci(links: list[dict]) -> set[str]:
-    """Single-verse endpoints of verse↔verse textual bridges: the verses the path graph needs entities for."""
-    out: set[str] = set()
-    for lk in links:
-        if lk.get("kind") != "hub" and lk.get("p") in PARALLEL_COST and not lk.get("s_to") and not lk.get("t_to"):
-            out.update(x for x in (lk["s"], lk["t"]) if is_locus(x))
-    return out
+    """Verse endpoints of every textual bridge: the verses the path graph needs entities for."""
+    return {x for lk in links if lk.get("kind") != "hub" for x in (lk.get("s", ""), lk.get("t", "")) if is_locus(x)}
+
+
+# other textual links walk the path graph too (Trika concept → Gītā verse, a commentary → its text, Rāmopākhyāna …);
+# each hop stands on its verse endpoint, else on the link's own provenance locus
+TEXTUAL_COST = {"RELATED_TO": 22, "COMMENTS_ON": 30, "CONTAINS_TEXT": 12, "RETELLS": 16, "QUOTES": 12, "CITES": 16,
+                "DERIVED_FROM": 16, "PARALLEL": 12}
+TEXTUAL_DOCTRINAL = {"RELATED_TO", "COMMENTS_ON"}
+
+
+def _layer_flag(e) -> int:
+    return LAYER_FLAG.get(e.props.get("layer") or "semantic", F_DOCTRINAL)
 
 
 def collect_pack(pack, files: dict[str, bytes], need_loci: set[str]) -> dict:
@@ -98,7 +119,7 @@ def collect_pack(pack, files: dict[str, bytes], need_loci: set[str]) -> dict:
         if e.s in idx and e.t in idx and e.s != e.t and loc:
             w = _GROUP_WEIGHT.get(preds.get(e.p, {}).get("group", ""), 1.0) * (1.0 if trusted else 0.5)
             key = (e.s, e.t) if e.s < e.t else (e.t, e.s)
-            cand = (w, e.p, e.s, e.t, loc, trusted)
+            cand = (w, e.p, e.s, e.t, loc, trusted, _layer_flag(e))
             cur = best.get(key)
             if cur is None or (cand[0], cand[5], cur[1], cur[4]) > (cur[0], cur[5], cand[1], cand[4]):
                 best[key] = cand
@@ -109,7 +130,7 @@ def collect_pack(pack, files: dict[str, bytes], need_loci: set[str]) -> dict:
             if is_locus(a) and b in idx:
                 by_locus[a].add(b)
                 if a in need_loci:
-                    at_verse[a].setdefault(b, (e.p, a == e.s))
+                    at_verse[a].setdefault(b, (e.p, a == e.s, _layer_flag(e)))
     # co-citation (two entities linked to the same verse) ties entities the text names together but no direct edge
     # joins – the Vedic seer and deity of one sūkta. A tie counts the verses; its locus is the first of them.
     co: dict[tuple[str, str], list] = {}
@@ -122,7 +143,7 @@ def collect_pack(pack, files: dict[str, bytes], need_loci: set[str]) -> dict:
                         rec = co.setdefault((a, b), [0, loc])
                         rec[0] += 1
     for key, (n, loc) in co.items():
-        best[key] = (0.25 * min(n, 8), "CO_CITED", key[0], key[1], loc, True)
+        best[key] = (0.25 * min(n, 8), "CO_CITED", key[0], key[1], loc, True, F_STRUCTURAL)
     nb: dict[str, list] = defaultdict(list)
     for key, c in best.items():
         nb[key[0]].append((-c[0], key))
@@ -133,16 +154,17 @@ def collect_pack(pack, files: dict[str, bytes], need_loci: set[str]) -> dict:
         keep.update(k for _, k in lst[:ADJ_PER_NODE])
     adj = []
     for key in sorted(keep):
-        w, p, s, t, loc, trusted = best[key]
-        adj.append([idx[s], idx[t], p, _cost(w), loc, 0 if trusted else F_REVIEW])  # review: half strength
+        w, p, s, t, loc, trusted, lay = best[key]
+        adj.append([idx[s], idx[t], p, _cost(w), loc, lay | (0 if trusted else F_REVIEW)])  # review: half strength
     verse_ents = {loc: sorted(m.items(), key=lambda kv: idx[kv[0]])[:VERSE_ENTS] for loc, m in at_verse.items()}
 
     m = pack.manifest
     man = orjson.loads(files["manifest.json"])
     books = orjson.loads(files["books.json"]) if "books.json" in files else {}
     chains = orjson.loads(files["chains.json"]) if "chains.json" in files else None
+    dev = {nid: n.sa for nid, n in nodes.items() if n.sa and _DEVA.search(n.sa)}  # a node's own Devanāgarī name
     return {
-        "id": m.id, "slug": m.slug, "ents": ents, "ranks": ranks, "aka": aka_s, "adj": adj,
+        "id": m.id, "slug": m.slug, "ents": ents, "ranks": ranks, "aka": aka_s, "adj": adj, "dev": dev,
         "verse_ents": verse_ents, "sources": man.get("sources", []), "sections": books.get("sections", []),
         "chains": (chains or {}).get("chains", []),
     }
@@ -189,6 +211,13 @@ def build_api_index(index_rows: list[dict], api_packs: dict[str, dict], hubs_out
                   else "verified" if st and all(s == "approved" for s in st) else "auto")
         rec = {"id": h["id"], "label": h["label"], "kind": h["kind"], "origin": h["origin"], "status": status,
                "m": members, "packs": len({mm["pack"] for mm in h["members"]})}
+        # the hub's Devanāgarī: a form its member nodes carry (from the packs, never typed here) that spells the hub's
+        # own name back (Māyā = माया; not Śakti = शक्तितत्त्व or Śiva = रुद्र); the most common such form, else none
+        key = match_key(h["label"])
+        devs = Counter(d for mm in h["members"] for ap in api_packs.values()
+                       if (d := ap["dev"].get(mm["id"])) and match_key(dev_to_iast(d)) == key)
+        if devs:
+            rec["dev"] = min(devs.items(), key=lambda kv: (-kv[1], kv[0]))[0]
         if HUB_VERIFIED.get(h["id"]) or h.get("desc"):
             rec["note"] = HUB_VERIFIED.get(h["id"]) or h.get("desc")
         if h["id"] in HUB_HOMONYMS:
@@ -206,9 +235,10 @@ def build_api_index(index_rows: list[dict], api_packs: dict[str, dict], hubs_out
                          ap["aka"].get(e[0], "")])
 
     # ---- verses of the path graph: endpoints of single-verse parallels / quotations ----
-    vpairs = [t for t in textual if t["p"] in PARALLEL_COST and not t.get("s_to") and not t.get("t_to")
-              and is_locus(t["s"]) and is_locus(t["t"])]
-    verses = sorted({x for t in vpairs for x in (t["s"], t["t"])})
+    vpairs = [t for t in textual if _path_pair({**t, "kind": "textual"})]
+    others = [t for t in textual if not _path_pair({**t, "kind": "textual"})]
+    verses = sorted({x for t in vpairs for x in (t["s"], t["t"])}
+                    | {x for t in others for x in (t["s"], t["t"]) if is_locus(x)})
     n_hub = len(hubs)
     vix = {v: n_ent + n_hub + i for i, v in enumerate(verses)}
 
@@ -222,10 +252,10 @@ def build_api_index(index_rows: list[dict], api_packs: dict[str, dict], hubs_out
             adj.append([off + a, off + b, p, cost, loc, fl])
         for loc, lst in sorted(ap["verse_ents"].items()):
             if loc in vix:
-                for eid, (p, verse_first) in lst:
+                for eid, (p, verse_first, lay) in lst:
                     pred_set.add(p)
                     a, b = (vix[loc], gidx[eid]) if verse_first else (gidx[eid], vix[loc])  # the edge's own direction
-                    adj.append([a, b, p, MENTION_COST, loc, 0])
+                    adj.append([a, b, p, MENTION_COST, loc, lay])
     for h in hubs_out:
         hi = n_ent + hub_ix[h["id"]]
         for mm in h["members"]:
@@ -233,23 +263,41 @@ def build_api_index(index_rows: list[dict], api_packs: dict[str, dict], hubs_out
             if g is None:
                 continue
             st = mm.get("status", "auto")
-            p = "SAME_AS" if h["kind"] in ("person", "place") else "INSTANCE_OF"
+            p = mm.get("p") or ("SAME_AS" if h["kind"] in ("person", "place") else "INSTANCE_OF")
             pred_set.add(p)
             cost = HUB_COST_REVIEW if st == "review" or h["id"] in HUB_HOMONYMS else HUB_COST.get((p, st), 15)
             adj.append([g, hi, p, cost, mm.get("locus") or "", F_CROSS | (F_REVIEW if cost == HUB_COST_REVIEW else 0)])
     for t in vpairs:
         pred_set.add(t["p"])
         adj.append([vix[t["s"]], vix[t["t"]], t["p"], PARALLEL_COST[t["p"]], t["s"],
-                    F_CROSS | (F_REVIEW if t.get("status") == "review" else 0)])
+                    F_CROSS | (F_DOCTRINAL if t["p"] == "RESONATES_WITH" else 0)
+                    | (F_REVIEW if t.get("status") == "review" else 0)])
+    for t in others:
+        ends = [gidx[x] if x in gidx else n_ent + hub_ix[x] if x in hub_ix else vix.get(x) for x in (t["s"], t["t"])]
+        loc = next((x for x in (t["s"], t["t"]) if is_locus(x)), None) or t.get("prov_locus")
+        if None in ends or not loc or ends[0] == ends[1]:
+            continue  # a hop must stand on a verse
+        pred_set.add(t["p"])
+        adj.append([ends[0], ends[1], t["p"], TEXTUAL_COST.get(t["p"], 24), loc,
+                    F_CROSS | (F_DOCTRINAL if t["p"] in TEXTUAL_DOCTRINAL else 0)
+                    | (F_REVIEW if t.get("status") == "review" else 0)])
     pred_set.update(t["p"] for t in textual)
     preds = sorted(pred_set)
     pix = {p: i for i, p in enumerate(preds)}
     adj = sorted([[a, b, pix[p], c, loc, fl] for a, b, p, c, loc, fl in adj], key=lambda x: (x[0], x[1], x[2]))
 
     # ---- textual bridges, chains, episodes ----
-    tex = sorted([[t["s"], t["t"], pix[t["p"]], t.get("s_to"), t.get("t_to"), t.get("status"),
-                   (t.get("props") or {}).get("kind"), t.get("why"), t.get("quote"), t.get("cite")] for t in textual],
-                 key=lambda x: (x[0], x[1], x[2]))
+    hub_ids = {h["id"] for h in hubs}
+
+    def trow(t: dict) -> list:
+        pr = t.get("props") or {}
+        tags = [h for h in pr.get("hubs", []) if h in hub_ids] or None
+        # a resonance carries both verses' words (locus: quote | …); other bridges their one quotation
+        quote = " | ".join(f"{k}: {v}" for k, v in sorted(t["quotes"].items())) if t.get("quotes") else t.get("quote")
+        return [t["s"], t["t"], pix[t["p"]], t.get("s_to"), t.get("t_to"), t.get("status"),
+                pr.get("relation") or pr.get("kind"), t.get("why"), quote, t.get("cite"), tags]
+
+    tex = sorted([trow(t) for t in textual], key=lambda x: (x[0], x[1], x[2]))
     chains = []
     episodes = []
     for pi, r in enumerate(rows):
@@ -275,7 +323,9 @@ def build_api_index(index_rows: list[dict], api_packs: dict[str, dict], hubs_out
     totals = {"texts": len(packs), "verses": counts["spine_verses"], "cited_verses": counts["cited_verses"],
               "entities": counts["entities"], "connections": counts["edges"], "karma_chains": counts["karma_chains"],
               "hubs": len(hubs), "multi_text_hubs": sum(1 for h in hubs if h["packs"] >= 2),
-              "textual_links": len(textual), "hub_links": bsum.get("hub_links", 0)}
+              "textual_links": len(textual), "hub_links": bsum.get("hub_links", 0),
+              "parallels": sum(1 for t in textual if t["p"] == "PARALLEL"),
+              "resonances": sum(1 for t in textual if t["p"] == "RESONATES_WITH")}
     return {
         "contract": "visvarupa.api-index/1", "site": SITE_URL, "mcp": SITE_URL + MCP_PATH,
         "licence": {"data": "CC BY 4.0", "code": "MIT"}, "repo": repo, "totals": totals, "packs": packs, "kinds": kinds,
@@ -285,7 +335,7 @@ def build_api_index(index_rows: list[dict], api_packs: dict[str, dict], hubs_out
         "adj_cols": ["a", "b", "pred", "cost", "locus", "flags"], "adj": adj,
         "node_ranges": {"entities": [0, n_ent], "hubs": [n_ent, n_ent + n_hub],
                         "verses": [n_ent + n_hub, n_ent + n_hub + len(verses)]},
-        "textual_cols": ["s", "t", "pred", "s_to", "t_to", "status", "kind", "why", "quote", "cite"],
+        "textual_cols": ["s", "t", "pred", "s_to", "t_to", "status", "kind", "why", "quote", "cite", "hubs"],
         "textual": tex, "chains": chains,
         "episode_cols": ["pack", "name", "kind", "from", "to"], "episodes": episodes,
     }
@@ -320,7 +370,9 @@ def render_llms_txt(api: dict) -> str:
         (f"> An open-source, federated knowledge graph of {t['texts']} classical Indian Sacred Texts: "
          f"{f(t['verses'])} verses, {f(t['entities'])} entities and {f(t['connections'])} connections, every one "
          f"citing the Sanskrit verse it stands on. {f(t['multi_text_hubs'])} hubs join figures and concepts across "
-         f"texts; {f(t['karma_chains'])} karma chains trace curses, boons and vows hop by hop."),
+         f"texts; {f(t.get('parallels', 0))} verbatim verse parallels and {f(t.get('resonances', 0))} curated "
+         f"doctrinal resonances join their verses; {f(t['karma_chains'])} karma chains trace curses, boons and vows "
+         "hop by hop."),
         "",
         ("Viśvarūpa is a reference, not a commentary: every edge carries a verse locus (`corpus:path`, e.g. "
          "`bg:2.47`, `mbh:6.24.47`, `vr:2.64.53`, `up:katha.1.2.19`, `rv:1.164.20`), Sanskrit is never retyped, and "
@@ -364,6 +416,8 @@ def render_llms_txt(api: dict) -> str:
         "",
         "## Optional",
         "",
+        f"- [Sūtra Path]({site}/paths): the verse-cited thread between any two figures, places or concepts",
+        f"- [Concept Evolution]({site}/concepts/maya): one concept across every Sacred Text that attests it",
         f"- [3D Cosmos]({site}/cosmos): every entity of every text in one sky",
         f"- [Open Renaissance]({site}/renaissance): coverage, contribution and the MCP connector",
         f"- [About]({site}/about): the maker's colophon",

@@ -27,6 +27,9 @@ const EDGE_A = 0.26, EDGE_A_KIND = 0.18, EDGE_LIT = 0.95;
 const EDGE_DIM = 0.08; // a selection: unrelated edges keep ≈ 8 % of their light
 const ARC_A = 0.2, ARC_LIT = 1, ARC_DIM = 0.03;
 const ARC_SEG = 20, PACK_SEG = 84;
+const PATH_SEG = 40; // a Sūtra Path thread: segments per hop
+const PATH_DIM = 0.1; // a Sūtra Path flown in 3D: everything off the path keeps ≈ 10 % of its light
+const PATH_FLY_MS = 2600;
 const FLY_MS = 1150, GALAXY_MS = 1750, ENTRY_MS = 2600, HOVER_MS = 40;
 const MAX_NB = 18, MAX_HOVER_NB = 8;
 const AUTO_SPEED = 0.42; // ≈ 140 s per orbit
@@ -121,6 +124,9 @@ interface Lab {
   lx: number; ly: number;
   dimShown: boolean;
 }
+
+/** some data labels are lowercase ("dharma", "aṣṭāvakra"): capitalise for the path's display labels */
+const capFirst = (s: string) => (s ? s[0].toLocaleUpperCase() + s.slice(1) : s);
 
 export function createScene(o: SceneOptions): SceneApi {
   const m = o.model;
@@ -373,6 +379,33 @@ export function createScene(o: SceneOptions): SceneApi {
     }
   }
 
+  // doctrinal resonances (curated verse ↔ verse readings, pack_arcs col 3): their own higher, softly glowing arc
+  // per galaxy pair, three close strands so the light has body
+  const RES = u.pack_arcs.map((a, qi) => ({ qi, n: a[3] ?? 0 })).filter((r) => r.n > 0);
+  const maxRes = Math.max(1, ...RES.map((r) => r.n));
+  const RES_STR = 3;
+  const rarcs = mkLines(Math.max(1, RES.length * PACK_SEG * RES_STR), false, true);
+  rarcs.g.setDrawRange(0, RES.length * PACK_SEG * RES_STR * 2);
+  {
+    let w = 0;
+    for (const r of RES) {
+      const [pa, pb] = u.pack_arcs[r.qi];
+      const A0 = m.packs[pa].center, B0 = m.packs[pb].center;
+      const d = Math.hypot(B0[0] - A0[0], B0[1] - A0[1], B0[2] - A0[2]);
+      const cx = (A0[0] + B0[0]) / 2, cy = (A0[1] + B0[1]) / 2 + d * 0.64, cz = (A0[2] + B0[2]) / 2;
+      for (let st = 0; st < RES_STR; st++) {
+        const off = (st - 1) * 4 * U;
+        for (let sg = 0; sg < PACK_SEG; sg++) {
+          for (const t of [sg / PACK_SEG, (sg + 1) / PACK_SEG]) {
+            rarcs.p[w++] = bez(A0[0], cx, B0[0], t);
+            rarcs.p[w++] = bez(A0[1], cy, B0[1], t) + Math.sin(Math.PI * t) * off;
+            rarcs.p[w++] = bez(A0[2], cz, B0[2], t);
+          }
+        }
+      }
+    }
+  }
+
   // ── star-dust (seeded, far behind everything) ─────────────────────────────────────────────────────
   const DUST = 2800;
   const dg = new BufferGeometry();
@@ -400,7 +433,89 @@ export function createScene(o: SceneOptions): SceneApi {
   dust.frustumCulled = false;
   dust.renderOrder = -3;
 
-  scene.add(dust, solid.l, dash.l, parcs.l, arcs.l, stars.pts, coronas.pts, hubStars.pts);
+  scene.add(dust, solid.l, dash.l, parcs.l, rarcs.l, arcs.l, stars.pts, coronas.pts, hubStars.pts);
+
+  // ── a Sūtra Path flown in 3D (setPath): its stars and hubs lit, a gold thread drawn on hop by hop ──────
+  let path: Pick[] = [];
+  const pathNode = new Uint8Array(N);
+  const pathHub = new Uint8Array(H);
+  let thread: ReturnType<typeof mkLines> | null = null;
+  let threadU: Float32Array = new Float32Array(0); // path parameter 0…1 of every thread vertex
+  let threadBase: Float32Array = new Float32Array(0); // a vertex's light at rest (centre strand brightest)
+  let pathT0 = 0, pathDur = 1, pathProg = 1;
+  const posOf = (q: Pick): [number, number, number] => {
+    const src = q.type === "node" ? m.pos : hubPos;
+    return [src[q.index * 3], src[q.index * 3 + 1], src[q.index * 3 + 2]];
+  };
+  function buildThread() {
+    if (thread) {
+      scene.remove(thread.l);
+      thread.g.dispose();
+      (thread.l.material as Material).dispose();
+      thread = null;
+    }
+    if (path.length < 2) return;
+    const hops = path.length - 1, STR = 3;
+    thread = mkLines(hops * PATH_SEG * STR, false, true);
+    threadU = new Float32Array(hops * PATH_SEG * STR * 2);
+    threadBase = new Float32Array(hops * PATH_SEG * STR * 2);
+    let w = 0, v = 0;
+    for (let st = 0; st < STR; st++) {
+      const off = (st - 1) * 2.6 * U;
+      for (let k = 0; k < hops; k++) {
+        const [ax, ay, az] = posOf(path[k]);
+        const [bx, by, bz] = posOf(path[k + 1]);
+        const d = Math.hypot(bx - ax, by - ay, bz - az);
+        const cx = (ax + bx) / 2, cy = (ay + by) / 2 + d * 0.3, cz = (az + bz) / 2;
+        for (let sg = 0; sg < PATH_SEG; sg++) {
+          for (const t of [sg / PATH_SEG, (sg + 1) / PATH_SEG]) {
+            thread.p[w++] = bez(ax, cx, bx, t);
+            thread.p[w++] = bez(ay, cy, by, t) + Math.sin(Math.PI * t) * off;
+            thread.p[w++] = bez(az, cz, bz, t);
+            threadU[v] = (k + t) / hops;
+            threadBase[v++] = st === 1 ? 1 : 0.34;
+          }
+        }
+      }
+    }
+    thread.l.renderOrder = 6;
+    scene.add(thread.l);
+  }
+  function paintThread() {
+    if (!thread) return;
+    mixL(GILT2, IVORY, 0.35);
+    const c = thread.c;
+    for (let v2 = 0; v2 < threadU.length; v2++) {
+      const ahead = pathProg - threadU[v2];
+      // drawn so far; the leading edge burns brighter as the thread is spun out
+      const a = ahead < 0 ? 0 : threadBase[v2] * (pathProg < 1 && ahead < 0.05 ? 1.6 : 1) * 0.95;
+      c[v2 * 4] = tmpC[0];
+      c[v2 * 4 + 1] = tmpC[1];
+      c[v2 * 4 + 2] = tmpC[2];
+      c[v2 * 4 + 3] = a;
+    }
+    thread.g.attributes.color.needsUpdate = true;
+  }
+  /** framing of the whole route: its centroid, its spread, the camera swung round it for a sweeping arrival */
+  function framePath() {
+    let cx = 0, cy = 0, cz = 0;
+    for (const q of path) {
+      const [x, y, z] = posOf(q);
+      cx += x; cy += y; cz += z;
+    }
+    cx /= path.length; cy /= path.length; cz /= path.length;
+    let R = 160 * U;
+    for (const q of path) {
+      const [x, y, z] = posOf(q);
+      const r = q.type === "node" ? coreR(q.index) : hubCoreR(q.index);
+      R = Math.max(R, Math.hypot(x - cx, y - cy, z - cz) + r * 6);
+    }
+    fT.set(cx, cy, cz);
+    fD.copy(camera.position).sub(controls.target).normalize().applyAxisAngle(camera.up, o.reducedMotion ? 0 : 0.7);
+    fD.y = Math.max(fD.y, 0.32);
+    fD.normalize();
+    fR = fitDist(R) * 1.12;
+  }
 
   // ── selection / hover reticles (billboarded hairline rings, drawn on top) ─────────────────────────
   const ringGeo = new RingGeometry(1, 1.06, 72);
@@ -577,6 +692,62 @@ export function createScene(o: SceneOptions): SceneApi {
       }
     }
     parcs.g.attributes.color.needsUpdate = true;
+    // doctrinal resonance ribbons
+    mixL(GILT2, IVORY, 0.5);
+    {
+      let v = 0;
+      for (const r of RES) {
+        const [pa, pb] = u.pack_arcs[r.qi];
+        let alpha = view.bridges ? 0.24 + 0.4 * (Math.log1p(r.n) / Math.log1p(maxRes)) : 0;
+        if (iso !== null && pa !== iso && pb !== iso) alpha *= 0.12;
+        if (hasSel) alpha *= 0.3;
+        for (let st = 0; st < RES_STR; st++) {
+          const sa = st === 1 ? 1 : 0.4;
+          for (let w2 = 0; w2 < PACK_SEG * 2; w2++, v++) {
+            const t = w2 / (PACK_SEG * 2);
+            rarcs.c[v * 4] = tmpC[0];
+            rarcs.c[v * 4 + 1] = tmpC[1];
+            rarcs.c[v * 4 + 2] = tmpC[2];
+            rarcs.c[v * 4 + 3] = alpha * sa * Math.pow(Math.sin(Math.PI * t), 0.8);
+          }
+        }
+      }
+    }
+    rarcs.g.attributes.color.needsUpdate = true;
+    if (path.length) dimForPath();
+  }
+
+  /** a Sūtra Path is shown: the path's stars and hubs burn gold, everything else sinks to ≈ 10 % */
+  function dimForPath() {
+    for (let i = 0; i < N; i++) {
+      if (pathNode[i]) {
+        stars.s[i] = size[i] * 1.8;
+        mixS(GILT2, IVORY, 0.5);
+        stars.c.set([tmpC[0], tmpC[1], tmpC[2], 1.35], i * 4);
+      } else stars.c[i * 4 + 3] *= PATH_DIM;
+    }
+    flagGlow(stars);
+    for (let h = 0; h < H; h++) {
+      if (pathHub[h]) {
+        hubStars.s[h] = hubSize[h] * 1.7;
+        mixS(HUBLIT, IVORY, 0.3);
+        hubStars.c.set([tmpC[0], tmpC[1], tmpC[2], 1.3], h * 4);
+      } else hubStars.c[h * 4 + 3] *= PATH_DIM;
+    }
+    flagGlow(hubStars);
+    coronaNode.forEach((i, k) => { coronas.c[k * 4 + 3] *= pathNode[i] ? 1.4 : PATH_DIM; });
+    coronaHub.forEach((h, k) => { coronas.c[(coronaNode.length + k) * 4 + 3] *= pathHub[h] ? 1.4 : PATH_DIM; });
+    flagGlow(coronas);
+    for (const L of [solid, dash, arcs]) {
+      for (let v = 3; v < L.c.length; v += 4) L.c[v] *= PATH_DIM;
+      L.g.attributes.color.needsUpdate = true;
+    }
+    for (const L of [parcs, rarcs]) {
+      for (let v = 3; v < L.c.length; v += 4) L.c[v] *= 0.14;
+      L.g.attributes.color.needsUpdate = true;
+    }
+    nebulae.forEach((sp) => { (sp.material as SpriteMaterial).opacity *= 0.35; });
+    for (const c of coreGlow) (c.s.material as SpriteMaterial).opacity *= 0.4;
   }
 
   // ── labels: pooled HTML overlay ───────────────────────────────────────────────────────────────────
@@ -676,6 +847,27 @@ export function createScene(o: SceneOptions): SceneApi {
       return L;
     };
     const packShort = (i: number) => m.packs[m.pack[i]].bar;
+    if (path.length) {
+      const seen = new Set<string>();
+      path.forEach((q, k) => {
+        const key = `${q.type}:${q.index}`;
+        if (seen.has(key) || dynUsed >= dynPool.length) return;
+        seen.add(key);
+        const L = take(k === 0 || k === path.length - 1 ? "sel" : "nb");
+        if (q.type === "node") {
+          anchorNode(L, q.index);
+          L.r = coreR(q.index) * 1.8;
+          setText(L, capFirst(u.labels[q.index]), `${String(k + 1).padStart(2, "0")} · ${packShort(q.index)}`);
+          L.el.style.setProperty("--pk", o.palette.pack[m.pack[q.index]]);
+          dynMark[q.index] = 1;
+        } else {
+          anchorHub(L, q.index);
+          L.r = hubCoreR(q.index) * 1.7;
+          setText(L, u.hub_labels[q.index], `${String(k + 1).padStart(2, "0")} · shared hub`);
+          L.el.style.setProperty("--pk", o.palette.gilt2);
+        }
+      });
+    }
     if (sel?.type === "node") {
       const s = sel.index;
       const L = take("sel");
@@ -747,7 +939,7 @@ export function createScene(o: SceneOptions): SceneApi {
 
   function refreshFlags() {
     const iso = view.isolate;
-    const hasSel = sel !== null;
+    const hasSel = sel !== null || path.length > 0;
     for (const L of packLabs) {
       // the chosen galaxy is already named by the title and the camera bar; studying a star inside it, the
       // other galaxies' names step back entirely
@@ -1241,6 +1433,11 @@ export function createScene(o: SceneOptions): SceneApi {
       stepTween(now);
       more = true;
     }
+    if (pathProg < 1 && thread) {
+      pathProg = clamp((now - pathT0) / pathDur, 0, 1);
+      paintThread();
+      more = true;
+    }
     // orbit: ease in when switched on, hold back during a flight, ease back in afterwards
     const want = orbit && !tw.on ? 1 : 0;
     if (orbitK !== want) {
@@ -1409,6 +1606,27 @@ export function createScene(o: SceneOptions): SceneApi {
       if (fly && p && !same) {
         frameFor(p, true);
         flyTo(FLY_MS);
+      }
+      requestRender();
+    },
+    setPath(nodes, fly) {
+      path = nodes ? nodes.slice() : [];
+      pathNode.fill(0);
+      pathHub.fill(0);
+      for (const q of path) (q.type === "node" ? pathNode : pathHub)[q.index] = 1;
+      buildThread();
+      pathT0 = performance.now() + (o.reducedMotion ? 0 : 600);
+      pathDur = o.reducedMotion ? 1 : 900 + 380 * Math.max(1, path.length - 1);
+      pathProg = path.length >= 2 ? (o.reducedMotion ? 1 : 0) : 1;
+      paintThread();
+      applyColors();
+      rebuildDynamic();
+      if (fly && path.length) {
+        framePath();
+        flyTo(PATH_FLY_MS);
+      } else if (fly) {
+        frameFor(sel, false);
+        flyTo(GALAXY_MS);
       }
       requestRender();
     },

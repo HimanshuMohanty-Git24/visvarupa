@@ -484,6 +484,13 @@ function layoutFigure(card) {
   const [ts, th] = block(t, { x: MX - 4, y: TOP + 72, lh: 1.02, fill: C.text });
   parts.push(ts);
   let y = TOP + 72 + th + 20;
+  if (card.dev) {
+    // the name in Devanāgarī (concept cards), as the data carries it
+    const d = fit(clean(card.dev), { key: "deva", max: 40, min: 24, width: width - 40, maxLines: 1 });
+    const [ds, dh] = block(d, { x: MX, y, lh: 1.3, fill: C.gilt2 });
+    parts.push(ds);
+    y += dh + 14;
+  }
   const statsY = 400;
   const hasFoot = !!(card.locus || card.bridges?.length);
   if (card.subtitle) {

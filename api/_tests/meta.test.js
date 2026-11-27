@@ -32,6 +32,27 @@ describe("routeMeta", { skip: !HAVE_DATA && "run `uv run visvarupa compile` firs
     }
   });
 
+  test("a Sūtra Path link unfurls as its traced path, its ids encoded or not", async () => {
+    for (const qs of ["from=ashta%3Aperson%2Fashtavakra&to=mbh%3Aperson%2Fkarna", "from=ashta:person/ashtavakra&to=mbh:person/karna"]) {
+      const m = await meta(`/paths?${qs}`);
+      assert.match(m.title, /^Sūtra Path: Aṣṭāvakra → Karṇa/);
+      assert.match(m.image, /type=path&from=ashta%3Aperson%2Fashtavakra&to=mbh%3Aperson%2Fkarna/);
+      assert.match(m.description, /verse-cited hops/);
+    }
+    assert.match((await meta("/paths")).image, /type=page&page=paths/);
+    assert.match((await meta("/paths?from=qwertyuiop&to=mbh:person/karna")).image, /type=page&page=paths|type=home/);
+  });
+
+  test("a concept link unfurls as its Concept Evolution card, by slug, by decoded id, or diacritic-free", async () => {
+    for (const path of ["/concepts/maya", "/concepts/canon:concept/maya", "/concepts/canon%3Aconcept%2Fmaya"]) {
+      const m = await meta(path);
+      assert.match(m.title, /^Māyā across \d+ Sacred Texts · Concept Evolution/, path);
+      assert.match(m.image, /type=concept&hub=maya/);
+    }
+    assert.match((await meta("/concepts/sakti")).title, /^Śakti across/);
+    assert.match((await meta("/concepts/no-such-concept")).image, /type=page&page=concepts/);
+  });
+
   test("unknown or invalid links fall back to the home card; tags are replaced, not duplicated", async () => {
     assert.match((await meta("/explore/nope")).image, /type=home/);
     assert.match((await meta("/explore/bhagavad-gita/read/2?v=bg:2.999")).image, /type=home/);

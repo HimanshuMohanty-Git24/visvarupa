@@ -1,7 +1,7 @@
 // Query → card spec for /api/og (the renderer, _lib/ogcard.js, knows nothing about the canon). Every figure and every
 // word on a card comes from the compiled data: verse text verbatim from the shards, counts summed by the compiler.
 import { parseLocus } from "./canon.js";
-import { PAGES } from "./meta.js";
+import { cap, PAGES } from "./pages.js";
 
 const fmt = (n) => Number(n ?? 0).toLocaleString("en-US");
 const host = (site) => site.replace(/^https?:\/\//, "");
@@ -15,6 +15,26 @@ export function homeCard(canon) {
       { value: fmt(t.entities), label: "Entities" }, { value: fmt(t.multi_text_hubs), label: "Cross-text hubs" }],
     footer: `VIŚVARŪPA · ${host(canon.site)}`,
   };
+}
+
+/** canonical sequence of the Sacred Texts on the Concept Evolution tapestry */
+export const CANON_ORDER = ["veda", "upan", "ram", "mbh", "gita", "yoga", "devi", "ashta", "trika"];
+
+/** a concept slug / id / name → hub index (`/concepts/sakti` finds Śakti), or -1 */
+export function conceptIndex(canon, slug) {
+  const t = String(slug ?? "").trim();
+  if (!t) return -1;
+  const i = canon.hubBySlug(t);
+  if (i >= 0) return i;
+  const hit = canon.search(t.replace(/[-_]/g, " "), { kind: "hub", limit: 1 })[0];
+  return hit ? canon.hubIx.get(hit.id) : -1;
+}
+
+/** the Sacred Texts a hub spans, in canonical sequence */
+export function conceptTexts(canon, detail) {
+  const ids = [...new Set(detail.members.map((m) => String(m.id).split(":")[0]))];
+  ids.sort((a, b) => (CANON_ORDER.indexOf(a) + 99) % 99 - (CANON_ORDER.indexOf(b) + 99) % 99);
+  return ids.map((id) => canon.packById.get(id)?.title).filter(Boolean);
 }
 
 /** card spec for the query, or null when the query names nothing that exists (the caller falls back to home) */
@@ -90,6 +110,38 @@ export async function cardFor(canon, q) {
       stats: [{ value: fmt(c.spine_verses), label: "Verses" }, { value: fmt(c.entities), label: "Entities" },
         { value: fmt(c.edges), label: "Cited connections" }, ...(c.karma_chains ? [{ value: fmt(c.karma_chains), label: "Karma chains" }] : [])],
       accent: p.accent ?? undefined, footer,
+    };
+  }
+  if (type === "path") {
+    const from = q.get("from"), to = q.get("to");
+    if (!from || !to) return null;
+    const p = canon.findPath(from, to);
+    if (!p.hops.length) return null;
+    // the arc draws the figures, places and concepts; a verse node's address rides on the hop that reaches past it
+    const steps = [];
+    let carry = null;
+    p.nodes.forEach((n, i) => {
+      const loc = i ? p.hops[i - 1].locus : n.first_locus ?? null;
+      if (n.type === "verse") { carry = carry ?? n.id; return; }
+      steps.push({ label: n.type === "hub" ? n.label : `${n.label}${n.text ? ` · ${n.text}` : ""}`, locus: carry ?? loc ?? undefined });
+      carry = null;
+    });
+    return {
+      type: "chain", eyebrow: `Sūtra Path · ${p.hops.length} hops · ${(p.texts ?? []).length} Sacred Texts`,
+      title: `${cap(p.from.label)} → ${cap(p.to.label)}`, steps,
+      stats: [{ value: fmt(p.hops.length), label: "Hops" }, { value: fmt((p.texts ?? []).length), label: "Sacred Texts" }], footer,
+    };
+  }
+  if (type === "concept") {
+    const i = conceptIndex(canon, q.get("hub"));
+    if (i < 0) return null;
+    const h = canon.hubDetail(i);
+    const texts = conceptTexts(canon, h);
+    return {
+      type: "hub", eyebrow: `Concept Evolution · across ${texts.length} Sacred Texts`, title: h.label,
+      dev: canon.hubs[i].dev ?? undefined, subtitle: texts.join(" → "),
+      stats: [{ value: fmt(texts.length), label: "Sacred Texts" }, { value: fmt(h.members.length), label: "Members" }],
+      bridges: h.members.map((m) => m.locus).filter(Boolean).slice(0, 4), footer,
     };
   }
   if (type === "page") {

@@ -152,8 +152,10 @@ def _universe(packs3d: dict[str, dict], hubs_out: list[dict], pair_counts: dict)
             if k is not None:
                 arcs.append([offset[slug] + k, hi])
     pid2i = {packs3d[s]["id"]: i for i, s in enumerate(order)}
-    pack_arcs = sorted([[pid2i[a], pid2i[b], sum(c.values())] for pair, c in pair_counts.items()
-                        for a, b in [pair.split("~")] if a in pid2i and b in pid2i], key=lambda x: -x[2])
+    # textual links per pack pair, and how many of them are curated doctrinal resonances (drawn as their own arcs)
+    pack_arcs = sorted([[pid2i[a], pid2i[b], sum(c.values()), c.get("RESONATES_WITH", 0)]
+                        for pair, c in pair_counts.items() for a, b in [pair.split("~")] if a in pid2i and b in pid2i],
+                       key=lambda x: (-x[2], x[0], x[1]))
     return {
         "packs": [{"slug": s, "id": packs3d[s]["id"], "title": packs3d[s]["title"], "center": centers[i],
                    "radius": radii[i], "offset": offset[s], "count": len(packs3d[s]["fg"]["nodes"]),
@@ -164,7 +166,7 @@ def _universe(packs3d: dict[str, dict], hubs_out: list[dict], pair_counts: dict)
         "hubs": hub_rows, "hub_cols": ["x", "y", "z", "packs", "kind"],
         "hub_ids": [h["id"] for h in hubs], "hub_labels": [h["label"] for h in hubs],
         "hub_arcs": arcs, "hub_arc_cols": ["node", "hub"],
-        "pack_arcs": pack_arcs, "pack_arc_cols": ["packA", "packB", "textual_links"],
+        "pack_arcs": pack_arcs, "pack_arc_cols": ["packA", "packB", "textual_links", "resonances"],
         "stats": {"entities": len(nodes), "edges": len(edges), "hubs": len(hubs), "hub_arcs": len(arcs)},
     }
 
@@ -280,6 +282,7 @@ def compile_all(pack_dirs: list[Path], out: Path) -> dict:
     bsum: dict = {}
     hubs_out: list[dict] = []
     textual: dict[str, list] = {}
+    api_textual: list[dict] = []
     if links_p.exists():
         hubs = read_json(root / "bridges/hubs.json")["hubs"]
         links = links_all
@@ -288,17 +291,22 @@ def compile_all(pack_dirs: list[Path], out: Path) -> dict:
         pair_counts: dict[str, Counter] = defaultdict(Counter)
         for lk in links:
             if lk["kind"] == "hub":
-                members[lk["t"]].append({"pack": _pack_of(lk["s"], corpus_owner), "id": lk["s"],
+                members[lk["t"]].append({"pack": _pack_of(lk["s"], corpus_owner), "id": lk["s"], "p": lk["p"],
                                          "locus": (lk.get("prov") or [{}])[0].get("locus"),
                                          "status": lk.get("status", "auto"), "why": lk.get("why")})
             else:
                 a, b = sorted((_pack_of(lk["s"], corpus_owner), _pack_of(lk["t"], corpus_owner)))
                 rec = {k: lk[k] for k in ("s", "s_to", "p", "t", "t_to", "props", "why", "status", "cite")
                        if lk.get(k) is not None}
+                if lk["p"] == "RESONATES_WITH":  # both verses' own words, cut from the committed passages
+                    rec["quotes"] = {pr["locus"]: pr["quote"] for pr in lk.get("prov", []) if pr.get("quote")}
                 q = next((p.get("quote") for p in lk.get("prov", []) if p.get("quote")), None)
                 if q:  # doctrinal bridges carry the verse's own words (cut from the committed passage)
                     rec["quote"] = q
                 textual[f"{a}~{b}"].append(rec)
+                # the API index's path graph needs the verse each textual link stands on (not shipped in the shards)
+                api_textual.append({**rec, "prov_locus": next((pr["locus"] for pr in lk.get("prov", []) if pr.get("locus")),
+                                                              None)})
                 pair_counts[f"{a}~{b}"][lk["p"]] += 1
         hubs_out = [{"id": h["id"], "label": h["label"], "kind": h["kind"], "origin": h["origin"],
                      "members": members.get(h["id"], [])} for h in hubs]
@@ -380,8 +388,7 @@ def compile_all(pack_dirs: list[Path], out: Path) -> dict:
     # ---- the cross-canon API index (MCP server, OG cards) + llms.txt ---------------------------------
     api_hubs = [{**h, **{k: raw_hub[h["id"]][k] for k in ("split", "desc") if raw_hub.get(h["id"], {}).get(k)}}
                 for h in hubs_out] if hubs_out else []
-    api = build_api_index(index, api_packs, api_hubs, [r for recs in textual.values() for r in recs], bsum,
-                          repo=_repo_url(root))
+    api = build_api_index(index, api_packs, api_hubs, api_textual, bsum, repo=_repo_url(root))
     raw, gz = write_api_index(out, api)
     sizes["api_index"] = {"bytes": raw, "gz": gz, "entities": len(api["ents"]), "hubs": len(api["hubs"]),
                           "adjacency": len(api["adj"]), "verses": len(api["verses"]), "chains": len(api["chains"])}

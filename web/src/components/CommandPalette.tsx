@@ -2,6 +2,8 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { entityTable, loadChains, loadHubs, loadSearch, packs } from "../lib/data";
 import { fold, kindGlyph, kindVar, packColor } from "../lib/format";
+import { conceptRoute, multiText } from "../lib/concepts";
+import { FLAGSHIP_CONCEPTS } from "../lib/presets";
 import { navigate } from "../lib/router";
 import { ABOUT_KEYWORDS, CREATOR } from "../lib/siteMeta";
 import { useUI } from "../lib/store";
@@ -21,10 +23,16 @@ interface Item {
 let corpus: Promise<Item[]> | null = null;
 
 /** Site pages, searchable at once (no shard to wait for): one entry per keyword, collapsed to one result. */
-const PAGES: Item[] = ABOUT_KEYWORDS.map((k) => ({
-  kind: "page", key: fold(k), label: `About · ${CREATOR.name}`, meta: "the maker’s colophon · /about", color: "var(--gilt)",
-  glyph: "✦", glyphColor: "var(--gilt)", rank: 950, go: () => navigate({ view: "about" }),
-}));
+const PAGES: Item[] = [
+  ...ABOUT_KEYWORDS.map((k): Item => ({
+    kind: "page", key: fold(k), label: `About · ${CREATOR.name}`, meta: "the maker’s colophon · /about", color: "var(--gilt)",
+    glyph: "✦", glyphColor: "var(--gilt)", rank: 950, go: () => navigate({ view: "about" }),
+  })),
+  ...["Sūtra Path", "Sutra Path", "paths", "path finder", "shortest path", "six degrees", "connect two figures"].map((k): Item => ({
+    kind: "page", key: fold(k), label: "Sūtra Path", meta: "trace the verse-cited thread between any two · /paths", color: "var(--gilt)",
+    glyph: "⌇", glyphColor: "var(--gilt)", rank: 960, go: () => navigate({ view: "paths" }),
+  })),
+];
 
 function buildCorpus(openLocus: (l: string) => void): Promise<Item[]> {
   return (async () => {
@@ -57,7 +65,21 @@ function buildCorpus(openLocus: (l: string) => void): Promise<Item[]> {
         }
       }
     }));
-    for (const h of await loadHubs()) {
+    const hubs = await loadHubs();
+    for (const h of hubs) {
+      if (multiText(h)) {
+        const slug = h.id.split("/").pop() ?? "";
+        const flagship = FLAGSHIP_CONCEPTS.includes(slug);
+        for (const k of [h.label, `${h.label} concept evolution`, ...(flagship ? ["concept evolution", "evolution"] : [])]) {
+          items.push({
+            kind: "page", key: fold(k), label: `${h.label} · Concept Evolution`,
+            meta: `across ${new Set(h.members.map((m) => m.pack)).size} Sacred Texts · /concepts/${slug}`, color: "var(--gilt)",
+            glyph: "≋", glyphColor: "var(--gilt)", rank: flagship ? 990 : 940, go: () => navigate(conceptRoute(h.id, hubs)),
+          });
+        }
+      }
+    }
+    for (const h of hubs) {
       items.push({
         kind: "hub", key: fold(h.label), label: h.label, meta: `shared hub · ${new Set(h.members.map((m) => m.pack)).size} Sacred Texts`,
         color: "var(--gilt)", glyph: "✺", glyphColor: "var(--gilt)", rank: 1000 + h.members.length,

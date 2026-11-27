@@ -13,8 +13,12 @@ export type PackTab = "graph" | "3d" | "shelf" | "chains";
 export type Route =
   | { view: "map"; hub?: string }
   | { view: "explore"; slug?: string; book?: string; focus?: string; read?: string; locus?: string; tab?: PackTab; sel?: string; chain?: string }
-  /** the 3D Cosmos (/cosmos; the old /observatory links still parse to it) */
-  | { view: "observatory"; slug?: string; focus?: string }
+  /** the 3D Cosmos (/cosmos; the old /observatory links still parse to it); path = "<from>|<to>" flies a Sūtra Path */
+  | { view: "observatory"; slug?: string; focus?: string; path?: string }
+  /** the Sūtra Path finder (/paths?from=<id or name>&to=<id or name>) */
+  | { view: "paths"; from?: string; to?: string }
+  /** a concept's evolution across the Sacred Texts (/concepts/<hub slug>, e.g. /concepts/maya) */
+  | { view: "concepts"; hub?: string }
   | { view: "compare" }
   | { view: "chains"; slug?: string; chain?: string }
   | { view: "renaissance" }
@@ -53,7 +57,12 @@ export function parse(loc: { pathname: string; search: string }): Route {
     }
     case "cosmos":
     case "observatory":
-      return { view: "observatory", slug: seg[1], focus: q.get("focus") ?? undefined };
+      return { view: "observatory", slug: seg[1], focus: q.get("focus") ?? undefined, path: q.get("path") ?? undefined };
+    case "paths":
+      return { view: "paths", from: q.get("from") ?? undefined, to: q.get("to") ?? undefined };
+    case "concepts":
+      // a hub id whose "/" the host decoded arrives as two segments: rejoin them
+      return { view: "concepts", hub: seg.length > 2 ? seg.slice(1).join("/") : seg[1] };
     case "compare":
       return { view: "compare" };
     case "chains":
@@ -92,8 +101,22 @@ export function href(r: Route): string {
       const qs = q.toString();
       return qs ? `${h}?${qs}` : h;
     }
-    case "observatory":
-      return `/cosmos${r.slug ? `/${e(r.slug)}` : ""}${r.focus ? `?focus=${e(r.focus)}` : ""}`;
+    case "observatory": {
+      const q = new URLSearchParams();
+      if (r.focus) q.set("focus", r.focus);
+      if (r.path) q.set("path", r.path);
+      const qs = q.toString();
+      return `/cosmos${r.slug ? `/${e(r.slug)}` : ""}${qs ? `?${qs}` : ""}`;
+    }
+    case "paths": {
+      const q = new URLSearchParams();
+      if (r.from) q.set("from", r.from);
+      if (r.to) q.set("to", r.to);
+      const qs = q.toString();
+      return qs ? `/paths?${qs}` : "/paths";
+    }
+    case "concepts":
+      return r.hub ? `/concepts/${e(r.hub)}` : "/concepts";
     case "compare":
       return "/compare";
     case "chains":

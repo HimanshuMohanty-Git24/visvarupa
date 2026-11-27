@@ -85,5 +85,7 @@ export default defineConfig({
       output: { manualChunks: { react: ["react", "react-dom"] } },
     },
   },
-  server: { port: 5173 },
+  // the browser imports the MCP server's canon engine (../api/_lib/canon.js): allow exactly that directory, never the
+  // repo root (data/raw holds the © BORI text)
+  server: { port: 5173, fs: { allow: [__dirname, resolve(__dirname, "../api/_lib")] } },
 });

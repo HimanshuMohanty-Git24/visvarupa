@@ -178,6 +178,47 @@ describe("/api/mcp", { skip: !HAVE_DATA && "run `uv run visvarupa compile` first
     assert.equal(bad.isError, true);
   });
 
+  test("doctrinal resonances surface in get_verse, compare_concept and find_sutra_path, every hop cited", async () => {
+    const v = (await call("get_verse", { locus: "ys:1.2" })).structuredContent;
+    const r = v.parallels.find((x) => x.predicate === "RESONATES_WITH" && x.other === "bg:6.20");
+    assert.ok(r, "ys:1.2 resonates with bg:6.20–23");
+    assert.equal(r.kind, "doctrinal_resonance");
+    assert.equal(r.other_to, "bg:6.23");
+    assert.ok(r.why.length > 40 && r.status === "review");
+    // a verse inside a resonating range finds it too (bg:6.21 ⊂ bg:6.20–23)
+    const inner = (await call("get_verse", { locus: "bg:6.21" })).structuredContent;
+    assert.ok(inner.parallels.some((x) => x.predicate === "RESONATES_WITH" && x.via_range));
+    const maya = (await call("compare_concept", { concept: "maya" })).structuredContent;
+    assert.ok(maya.resonances.length >= 2);
+    for (const x of maya.resonances) {
+      assert.equal(x.relation, "doctrinal_resonance");
+      assert.ok(isLocus(x.a.locus) && isLocus(x.b.locus) && x.why);
+      assert.ok(Object.keys(x.quotes).length >= 1, "a resonance carries its verses' own words");
+    }
+    assert.ok(maya.hub.concept_url.endsWith("/concepts/maya"));
+    const t0 = performance.now();
+    const p = (await call("find_sutra_path", { from: "yoga:concept/ishvara", to: "ram:person/ravana" })).structuredContent;
+    assert.ok(performance.now() - t0 < 200);
+    const hop = p.hops.find((h) => h.bridge === "doctrinal-resonance");
+    assert.ok(hop, "the path walks a doctrinal resonance");
+    assert.ok(hop.resonance?.why && isLocus(hop.locus));
+    for (const h of p.hops) assert.ok(isLocus(h.locus) && h.bridge, JSON.stringify(h));
+  });
+
+  test("the five Sūtra Path presets resolve to short verse-cited paths across texts", async () => {
+    const { readFile } = await import("node:fs/promises");
+    const src = await readFile(new URL("../../web/src/lib/presets.ts", import.meta.url), "utf-8");
+    const presets = [...src.matchAll(/from: "([^"]+)", to: "([^"]+)"/g)].map((m) => [m[1], m[2]]);
+    assert.ok(presets.length >= 5);
+    for (const [from, to] of presets) {
+      const d = (await call("find_sutra_path", { from, to })).structuredContent;
+      assert.ok(d.hops.length >= 2 && d.hops.length <= 10, `${from} → ${to}: ${d.hops.length} hops`);
+      assert.ok(d.ms < 50, `${from} → ${to}: ${d.ms} ms`);
+      assert.ok(d.texts.length >= 2, `${from} → ${to} crosses texts`);
+      for (const h of d.hops) assert.ok(isLocus(h.locus), `${from} → ${to}: ${JSON.stringify(h)}`);
+    }
+  });
+
   test("protocol errors: unknown tool, unknown method, parse error, empty batch", async () => {
     assert.equal((await rpc("tools/call", { name: "nope", arguments: {} })).body.error.code, -32602);
     assert.equal((await rpc("no/such/method")).body.error.code, -32601);

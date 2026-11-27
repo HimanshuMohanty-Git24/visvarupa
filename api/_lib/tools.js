@@ -155,7 +155,7 @@ export async function runTool(canon, name, args = {}) {
 const CITE = "Source: Viśvarūpa · graph data CC BY 4.0 · cite the verse locus and the link.";
 const link = (label, url) => (url ? `[${label}](${url})` : label);
 const loc = (l, url) => (l ? link(`\`${l}\``, url) : "");
-const human = (p) => String(p).toLowerCase().replace(/_/g, " ");
+const human = (p) => String(p).toLowerCase().replace(/_/g, " ").replace(/^co (occurs|cited)/, "co-$1");
 
 function mdSearch(d) {
   if (!d.results.length) return `No match for **${d.query}** in the Sacred Texts. Try another spelling (diacritics are optional).\n\n${CITE}`;

@@ -93,7 +93,8 @@ export interface Universe {
   hub_ids: string[];
   hub_labels: string[];
   hub_arcs: [number, number][];
-  pack_arcs: [number, number, number][];
+  /** [packA, packB, textual links, of which curated doctrinal resonances] */
+  pack_arcs: [number, number, number, number?][];
   stats: { entities: number; edges: number; hubs: number; hub_arcs: number };
 }
 

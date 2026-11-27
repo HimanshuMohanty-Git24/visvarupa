@@ -7,9 +7,11 @@
 import { useEffect, useState } from "react";
 import { loadHubs, loadIndex, loadTextual, readRoute } from "../lib/data";
 import { humanPred, kindGlyph, kindVar, packColor } from "../lib/format";
-import { navigate } from "../lib/router";
+import { conceptRoute, multiText } from "../lib/concepts";
+import { href, navigate } from "../lib/router";
 import type { Hub, PackIndexEntry, SiteIndex, TextualLink } from "../lib/types";
 import { LocusBadge, Pill } from "./Bits";
+import "./crosstext.css";
 
 interface XItem {
   key: string;
@@ -114,12 +116,18 @@ export function CrossText({ entity, locus, max = 8, title = "Cross-text connecti
 }) {
   const [items, setItems] = useState<XItem[] | null>(null);
   const [all, setAll] = useState(false);
+  // the multi-text hubs this entity belongs to: each has a Concept Evolution page
+  const [evo, setEvo] = useState<{ hub: Hub; hubs: Hub[] }[]>([]);
   useEffect(() => {
     let live = true;
     setItems(null);
     setAll(false);
+    setEvo([]);
     Promise.all([loadIndex(), loadHubs().catch(() => [] as Hub[])])
-      .then(([index, hubs]) => collect(index, hubs, entity, locus))
+      .then(([index, hubs]) => {
+        if (live && entity) setEvo(hubs.filter((h) => multiText(h) && h.members.some((m) => m.id === entity)).map((hub) => ({ hub, hubs })));
+        return collect(index, hubs, entity, locus);
+      })
       .then((xs) => { if (live) setItems(xs); })
       .catch(() => { if (live) setItems([]); });
     return () => { live = false; };
@@ -137,6 +145,16 @@ export function CrossText({ entity, locus, max = 8, title = "Cross-text connecti
         <span className="eyebrow"><span className="gilt" aria-hidden>∥</span> {title}</span>
         <span className="xt-n">{items.length} in {texts} other Sacred {texts === 1 ? "Text" : "Texts"}</span>
       </header>
+      {evo.length ? (
+        <div className="xt-evo">
+          {evo.map(({ hub, hubs }) => (
+            <a key={hub.id} className="xt-evo-a" href={href(conceptRoute(hub.id, hubs))}>
+              <span className="gilt" aria-hidden>✺</span> {hub.label} · {new Set(hub.members.map((m) => m.pack)).size} Sacred Texts
+              <span className="xt-evo-go">View Concept Evolution →</span>
+            </a>
+          ))}
+        </div>
+      ) : null}
       <ul className="xt-list">
         {shown.map((i) => (
           <li key={i.key} className={`xt-item${i.status === "review" ? " rv" : ""}`}>

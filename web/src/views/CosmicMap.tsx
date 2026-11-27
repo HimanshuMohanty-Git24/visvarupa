@@ -21,11 +21,13 @@ import { cmp, entityTable, loadHubs, loadIndex, loadTextual, prettyId, sortKey, 
 import { fmt, humanPred, kindVar, orderPacks, packColor, ringPacks } from "../lib/format";
 import { DrawRule, Reveal, reducedMotion } from "../lib/motion";
 import { href, replaceQuietly, type Route } from "../lib/router";
+import { conceptRoute } from "../lib/concepts";
 import { useUI } from "../lib/store";
 import type { BridgesSummary, Hub, PackIndexEntry, SiteIndex, TextualLink } from "../lib/types";
 import Gallery from "./home/Gallery";
 import Glimpse from "./home/Glimpse";
 import Hero from "./home/Hero";
+import Trails from "./home/Trails";
 import Voices from "./home/Voices";
 import { shortTitle, spell, spellCap } from "./home/words";
 import "./cosmic.css";
@@ -553,6 +555,7 @@ export default function CosmicMap({ route }: { route: Route }) {
       <Hero onExplore={scrollToTexts} />
 
       <div className="page cm">
+        <Trails idx={idx} />
         <Glimpse idx={idx} />
         <Gallery idx={idx} />
         <Divider />
@@ -865,6 +868,7 @@ function HubPanel({ hub, data, ctx, onClear, onHub }: { hub: Hub; data: Loaded; 
       ))}
       {bridge ? <BridgeLinks b={bridge} data={data} ctx={ctx} onHub={onHub} /> : null}
       <div className="row">
+        {n >= 2 ? <a className="btn solid" href={href(conceptRoute(hub.id, data.hubs))}>View Concept Evolution →</a> : null}
         <button className="btn gilt" onClick={() => openDrawer({ type: "hub", id: hub.id })}>Open in drawer</button>
       </div>
     </div>

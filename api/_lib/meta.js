@@ -3,6 +3,8 @@
 // real index.html with this route's og:title / og:description / og:image (an /api/og card). People never come here:
 // they get the static index.html straight from the CDN.
 import { parseLocus } from "./canon.js";
+import { conceptIndex, conceptTexts } from "./ogspec.js";
+import { cap, PAGES } from "./pages.js";
 
 const fmt = (n) => Number(n ?? 0).toLocaleString("en-US");
 const clip = (s, n) => {
@@ -11,13 +13,7 @@ const clip = (s, n) => {
 };
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
-export const PAGES = {
-  cosmos: ["The 3D Cosmos · Viśvarūpa", "Every entity of every Sacred Text in one sky: one galaxy per text around the golden core of cross-text hubs."],
-  renaissance: ["Open Renaissance · Viśvarūpa", "Coverage of the canon, how to add a Sacred Text, and the remote MCP server that lets any AI cite Viśvarūpa verse by verse."],
-  about: ["About · Viśvarūpa", "Who built Viśvarūpa and why: an open, verse-cited knowledge graph of classical Indian Sacred Texts."],
-  compare: ["Comparator · Viśvarūpa", "The Rāmāyaṇa and the Mahābhārata side by side: two topologies of dharma, computed from the verse-cited graph."],
-  chains: ["Karma Chains · Viśvarūpa", "Curses, boons, vows and dharma conflicts traced hop by hop through the epics; every hop cites its verse."],
-};
+export { PAGES } from "./pages.js";
 
 /** {title, description, image, url} for an app path + query (anything unknown → the home card) */
 export async function routeMeta(canon, pathname, params) {
@@ -65,6 +61,28 @@ export async function routeMeta(canon, pathname, params) {
     if (seg[0] === "chains") {
       const p = seg[1] ? canon.packBySlug.get(seg[1]) : null;
       if (p && seg[2]) return await chainMeta(canon, `${p.id}:${seg[2]}`, url) ?? packMeta(canon, p, url);
+    }
+    if (seg[0] === "paths") {
+      const from = params.get("from"), to = params.get("to");
+      if (from && to) {
+        const p = canon.findPath(from, to);
+        if (p.hops.length) {
+          return { title: `Sūtra Path: ${cap(p.from.label)} → ${cap(p.to.label)} · Viśvarūpa`,
+            description: clip(`${p.hops.length} verse-cited hops across ${(p.texts ?? []).join(", ")}: ${p.nodes.filter((n) => n.type !== "verse").map((n) => n.label).join(" → ")}`, 220),
+            image: canon.ogUrl({ type: "path", from, to }), url };
+        }
+      }
+    }
+    if (seg[0] === "concepts" && seg[1]) {
+      // a hub id whose "/" the platform decoded arrives as two segments: rejoin them
+      const i = conceptIndex(canon, seg.length > 2 ? seg.slice(1).join("/") : seg[1]);
+      if (i >= 0) {
+        const h = canon.hubDetail(i);
+        const texts = conceptTexts(canon, h);
+        return { title: `${h.label} across ${texts.length} Sacred Texts · Concept Evolution · Viśvarūpa`,
+          description: clip(`${canon.hubs[i].dev ? `${canon.hubs[i].dev} · ` : ""}${texts.join(" → ")}${h.note ? ` · ${h.note}` : ""}`, 220),
+          image: canon.ogUrl({ type: "concept", hub: canon.hubSlug(h.id) }), url };
+      }
     }
     if (seg[0] === "observatory" || seg[0] === "cosmos") seg[0] = "cosmos";
     if (PAGES[seg[0]]) {

@@ -41,6 +41,11 @@
       "from": "any",
       "to": "any"
     },
+    "RESONATES_WITH": {
+      "from": "locus or range",
+      "notes": "props.relation = doctrinal_resonance: a curated doctrinal resonance, not a verbatim parallel (bridges/textual/resonances.jsonl; every probe verified in its verse)",
+      "to": "locus or range"
+    },
     "RETELLS": {
       "from": "locus range",
       "to": "locus range"

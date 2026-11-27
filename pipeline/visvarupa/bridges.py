@@ -23,7 +23,8 @@ from .util import read_json, read_jsonl, repo_root, write_json
 
 HUB_PREDICATES = {"INSTANCE_OF", "SAME_AS", "AUTHOR_OF"}
 TEXT_PREDICATES = {"PARALLEL", "QUOTES", "CITES", "CONTAINS_TEXT", "RETELLS", "COMMENTS_ON", "DERIVED_FROM",
-                   "RELATED_TO"}
+                   "RELATED_TO", "RESONATES_WITH"}
+RESONANCE_PACKS = ("bhagavad-gita", "upanishads", "yoga-sutras", "ashtavakra-gita", "devi-mahatmya")
 BRIDGE_ONTOLOGY = {
     "contract": "visvarupa.ontology/1", "id": "bridges",
     "predicates": {
@@ -37,6 +38,9 @@ BRIDGE_ONTOLOGY = {
         "RETELLS": {"from": "locus range", "to": "locus range"},
         "COMMENTS_ON": {"from": "hub text", "to": "locus range"},
         "DERIVED_FROM": {"from": "locus", "to": "locus"}, "RELATED_TO": {"from": "any", "to": "any"},
+        "RESONATES_WITH": {"from": "locus or range", "to": "locus or range",
+                           "notes": "props.relation = doctrinal_resonance: a curated doctrinal resonance, not a verbatim "
+                                    "parallel (bridges/textual/resonances.jsonl; every probe verified in its verse)"},
     },
 }
 
@@ -443,6 +447,13 @@ def build_bridges() -> dict:
                           [{"locus": _first_locus(n)}] if _first_locus(n) else []),
                       "props": {"kind": "doctrinal"}, "why": why, "method": "curated-doctrinal"})
         pstats["doctrinal"] += 1
+    # ---- 3d. doctrinal resonances: verse ↔ verse teachings that answer one another across texts -----------------
+    # (bridges/textual/resonances.jsonl). Tagged props.relation = doctrinal_resonance beside the verbatim PARALLEL
+    # links, editorial → status "review". Every endpoint must be a spine verse; every probe must occur verbatim in its
+    # verse (for a range: in one verse of the range), and the shipped quote is cut from that verse, never retyped.
+    resonances, res_refused = _resonances(packs)
+    links += resonances
+    pstats["resonances"] = len(resonances)
     # ---- 4. Kashmir Śaivism ↔ Gītā: Abhinavagupta's Gītārthasaṅgraha -----------------------------------
     for kind, slug, label, desc in TEXT_HUBS:
         hid = f"canon:{kind}/{slug}"
@@ -503,8 +514,60 @@ def build_bridges() -> dict:
             "auto_hubs_by": {k.split(":", 1)[1]: v for k, v in sorted(stats.items()) if k.startswith("auto_hubs:")},
             "links": len(links), "by_kind_predicate": {f"{k}:{p}": n for (k, p), n in sorted(kinds.items())},
             "upanishad_candidates": dict(cstats), "parallels": dict(pstats), "doctrinal_refused": refused,
+            "resonances_refused": res_refused,
             "hub_status": dict(Counter(lk.get("status", "-") for lk in links if lk["kind"] == "hub")),
             "hub_packs": {h["id"]: h["packs"] for h in hubs_out if h["origin"] == "curated"}}
+
+
+def _resonances(packs: dict) -> tuple[list[dict], list[str]]:
+    """Curated doctrinal resonances → RESONATES_WITH links (refused: unresolved endpoint or a probe not in its verse)."""
+    src = repo_root() / "bridges/textual/resonances.jsonl"
+    if not src.exists():
+        return [], []
+    passages = _passage_text(RESONANCE_PACKS)
+    by_corpus: dict[str, list[str]] = defaultdict(list)
+    for loc in passages:
+        by_corpus[parse_locus(loc).corpus].append(loc)
+
+    def quote_in(start: str, end: str | None, probe: str) -> tuple[str, str] | None:
+        a, z = parse_locus(start), parse_locus(end or start)
+        for loc in sorted(by_corpus.get(a.corpus, []), key=lambda x: parse_locus(x).sort_key):
+            if a.sort_key <= parse_locus(loc).sort_key <= z.sort_key:
+                q = _verbatim(probe, passages[loc])
+                if q:
+                    return loc, q
+        return None
+
+    out, refused = [], []
+    for r in read_jsonl(src):
+        ends = [r[k] for k in ("s", "s_to", "t", "t_to") if r.get(k)]
+        if not all(is_locus(x) and _resolves(x, packs) for x in ends):
+            refused.append(f"{r['id']}: unresolved endpoint")
+            continue
+        prov = []
+        ok = True
+        for side in ("s", "t"):
+            probe = r.get(f"{side}_probe")
+            if not probe:
+                prov.append({"locus": r[side]})
+                continue
+            hit = quote_in(r[side], r.get(f"{side}_to"), probe)
+            if not hit:
+                refused.append(f"{r['id']}: probe not verbatim in {r[side]}")
+                ok = False
+                break
+            prov.append({"locus": hit[0], "quote": hit[1]})
+        if not ok:
+            continue
+        lk = {"s": r["s"], "p": "RESONATES_WITH", "t": r["t"], "kind": "textual", "basis": "editorial",
+              "status": "review", "prov": prov, "why": r["why"], "method": "curated-resonance",
+              "props": {"relation": "doctrinal_resonance", "kind": "doctrinal", "id": r["id"],
+                        **({"hubs": r["hubs"]} if r.get("hubs") else {})}}
+        for k in ("s_to", "t_to"):
+            if r.get(k):
+                lk[k] = r[k]
+        out.append(lk)
+    return out, refused
 
 
 def _passage_text(slugs: tuple[str, ...]) -> dict[str, str]:

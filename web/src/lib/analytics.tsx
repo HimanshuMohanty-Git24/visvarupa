@@ -23,6 +23,10 @@ export function pageOf(r: Route): { route: string; path: string } {
     case "chains":
       if (r.slug && r.chain) return { route: "/chains/[slug]/[chain]", path: `/chains/${r.slug}/${r.chain}` };
       return r.slug ? { route: "/chains/[slug]", path: `/chains/${r.slug}` } : { route: "/chains", path: "/chains" };
+    case "paths":
+      return { route: "/paths", path: "/paths" };
+    case "concepts":
+      return r.hub ? { route: "/concepts/[hub]", path: `/concepts/${r.hub}` } : { route: "/concepts", path: "/concepts" };
     case "compare":
     case "renaissance":
     case "about":

@@ -65,7 +65,30 @@ export interface EntityCard extends CardBase {
   texts?: string[];
   note?: string;
 }
-export type BookplateSpec = VerseCard | ChainCard | EntityCard;
+/** a traced Sūtra Path (/paths): start, the nodes it reaches hop by hop, the Sacred Texts it crosses */
+export interface PathCard extends CardBase {
+  type: "path";
+  from: { label: string; text?: string; slug?: string; accent?: string };
+  to: { label: string; text?: string };
+  /** every node after the start, in order, with the tie that reached it (review: a curator's reading, drawn dashed) */
+  hops: { label: string; text?: string; slug?: string; accent?: string; bridge: string; locus?: string | null; review?: boolean }[];
+  /** Sacred Texts the path crosses, in order of first appearance */
+  texts: string[];
+}
+/** a concept across the Sacred Texts (/concepts/<hub>) */
+export interface ConceptCard extends CardBase {
+  type: "concept";
+  hubId: string;
+  label: string;
+  /** Devanāgarī of the concept, when the data carries one */
+  dev?: string | null;
+  kind: string;
+  /** the attesting texts in canonical order, each with the verse it is anchored to */
+  texts: { title: string; slug?: string; accent?: string; locus?: string | null }[];
+  note?: string | null;
+}
+export type BookplateSpec = VerseCard | ChainCard | EntityCard | PathCard | ConceptCard;
+
 
 // ---------------------------------------------------------------- palette & type (the obsidian tokens)
 const INK = "#0b0a08";
@@ -821,7 +844,334 @@ function drawChain(ctx: Ctx, fr: Frame, s: ChainCard, top: number, bottom: numbe
   });
 }
 
+// ---------------------------------------------------------------- Sūtra Path & Concept cards
+const BRIDGE_WORD: Record<string, string> = {
+  "shared-hub": "shared hub", "verse-parallel": "verse parallel", "doctrinal-resonance": "doctrinal resonance",
+  causal: "causal", doctrinal: "doctrinal", structural: "structural",
+};
+const LABELF: Face = { fam: "serif", weight: 400 };
+const LOCF: Face = { fam: "mono", weight: 500 };
+const TEXTF: Face = { fam: "sans", weight: 600, spacing: 0.14, upper: true };
+
+/** a path node: numbered disc, ringed in its Sacred Text's accent (the start solid gilt, the end double-ringed) */
+function pnode(ctx: Ctx, x: number, y: number, r: number, n: number, kind: "origin" | "end" | "step", accent: string): void {
+  node(ctx, x, y, r, n, kind);
+  if (kind === "origin") return;
+  ctx.save();
+  ctx.strokeStyle = accent;
+  ctx.globalAlpha = 0.9;
+  ctx.lineWidth = 1.6;
+  ctx.beginPath();
+  ctx.arc(x, y, r - 2.2, 0, Math.PI * 2);
+  ctx.stroke();
+  ctx.restore();
+}
+
+/** one line of small caps (Sacred Text in its accent, then the tie that reached the node and its verse) */
+function metaLine(ctx: Ctx, x: number, y: number, maxW: number, size: number, align: "left" | "center",
+  parts: { text: string; face: Face; color: string; dot?: string }[]): void {
+  const gap = size * 0.9;
+  const widths = parts.map((pt) => measure(ctx, pt.face, size, pt.face.upper ? pt.text.toUpperCase() : pt.text) + (pt.dot ? size * 1.25 : 0));
+  // drop trailing parts that do not fit; ellipsize the first if it alone is too wide
+  let n = parts.length;
+  while (n > 1 && widths.slice(0, n).reduce((a, b) => a + b, 0) + gap * (n - 1) > maxW) n--;
+  let total = widths.slice(0, n).reduce((a, b) => a + b, 0) + gap * (n - 1);
+  let cx = align === "center" ? x - Math.min(total, maxW) / 2 : x;
+  ctx.textBaseline = "middle";
+  ctx.textAlign = "left";
+  for (let i = 0; i < n; i++) {
+    const pt = parts[i];
+    let t = pt.face.upper ? pt.text.toUpperCase() : pt.text;
+    if (pt.dot) {
+      ctx.fillStyle = pt.dot;
+      ctx.beginPath();
+      ctx.arc(cx + size * 0.3, y, size * 0.3, 0, Math.PI * 2);
+      ctx.fill();
+      cx += size * 1.25;
+    }
+    const room = maxW - (cx - (align === "center" ? x - Math.min(total, maxW) / 2 : x));
+    if (measure(ctx, pt.face, size, t) > room) t = ellipsize(ctx, pt.face, size, t, room);
+    setFace(ctx, pt.face, size);
+    ctx.fillStyle = pt.color;
+    ctx.fillText(t, cx, y);
+    cx += measure(ctx, pt.face, size, t) + gap;
+    total = 0;
+  }
+}
+
+interface PNode { label: string; text?: string; accent: string; bridge?: string; locus?: string | null; review?: boolean; i: number }
+function pathNodes(s: PathCard): PNode[] {
+  return [
+    { label: s.from.label, text: s.from.text, accent: s.from.accent ?? s.accent ?? GILT, i: 0 },
+    ...s.hops.map((h, j) => ({ label: h.label, text: h.text, accent: h.accent ?? GILT, bridge: h.bridge, locus: h.locus, review: h.review, i: j + 1 })),
+  ];
+}
+/** all nodes, or head and tail around a "… N more …" marker */
+function pickNodes(ns: PNode[], max: number): (PNode | { gap: number })[] {
+  if (ns.length <= max) return ns;
+  const head = Math.ceil((max - 1) / 2), tail = max - 1 - head;
+  return [...ns.slice(0, head), { gap: ns.length - head - tail }, ...ns.slice(ns.length - tail)];
+}
+
+function drawPath(ctx: Ctx, fr: Frame, s: PathCard, top: number, bottom: number): void {
+  const story = fr.story;
+  const k = story ? 1 : 0.62;
+  const nodes = pathNodes(s);
+  const n = nodes.length;
+  const head: Block[] = [
+    { t: "text", face: TITLE, size: 64 * k, min: 22, color: TEXT, text: `${s.from.label} → ${s.to.label}`, lh: 1.1, gap: 0, maxLines: 2, keep: 3 },
+    { t: "text", face: SMALL, size: 14.5 * k, min: 8.5, color: GILT, lh: 1.3, gap: 16 * k, maxLines: 1, keep: 1,
+      text: `${s.hops.length} ${s.hops.length === 1 ? "hop" : "hops"} · ${s.texts.length} ${s.texts.length === 1 ? "Sacred Text" : "Sacred Texts"} · every hop cites a verse` },
+  ];
+  if (s.texts.length > 1) {
+    head.push({ t: "text", face: ENI, size: 27 * k, min: 11, color: TEXT2, text: s.texts.join("  ·  "), lh: 1.35, gap: 12 * k, maxLines: story ? 2 : 1, keep: 0 });
+  }
+  const maxW = fr.right - fr.left;
+  const headLaid = fit(ctx, head, maxW, story ? 300 : 132);
+  const y1 = drawStack(ctx, headLaid, fr.W / 2, top, maxW) + (story ? 40 : 20);
+  const areaH = bottom - y1;
+  const thread = (dashed: boolean) => {
+    ctx.strokeStyle = dashed ? "rgba(201,164,92,0.6)" : "rgba(201,164,92,0.8)";
+    ctx.setLineDash(dashed ? [4, 5] : []);
+  };
+  if (story) {
+    const rowsFit = Math.max(3, Math.floor(areaH / 84));
+    const shown = pickNodes(nodes, Math.min(11, rowsFit));
+    const rowH = Math.min(132, areaH / shown.length);
+    const x0 = fr.left + 26, tx = fr.left + 80, tw = fr.right - tx;
+    const ys = shown.map((_, j) => y1 + rowH * (j + 0.5));
+    ctx.save();
+    ctx.lineWidth = 1.6;
+    for (let j = 0; j + 1 < shown.length; j++) {
+      const nx = shown[j + 1];
+      thread("gap" in shown[j] || "gap" in nx || !!(nx as PNode).review);
+      ctx.beginPath();
+      ctx.moveTo(x0, ys[j]);
+      ctx.bezierCurveTo(x0 + 10, ys[j] + rowH * 0.35, x0 - 10, ys[j + 1] - rowH * 0.35, x0, ys[j + 1]);
+      ctx.stroke();
+    }
+    ctx.restore();
+    const r = Math.min(19, rowH * 0.22);
+    shown.forEach((st, j) => {
+      const y = ys[j];
+      if ("gap" in st) {
+        setFace(ctx, ENI, Math.min(24, rowH * 0.3));
+        ctx.fillStyle = TEXT3;
+        ctx.textAlign = "left";
+        ctx.textBaseline = "middle";
+        ctx.fillText(`… ${st.gap} more ${st.gap === 1 ? "hop" : "hops"} …`, tx, y);
+        ctx.fillStyle = GILT;
+        ctx.beginPath();
+        ctx.arc(x0, y, 3, 0, Math.PI * 2);
+        ctx.fill();
+        return;
+      }
+      pnode(ctx, x0, y, r, st.i + 1, st.i === 0 ? "origin" : st.i === n - 1 ? "end" : "step", st.accent);
+      const ms = Math.min(13.5, rowH * 0.13);
+      let ls = Math.min(30, rowH * 0.27);
+      let lines = wrap(ctx, LABELF, ls, st.label, tw);
+      while (lines.length > 1 && ls > 16) { ls -= 1; lines = wrap(ctx, LABELF, ls, st.label, tw); }
+      if (lines.length > 2) lines = [lines[0], ellipsize(ctx, LABELF, ls, lines[1], tw)];
+      const metaRows = (st.text ? 1 : 0) + (st.bridge ? 1 : 0);
+      const blockH = lines.length * ls * 1.2 + metaRows * ms * 1.75;
+      let ty = y - blockH / 2;
+      setFace(ctx, LABELF, ls);
+      ctx.fillStyle = TEXT;
+      ctx.textAlign = "left";
+      ctx.textBaseline = "top";
+      for (const line of lines) { ctx.fillText(line, tx, ty); ty += ls * 1.2; }
+      if (st.text) {
+        metaLine(ctx, tx, ty + ms * 0.85, tw, ms, "left", [{ text: st.text, face: TEXTF, color: TEXT2, dot: st.accent }]);
+        ty += ms * 1.75;
+      }
+      if (st.bridge) {
+        metaLine(ctx, tx, ty + ms * 0.85, tw, ms, "left", [
+          { text: `↳ ${BRIDGE_WORD[st.bridge] ?? st.bridge}`, face: SMALL, color: st.bridge === "causal" ? VERMILION : GILT },
+          ...(st.locus ? [{ text: st.locus, face: LOCF, color: GILT2 }] : []),
+        ]);
+      }
+    });
+    return;
+  }
+  // landscape: the thread arches across the plate, labels alternating above and below
+  const shown = pickNodes(nodes, 7);
+  const m = shown.length;
+  const x0 = fr.left + 64, x1 = fr.right - 64;
+  const yMid = y1 + areaH / 2;
+  const amp = Math.min(24, areaH * 0.09);
+  const pts = shown.map((_, j) => {
+    const t = m === 1 ? 0.5 : j / (m - 1);
+    return { x: x0 + (x1 - x0) * t, y: yMid - amp * Math.sin(Math.PI * t) };
+  });
+  ctx.save();
+  ctx.lineWidth = 1.4;
+  for (let j = 0; j + 1 < m; j++) {
+    const nx = shown[j + 1];
+    thread("gap" in shown[j] || "gap" in nx || !!(nx as PNode).review);
+    const a = pts[j], b = pts[j + 1];
+    ctx.beginPath();
+    ctx.moveTo(a.x, a.y);
+    ctx.quadraticCurveTo((a.x + b.x) / 2, (a.y + b.y) / 2 - amp * 0.35, b.x, b.y);
+    ctx.stroke();
+  }
+  ctx.restore();
+  const spacing = m > 1 ? (x1 - x0) / (m - 1) : x1 - x0;
+  const boxW = Math.min(240, spacing * 1.7);
+  const r = 13;
+  const room = areaH / 2 - amp - r - 10;
+  shown.forEach((st, j) => {
+    const { x, y } = pts[j];
+    if ("gap" in st) {
+      ctx.fillStyle = GILT;
+      ctx.beginPath();
+      ctx.arc(x, y, 3, 0, Math.PI * 2);
+      ctx.fill();
+      setFace(ctx, ENI, 14);
+      ctx.fillStyle = TEXT3;
+      ctx.textAlign = "center";
+      ctx.textBaseline = "top";
+      ctx.fillText(`… ${st.gap} more …`, x, y + 12);
+      return;
+    }
+    pnode(ctx, x, y, r, st.i + 1, st.i === 0 ? "origin" : st.i === n - 1 ? "end" : "step", st.accent);
+    const above = j % 2 === 0;
+    const bx = Math.max(fr.left, Math.min(fr.right - boxW, x - boxW / 2));
+    const cx = bx + boxW / 2;
+    const ms = 9.5;
+    const metaH = (st.text ? ms * 1.7 : 0) + (st.bridge ? ms * 1.7 : 0);
+    let ls = 17;
+    let lines = wrap(ctx, LABELF, ls, st.label, boxW);
+    const fits = () => lines.length * ls * 1.2 + metaH <= room;
+    while ((!fits() || lines.length > 2) && ls > 11) { ls -= 0.5; lines = wrap(ctx, LABELF, ls, st.label, boxW); }
+    while (!fits() && lines.length > 1) {
+      lines = lines.slice(0, -1);
+      lines[lines.length - 1] = ellipsize(ctx, LABELF, ls, lines[lines.length - 1], boxW);
+    }
+    const blockH = lines.length * ls * 1.2 + metaH;
+    let ty = above ? y - r - 10 - blockH : y + r + 10;
+    setFace(ctx, LABELF, ls);
+    ctx.fillStyle = TEXT;
+    ctx.textAlign = "center";
+    ctx.textBaseline = "top";
+    for (const line of lines) { ctx.fillText(line, cx, ty); ty += ls * 1.2; }
+    if (st.text) {
+      metaLine(ctx, cx, ty + ms * 0.8, boxW, ms, "center", [{ text: st.text, face: TEXTF, color: TEXT2, dot: st.accent }]);
+      ty += ms * 1.7;
+    }
+    if (st.bridge) {
+      metaLine(ctx, cx, ty + ms * 0.8, boxW, ms, "center", [
+        { text: BRIDGE_WORD[st.bridge] ?? st.bridge, face: SMALL, color: st.bridge === "causal" ? VERMILION : GILT },
+        ...(st.locus ? [{ text: st.locus, face: LOCF, color: GILT2 }] : []),
+      ]);
+    }
+  });
+}
+
+function drawConcept(ctx: Ctx, fr: Frame, s: ConceptCard, top: number, bottom: number): void {
+  const story = fr.story;
+  const k = story ? 1 : 0.6;
+  const maxW = fr.right - fr.left;
+  const head: Block[] = [
+    { t: "text", face: TITLE, size: 128 * k, min: 36, color: TEXT, text: s.label, lh: 1.04, gap: 0, maxLines: 2, keep: 3 },
+  ];
+  if (s.dev) head.push({ t: "text", face: DEV, size: 48 * k, min: 18, color: TEXT2, text: s.dev, lh: 1.4, gap: 10 * k, maxLines: 1, keep: 2 });
+  head.push({ t: "text", face: SMALL, size: 14.5 * k, min: 8.5, color: GILT, lh: 1.3, gap: 18 * k, maxLines: 1, keep: 1,
+    text: `${s.kind} · across ${s.texts.length} ${s.texts.length === 1 ? "Sacred Text" : "Sacred Texts"} · each anchored to its verse` });
+  head.push({ t: "rule", h: 16, gap: 24 * k, w: story ? 300 : 220 });
+  const noteBlock: Block[] = s.note
+    ? [{ t: "text", face: ENI, size: 24 * k, min: 10, color: TEXT3, text: s.note, lh: 1.42, gap: 0, maxLines: story ? 3 : 1, keep: 0 }]
+    : [];
+  const headLaid = fit(ctx, head, maxW, story ? 330 : 150);
+  const y1 = drawStack(ctx, headLaid, fr.W / 2, top, maxW) + (story ? 30 : 14);
+  // the note sits at the bottom of the plate when it fits
+  let yEnd = bottom;
+  if (noteBlock.length) {
+    const nl = fit(ctx, noteBlock, maxW * 0.9, story ? 120 : 30);
+    const nh = stackH(nl);
+    if (bottom - y1 - nh > (story ? 380 : 120)) {
+      drawStack(ctx, nl, fr.W / 2, bottom - nh, maxW * 0.9);
+      yEnd = bottom - nh - (story ? 26 : 10);
+    }
+  }
+  const rows = s.texts;
+  const cols = !story && rows.length > 4 ? 2 : 1;
+  const perCol = Math.ceil(rows.length / cols);
+  const areaH = yEnd - y1;
+  const rowH = Math.max(story ? 40 : 24, Math.min(story ? 86 : 44, areaH / Math.max(1, perCol)));
+  const shownPerCol = Math.max(1, Math.floor(areaH / rowH));
+  const colGap = 44;
+  const colW = cols === 2 ? (maxW - colGap) / 2 : Math.min(maxW, story ? maxW : maxW * 0.78);
+  const x0 = cols === 2 ? fr.left : fr.W / 2 - colW / 2;
+  const ts = Math.min(story ? 32 : 19, rowH * 0.42);
+  const ls = Math.min(story ? 18 : 12.5, rowH * 0.28);
+  const usedH = Math.min(perCol, shownPerCol) * rowH;
+  const yStart = y1 + Math.max(0, (areaH - usedH) / 2);
+  let hidden = 0;
+  rows.forEach((row, i) => {
+    const c = Math.floor(i / perCol), j = i % perCol;
+    if (j >= shownPerCol) { hidden++; return; }
+    const x = x0 + c * (colW + colGap), y = yStart + rowH * (j + 0.5);
+    // hairline under each row
+    ctx.save();
+    ctx.strokeStyle = "rgba(201,164,92,0.18)";
+    ctx.lineWidth = 0.75;
+    ctx.beginPath();
+    ctx.moveTo(x, y + rowH / 2 - 1);
+    ctx.lineTo(x + colW, y + rowH / 2 - 1);
+    ctx.stroke();
+    ctx.restore();
+    // ordinal, accent dot, text title, locus pill at the right
+    const ORD: Face = { fam: "sans", weight: 600, spacing: 0.04 };
+    setFace(ctx, ORD, ts * 0.52);
+    ctx.fillStyle = GILT;
+    ctx.textAlign = "left";
+    ctx.textBaseline = "middle";
+    const ord = String(i + 1).padStart(2, "0");
+    ctx.fillText(ord, x, y + 1);
+    const ow = measure(ctx, ORD, ts * 0.52, "00") + ts * 0.62;
+    ctx.fillStyle = row.accent ?? GILT;
+    ctx.beginPath();
+    ctx.arc(x + ow + ts * 0.18, y, ts * 0.2, 0, Math.PI * 2);
+    ctx.fill();
+    const lw = row.locus ? measure(ctx, LOCF, ls, row.locus) + 6 : 0;
+    const tx = x + ow + ts * 0.75;
+    const room = colW - (tx - x) - lw - 14;
+    let t = row.title;
+    if (measure(ctx, LABELF, ts, t) > room) t = ellipsize(ctx, LABELF, ts, t, room);
+    setFace(ctx, LABELF, ts);
+    ctx.fillStyle = TEXT;
+    ctx.fillText(t, tx, y + 1);
+    if (row.locus) {
+      setFace(ctx, LOCF, ls);
+      ctx.fillStyle = GILT2;
+      ctx.textAlign = "right";
+      ctx.fillText(row.locus, x + colW, y + 1);
+    }
+  });
+  if (hidden) {
+    setFace(ctx, ENI, story ? 20 : 13);
+    ctx.fillStyle = TEXT3;
+    ctx.textAlign = "center";
+    ctx.textBaseline = "top";
+    ctx.fillText(`… and ${hidden} more`, fr.W / 2, yStart + usedH + 6);
+  }
+}
+
 function facesOf(spec: BookplateSpec): [Face, string][] {
+  if (spec.type === "path") {
+    const labels = [spec.from.label, ...spec.hops.map((h) => h.label)].join(" ");
+    const base0: [Face, string][] = [[EYEBROW, "SŪTRA PATH · HOPS"], [PILL, "0123456789 hops"], [COLO, "VIŚVARŪPA"], [HOSTF, HOST]];
+    return [...base0, [TITLE, `${spec.from.label} → ${spec.to.label}`], [SMALL, "HOPS SACRED TEXTS SHARED HUB VERSE PARALLEL DOCTRINAL RESONANCE CAUSAL STRUCTURAL ↳"],
+      [ENI, `${spec.texts.join(" ")}… more …`], [LABELF, labels], [TEXTF, spec.texts.join(" ").toUpperCase()],
+      [LOCF, spec.hops.map((h) => h.locus ?? "").join(" ") || "a"], [{ fam: "sans", weight: 600 }, "0123456789"],
+      [{ fam: "display", weight: 600 }, "0123456789"]];
+  }
+  if (spec.type === "concept") {
+    const base0: [Face, string][] = [[EYEBROW, `${spec.kind} SACRED TEXTS`.toUpperCase()], [PILL, "0123456789 texts"], [COLO, "VIŚVARŪPA"], [HOSTF, HOST]];
+    return [...base0, [TITLE, `${spec.label}`], ...(spec.dev ? [[DEV, spec.dev] as [Face, string]] : []), [SMALL, "ACROSS SACRED TEXTS EACH ANCHORED TO ITS VERSE"],
+      [LABELF, spec.texts.map((t) => t.title).join(" ")], [LOCF, spec.texts.map((t) => t.locus ?? "").join(" ") || "a"],
+      [{ fam: "sans", weight: 600, spacing: 0.04 }, "0123456789"], [ENI, `${spec.note ?? ""} … and more`]];
+  }
   const base: [Face, string][] = [[EYEBROW, spec.packTitle.toUpperCase()], [PILL, "bg:2.19"], [COLO, "VIŚVARŪPA"], [HOSTF, HOST]];
   if (spec.type === "verse") {
     return [...base, [SPEAK, `${spec.speaker ?? ""}${spec.addressee ?? ""}`.toUpperCase() || "A"], [DEV, spec.dev ?? "अ"],
@@ -839,8 +1189,9 @@ function facesOf(spec: BookplateSpec): [Face, string][] {
  * Draw a card. `canvas` null → a fresh canvas. `scale` is the pixel density (2 for export; a fraction for previews):
  * the layout is identical at every scale, so the popover preview is an exact miniature of the PNG.
  */
-export async function renderBookplate(canvas: HTMLCanvasElement | null, spec: BookplateSpec, format: CardFormat,
+export async function renderBookplate(canvas: HTMLCanvasElement | null, spec0: BookplateSpec, format: CardFormat,
   scale = EXPORT_SCALE): Promise<HTMLCanvasElement> {
+  const spec = spec0;
   const { w: W, h: H } = FORMATS[format];
   const story = format === "story";
   const [logo] = await Promise.all([emblem(), loadFonts(facesOf(spec))]);
@@ -852,11 +1203,13 @@ export async function renderBookplate(canvas: HTMLCanvasElement | null, spec: Bo
   ctx.setTransform(scale, 0, 0, scale, 0, 0);
   ctx.imageSmoothingQuality = "high";
   const accent = spec.accent || GILT;
+  const faint = spec.type === "chain" || spec.type === "path"; // a drawn thread wants a quieter watermark
+  const roomy = spec.type === "entity" || spec.type === "concept";
   const mark = story
-    ? { cx: W / 2, cy: H * (spec.type === "entity" ? 0.44 : 0.47), d: W * (spec.type === "entity" ? 0.86 : 0.8), alpha: spec.type === "chain" ? 0.04 : 0.065 }
-    : spec.type === "entity"
+    ? { cx: W / 2, cy: H * (roomy ? 0.44 : 0.47), d: W * (roomy ? 0.86 : 0.8), alpha: faint ? 0.04 : 0.065 }
+    : roomy
       ? { cx: W / 2, cy: H * 0.5, d: H * 0.92, alpha: 0.075 }
-      : { cx: W / 2, cy: H * 0.52, d: H * 0.86, alpha: spec.type === "chain" ? 0.04 : 0.06 };
+      : { cx: W / 2, cy: H * 0.52, d: H * 0.86, alpha: faint ? 0.04 : 0.06 };
   const fr = chrome(ctx, W, H, scale, story, logo, mark);
   const colTop = colophon(ctx, fr);
   const maxW = fr.right - fr.left;
@@ -873,6 +1226,12 @@ export async function renderBookplate(canvas: HTMLCanvasElement | null, spec: Bo
     const laid = fit(ctx, entityBlocks(spec, story), maxW, avail, story ? 0.66 : 0.8);
     const h = stackH(laid);
     drawStack(ctx, laid, W / 2, top + Math.max(0, (avail - h) * 0.44), maxW);
+  } else if (spec.type === "path") {
+    const top = header(ctx, fr, `Sūtra Path · ${spec.packTitle}`, `${spec.hops.length} ${spec.hops.length === 1 ? "hop" : "hops"}`, accent);
+    drawPath(ctx, fr, spec, top + (story ? 14 : 4), colTop - (story ? 26 : 10));
+  } else if (spec.type === "concept") {
+    const top = header(ctx, fr, `Concept evolution · ${spec.packTitle}`, `${spec.texts.length} texts`, accent);
+    drawConcept(ctx, fr, spec, top + (story ? 26 : 8), colTop - (story ? 26 : 10));
   } else {
     const top = header(ctx, fr, `Karma chain · ${spec.packTitle}`, spec.id, accent);
     drawChain(ctx, fr, spec, top + (story ? 14 : 4), colTop - (story ? 26 : 10));
@@ -887,7 +1246,8 @@ export async function bookplateBlob(spec: BookplateSpec, format: CardFormat): Pr
 }
 
 export function bookplateFilename(spec: BookplateSpec, format: CardFormat): string {
-  const key = spec.type === "verse" ? spec.locus : spec.type === "chain" ? `${spec.slug ?? ""}-${spec.id}` : spec.id;
+  const key = spec.type === "verse" ? spec.locus : spec.type === "chain" ? `${spec.slug ?? ""}-${spec.id}`
+    : spec.type === "path" ? `path-${spec.from.label}-${spec.to.label}` : spec.type === "concept" ? `concept-${spec.hubId.split("/").pop()}` : spec.id;
   const safe = key.normalize("NFKD").replace(/[̀-ͯ]/g, "").replace(/[^a-zA-Z0-9.]+/g, "-").replace(/^-+|-+$/g, "");
   return `visvarupa-${safe || spec.type}-${format}.png`;
 }

@@ -16,15 +16,19 @@ const Chains = lazy(() => import("./views/Chains"));
 const Renaissance = lazy(() => import("./views/Renaissance"));
 const Scholar = lazy(() => import("./views/Scholar"));
 const AboutPage = lazy(() => import("./pages/AboutPage"));
+const Paths = lazy(() => import("./views/Paths")); // the Sūtra Path finder (/paths)
+const Concepts = lazy(() => import("./views/Concepts")); // Concept Evolution tapestry (/concepts/<hub>)
 const McpModal = lazy(() => import("./components/McpModal")); // "Connect Viśvarūpa to your AI" (remote MCP server)
 
-// Four pillars and the colophon. The Comparator (#/compare) and Karma Chains (#/chains/…) stay reachable by link;
-// the chains themselves now live inside the Mahābhārata / Rāmāyaṇa study workspace (tab "Karma Chains").
-const NAV: { view: Route["view"]; label: string; route: Route; also?: Route["view"][] }[] = [
-  { view: "map", label: "Viśvarūpa", route: { view: "map" } },
-  { view: "observatory", label: "3D Cosmos", route: { view: "observatory" } },
-  { view: "explore", label: "Sacred Texts", route: { view: "explore" }, also: ["chains", "compare"] },
-  { view: "renaissance", label: "Open Renaissance", route: { view: "renaissance" } },
+// Five pillars and the colophon. The Comparator (/compare) and Karma Chains (/chains/…) stay reachable by link; the
+// chains themselves live inside the Mahābhārata / Rāmāyaṇa study workspace (tab "Karma Chains"). `pre` is the part
+// of a label a phone drops ("3D Cosmos" → "Cosmos") so all six fit a 360 px header.
+const NAV: { view: Route["view"]; label: string; pre?: string; route: Route; also?: Route["view"][] }[] = [
+  { view: "map", label: "Viśvarūpa", route: { view: "map" }, also: ["concepts"] },
+  { view: "observatory", label: "Cosmos", pre: "3D ", route: { view: "observatory" } },
+  { view: "explore", label: "Texts", pre: "Sacred ", route: { view: "explore" }, also: ["chains", "compare"] },
+  { view: "paths", label: "Sūtra Path", route: { view: "paths" } },
+  { view: "renaissance", label: "Renaissance", pre: "Open ", route: { view: "renaissance" } },
   { view: "about", label: "About", route: { view: "about" } },
 ];
 
@@ -39,7 +43,7 @@ function Shell() {
         <div className="navlinks">
           {NAV.map((n) => (
             <a key={n.view} href={href(n.route)} className={route.view === n.view || n.also?.includes(route.view) ? "on" : ""}>
-              {n.label.startsWith("Open ") ? <><span className="nav-long">Open </span>{n.label.slice(5)}</> : n.label}
+              {n.pre ? <span className="nav-long">{n.pre}</span> : null}{n.label}
             </a>
           ))}
         </div>
@@ -66,6 +70,8 @@ function Shell() {
           {route.view === "chains" && <Chains route={route} />}
           {route.view === "renaissance" && <Renaissance />}
           {route.view === "about" && <AboutPage />}
+          {route.view === "paths" && <Paths route={route} />}
+          {route.view === "concepts" && <Concepts route={route} />}
         </Suspense>
       </main>
       {fullBleed ? null : (

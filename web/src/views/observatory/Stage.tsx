@@ -4,7 +4,10 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from "react";
 import { Icon } from "../../components/Asset";
 import { StudyInspector } from "../../components/StudyInspector";
+import type { Canon, PathResult } from "../../lib/canon";
 import { entityTable, loadUniverse, packs as loadPacks, readRoute } from "../../lib/data";
+import { Drone } from "../../lib/drone";
+import { appPath, BRIDGE_TEXT, cap } from "../paths/bridge";
 import { fmt, orderPacks } from "../../lib/format";
 import { spell, spellCap } from "../home/words";
 import { href } from "../../lib/router";
@@ -26,6 +29,10 @@ export interface StageProps {
   height?: string;
   /** page only: mirror the chosen galaxy + selection into the URL */
   onRoute?: (slug: string | undefined, focus: string | undefined) => void;
+  /** a Sūtra Path to fly ("<from>|<to>": entity / hub ids or names) */
+  path?: string;
+  /** the user left the path (clicked a star, or "Clear path") */
+  onPathClear?: () => void;
 }
 
 type Info =
@@ -48,15 +55,38 @@ async function resolveFocus(m: Model, id: string): Promise<Pick | null> {
   return g >= 0 ? { type: "node", index: g } : null;
 }
 
-export default function Stage({ slug, focus, onSelect, variant, height, onRoute }: StageProps) {
+/** a traced path → the stars / hubs it lights in the universe (verse nodes have no star: their neighbours join) */
+function pathPicks(m: Model, r: PathResult, canon: Canon): Pick[] {
+  const out: Pick[] = [];
+  for (const nd of r.nodes) {
+    let q: Pick | null = null;
+    if (nd.type === "hub") {
+      const h = m.u.hub_ids.indexOf(nd.id);
+      if (h >= 0) q = { type: "hub", index: h };
+    } else if (nd.type === "entity") {
+      const g = canon.entIx.get(nd.id);
+      if (g !== undefined) {
+        const pk = canon.packs[canon.entPack[g]];
+        const pi = m.u.packs.findIndex((x) => x.slug === pk.slug);
+        const ui = pi >= 0 ? m.nodeOf[pi][g - pk.offset] : -1;
+        if (ui !== undefined && ui >= 0) q = { type: "node", index: ui };
+      }
+    }
+    const last = out[out.length - 1];
+    if (q && !(last && last.type === q.type && last.index === q.index)) out.push(q);
+  }
+  return out;
+}
+
+export default function Stage({ slug, focus, onSelect, variant, height, onRoute, path, onPathClear }: StageProps) {
   const studioRef = useRef<HTMLDivElement>(null);
   const hostRef = useRef<HTMLDivElement>(null);
   const glRef = useRef<HTMLDivElement>(null);
   const labelsRef = useRef<HTMLDivElement>(null);
   const barRef = useRef<HTMLDivElement>(null);
   const apiRef = useRef<SceneApi | null>(null);
-  const latest = useRef({ slug, focus, onSelect, onRoute });
-  latest.current = { slug, focus, onSelect, onRoute };
+  const latest = useRef({ slug, focus, onSelect, onRoute, onPathClear, path });
+  latest.current = { slug, focus, onSelect, onRoute, onPathClear, path };
   const userAct = useRef(false);
   const galaxyRef = useRef<(i: number | null) => void>(() => {});
 
@@ -76,6 +106,11 @@ export default function Stage({ slug, focus, onSelect, variant, height, onRoute 
   const [hudOpen, setHudOpen] = useState(false);
   const [noInspector, setNoInspector] = useState(false);
   const [fallbackPacks, setFallbackPacks] = useState<PackIndexEntry[]>([]);
+  const [pathRes, setPathRes] = useState<PathResult | null>(null);
+  const [pathErr, setPathErr] = useState<string | null>(null);
+  const [pathOpen, setPathOpen] = useState(true);
+  const [drone, setDrone] = useState(false);
+  const droneRef = useRef<Drone | null>(null);
   const compact = size === "compact";
 
   // ── boot: universe + scene module in parallel; three is fetched here and only here ───────────────
@@ -112,6 +147,8 @@ export default function Stage({ slug, focus, onSelect, variant, height, onRoute 
         reducedMotion: reducedMotion(),
         onPick: (p) => {
           userAct.current = true;
+          // studying a star hands the sky back from the path
+          if (p && latest.current.path) latest.current.onPathClear?.();
           setSel(p);
         },
         onGalaxy: (p) => galaxyRef.current(p),
@@ -203,6 +240,69 @@ export default function Stage({ slug, focus, onSelect, variant, height, onRoute 
   useEffect(() => {
     apiRef.current?.setAutoOrbit(auto);
   }, [auto, status]);
+
+  // ── a Sūtra Path flown in 3D: computed in the browser (the MCP server's own engine), lit in the scene ────
+  const pathShown = useRef(false);
+  const compactRef = useRef(compact);
+  compactRef.current = compact;
+  useEffect(() => {
+    if (status !== "ready" || !model) return;
+    if (!path) {
+      setPathRes(null);
+      setPathErr(null);
+      if (pathShown.current) apiRef.current?.setPath(null, false);
+      pathShown.current = false;
+      return;
+    }
+    const [a, b] = path.split("|");
+    if (!a || !b) {
+      setPathErr("A path needs two ends: /cosmos?path=<from>|<to>");
+      return;
+    }
+    let dead = false;
+    import("../../lib/canon").then((mod) => mod.loadCanon()).then((canon) => {
+      if (dead) return;
+      const r = canon.findPath(a, b);
+      const picks = pathPicks(model, r, canon);
+      setSel(null);
+      setPathRes(r);
+      setPathErr(r.hops.length ? null : r.note ?? "No verse-cited path joins these two.");
+      setPathOpen(!compactRef.current); // a phone keeps the sky: the hop list starts folded
+      apiRef.current?.setPath(picks.length ? picks : null, true);
+      pathShown.current = picks.length > 0;
+    }).catch((e: unknown) => {
+      if (!dead) setPathErr(e instanceof Error ? e.message : String(e));
+    });
+    return () => {
+      dead = true;
+    };
+  }, [path, status, model]);
+
+  // ── ♪ Drone: off by default; fades out on leaving the Cosmos or hiding the tab ──────────────────────
+  useEffect(() => {
+    const onVis = () => {
+      if (document.hidden && droneRef.current?.on) {
+        droneRef.current.stop();
+        setDrone(false);
+      }
+    };
+    document.addEventListener("visibilitychange", onVis);
+    return () => {
+      document.removeEventListener("visibilitychange", onVis);
+      droneRef.current?.release();
+      droneRef.current = null;
+    };
+  }, []);
+  const toggleDrone = () => {
+    const d = (droneRef.current ??= new Drone());
+    if (d.on) {
+      d.stop();
+      setDrone(false);
+    } else {
+      d.start();
+      setDrone(true);
+    }
+  };
 
   // selection → entity id (for the inspector, onSelect and the URL)
   useEffect(() => {
@@ -337,6 +437,11 @@ export default function Stage({ slug, focus, onSelect, variant, height, onRoute 
       ) : null}
       <a className="btn" href={href({ view: "explore", slug: info.slug, sel: info.id })}>Open 2D Study</a>
     </div>
+  ) : info?.type === "hub" && model && sel?.type === "hub" && model.u.hubs[sel.index][3] >= 2 ? (
+    <div className="row obs-actions">
+      <a className="btn gilt" href={href({ view: "concepts", hub: hubSlugOf(model.u.hub_ids, info.id) })}
+        title="Every Sacred Text that attests it, in canonical order, each with its verse">View Concept Evolution →</a>
+    </div>
   ) : null;
 
   // ── counts (all from data) ────────────────────────────────────────────────────────────────────────
@@ -390,10 +495,16 @@ export default function Stage({ slug, focus, onSelect, variant, height, onRoute 
     </span>
   ) : null;
   const orbitBtn = (short: boolean) => (
-    <button className={`btn${auto ? " on" : ""}`} aria-pressed={auto} onClick={() => setAuto((v) => !v)}
-      title="A slow cinematic orbit. Any drag, scroll or touch hands the camera back to you.">
-      <span className={`obs-orbit-ico${auto ? " spin" : ""}`} aria-hidden="true" />{short ? "Orbit" : "Cinematic Auto-Orbit"}
-    </button>
+    <>
+      <button className={`btn${auto ? " on" : ""}`} aria-pressed={auto} onClick={() => setAuto((v) => !v)}
+        title="A slow cinematic orbit. Any drag, scroll or touch hands the camera back to you.">
+        <span className={`obs-orbit-ico${auto ? " spin" : ""}`} aria-hidden="true" />{short ? "Orbit" : "Cinematic Auto-Orbit"}
+      </button>
+      <button className={`btn obs-drone${drone ? " on" : ""}`} aria-pressed={drone} onClick={toggleDrone}
+        title="A tanpura drone on D (Sa · Pa · Sa), synthesised in your browser. Off by default.">
+        <span aria-hidden="true" className={`obs-drone-ico${drone ? " live" : ""}`}>♪</span> Drone
+      </button>
+    </>
   );
 
   return (
@@ -423,6 +534,11 @@ export default function Stage({ slug, focus, onSelect, variant, height, onRoute 
                 </button>
               ))}
             </div>
+          ) : null}
+
+          {ready && (pathRes || pathErr) ? (
+            <PathPanel res={pathRes} err={pathErr} open={pathOpen} onToggle={() => setPathOpen((v) => !v)} path={path}
+              onClear={() => latest.current.onPathClear?.()} compact={compact} />
           ) : null}
 
           {ready && !compact ? (
@@ -527,6 +643,56 @@ export default function Stage({ slug, focus, onSelect, variant, height, onRoute 
   );
 }
 
+function hubSlugOf(ids: string[], id: string): string {
+  const slug = id.split("/").pop() ?? id;
+  return ids.filter((x) => x.endsWith(`/${slug}`)).length > 1 ? id : slug;
+}
+
+/** the traced Sūtra Path, hop by hop, beside the lit sky */
+function PathPanel({ res, err, open, onToggle, onClear, path, compact }: {
+  res: PathResult | null; err: string | null; open: boolean; onToggle: () => void; onClear: () => void; path?: string; compact: boolean;
+}) {
+  const [from, to] = (path ?? "").split("|");
+  const back = href({ view: "paths", from: from || undefined, to: to || undefined });
+  return (
+    <div className={`hud obs-path${open ? " is-open" : ""}${compact ? " is-compact" : ""}`} data-obs-avoid="" role="region" aria-label="Sūtra Path">
+      <div className="obs-path-hd">
+        <span className="eyebrow">Sūtra Path{res?.hops.length ? ` · ${res.hops.length} ${res.hops.length === 1 ? "hop" : "hops"}` : ""}</span>
+        <span className="spacer" />
+        <button className="btn icon obs-path-tog" onClick={onToggle} aria-expanded={open} title={open ? "Fold the path" : "Show the path"}>{open ? "▾" : "▴"}</button>
+      </div>
+      {res && res.hops.length ? (
+        <div className="obs-path-title serif">{cap(res.from.label)} <span className="obs-path-arr">→</span> {cap(res.to.label)}</div>
+      ) : null}
+      {err ? <p className="small obs-path-err">{err}</p> : null}
+      {open && res && res.hops.length ? (
+        <ol className="obs-path-list">
+          {res.nodes.map((nd, k) => {
+            const hop = k > 0 ? res.hops[k - 1] : null;
+            return (
+              <li key={`${nd.type}:${nd.id}:${k}`} className={`obs-path-node is-${nd.type}${hop?.review ? " review" : ""}`}>
+                {hop ? (
+                  <span className="obs-path-hop">
+                    <span className={`obs-path-b b-${hop.bridge}`}>{BRIDGE_TEXT[hop.bridge] ?? hop.bridge}</span>
+                    {hop.locus ? <a className="mono obs-path-loc" href={appPath(hop.verse_url)}>{hop.locus}</a> : null}
+                  </span>
+                ) : null}
+                <span className="obs-path-n mono">{String(k + 1).padStart(2, "0")}</span>
+                <span className="obs-path-l">{cap(nd.label)}</span>
+                <span className="obs-path-t small">{nd.type === "hub" ? "cross-text hub" : nd.type === "verse" ? "verse" : nd.text}</span>
+              </li>
+            );
+          })}
+        </ol>
+      ) : null}
+      <div className="row obs-path-act">
+        <a className="btn gilt" href={back}>← Back to Sūtra Path</a>
+        <button className="btn" onClick={onClear}>Clear path</button>
+      </div>
+    </div>
+  );
+}
+
 function Legend({ model, pal, iso, onGalaxy }: { model: Model; pal: Palette; iso: number | null; onGalaxy: (i: number | null) => void }) {
   const u = model.u;
   return (
@@ -534,8 +700,9 @@ function Legend({ model, pal, iso, onGalaxy }: { model: Model; pal: Palette; iso
       <h3 className="display-3">{iso !== null ? u.packs[iso].title : "Viśvarūpa"}</h3>
       <p className="small muted" style={{ margin: 0 }}>
         Every star is an entity cited in a verse, larger and brighter the more central it stands in its own Sacred Text.
-        The golden core is made of the hubs the texts share; gold arcs carry each entity to its hub, and gold ribbons
-        join the texts that retell one another.
+        The golden core is made of the hubs the texts share; gold arcs carry each entity to its hub, gold ribbons
+        join the texts that retell one another, and the higher ivory arches are curated doctrinal resonances between
+        their verses.
       </p>
       <dl className="kv">
         <dt>Entities</dt><dd>{fmt(u.stats.entities)}</dd>

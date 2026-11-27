@@ -45,6 +45,8 @@ export interface SceneOptions {
 export interface SceneApi {
   setView(v: ViewState, fly: boolean): void;
   select(p: Pick | null, fly: boolean): void;
+  /** light a Sūtra Path (its stars / hubs in order) and draw its thread; null clears it. fly: sweep the camera to frame it */
+  setPath(nodes: Pick[] | null, fly: boolean): void;
   setAutoOrbit(on: boolean): void;
   /** fly to the framing of the current mode (all of them, or the chosen galaxy) */
   fit(): void;

@@ -111,7 +111,7 @@ export function crc32(s) {
 const TRANSLATOR = { "src:kmg-en": "K. M. Ganguli", "src:mnd-ram-en": "M. N. Dutt", "src:mnd-mbh-en": "M. N. Dutt" };
 const WEAK = new Set(["CO_OCCURS_WITH", "CO_CITED", "MENTIONS"]);
 const fmt = (n) => Number(n ?? 0).toLocaleString("en-US");
-const human = (p) => String(p).toLowerCase().replace(/_/g, " ");
+const human = (p) => String(p).toLowerCase().replace(/_/g, " ").replace(/^co (occurs|cited)/, "co-$1");
 const encSeg = (s) => encodeURIComponent(s).replace(/%3A/gi, ":");
 const encQ = (s) => encodeURIComponent(s).replace(/%3A/gi, ":").replace(/%2F/gi, "/");
 function excerpt(text, max = 900) {
@@ -233,6 +233,22 @@ export class Canon {
     return p ? `${this.site}/explore/${p.slug}/focus/${encSeg(id)}` : `${this.site}/?hub=${encQ(id)}`;
   }
   hubUrl(id) { return `${this.site}/?hub=${encQ(id)}`; }
+  /** the Concept Evolution tapestry of a hub: /concepts/<slug> (the full id only when two hubs share a slug) */
+  conceptUrl(id) { return `${this.site}/concepts/${encSeg(this.hubSlug(id))}`; }
+  hubSlug(id) {
+    const slug = String(id).split("/").pop();
+    return this.hubs.filter((h) => h.id.endsWith(`/${slug}`)).length > 1 ? id : slug;
+  }
+  /** "maya" | "canon:concept/maya" | "person:janaka" → hub index (concepts win a shared slug), or -1 */
+  hubBySlug(slugOrId) {
+    const t = String(slugOrId ?? "").trim();
+    if (this.hubIx.has(t)) return this.hubIx.get(t);
+    const [kind, slug] = t.includes(":") && !t.startsWith("canon:") ? t.split(":") : [null, t];
+    const hits = this.hubs.map((h, i) => [h, i]).filter(([h]) => h.id.endsWith(`/${slug}`) && (!kind || h.kind === kind));
+    const order = ["concept", "person", "place", "text"];
+    hits.sort((a, b) => order.indexOf(a[0].kind) - order.indexOf(b[0].kind));
+    return hits.length ? hits[0][1] : -1;
+  }
   chainUrl(c) {
     const p = this.packs[c.pack];
     return `${this.site}/explore/${p.slug}?tab=chains&chain=${encQ(c.id.split(":")[1])}`;
@@ -527,7 +543,7 @@ export class Canon {
       predicate: this.preds[t[2]], direction: inverse ? "incoming" : "outgoing", other: other, other_to: otherTo ?? null,
       other_label: hub ? (this.hubs[this.hubIx.get(other)]?.label ?? other) : this.entIx.has(other) ? this.label(other) : this.verseLabel(other),
       text: op?.title ?? (hub ? "cross-text hub" : null), kind: t[6] ?? null, status: t[5] ?? null, why: t[7] ?? null,
-      quote: t[8] ?? null, cite: t[9] ?? null, via_range: range || undefined,
+      quote: t[8] ?? null, cite: t[9] ?? null, hubs: t[10] ?? null, via_range: range || undefined,
       url: hub ? this.hubUrl(other) : this.entIx.has(other) ? this.entityUrl(other) : this.verseUrl(other),
     };
   }
@@ -637,10 +653,12 @@ export class Canon {
     const doctrinal = this.textual.filter((x) => memberIds.has(x[0]) || memberIds.has(x[1]) || x[0] === h.id || x[1] === h.id)
       .map((x) => this.textualRow(x, memberIds.has(x[0]) || x[0] === h.id ? x[1] : x[0], null, !(memberIds.has(x[0]) || x[0] === h.id)));
     const split = Object.entries(h.split ?? {}).map(([id, why]) => ({ id, label: this.label(id), text: this.packById.get(id.split(":")[0])?.title ?? null, why, url: this.entityUrl(id) }));
+    // curated doctrinal resonances (verse ↔ verse) that the curator tagged with this hub
+    const resonances = this.textual.filter((x) => (x[10] ?? []).includes(h.id)).map((x) => this.resonanceRow(x));
     return {
       hub: { id: h.id, label: h.label, kind: h.kind, status: h.status, origin: h.origin, note: h.note ?? null,
-        homonym_note: h.homonym ?? null, texts: h.packs, url: this.hubUrl(h.id) },
-      appearances, doctrinal_bridges: doctrinal, kept_apart: split,
+        homonym_note: h.homonym ?? null, texts: h.packs, url: this.hubUrl(h.id), concept_url: this.conceptUrl(h.id) },
+      appearances, doctrinal_bridges: doctrinal, resonances, kept_apart: split,
       og_image: this.ogUrl({ type: "hub", id: h.id }),
     };
   }
@@ -735,24 +753,62 @@ export class Canon {
     seq.reverse();
     const nodes = [this.node(a), ...seq.map(([, v]) => this.node(v))];
     const hops = seq.map(([u, v, k], i) => {
+      const res = this.preds[adj[k][2]] === "RESONATES_WITH"
+        ? this.textual.find((x) => x[2] === adj[k][2] && x[0] === this.node(adj[k][0]).id && x[1] === this.node(adj[k][1]).id)
+        : null;
       const r = adj[k];
       const s = this.node(r[0]), o = this.node(r[1]);
       const pred = this.preds[r[2]];
       const loc = r[4] || (s.type === "verse" ? s.id : null);
-      const nm = (x) => (x.type === "entity" ? `${x.label} (${x.text})` : x.type === "hub" ? `${x.label} (cross-text hub)` : x.label);
+      // a name as a sentence shows it (data labels such as "dharma" or the Aṣṭāvakra Gītā's "aṣṭāvakra" keep their case)
+      const up = (t) => (t ? t.charAt(0).toUpperCase() + t.slice(1) : t);
+      const nm = (x) => (x.type === "entity" ? `${up(x.label)} (${x.text})` : x.type === "hub" ? `${up(x.label)} (cross-text hub)` : x.label);
       return {
         n: i + 1, from: nodes[i].label, to: nodes[i + 1].label, subject: s.id, predicate: pred, object: o.id,
         forward: r[0] === u && r[1] === v,
         statement: pred === "CO_CITED" ? `${nm(s)} and ${nm(o)} are named together in ${this.verseLabel(loc)}`
-          : o.type === "hub" ? `${nm(s)} ${pred === "SAME_AS" ? "is the same figure as" : "is an instance of"} ${nm(o)}`
+          : pred === "SAME_AS" ? `${nm(s)} is the same figure as ${nm(o)}`
+            : pred === "INSTANCE_OF" ? `${nm(s)} is an instance of ${nm(o)}`
+              : pred === "AUTHOR_OF" ? `${nm(s)} composed ${nm(o)}`
             : `${nm(s)} ${human(pred)} ${nm(o)}`,
         locus: loc, verse_url: loc ? this.verseUrl(loc) : null, cross_text: !!(r[5] & 2), review: !!(r[5] & 1),
+        bridge: this.bridgeOf(r, s, o),
+        ...(res ? { resonance: this.resonanceRow(res) } : {}),
       };
     });
     const texts = [...new Set(nodes.flatMap((n) => (n.type === "entity" ? [n.text] : n.type === "verse" ? [this.corpusPack.get(n.id.split(":")[0])?.title] : [])))].filter(Boolean);
     return { from: nodes[0], to: nodes[nodes.length - 1], nodes, hops, cost: Math.round(dist[b]) / 10, texts, ms, settled };
   }
 }
+
+const HUB_PREDS = new Set(["SAME_AS", "INSTANCE_OF", "AUTHOR_OF"]);
+const TEXTUAL_PREDS = new Set(["PARALLEL", "QUOTES", "CONTAINS_TEXT", "RETELLS", "CITES", "DERIVED_FROM"]);
+
+/** what kind of tie a hop is: the labels the Sūtra Path shows */
+Canon.prototype.bridgeOf = function bridgeOf(r, s, o) {
+  const pred = this.preds[r[2]];
+  if (HUB_PREDS.has(pred)) return "shared-hub";
+  if (pred === "RESONATES_WITH") return "doctrinal-resonance";
+  if (TEXTUAL_PREDS.has(pred)) return "verse-parallel";
+  if (r[5] & 4) return "causal";
+  if (r[5] & 16) return "doctrinal";
+  return "structural";
+};
+
+/** a curated doctrinal resonance as a reader sees it: both verses (or ranges), their texts, words and the reading */
+Canon.prototype.resonanceRow = function resonanceRow(x) {
+  const side = (from, to) => ({
+    locus: from, to: to ?? null, label: this.verseLabel(from) + (to ? `–${String(to).split(".").pop()}` : ""),
+    text: this.corpusPack.get(String(from).split(":")[0])?.title ?? null, url: this.verseUrl(from),
+  });
+  const quotes = {};
+  for (const part of String(x[8] ?? "").split(" | ").filter(Boolean)) {
+    const i = part.indexOf(": ");
+    if (i > 0) quotes[part.slice(0, i)] = part.slice(i + 2);
+  }
+  return { relation: "doctrinal_resonance", a: side(x[0], x[3]), b: side(x[1], x[4]), why: x[7] ?? null, quotes,
+    hubs: x[10] ?? [], status: x[5] ?? "review" };
+};
 
 function pick(o, keys) {
   const r = {};

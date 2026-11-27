@@ -61,7 +61,7 @@ async function copyText(text: string): Promise<boolean> {
 }
 
 /** The pair. `spec` is built lazily (it may need a fetch, e.g. the pack title) the first time the popover opens. */
-export function ShareActions({ spec, url, compact, what = "card" }: {
+export function ShareActions({ spec, url, compact, what = "card", saveLabel = "Save Card", copyLabel = "Copy Link" }: {
   spec: () => BookplateSpec | Promise<BookplateSpec>;
   /** absolute canonical URL (router canonicalUrl) */
   url: string;
@@ -69,6 +69,9 @@ export function ShareActions({ spec, url, compact, what = "card" }: {
   compact?: boolean;
   /** accessible noun: "verse", "chain", "entity" */
   what?: string;
+  /** button words (default "Save Card" / "Copy Link"), e.g. "Save Path Card" / "Copy Path Link" */
+  saveLabel?: string;
+  copyLabel?: string;
 }) {
   const [open, setOpen] = useState(false);
   const [copied, setCopied] = useState<"ok" | "fail" | null>(null);
@@ -84,11 +87,11 @@ export function ShareActions({ spec, url, compact, what = "card" }: {
       <button ref={btn} type="button" className={`btn share-btn${open ? " on" : ""}`} aria-haspopup="dialog" aria-expanded={open}
         title={`Save this ${what} as a bookplate card (PNG)`} aria-label={compact ? `Save ${what} card` : undefined}
         onClick={(e) => { e.stopPropagation(); setOpen((v) => !v); }}>
-        <CardIcon />{compact ? null : <span>Save Card</span>}
+        <CardIcon />{compact ? null : <span>{saveLabel}</span>}
       </button>
       <button type="button" className={`btn share-btn${copied === "ok" ? " done" : ""}`} onClick={(e) => { e.stopPropagation(); void copy(); }}
         title={copied === "fail" ? url : `Copy the link to this ${what}`} aria-label={compact ? `Copy ${what} link` : undefined}>
-        <LinkIcon />{compact ? null : <span>{copied === "ok" ? "Copied ✓" : copied === "fail" ? "Copy failed" : "Copy Link"}</span>}
+        <LinkIcon />{compact ? null : <span>{copied === "ok" ? "Copied ✓" : copied === "fail" ? "Copy failed" : copyLabel}</span>}
       </button>
       {compact && copied ? <span className="share-toast" role="status">{copied === "ok" ? "Link copied ✓" : "Copy failed"}</span> : null}
       {open ? <SharePopover anchor={btn} spec={spec} onClose={() => { setOpen(false); btn.current?.focus({ preventScroll: true }); }} /> : null}
