@@ -122,7 +122,8 @@ function ReaderBody({ pack, books, table, manifest, index, read, locus }: {
   const unitTo = (x: Pos) => unitRoute(slug, books, x.corpus, x.path);
 
   // data for this unit
-  const text = useLoad(`text|${slug}|${corpus}|${unit}`, () => loadText(slug, corpus, unit).catch(() => null));
+  // a unit outside the spine has no shard: never request it (the host answers /data misses with a real 404)
+  const text = useLoad(pos ? `text|${slug}|${corpus}|${unit}` : null, () => loadText(slug, corpus, unit).catch(() => null));
   const bno = book ? bookNo(book) : null;
   const frameBook = bno && manifest.frame_books.includes(bno) ? bno : null;
   const frames = useLoad(frameBook ? `frames|${slug}|${frameBook}` : null, () => loadFrames(slug, frameBook!));
