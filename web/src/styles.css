@@ -130,7 +130,12 @@
   --f-mono: "IBM Plex Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
   --f-deva: "Tiro Devanagari Sanskrit", "Noto Serif Devanagari", serif;
   --r: 2px;
-  --nav-h: 60px;
+  /* safe areas (viewport-fit=cover): the sticky header grows by the status-bar inset, so every var(--nav-h) offset
+     below it – sticky tabs, full-height stages, scroll margins – already accounts for the notch */
+  --sat: env(safe-area-inset-top, 0px);
+  --sab: env(safe-area-inset-bottom, 0px);
+  --nav-bar: 60px;
+  --nav-h: calc(var(--nav-bar) + var(--sat));
   --drawer-w: 460px;
   /* Phase 4 layout: expansive editorial grids; graph & 3D views go full-bleed */
   --maxw: 1720px;
@@ -144,6 +149,9 @@
 
 * { box-sizing: border-box; }
 html, body { margin: 0; padding: 0; }
+/* nothing may widen the page: wide content scrolls inside its own box (code, shelves, strips), never the document */
+html, body { overflow-x: clip; }
+body { padding-left: env(safe-area-inset-left, 0px); padding-right: env(safe-area-inset-right, 0px); }
 body {
   background: var(--bg);
   background-image: var(--vignette);
@@ -178,7 +186,7 @@ button { font: inherit; color: inherit; }
 /* ── shell ──────────────────────────────────────────────────────────────── */
 .topnav {
   position: sticky; top: 0; z-index: 40; height: var(--nav-h);
-  display: flex; align-items: center; gap: 28px; padding: 0 28px;
+  display: flex; align-items: center; gap: 28px; padding: var(--sat) 28px 0;
   background: color-mix(in srgb, var(--bg) 88%, transparent);
   backdrop-filter: saturate(140%) blur(10px);
   border-bottom: 1px solid var(--line-2);
@@ -196,9 +204,22 @@ button { font: inherit; color: inherit; }
 .navlinks a.on { color: var(--text); border-bottom-color: var(--gilt); }
 .navactions { display: flex; align-items: center; gap: 8px; }
 .nav-search-ico { display: none; }
+.navactions .nav-menu { display: none; }
 .btn.mcp-pill { font: 600 11.5px/1 var(--f-mono); letter-spacing: .08em; padding: 0 11px; }
-/* the subtitle yields first, so the four pillars never clip (≈1100–1280 px) */
+/* the subtitle yields first, so the six links never clip (≈1100–1280 px) */
 @media (max-width: 1280px) { .wordmark span { display: none; } .topnav { gap: 18px; } }
+/* a narrower desktop header keeps one balanced row: Search becomes its icon (900–1199 px), and below 1024 px the
+   long labels shorten ("3D Cosmos" → "Cosmos") */
+@media (min-width: 900px) and (max-width: 1199.98px) {
+  .nav-search-t, .navactions .kbd { display: none; }
+  .nav-search-ico { display: block; }
+  .btn.nav-search { width: 32px; padding: 0; justify-content: center; }
+}
+@media (min-width: 900px) and (max-width: 1023.98px) {
+  .topnav { gap: 14px; padding-left: 20px; padding-right: 20px; }
+  .nav-long { display: none; }
+  .navlinks a { padding: 8px 9px; }
+}
 .page { max-width: var(--maxw); margin: 0 auto; padding: 40px var(--gutter) 96px; }
 .page.wide { max-width: none; }
 /* full-bleed workspace (graph studio, 3D): edge to edge, fills the viewport under the nav */
@@ -313,8 +334,8 @@ input.field:focus, textarea.field:focus, select.field:focus { border-color: var(
 .frame-line .arrow { color: var(--text-4); }
 
 /* ── command palette ────────────────────────────────────────────────────── */
-.palette-scrim { position: fixed; inset: 0; z-index: 80; background: rgba(5, 4, 3, 0.55); display: flex; justify-content: center; padding-top: 12vh; }
-.palette { width: min(680px, 94vw); max-height: 70vh; display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--line-3); box-shadow: var(--shadow); border-radius: var(--r); }
+.palette-scrim { position: fixed; inset: 0; z-index: 80; background: rgba(5, 4, 3, 0.55); display: flex; justify-content: center; padding-top: calc(12dvh + var(--sat)); }
+.palette { width: min(680px, 94vw); max-height: 70dvh; display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--line-3); box-shadow: var(--shadow); border-radius: var(--r); }
 .palette input { border: 0; border-bottom: 1px solid var(--line-2); background: transparent; color: var(--text); padding: 18px 20px; font: 400 18px/1.2 var(--f-serif); outline: none; }
 .palette ul { list-style: none; margin: 0; padding: 6px; overflow-y: auto; }
 .palette li { display: flex; align-items: center; gap: 12px; padding: 9px 12px; border-radius: 2px; cursor: pointer; }
@@ -386,7 +407,7 @@ svg.title-plate { display: block; width: 100%; height: 100%; aspect-ratio: 3 / 2
 .sheen:hover::before { transform: translate3d(120%, 0, 0); }
 
 /* ── studio: live canvas + docked Study Inspector (components/StudyInspector.tsx) ── */
-.studio { display: flex; min-height: 0; height: calc(100svh - var(--nav-h)); position: relative; }
+.studio { display: flex; min-height: 0; height: calc(100dvh - var(--nav-h)); position: relative; }
 .studio-canvas { position: relative; flex: 1 1 auto; min-width: 0; background: var(--obsidian); overflow: hidden; }
 .gcanvas { position: absolute; inset: 0; outline: none; }
 .gcanvas:focus-visible { box-shadow: inset 0 0 0 1px var(--gilt-line); }
@@ -407,49 +428,87 @@ svg.title-plate { display: block; width: 100%; height: 100%; aspect-ratio: 3 / 2
 .hud .btn:hover { color: #ece4d1; border-color: rgba(232, 221, 196, .3); }
 .hud .btn.on, .hud .btn.gilt { color: #e3c584; border-color: rgba(201, 164, 92, .55); background: rgba(201, 164, 92, .1); }
 
-@media (max-width: 900px) {
-  /* studio: canvas full width, inspector becomes a bottom sheet */
-  .studio { height: calc(100svh - var(--nav-h)); }
+@media (max-width: 1023.98px) {
+  /* studio: canvas full width; the inspector is a bottom sheet that exists only while something is selected
+     (no parked bar eating the canvas). It rises on a pick, the handle lowers it to a 52 px peek, ✕ clears it. */
+  .studio { height: calc(100dvh - var(--nav-h)); }
   .inspector, .inspector.is-collapsed {
-    position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; width: auto; flex: none; max-height: 62svh;
-    border-left: 0; border-top: 1px solid var(--line-3); box-shadow: var(--shadow);
-    transform: translate3d(0, calc(100% - 46px), 0); transition: transform .34s var(--ease-spring);
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; width: auto; flex: none; max-height: 58dvh;
+    padding-bottom: var(--sab); border-left: 0; border-top: 1px solid var(--line-3); border-radius: 14px 14px 0 0;
+    box-shadow: 0 -24px 60px -24px rgba(0, 0, 0, .8); overflow: hidden;
+    transform: translate3d(0, calc(100% - 52px - var(--sab)), 0); transition: transform .34s var(--ease-spring);
+  }
+  .inspector:not(.has-sel) {
+    transform: translate3d(0, 105%, 0); visibility: hidden; pointer-events: none;
+    transition: transform .24s var(--ease-out), visibility 0s linear .24s;
   }
   .inspector.sheet-open { transform: none; }
   .inspector-grip, .inspector-collapse { display: none; }
   .inspector.is-collapsed .inspector-bd, .inspector.is-collapsed .inspector-hd .eyebrow { display: flex; }
-  .inspector-sheet-handle { display: block; position: absolute; top: -1px; left: 50%; transform: translateX(-50%); width: 64px; height: 18px; border: 0; background: transparent; cursor: pointer; }
-  .inspector-sheet-handle span { display: block; width: 36px; height: 3px; margin: 7px auto 0; border-radius: 2px; background: var(--line-3); }
+  .inspector-hd { min-height: 52px; padding: 8px 6px 4px 18px; }
+  .inspector-hd .btn.icon { width: 44px; height: 44px; font-size: 15px; }
+  .inspector-bd { padding: 14px 18px 28px; overscroll-behavior: contain; }
+  .inspector-bd .ex-insp-actions .btn, .inspector-bd .obs-actions .btn { min-height: 44px; }
+  .inspector-sheet-handle { display: block; position: absolute; top: 0; left: 50%; z-index: 2; transform: translateX(-50%); width: 96px; height: 22px; border: 0; background: transparent; cursor: pointer; }
+  .inspector-sheet-handle span { display: block; width: 40px; height: 4px; margin: 8px auto 0; border-radius: 2px; background: var(--line-3); }
 }
 
-@media (max-width: 900px) {
-  /* two-row header: wordmark + actions, then the section links as a full-width scrollable strip */
-  :root { --nav-h: 100px; }
+@media (max-width: 899.98px) {
+  /* one 56 px row: emblem + wordmark · Search · Theme · ☰ (44 px targets); the links live in the menu sheet */
+  :root { --nav-bar: 56px; }
   .page { padding: 24px 16px 72px; }
-  .topnav { padding: 0 14px; gap: 0 10px; flex-wrap: wrap; align-content: center; }
-  .wordmark { flex: 1; min-width: 0; height: 54px; align-items: center; }
-  .navactions { height: 54px; }
-  .navlinks { order: 3; flex: 0 0 100%; height: 44px; align-items: center; margin: 0 -8px; border-top: 1px solid var(--line); }
-  .navlinks a { padding: 8px 9px; }
-  .navactions .kbd { display: none; }
+  .topnav { gap: 8px; padding-left: max(12px, env(safe-area-inset-left, 0px)); padding-right: max(6px, env(safe-area-inset-right, 0px)); }
+  .wordmark { flex: 1; min-width: 0; min-height: 44px; align-items: center; gap: 9px; }
+  .wordmark .emblem { width: 26px; height: 26px; }
+  .wordmark b { font-size: 22px; }
+  .wordmark span, .navlinks, .nav-wide, .nav-search-t, .navactions .kbd { display: none; }
+  .navactions { gap: 0; }
+  .navactions .btn { width: 44px; height: 44px; padding: 0; justify-content: center; border-color: transparent; color: var(--text-2); }
+  .navactions .btn:hover, .navactions .btn:focus-visible, .navactions .btn.on { border-color: var(--line-2); color: var(--text); }
+  .nav-search-ico { display: block; width: 18px; height: 18px; }
+  .nav-theme { font-size: 18px; }
+  .navactions .nav-menu { display: inline-flex; }
 }
-@media (max-width: 480px) {
-  /* four pillars + About always fit a phone: "Open Renaissance" → "Renaissance", tighter tabs spread edge to edge */
-  .nav-long { display: none; }
-  .navlinks { gap: 0; justify-content: space-between; }
-  .navlinks a { padding: 8px 5px; font-size: 11.5px; letter-spacing: 0; }
-  .wordmark span { display: none; }
-  .g2, .g3, .g4 { grid-template-columns: 1fr; }
-  /* Search · Scholar · MCP · theme beside the wordmark on a 360–480 px phone: Search becomes its icon */
-  .navactions { gap: 6px; }
-  .navactions .btn { padding: 0 9px; }
-  .navactions .btn.icon { padding: 0; }
-  .btn.nav-search { width: 32px; padding: 0; justify-content: center; }
-  .nav-search-t { display: none; }
-  .nav-search-ico { display: block; }
+@media (max-width: 480px) { .g2, .g3, .g4 { grid-template-columns: 1fr; } }
+
+/* ── the ☰ menu sheet (components/NavSheet.tsx) ─────────────────────────── */
+.navsheet-scrim { position: fixed; inset: 0; z-index: 85; background: rgba(5, 4, 3, .52); animation: navsheet-fade .2s var(--ease-out); }
+.navsheet {
+  position: absolute; top: 0; right: 0; bottom: 0; width: min(380px, 90vw); display: flex; flex-direction: column;
+  padding: var(--sat) env(safe-area-inset-right, 0px) var(--sab) 0; overflow-y: auto; overscroll-behavior: contain;
+  background: var(--surface); background-image: var(--vignette); border-left: 1px solid var(--line-2); box-shadow: var(--shadow);
+  animation: navsheet-in .3s var(--ease-out);
 }
-@media (max-width: 350px) { .wordmark b { font-size: 21px; } .navactions .btn { padding: 0 7px; } }
-@media (max-width: 350px) { .navlinks a { padding: 8px 3px; font-size: 11px; } }
+.navsheet-hd { flex: none; display: flex; align-items: center; justify-content: space-between; gap: 10px; height: var(--nav-bar); padding: 0 6px 0 18px; border-bottom: 1px solid var(--line); }
+.navsheet-brand { display: inline-flex; align-items: center; gap: 10px; min-width: 0; }
+.navsheet-brand .emblem { width: 22px; height: 22px; }
+.navsheet-brand .eyebrow { font-size: 9.5px; letter-spacing: .18em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.navsheet-x { width: 44px; height: 44px; border-color: transparent; }
+.navsheet-links { display: flex; flex-direction: column; padding: 10px 0; }
+.navsheet-links a {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 54px; padding: 0 22px 0 20px;
+  border-left: 2px solid transparent; font: 500 23px/1.1 var(--f-display); color: var(--text-2); transition: color .15s, background-color .15s;
+}
+.navsheet-links a:hover { color: var(--text); background: var(--surface-2); }
+.navsheet-links a.on { color: var(--text); border-left-color: var(--gilt); background: var(--gilt-soft); }
+.navsheet-arr { font: 400 20px/1 var(--f-sans); color: var(--text-4); }
+.navsheet-links a.on .navsheet-arr { color: var(--gilt); }
+.navsheet-actions { display: grid; gap: 10px; margin-top: auto; padding: 16px 16px 20px; border-top: 1px solid var(--line); }
+.navsheet-act {
+  display: grid; grid-template-columns: 46px minmax(0, 1fr); align-items: center; gap: 12px; width: 100%; min-height: 62px;
+  padding: 9px 14px 9px 9px; border: 1px solid var(--line-2); border-radius: 6px; background: var(--surface-2); color: var(--text);
+  text-align: left; cursor: pointer; transition: border-color .15s, background-color .15s;
+}
+.navsheet-act:hover { border-color: var(--line-3); }
+.navsheet-act.gilt { border-color: var(--gilt-line); background: color-mix(in srgb, var(--gilt) 8%, var(--surface)); }
+.navsheet-act.on { border-color: var(--gilt); }
+.navsheet-act-k { display: grid; place-items: center; height: 40px; border: 1px solid var(--gilt-line); border-radius: 4px; font-size: 11.5px; font-weight: 600; letter-spacing: .06em; color: var(--gilt); }
+.navsheet-act-t { display: grid; gap: 3px; min-width: 0; }
+.navsheet-act-t b { font: 600 14.5px/1.2 var(--f-sans); }
+.navsheet-act-t span { font-size: 12px; line-height: 1.35; color: var(--text-3); }
+@keyframes navsheet-in { from { transform: translate3d(32px, 0, 0); opacity: .4; } }
+@keyframes navsheet-fade { from { opacity: 0; } }
+@media (min-width: 900px) { .navsheet-scrim { display: none; } }
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; }
   [data-reveal] { opacity: 1 !important; transform: none !important; }

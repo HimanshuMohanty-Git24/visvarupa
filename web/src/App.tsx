@@ -1,8 +1,9 @@
-import { lazy, Suspense } from "react";
+import { lazy, Suspense, useCallback, useEffect, useState } from "react";
 import { Emblem } from "./components/Asset";
 import { Loading } from "./components/Bits";
 import { CommandPalette } from "./components/CommandPalette";
 import { Drawer } from "./components/Drawer";
+import { NavSheet } from "./components/NavSheet";
 import { SiteAnalytics } from "./lib/analytics";
 import { href, useRoute, type Route } from "./lib/router";
 import { CREATOR } from "./lib/siteMeta";
@@ -22,7 +23,7 @@ const McpModal = lazy(() => import("./components/McpModal")); // "Connect Viśva
 
 // Five pillars and the colophon. The Comparator (/compare) and Karma Chains (/chains/…) stay reachable by link; the
 // chains themselves live inside the Mahābhārata / Rāmāyaṇa study workspace (tab "Karma Chains"). `pre` is the part
-// of a label a phone drops ("3D Cosmos" → "Cosmos") so all six fit a 360 px header.
+// of a label a narrow desktop header drops ("3D Cosmos" → "Cosmos"); below 900 px the links move into the ☰ sheet.
 const NAV: { view: Route["view"]; label: string; pre?: string; route: Route; also?: Route["view"][] }[] = [
   { view: "map", label: "Viśvarūpa", route: { view: "map" }, also: ["concepts"] },
   { view: "observatory", label: "Cosmos", pre: "3D ", route: { view: "observatory" } },
@@ -36,13 +37,17 @@ function Shell() {
   const route = useRoute();
   const { setPaletteOpen, scholarOpen, setScholarOpen, mcpOpen, setMcpOpen, theme, toggleTheme } = useUI();
   const fullBleed = route.view === "observatory";
+  const [menuOpen, setMenuOpen] = useState(false);
+  const closeMenu = useCallback(() => setMenuOpen(false), []);
+  useEffect(() => setMenuOpen(false), [route]);
+  const isOn = (n: (typeof NAV)[number]) => route.view === n.view || !!n.also?.includes(route.view);
   return (
     <>
       <nav className="topnav">
         <a className="wordmark" href="/"><Emblem size={28} /><b>Viśvarūpa</b><span>The cosmic form of Indian knowledge</span></a>
         <div className="navlinks">
           {NAV.map((n) => (
-            <a key={n.view} href={href(n.route)} className={route.view === n.view || n.also?.includes(route.view) ? "on" : ""}>
+            <a key={n.view} href={href(n.route)} className={isOn(n) ? "on" : ""} aria-current={isOn(n) ? "page" : undefined}>
               {n.pre ? <span className="nav-long">{n.pre}</span> : null}{n.label}
             </a>
           ))}
@@ -55,12 +60,23 @@ function Shell() {
             </svg>
             <span className="nav-search-t">Search</span> <span className="kbd">⌘K</span>
           </button>
-          <button className={`btn ${scholarOpen ? "solid" : "gilt"}`} onClick={() => setScholarOpen(!scholarOpen)}>Scholar</button>
-          <button className={`btn mcp-pill ${mcpOpen ? "solid" : "gilt"}`} onClick={() => setMcpOpen(true)}
+          <button className={`btn nav-wide ${scholarOpen ? "solid" : "gilt"}`} onClick={() => setScholarOpen(!scholarOpen)}>Scholar</button>
+          <button className={`btn nav-wide mcp-pill ${mcpOpen ? "solid" : "gilt"}`} onClick={() => setMcpOpen(true)}
             title="Connect Viśvarūpa to your AI (remote MCP server)" aria-haspopup="dialog">MCP</button>
-          <button className="btn icon" onClick={toggleTheme} title="Toggle ink / parchment">{theme === "dark" ? "☾" : "☼"}</button>
+          <button className="btn icon nav-theme" onClick={toggleTheme} title="Toggle ink / parchment"
+            aria-label={theme === "dark" ? "Switch to parchment (light) theme" : "Switch to ink (dark) theme"}>{theme === "dark" ? "☾" : "☼"}</button>
+          <button className={`btn icon nav-menu${menuOpen ? " on" : ""}`} onClick={() => setMenuOpen(true)}
+            aria-label="Open menu" aria-haspopup="dialog" aria-expanded={menuOpen} aria-controls="site-menu">
+            <svg viewBox="0 0 18 18" width="18" height="18" aria-hidden>
+              <path d="M2.5 5h13M2.5 9h13M2.5 13h13" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
+            </svg>
+          </button>
         </div>
       </nav>
+      {menuOpen ? (
+        <NavSheet onClose={closeMenu} scholarOpen={scholarOpen} onScholar={() => setScholarOpen(!scholarOpen)} onMcp={() => setMcpOpen(true)}
+          items={NAV.map((n) => ({ label: (n.pre ?? "") + n.label, href: href(n.route), on: isOn(n) }))} />
+      ) : null}
       <main>
         <Suspense fallback={<div className="page"><Loading h={360} /></div>}>
           {route.view === "map" && <CosmicMap route={route} />}

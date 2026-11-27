@@ -84,7 +84,7 @@ export default function PackView({ route }: { route: ExploreRoute }) {
           {pack && tab === "3d" ? (
             <div className="ex-3d">
               <Suspense fallback={<div className="ex-3d-wait obsidian"><span className="eyebrow">Opening the 3D Cosmos…</span></div>}>
-                <ObservatoryEmbed slug={slug} focus={route.sel} height="calc(100svh - var(--nav-h) - 60px)"
+                <ObservatoryEmbed slug={slug} focus={route.sel} height="calc(100dvh - var(--nav-h) - 60px)"
                   onSelect={(id, s) => {
                     if (id && s === slug && id !== route.sel) navigate({ ...route, sel: id }, { replace: true });
                   }} />

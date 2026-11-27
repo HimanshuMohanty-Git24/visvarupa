@@ -133,11 +133,34 @@
 .cv-near a { color: var(--gilt); }
 
 @media (max-width: 1100px) { .cv-head { grid-template-columns: 1fr; } .cv-head-actions { justify-content: flex-start; } }
-@media (max-width: 760px) {
-  .cv-track { display: grid; gap: 16px; overflow: visible; scroll-snap-type: none; padding: 6px 0 0; }
-  .cv-col { flex: none; scroll-snap-align: none; }
-  .cv-col::before, .cv-node, .cv-nav { display: none; }
-  .cv-switch { margin-top: 20px; }
-  .cv-switch a { height: 28px; padding: 0 9px; font-size: 12px; }
+/* below 1024 px the flagship concepts are one swipeable, snapping strip instead of several wrapped rows */
+@media (max-width: 1023.98px) {
+  .cv-switch {
+    flex-wrap: nowrap; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x proximity; scrollbar-width: none;
+    margin-inline: -16px; padding: 2px 16px 6px; scroll-padding-inline: 16px;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 16px, #000 calc(100% - 28px), transparent);
+    mask-image: linear-gradient(90deg, transparent 0, #000 16px, #000 calc(100% - 28px), transparent);
+  }
+  .cv-switch::-webkit-scrollbar { display: none; }
+  .cv-switch a { flex: none; scroll-snap-align: start; height: 40px; padding: 0 13px; border-radius: 20px; font-size: 13px; }
+  .cv-head-actions .btn { min-height: 44px; }
+}
+/* below 900 px: the Sacred Texts stack in canonical order down a golden timeline spine */
+@media (max-width: 899.98px) {
+  .cv-stage { margin-top: 12px; }
+  .cv-track { position: relative; display: grid; gap: 18px; overflow: visible; scroll-snap-type: none; padding: 8px 0 0 26px; }
+  .cv-track::before {
+    content: ""; position: absolute; left: 8px; top: 22px; bottom: 26px; width: 1px;
+    background: linear-gradient(180deg, transparent, var(--gilt-line) 6%, var(--gilt-line) 94%, transparent);
+  }
+  .cv-col { flex: none; scroll-snap-align: none; padding: 16px 16px 14px; }
+  .cv-col::before, .cv-nav { display: none; }
+  .cv-node { display: block; top: 24px; left: -23px; width: 9px; height: 9px; }
+  .cv-col-n { font-size: 26px; min-width: 28px; }
+  .cv-dev { font-size: 18px; }
+  .cv-iast { font-size: 15.5px; }
+  .cv-en { font-size: 15px; }
+  .btn.cv-read { height: 40px; }
+  .cv-link { min-height: 32px; }
 }
 @media (prefers-reduced-motion: reduce) { .cv-col, .cv-switch a { transition: none; } }

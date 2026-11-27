@@ -54,6 +54,11 @@ type View = { k: number; tx: number; ty: number };
 const CELL = 60; // world units per hit-test grid cell
 const FONT = "500 11.5px Inter, ui-sans-serif, system-ui, sans-serif";
 const FONT_STRONG = "600 12.5px Inter, ui-sans-serif, system-ui, sans-serif";
+const COMPACT_W = 768; // canvas px below which labels, nodes and edges thin out
+const TOUCH_R = 24; // finger hit radius (px)
+/** device pixel ratio cap: phones and tablets stay cool at 1.75, desktops render at up to 2 */
+export const dprCap = () =>
+  Math.min(window.devicePixelRatio || 1, matchMedia("(pointer: coarse)").matches || innerWidth < 1024 ? 1.75 : 2);
 
 function resolveColor(c: string, el: Element): string {
   const m = /^var\((--[\w-]+)\)$/.exec(c.trim());
@@ -170,21 +175,26 @@ export const GraphCanvas = forwardRef<GraphCanvasHandle, GraphCanvasProps>(funct
     anim.current = requestAnimationFrame(step);
   };
 
-  const hit = (cx: number, cy: number): number | null => {
+  /** a finger gets a 24 px reach (48 px target) and, among the nodes under it, the nearest high-rank one wins;
+   *  a mouse keeps the tight nearest-node test */
+  const hit = (cx: number, cy: number, touch = false): number | null => {
     const { k, tx, ty } = view.current;
     const wx = (cx - tx) / k, wy = (cy - ty) / k;
     const gx = Math.floor(wx / CELL), gy = Math.floor(wy / CELL);
     let best: number | null = null, bd = Infinity;
-    const reach = 1 + Math.ceil(10 / (k * CELL));
+    const reachPx = touch ? TOUCH_R + 6 : 10;
+    const reach = 1 + Math.ceil(reachPx / (k * CELL));
     for (let dx = -reach; dx <= reach; dx++) {
       for (let dy = -reach; dy <= reach; dy++) {
         for (const i of grid.get(`${gx + dx},${gy + dy}`) ?? []) {
           if (!visible(i)) continue;
           const n = nodes[i];
           const d = Math.hypot((n.x - wx) * k, (n.y - wy) * k);
-          const rr = Math.max(7, radius(n) + 4);
-          if (d < rr && d < bd) {
-            bd = d;
+          const rr = touch ? Math.max(TOUCH_R, radius(n) + 8) : Math.max(7, radius(n) + 4);
+          if (d >= rr) continue;
+          const score = touch ? d * (1 - 0.45 * Math.min(1, (n.rank ?? 0) / 1000)) : d;
+          if (score < bd) {
+            bd = score;
             best = i;
           }
         }
@@ -192,7 +202,10 @@ export const GraphCanvas = forwardRef<GraphCanvasHandle, GraphCanvasProps>(funct
     }
     return best;
   };
-  const radius = (n: GNode) => (n.r ?? 3) * Math.min(3, Math.max(0.75, Math.sqrt(view.current.k / fitK.current)));
+  /** a phone-width canvas (< 768 px) reads as a star map: smaller dots, softer ties, a handful of landmark labels */
+  const compact = () => size.current.w > 0 && size.current.w < COMPACT_W;
+  const radius = (n: GNode) =>
+    (n.r ?? 3) * (compact() ? 0.75 : 1) * Math.min(3, Math.max(0.75, Math.sqrt(view.current.k / fitK.current)));
 
   // ---- drawing (on demand) --------------------------------------------------------------------------------
   const invalidate = () => {
@@ -233,8 +246,11 @@ export const GraphCanvas = forwardRef<GraphCanvasHandle, GraphCanvasProps>(funct
     const sx = (x: number) => x * k + tx, sy = (y: number) => y * k + ty;
     const off = (x: number, y: number) => x < -40 || x > w + 40 || y < -40 || y > h + 40;
 
-    // edges: batched per (colour, dashed) into one path each
+    // edges: batched per (colour, dashed) into one path each; a compact canvas eases every resting tie into a
+    // 0.10–0.18 band so the clusters read as constellations rather than a tangle
     const base = p.edgeAlpha ?? edgeAlpha;
+    const cmp = compact();
+    const soft = (a: number) => (cmp ? Math.min(0.18, 0.08 + a * 0.25) : a);
     const groups = new Map<string, { path: Path2D; alpha: number; dashed: boolean; color: string }>();
     edges.forEach((e, i) => {
       if (litEdges.has(i) || !visible(e.a) || !visible(e.b)) return;
@@ -245,7 +261,7 @@ export const GraphCanvas = forwardRef<GraphCanvasHandle, GraphCanvasProps>(funct
       const key = `${e.color ?? ""}|${e.dashed ? 1 : 0}|${e.alpha ?? ""}`;
       let g = groups.get(key);
       if (!g) {
-        g = { path: new Path2D(), alpha: (e.alpha ?? base) * (dim ? 0.3 : 1), dashed: !!e.dashed, color: e.color ? col(e.color) : th.line };
+        g = { path: new Path2D(), alpha: soft(e.alpha ?? base) * (dim ? 0.3 : 1), dashed: !!e.dashed, color: e.color ? col(e.color) : th.line };
         groups.set(key, g);
       }
       g.path.moveTo(x1, y1);
@@ -303,7 +319,12 @@ export const GraphCanvas = forwardRef<GraphCanvasHandle, GraphCanvasProps>(funct
     ctx.globalAlpha = 1;
     const zoomRel = k / fitK.current;
     const density = p.labelDensity ?? labelDensity;
-    const budget = Math.round(density * Math.min(420, 14 + 22 * Math.pow(zoomRel, 1.35) * Math.sqrt((w * h) / 9e5)));
+    // compact: ~9 landmark labels at the fitted view, more as a pinch closes in (≈27 at 2×, ≈83 at 4×)
+    const budget = cmp
+      ? Math.round(density * Math.min(420, 9 * Math.pow(Math.max(1, zoomRel), 1.6)))
+      : Math.round(density * Math.min(420, 14 + 22 * Math.pow(zoomRel, 1.35) * Math.sqrt((w * h) / 9e5)));
+    const padX = cmp ? 6 : 0, padY = cmp ? 3 : 0; // air between labels on a phone
+    const strongCap = cmp ? Math.max(14, budget) : Infinity; // a hub's whole neighbourhood never floods a phone
     const placed: { x0: number; y0: number; x1: number; y1: number }[] = [];
     const occ = new Map<string, number[]>(); // 64-px buckets of placed boxes
     const collides = (b: { x0: number; y0: number; x1: number; y1: number }) => {
@@ -337,10 +358,12 @@ export const GraphCanvas = forwardRef<GraphCanvasHandle, GraphCanvasProps>(funct
       }
       const r = radius(nd);
       const b = { x0: x + r + 3, y0: y - 8, x1: x + r + 5 + tw, y1: y + 8 };
-      if (collides(b)) return false;
-      placed.push(b);
-      for (let gx = Math.floor(b.x0 / 64); gx <= Math.floor(b.x1 / 64); gx++)
-        for (let gy = Math.floor(b.y0 / 64); gy <= Math.floor(b.y1 / 64); gy++) {
+      if (b.x1 > w) return false; // never clipped at the right edge
+      const pb = { x0: b.x0 - padX, y0: b.y0 - padY, x1: b.x1 + padX, y1: b.y1 + padY };
+      if (collides(pb)) return false;
+      placed.push(pb);
+      for (let gx = Math.floor(pb.x0 / 64); gx <= Math.floor(pb.x1 / 64); gx++)
+        for (let gy = Math.floor(pb.y0 / 64); gy <= Math.floor(pb.y1 / 64); gy++) {
           const kk = `${gx},${gy}`;
           const c = occ.get(kk);
           if (c) c.push(placed.length - 1);
@@ -356,7 +379,10 @@ export const GraphCanvas = forwardRef<GraphCanvasHandle, GraphCanvasProps>(funct
       ctx.fillText(nd.label, b.x0, y + 4);
       return true;
     };
-    for (const i of order) if (tryLabel(i, true)) n++;
+    for (const i of order) {
+      if (n >= strongCap && i !== sel && i !== focus) break;
+      if (tryLabel(i, true)) n++;
+    }
     for (const i of byRank) {
       if (n >= budget) break;
       if (tryLabel(i, false)) n++;
@@ -382,7 +408,7 @@ export const GraphCanvas = forwardRef<GraphCanvasHandle, GraphCanvasProps>(funct
     if (!wrap || !cv) return;
     const ro = new ResizeObserver(() => {
       const r = wrap.getBoundingClientRect();
-      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const dpr = dprCap();
       size.current = { w: r.width, h: r.height, dpr };
       cv.width = Math.max(1, Math.round(r.width * dpr));
       cv.height = Math.max(1, Math.round(r.height * dpr));
@@ -474,7 +500,7 @@ export const GraphCanvas = forwardRef<GraphCanvasHandle, GraphCanvasProps>(funct
       const p = local(e);
       pts.delete(e.pointerId);
       if (pts.size < 2) pinch0 = 0;
-      if (down && !down.moved && pts.size === 0) latest.current.onSelect?.(hit(p.x, p.y));
+      if (down && !down.moved && pts.size === 0) latest.current.onSelect?.(hit(p.x, p.y, e.pointerType !== "mouse"));
       if (pts.size === 0) down = null;
       cv.style.cursor = hover.current !== null ? "pointer" : "grab";
     };

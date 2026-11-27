@@ -104,5 +104,13 @@
   .mcp-tabs button { padding: 10px 11px; }
   .mcp-code pre { white-space: pre-wrap; overflow-wrap: anywhere; }
   .mcp-code pre, .mcp-json { font-size: 12px; }
+  /* finger-sized: close, client tabs, copy buttons and the live calls */
+  .mcp-modal { padding-top: calc(20px + var(--sat, 0px)); padding-bottom: calc(18px + var(--sab, 0px)); }
+  .mcp-close.btn.icon { width: 44px; height: 44px; }
+  .mcp-tabs button { min-height: 44px; }
+  .btn.mcp-copy { height: 40px; padding: 0 14px; font-size: 12px; }
+  .btn.mcp-copy-sm { height: 36px; }
+  .mcp-live-btns .btn { min-height: 44px; }
+  .mcp-live-meta .seg button { min-height: 40px; }
 }
 @media (prefers-reduced-motion: reduce) { .mcp-backdrop, .mcp-modal { animation: none; } }

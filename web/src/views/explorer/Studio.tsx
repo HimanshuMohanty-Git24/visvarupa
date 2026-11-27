@@ -21,6 +21,8 @@ export const communityVar = (c: number) => (c >= 0 && c < PALETTE ? `var(--exc-$
 /** Edge ink per layer key; the fullgraph-only co-cited layer gets its own quiet colour. */
 export const edgeVar = (key: string) => (key === "co-cited" ? "var(--ex-cocited)" : layerVar(key));
 const nodeR = (rank: number) => 2 + rank / 220;
+/** the phone / tablet studio (< 1024 px): one top bar, bottom-sheet inspector, Graph | List */
+const narrow = () => matchMedia("(max-width: 1023.98px)").matches;
 
 export default function Studio({ pack, route }: { pack: PackIndexEntry; route: ExploreRoute }) {
   const slug = pack.slug;
@@ -76,6 +78,19 @@ function StudioBody({ pack, route, fg, table }: { pack: PackIndexEntry; route: E
   const [hover, setHover] = useState<number | null>(null);
   const [filtersOpen, setFiltersOpen] = useState(false);
   const [away, setAway] = useState(false);
+  // below 1024 px: Graph | List, one-tap full screen, and a gesture hint that fades on the first touch
+  const [mode, setMode] = useState<"graph" | "list">("graph");
+  const [full, setFull] = useState(false);
+  const [touched, setTouched] = useState(false);
+
+  // full screen: the stage covers the page chrome edge to edge; the page under it stays put
+  useEffect(() => {
+    if (!full) return;
+    const html = document.documentElement;
+    const prev = html.style.overflow;
+    html.style.overflow = "hidden";
+    return () => { html.style.overflow = prev; };
+  }, [full]);
 
   const nodes = useMemo<GNode[]>(() => fg.nodes.map(([x, y, , k, rank], i) => ({
     x, y, r: nodeR(rank), color: kindVar(fg.kinds[k]), label: fg.labels[i], rank,
@@ -115,6 +130,18 @@ function StudioBody({ pack, route, fg, table }: { pack: PackIndexEntry; route: E
   const selIdx = selId !== null ? table.byId.get(selId) ?? null : null;
   const row = selIdx !== null ? table.rows[selIdx] : null;
 
+  /** fly to node i; below 1024 px it lands in the band the inspector sheet (≤ 58 dvh) leaves free above it */
+  const flyTo = (i: number, zoom: number) => {
+    let y = 0;
+    const cv = root.current?.querySelector<HTMLElement>(".gcanvas");
+    if (cv && narrow()) {
+      const r = cv.getBoundingClientRect();
+      const top = Math.max(r.top, 0) + 62; // under the floating top bar
+      const bottom = Math.min(r.bottom, innerHeight * 0.42);
+      if (bottom - top >= 60) y = (top + bottom) / 2 - (r.top + r.height / 2);
+    }
+    ref.current?.focus(i, zoom, { y });
+  };
   const select = (i: number | null, fly = false) => {
     if (i === null) {
       if (route.sel) navigate({ ...route, sel: undefined }, { replace: true });
@@ -123,17 +150,40 @@ function StudioBody({ pack, route, fg, table }: { pack: PackIndexEntry; route: E
     const id = table.rows[i]?.[0];
     if (!id) return;
     navigate({ ...route, sel: id }, { replace: true });
-    if (fly) ref.current?.focus(i, 3.5);
+    if (fly) flyTo(i, 3.5);
+    else if (narrow()) flyTo(i, 0); // a tapped node slides clear of the rising sheet, at the current zoom
   };
 
-  // Esc clears the selection
+  // Esc clears the selection, then leaves full screen
   useEffect(() => {
     const on = (e: KeyboardEvent) => {
-      if (e.key === "Escape" && route.sel) navigate({ ...route, sel: undefined }, { replace: true });
+      if (e.key !== "Escape") return;
+      if (route.sel) navigate({ ...route, sel: undefined }, { replace: true });
+      else if (full) setFull(false);
     };
     window.addEventListener("keydown", on);
     return () => window.removeEventListener("keydown", on);
-  }, [route]);
+  }, [route, full]);
+
+  // the List view is a phone / tablet alternative: widening past 1024 px hands the stage back to the graph
+  useEffect(() => {
+    const mq = matchMedia("(min-width: 1024px)");
+    const on = () => { if (mq.matches) setMode("graph"); };
+    mq.addEventListener("change", on);
+    return () => mq.removeEventListener("change", on);
+  }, []);
+
+  // the first touch on the stage retires the gesture hint and folds an open filter sheet away
+  useEffect(() => {
+    const el = root.current?.querySelector<HTMLElement>(".gcanvas");
+    if (!el) return;
+    const on = () => {
+      setTouched(true);
+      if (narrow()) setFiltersOpen(false);
+    };
+    el.addEventListener("pointerdown", on, { capture: true });
+    return () => el.removeEventListener("pointerdown", on, { capture: true });
+  }, []);
 
   // a shared link with ?sel= flies to the entity once
   const initialSel = useRef(selIdx);
@@ -144,7 +194,7 @@ function StudioBody({ pack, route, fg, table }: { pack: PackIndexEntry; route: E
     let t = 0;
     const fly = (n: number) => {
       const cv = root.current?.querySelector("canvas");
-      if (cv && parseFloat(cv.style.width) > 0) t = window.setTimeout(() => ref.current?.focus(i, 3), 120);
+      if (cv && parseFloat(cv.style.width) > 0) t = window.setTimeout(() => flyTo(i, 3), 120);
       else if (n < 50) t = window.setTimeout(() => fly(n + 1), 80);
     };
     fly(0);
@@ -234,7 +284,7 @@ function StudioBody({ pack, route, fg, table }: { pack: PackIndexEntry; route: E
   const stats = fg.stats as FullGraphStats;
 
   return (
-    <div ref={root} className={`studio ex-studio${away ? " is-away" : ""}`}>
+    <div ref={root} className={`studio ex-studio${away ? " is-away" : ""}${full ? " is-full" : ""}${mode === "list" ? " is-list" : ""}`}>
       <div className="studio-canvas">
         <GraphCanvas ref={ref} nodes={nodes} edges={edges} selected={selIdx} highlight={highlight} hidden={hidden}
           onSelect={(i) => select(i)} onHover={setHover} fitPadding={0.08}
@@ -248,8 +298,12 @@ function StudioBody({ pack, route, fg, table }: { pack: PackIndexEntry; route: E
               onChange={(e) => setQuery(e.target.value)}
               onKeyDown={(e) => {
                 if (e.key === "Enter" && matches.length) {
+                  if (mode === "list") {
+                    (e.target as HTMLInputElement).blur(); // the list below already shows the hits
+                    return;
+                  }
                   select(matches[0]);
-                  ref.current?.focus(matches[0], 4);
+                  flyTo(matches[0], 4);
                 } else if (e.key === "Escape" && query) {
                   setQuery("");
                   e.stopPropagation();
@@ -257,13 +311,31 @@ function StudioBody({ pack, route, fg, table }: { pack: PackIndexEntry; route: E
               }} />
             {query.trim().length >= 2 ? <span className="ex-search-n" aria-live="polite">{matches.length ? `${fmt(matches.length)} · ↵` : "none"}</span> : null}
           </label>
-          <button className={`btn ex-filters-btn${filtersOpen ? " on" : ""}`} aria-expanded={filtersOpen} aria-controls="ex-hud-filters"
-            onClick={() => setFiltersOpen(!filtersOpen)}>
-            Filters{offCount ? <span className="ex-filters-n">{offCount}</span> : null}
+          {mode === "graph" ? (
+            <>
+              <button className={`btn ex-filters-btn${filtersOpen ? " on" : ""}`} aria-expanded={filtersOpen} aria-controls="ex-hud-filters"
+                onClick={() => setFiltersOpen(!filtersOpen)} aria-label={`Filters${offCount ? ` (${offCount} off)` : ""}`}>
+                <svg className="ex-hud-ico" viewBox="0 0 16 16" width="15" height="15" aria-hidden><path d="M2 4h12M4.5 8h7M7 12h2" /></svg>
+                <span className="ex-filters-t">Filters</span>{offCount ? <span className="ex-filters-n">{offCount}</span> : null}
+              </button>
+              <button className="btn icon ex-hud-fit" onClick={() => ref.current?.fit()} aria-label="Fit the whole graph" title="Fit (0)">
+                <svg className="ex-hud-ico" viewBox="0 0 16 16" width="14" height="14" aria-hidden><path d="M2 6V2h4M10 2h4v4M14 10v4h-4M6 14H2v-4" /></svg>
+              </button>
+            </>
+          ) : null}
+          <button className={`btn ex-hud-full${full ? " is-on" : " icon"}`} onClick={() => setFull(!full)} aria-pressed={full}
+            aria-label={full ? "Exit full screen" : "Expand the graph to full screen"} title={full ? "Exit full screen (Esc)" : "Full screen"}>
+            {full ? <><span aria-hidden>✕</span> Exit</> : (
+              <svg className="ex-hud-ico" viewBox="0 0 16 16" width="14" height="14" aria-hidden><path d="M6 2H2v4M10 2h4v4M14 10v4h-4M2 10v4h4M2 2l4 4M14 2l-4 4M14 14l-4-4M2 14l4-4" /></svg>
+            )}
           </button>
         </div>
 
         <div id="ex-hud-filters" className={`ex-hud-filters${filtersOpen ? " is-open" : ""}`}>
+          <div className="ex-fsheet-hd">
+            <span className="ex-fsheet-n"><b className="num">{fmt(visN)}</b> entities · <b className="num">{fmt(vis.e)}</b> connections drawn</span>
+            <button className="btn ex-fsheet-done" onClick={() => setFiltersOpen(false)}>Done</button>
+          </div>
           <div className="hud ex-hud-kinds" role="group" aria-label="Filter entities by kind">
             <div className="ex-hud-hd">
               <span className="eyebrow">Kinds</span>
@@ -332,6 +404,18 @@ function StudioBody({ pack, route, fg, table }: { pack: PackIndexEntry; route: E
             <span className="ex-hud-hover"><span className="dot" style={{ background: kindVar(fg.kinds[fg.nodes[hover][3]]) }} />
               {fg.labels[hover]} <i>{fg.kinds[fg.nodes[hover][3]]}</i></span>
           ) : null}
+        </div>
+
+        <div className={`ex-hint${touched || mode === "list" ? " is-gone" : ""}`} aria-hidden="true">Pinch to zoom · Tap a node</div>
+
+        {mode === "list" ? (
+          <EntityList fg={fg} table={table} slug={slug} matches={query.trim().length >= 2 ? matches : null} selected={selIdx}
+            onPick={(i) => { setMode("graph"); select(i, true); }} />
+        ) : null}
+
+        <div className="seg ex-viewseg" role="group" aria-label="Show the Sacred Text as">
+          <button className={mode === "graph" ? "on" : ""} aria-pressed={mode === "graph"} onClick={() => setMode("graph")}>Graph</button>
+          <button className={mode === "list" ? "on" : ""} aria-pressed={mode === "list"} onClick={() => { setMode("list"); setFiltersOpen(false); }}>List</button>
         </div>
       </div>
 
@@ -431,6 +515,85 @@ function StudioLegend({ pack, fg, stats, kindCounts, layerCounts, reviewCount, c
             its two entities share.</li>
         </ul>
       </section>
+    </div>
+  );
+}
+
+// ---------------------------------------------------------------- List view (< 1024 px): every entity, by rank
+/** kind families for the list's filter chips; a kind outside them falls under "Other" */
+const LIST_GROUPS: { key: string; label: string; kinds: string[] }[] = [
+  { key: "person", label: "Person", kinds: ["person", "group", "lineage"] },
+  { key: "concept", label: "Concept", kinds: ["concept", "dilemma", "emotion", "practice"] },
+  { key: "place", label: "Place", kinds: ["place"] },
+  { key: "story", label: "Story", kinds: ["story", "event"] },
+  { key: "mech", label: "Curse · Boon · Vow", kinds: ["curse", "boon", "vow", "conflict", "prophecy"] },
+  { key: "text", label: "Text", kinds: ["text", "meter", "ascription"] },
+  { key: "object", label: "Object", kinds: ["object"] },
+  { key: "other", label: "Other", kinds: [] },
+];
+const PAGE = 60;
+
+function EntityList({ fg, table, slug, matches, selected, onPick }: {
+  fg: FullGraph; table: EntityTable; slug: string; matches: number[] | null; selected: number | null; onPick: (i: number) => void;
+}) {
+  const [group, setGroup] = useState<string | null>(null);
+  const [limit, setLimit] = useState(PAGE);
+  const groupOfKind = useMemo(() => fg.kinds.map((k) => LIST_GROUPS.find((g) => g.kinds.includes(k))?.key ?? "other"), [fg]);
+  const byRank = useMemo(() => fg.nodes.map((_, i) => i).sort((a, b) => fg.nodes[b][4] - fg.nodes[a][4]), [fg]);
+  const base = matches ?? byRank;
+  const counts = useMemo(() => {
+    const c = new Map<string, number>();
+    for (const i of base) c.set(groupOfKind[fg.nodes[i][3]], (c.get(groupOfKind[fg.nodes[i][3]]) ?? 0) + 1);
+    return c;
+  }, [base, fg, groupOfKind]);
+  const rows = useMemo(() => (group ? base.filter((i) => groupOfKind[fg.nodes[i][3]] === group) : base), [base, group, fg, groupOfKind]);
+  useEffect(() => setLimit(PAGE), [group, matches]);
+  const chips = LIST_GROUPS.filter((g) => counts.get(g.key));
+
+  return (
+    <div className="ex-list" role="region" aria-label="Entities, most central first">
+      <div className="ex-list-chips" role="group" aria-label="Filter the list by kind">
+        <button className={`ex-list-chip${group === null ? " on" : ""}`} aria-pressed={group === null} onClick={() => setGroup(null)}>
+          All <span className="n">{fmt(base.length)}</span>
+        </button>
+        {chips.map((g) => (
+          <button key={g.key} className={`ex-list-chip${group === g.key ? " on" : ""}`} aria-pressed={group === g.key}
+            onClick={() => setGroup(group === g.key ? null : g.key)}>
+            {g.label} <span className="n">{fmt(counts.get(g.key) ?? 0)}</span>
+          </button>
+        ))}
+      </div>
+      {rows.length ? (
+        <ol className="ex-list-rows">
+          {rows.slice(0, limit).map((i) => {
+            const r = table.rows[i];
+            const kind = fg.kinds[fg.nodes[i][3]];
+            const ic = iconFor(kind);
+            const first = r?.[6] ?? null;
+            return (
+              <li key={i} className={i === selected ? "on" : ""}>
+                <button className="ex-list-main" onClick={() => onPick(i)} title={`Show ${fg.labels[i]} in the graph`}>
+                  <span className="ex-list-ico" aria-hidden>{ic ? <Icon name={ic} size={18} /> : <span style={{ color: kindVar(kind) }}>{kindGlyph(kind)}</span>}</span>
+                  <span className="ex-list-t">
+                    <span className="ex-list-l">{fg.labels[i]}</span>
+                    <span className="ex-list-k"><span className="dot" style={{ background: kindVar(kind) }} />{kind}</span>
+                  </span>
+                </button>
+                {first ? (
+                  <a className="ex-list-v" href={href(readRoute(slug, first))} title={`Read ${fg.labels[i]}'s first cited verse`}>
+                    <span className="mono">{first}</span><span aria-hidden>›</span>
+                  </a>
+                ) : null}
+              </li>
+            );
+          })}
+        </ol>
+      ) : <p className="ex-hud-empty ex-list-none">No entity matches.</p>}
+      {rows.length > limit ? (
+        <button className="btn ex-list-more" onClick={() => setLimit((n) => n + PAGE * 2)}>
+          Show more · {fmt(rows.length - limit)} left
+        </button>
+      ) : null}
     </div>
   );
 }

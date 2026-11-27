@@ -268,8 +268,8 @@
   .vh-count { padding: 10px 8px 9px; }
   .vh-cta { height: 48px; }
 }
+@media (max-width: 1024px) { .sg-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 1100px) {
-  .sg-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .vc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .vc-card:nth-child(n) { border-left: 0; border-top: 0; }
   .vc-card:nth-child(2n) { border-left: 1px solid var(--line); }
@@ -279,15 +279,34 @@
   .vh-arch { display: none; }
   .vh-centre-img { width: 210vw; opacity: 0.5; }
   .vh::after { background: radial-gradient(ellipse 70% 46% at 50% 56%, rgba(9, 8, 7, 0.8), rgba(9, 8, 7, 0) 100%), linear-gradient(180deg, rgba(9, 8, 7, 0) 70%, rgba(9, 8, 7, 0.85) 100%); }
-  .vh-counts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .vh-count:nth-child(3)::before { display: none; }
-  .vh-count:nth-child(n + 3) { border-top: 1px solid rgba(232, 221, 196, 0.08); }
   .cg { grid-template-columns: minmax(0, 1fr); min-height: 0; }
   .cg-sky { position: relative; inset: auto; height: 250px; }
   .cg-body { padding-top: 4px; }
 }
+@media (max-width: 639.98px) {
+  /* the opening fits one phone screen: seal, title, Gītā 11.13, the four figures and both calls to action */
+  .vh { padding: 16px 16px 22px; }
+  .vh-inner { gap: 12px; }
+  .vh-seal, .vh-emblem { width: 64px; height: 64px; }
+  .vh-arm { width: 230px; height: 230px; margin: -115px 0 0 -115px; }
+  .vh-titles { gap: 6px; }
+  .vh-title { font-size: clamp(54px, 16.5vw, 76px); }
+  .vh-sub-deva, .vh-sub-en { font-size: 17px; }
+  .vh-epi { gap: 8px; }
+  .vh-verse { gap: 5px; }
+  .vh-dev { font-size: 17.5px; line-height: 1.55; }
+  .vh-iast { font-size: 13px; line-height: 1.5; }
+  .vh-en { font-size: 16px; line-height: 1.36; }
+  .vh-attr { gap: 6px 10px; font-size: 9.5px; }
+  .vh-counts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .vh-count { gap: 4px; padding: 9px 6px 8px; }
+  .vh-count .num { font-size: 26px; }
+  .vh-count:nth-child(3)::before { display: none; }
+  .vh-count:nth-child(n + 3) { border-top: 1px solid rgba(232, 221, 196, 0.08); }
+  .vh-cta { height: 48px; }
+}
+@media (max-width: 639.98px) { .sg-grid { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 700px) {
-  .sg-grid { grid-template-columns: minmax(0, 1fr); }
   .sg-body { padding: 18px 20px 20px; }
   /* Voices: a swipeable strip of cards */
   .vc-grid {
@@ -299,9 +318,6 @@
   .vc-card:nth-child(n + 2) { border-left: 1px solid var(--line); }
 }
 @media (max-width: 560px) {
-  .vh { padding-top: 28px; }
-  .vh-seal, .vh-emblem { width: 88px; height: 88px; }
-  .vh-arm { width: 280px; height: 280px; margin: -140px 0 0 -140px; }
   .vh-ctas { flex-direction: column; align-items: stretch; width: 100%; gap: 10px; }
   .vh-cta { justify-content: center; padding: 0 16px; letter-spacing: 0.14em; font-size: 11px; }
   .vh-cta-2 { justify-content: center; border-bottom-color: transparent; }

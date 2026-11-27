@@ -23,7 +23,7 @@
 
 /* the popover (portal on <body>): a small bookplate of its own */
 .share-pop {
-  position: fixed; z-index: 70; width: 304px; max-width: calc(100vw - 16px); max-height: calc(100vh - 16px); overflow: auto;
+  position: fixed; z-index: 70; width: 304px; max-width: calc(100vw - 16px); max-height: calc(100dvh - 16px); overflow: auto;
   display: flex; flex-direction: column; gap: 12px; padding: 14px 14px 12px;
   background: var(--surface); color: var(--text); border: 1px solid var(--gilt-line); border-radius: var(--r);
   box-shadow: var(--shadow);
@@ -72,3 +72,9 @@
 @media (max-width: 640px) { .ex-vfocus-share { order: 3; flex-basis: 100%; margin-left: 0; } }
 .ex-verse-addr .share-actions.compact { margin-left: -5px; }
 @media (max-width: 900px) { .ex-verse-addr .share-actions.compact { margin-left: auto; } }
+/* Save Card · Copy Link are finger-sized wherever a phone or tablet reads (44 px targets) */
+@media (max-width: 1023.98px) {
+  .share-actions .btn { min-height: 44px; }
+  .share-actions.compact { gap: 0; }
+  .share-actions.compact .btn { width: 44px; height: 44px; }
+}

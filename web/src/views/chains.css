@@ -89,7 +89,7 @@
 .kc-layout { display: grid; grid-template-columns: minmax(320px, 410px) minmax(0, 1fr); gap: clamp(32px, 3.4vw, 64px); align-items: start; }
 .is-embed .kc-layout { grid-template-columns: minmax(270px, 330px) minmax(0, 1fr); gap: clamp(24px, 2.6vw, 48px); }
 .kc-side {
-  position: sticky; top: calc(var(--kc-top) + 20px); max-height: calc(100vh - var(--kc-top) - 40px);
+  position: sticky; top: calc(var(--kc-top) + 20px); max-height: calc(100dvh - var(--kc-top) - 40px);
   display: flex; flex-direction: column; min-height: 0;
 }
 .kc-main { min-width: 0; scroll-margin-top: calc(var(--kc-top) + 12px); }

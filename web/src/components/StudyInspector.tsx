@@ -1,5 +1,6 @@
 // Docked "Study Inspector": the provenance panels (DrawerBody) as a resizable, collapsible right-hand column
-// beside a live canvas (desktop: ~65 / 35), or a bottom sheet on phones. Pair it with <div className="studio">.
+// beside a live canvas (desktop: ~65 / 35), or – below 1024 px – a bottom sheet that appears only while something
+// is selected (no parked bar eating the canvas). Pair it with <div className="studio">.
 //
 //   <div className="studio">
 //     <div className="studio-canvas">…GraphCanvas / 3D…</div>
@@ -33,11 +34,10 @@ export function StudyInspector({ state, onClose, empty, header, footer, label }:
   const [sheetOpen, setSheetOpen] = useState(false);
   const drag = useRef<{ x: number; w: number } | null>(null);
 
+  // below 1024 px the sheet exists only while something is selected: it rises on a pick and leaves on clear
   useEffect(() => {
-    if (state) {
-      setCollapsed(false);
-      setSheetOpen(true);
-    }
+    if (state) setCollapsed(false);
+    setSheetOpen(!!state);
   }, [state]);
 
   const onDown = (e: PointerEvent) => {
@@ -56,13 +56,14 @@ export function StudyInspector({ state, onClose, empty, header, footer, label }:
 
   return (
     <aside
-      className={`inspector${collapsed ? " is-collapsed" : ""}${sheetOpen ? " sheet-open" : ""}`}
+      className={`inspector${collapsed ? " is-collapsed" : ""}${sheetOpen ? " sheet-open" : ""}${state ? " has-sel" : ""}`}
       style={{ "--insp-w": `${w}px` } as CSSProperties}
       aria-label={label ?? "Study inspector"}
     >
       <div className="inspector-grip" onPointerDown={onDown} onPointerMove={onMove} onPointerUp={onUp}
         role="separator" aria-orientation="vertical" aria-label="Resize inspector" />
-      <button className="inspector-sheet-handle" onClick={() => setSheetOpen((v) => !v)} aria-label="Toggle inspector">
+      <button className="inspector-sheet-handle" onClick={() => setSheetOpen((v) => !v)}
+        aria-label={sheetOpen ? "Lower the inspector" : "Raise the inspector"} aria-expanded={sheetOpen}>
         <span />
       </button>
       <div className="inspector-hd">

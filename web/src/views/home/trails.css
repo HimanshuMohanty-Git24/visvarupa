@@ -20,10 +20,10 @@
 .tr-title { font: 500 19px/1.18 var(--f-display); color: var(--text); text-wrap: balance; }
 .tr-go { color: var(--text-3); font-size: 15px; transition: transform .18s, color .18s; }
 .tr-card:hover .tr-go { color: var(--gilt); transform: translateX(3px); }
-@media (max-width: 1280px) { .tr-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 1023.98px) { .tr-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 639.98px) { .tr-list { grid-template-columns: 1fr; gap: 8px; } }
 @media (max-width: 560px) {
   .tr { margin: 0 0 32px; }
-  .tr-list { grid-template-columns: 1fr; gap: 8px; }
   .tr-card { padding: 12px 14px; gap: 12px; }
   .tr-title { font-size: 17.5px; }
   .tr-n { font-size: 22px; min-width: 24px; }

@@ -348,7 +348,7 @@ export default function Stage({ slug, focus, onSelect, variant, height, onRoute,
       const bar = barRef.current, title = el.querySelector<HTMLElement>(".obs-title"), hud = el.querySelector<HTMLElement>(".obs-hud-tr");
       const side = Math.max(title?.scrollWidth ?? 260, hud?.scrollWidth ?? 120) + 28;
       const fitsBetween = !bar || w - 40 >= bar.scrollWidth + 2 * side;
-      setSize(w < 760 ? "compact" : w < 1140 || !fitsBetween ? "mid" : "wide");
+      setSize(w < 768 ? "compact" : w < 1140 || !fitsBetween ? "mid" : "wide");
       setNoInspector(variant === "embed" && st.getBoundingClientRect().width < 640 && innerWidth > 900);
     });
     ro.observe(el);
@@ -514,7 +514,8 @@ export default function Stage({ slug, focus, onSelect, variant, height, onRoute,
         <div ref={labelsRef} className="obs-labels" aria-hidden="true" />
 
         <div className="obs-top">
-          <div className="obs-title" data-obs-avoid="" data-obs-inset="">
+          {/* a phone keeps the sky: the title stays for screen readers, the galaxy strip says where the camera is */}
+          <div className="obs-title" data-obs-avoid={compact ? undefined : ""} data-obs-inset={compact ? undefined : ""}>
             <div className="eyebrow">3D Cosmos</div>
             <h1 className="obs-h1">
               {isoTitle ?? <>Viśvarūpa <i>· all {spell(u?.packs.length ?? 0)} Sacred Texts</i></>}
@@ -547,6 +548,12 @@ export default function Stage({ slug, focus, onSelect, variant, height, onRoute,
               <button className="btn" onClick={() => apiRef.current?.fit()} title="Fly back to the framing of this view">Fit view</button>
             </div>
           ) : null}
+          {ready && compact ? (
+            <button className="btn icon obs-fit-c" data-obs-avoid="" data-obs-inset="" onClick={() => apiRef.current?.fit()}
+              aria-label="Fit view" title="Fly back to the framing of this view">
+              <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden><path d="M2 6V2h4M10 2h4v4M14 10v4h-4M6 14H2v-4" /></svg>
+            </button>
+          ) : null}
         </div>
 
         {status === "loading" ? (
@@ -562,12 +569,12 @@ export default function Stage({ slug, focus, onSelect, variant, height, onRoute,
               <button className={`btn obs-hud-toggle${hudOpen ? " on" : ""}`} aria-expanded={hudOpen} onClick={() => setHudOpen((v) => !v)}
                 title={hudOpen ? "Hide the view controls" : "Colour, entity kinds and layers"}>
                 <span className="obs-tune" aria-hidden="true"><i /><i /><i /></span>
-                {compact ? "Controls" : "View"} <span aria-hidden="true" className="obs-chev">{hudOpen ? "▾" : "▴"}</span>
+                {compact ? "Filters" : "View"} <span aria-hidden="true" className="obs-chev">{hudOpen ? "▾" : "▴"}</span>
               </button>
               {compact ? (
                 <>
+                  <span className="spacer" />
                   {orbitBtn(true)}
-                  <button className="btn" onClick={() => apiRef.current?.fit()}>Fit</button>
                 </>
               ) : (
                 <>

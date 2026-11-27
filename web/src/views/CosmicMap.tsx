@@ -17,7 +17,7 @@
 import { useEffect, useMemo, useRef, useState, type CSSProperties, type KeyboardEvent } from "react";
 import { PackArt } from "../components/Asset";
 import { EntityChip, Loading, LocusBadge, Pill } from "../components/Bits";
-import { cmp, entityTable, loadHubs, loadIndex, loadTextual, prettyId, sortKey, unitOf } from "../lib/data";
+import { cmp, entityTable, loadHubs, loadIndex, loadTextual, prettyId, readRoute, sortKey, unitOf } from "../lib/data";
 import { fmt, humanPred, kindVar, orderPacks, packColor, ringPacks } from "../lib/format";
 import { DrawRule, Reveal, reducedMotion } from "../lib/motion";
 import { href, replaceQuietly, type Route } from "../lib/router";
@@ -599,7 +599,9 @@ export default function CosmicMap({ route }: { route: Route }) {
                 </div>
               </div>
 
-              <figure className="cm-figure">
+              {data ? <HubExplorer data={data} showAuto={showAuto} sel={selHub?.id ?? null} onHub={selectHub} /> : null}
+
+              <figure className="cm-figure cm-desk">
                 <div className="cm-scroll" ref={scrollRef}>
                   <div className="cm-canvas">
                     {L && data && ctx ? (
@@ -726,11 +728,11 @@ export default function CosmicMap({ route }: { route: Route }) {
                 </div>
               </figure>
 
-              <Legend />
+              <div className="cm-desk"><Legend /></div>
             </div>
 
-            {/* ── side panel ─────────────────────────────────────── */}
-            <aside className="cm-panel plate bookplate" aria-live="polite">
+            {/* ── side panel (on a phone the Hub Explorer above shows the chosen hub; bridges still open here) ── */}
+            <aside className={`cm-panel plate bookplate${selHub ? " is-hub" : ""}`} aria-live="polite">
               {!data || !ctx ? (
                 <div className="cm-panel-bd"><Loading h={240} label="Loading hubs and bridges…" /></div>
               ) : selHub ? (
@@ -747,6 +749,65 @@ export default function CosmicMap({ route }: { route: Route }) {
         <Divider />
         <Voices />
       </div>
+    </div>
+  );
+}
+
+// ───────────────────────────────────────────────────────────── the phone Atlas (< 900 px): a Hub Explorer
+/** Below 900 px the 1400-unit radial atlas would be a sideways-scrolling postage stamp, so the same hubs read as a
+ *  native explorer instead: the widest shared ideas, figures and places as pills; for the chosen one, every Sacred Text
+ *  it joins (each a tap from the verse that names it there) and its Concept Evolution tapestry. */
+const HX_FIRST = 14;
+function HubExplorer({ data, showAuto, sel, onHub }: { data: Loaded; showAuto: boolean; sel: string | null; onHub: (id: string) => void }) {
+  const [all, setAll] = useState(false);
+  const hubs = useMemo(() => {
+    const span = (h: Hub) => new Set(h.members.map((m) => m.pack)).size;
+    return data.hubs.filter((h) => (showAuto || h.origin === "curated") && span(h) >= 2)
+      .map((h) => ({ h, n: span(h) })).sort((a, b) => b.n - a.n || byLabel(a.h, b.h));
+  }, [data, showAuto]);
+  if (!hubs.length) return null;
+  const chosen = hubs.find((x) => x.h.id === sel) ?? hubs[0];
+  const first = all ? hubs : hubs.slice(0, HX_FIRST);
+  const pills = first.includes(chosen) ? first : [...first, chosen]; // a hub chosen from a link stays in view
+  const texts = orderPacks(data.idx.packs).map((p) => ({
+    p, m: chosen.h.members.find((x) => x.pack === p.id && x.locus) ?? chosen.h.members.find((x) => x.pack === p.id),
+  })).filter((g) => g.m);
+  return (
+    <div className="cm-hx">
+      <div className="cm-hx-pills" role="group" aria-label="Hubs shared across the Sacred Texts">
+        {pills.map(({ h, n }) => (
+          <button key={h.id} className={`cm-hx-pill${h === chosen.h ? " on" : ""}`} aria-pressed={h === chosen.h} onClick={() => onHub(h.id)}>
+            <svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden><HubGlyph kind={h.kind} r={3.6} hollow={h.origin !== "curated"} /></svg>
+            <span className="cm-hx-l">{h.label}</span><span className="cm-hx-n">· {n} texts</span>
+          </button>
+        ))}
+        {hubs.length > HX_FIRST ? (
+          <button className="cm-hx-pill more" onClick={() => setAll(!all)} aria-expanded={all}>
+            {all ? "Fewer hubs" : `+ ${hubs.length - HX_FIRST} more`}
+          </button>
+        ) : null}
+      </div>
+      <article className="cm-hx-card plate" aria-live="polite">
+        <header className="cm-hx-hd">
+          <span className="eyebrow">{chosen.h.kind} hub · in {texts.length} Sacred Texts</span>
+          <h3 className="display-3">{chosen.h.label}</h3>
+        </header>
+        <ul className="cm-hx-texts">
+          {texts.map(({ p, m }) => (
+            <li key={p.id}>
+              <a className="cm-hx-text" style={{ "--pk": packColor(p.slug) } as CSSProperties}
+                href={href(m!.locus ? readRoute(p.slug, m!.locus) : { view: "explore", slug: p.slug, sel: m!.id })}
+                title={m!.locus ? `Read ${m!.locus}` : `Open ${chosen.h.label} in the ${shortTitle(p)} study graph`}>
+                <span className="dot" aria-hidden />
+                <span className="cm-hx-t">{shortTitle(p)}</span>
+                {m!.locus ? <span className="mono cm-hx-v">{m!.locus}</span> : <span className="cm-hx-v">study graph</span>}
+                <span className="cm-hx-go" aria-hidden>›</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+        <a className="btn solid cm-hx-evo" href={href(conceptRoute(chosen.h.id, data.hubs))}>View Concept Evolution →</a>
+      </article>
     </div>
   );
 }

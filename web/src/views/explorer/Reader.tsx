@@ -189,6 +189,9 @@ function ReaderBody({ pack, books, table, manifest, index, read, locus }: {
 
   // ---- verse focus: scroll to the verse once the page has settled, pulse it (static under reduced motion) ----
   const [active, setActive] = useState<string | null>(target);
+  // below 1024 px the speaker lane and "Across the canon" fold into two accordion pills above the text
+  const [companion, setCompanion] = useState<"lane" | "canon" | null>(null);
+  const toggleCompanion = (k: "lane" | "canon") => setCompanion((c) => (c === k ? null : k));
   const [pulse, setPulse] = useState<string | null>(null);
   const cardRef = useRef<HTMLElement>(null);
   useEffect(() => setActive(target), [target]);
@@ -284,8 +287,21 @@ function ReaderBody({ pack, books, table, manifest, index, read, locus }: {
       </header>
 
       <div className={`ex-reader${segs.length || frames.loading ? " has-lane" : ""}`}>
+        <div className="ex-rdrawers" role="group" aria-label="Chapter companions">
+          {segs.length || frames.loading ? (
+            <button className={`ex-rdrawer${companion === "lane" ? " on" : ""}`} aria-expanded={companion === "lane"} aria-controls="ex-lane"
+              onClick={() => toggleCompanion("lane")}>
+              Speakers <span className="n">({frames.loading ? "…" : fmt(segs.length)})</span><span className="chev" aria-hidden>▾</span>
+            </button>
+          ) : null}
+          <button className={`ex-rdrawer${companion === "canon" ? " on" : ""}`} aria-expanded={companion === "canon"} aria-controls="ex-canon"
+            onClick={() => toggleCompanion("canon")}>
+            Cross-Text Links <span className="n">({textual.loading ? "…" : fmt(pars.unitLevel.length + pars.byOtherUnit.reduce((a, x) => a + x.count, 0))})</span>
+            <span className="chev" aria-hidden>▾</span>
+          </button>
+        </div>
         {segs.length || frames.loading ? (
-          <aside className="ex-lane" aria-label="Speakers">
+          <aside id="ex-lane" className={`ex-lane${companion === "lane" ? " is-open" : ""}`} aria-label="Speakers">
             <div className="eyebrow ex-lane-hd">{frames.data ? "Narrative frames" : "Speakers"}</div>
             {frames.loading ? <Loading h={140} /> : (
               <ol>
@@ -401,7 +417,7 @@ function ReaderBody({ pack, books, table, manifest, index, read, locus }: {
           )}
         </div>
 
-        <aside className={`ex-canon${hasPars ? " has-pars" : ""}`} aria-label="Across the canon">
+        <aside id="ex-canon" className={`ex-canon${hasPars ? " has-pars" : ""}${companion === "canon" ? " is-open" : ""}`} aria-label="Across the canon">
           <section className="ex-canon-sec">
             <div className="eyebrow ex-canon-hd"><span className="gilt" aria-hidden>∥</span> Across the canon</div>
             {hasPars ? <Parallels pars={pars} index={index} /> : (

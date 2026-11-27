@@ -27,7 +27,7 @@
 .sp-options {
   position: absolute; top: calc(100% + 6px); left: 0; right: 0; z-index: 30; list-style: none; margin: 0; padding: 5px;
   border: 1px solid var(--gilt-line); border-radius: var(--r); background: var(--surface); box-shadow: var(--shadow);
-  max-height: 360px; overflow-y: auto;
+  max-height: min(360px, 45dvh); overflow-y: auto; overscroll-behavior: contain;
 }
 .sp-options li {
   display: grid; grid-template-columns: 10px minmax(0, 1fr); column-gap: 10px; row-gap: 1px; align-items: center;
@@ -127,12 +127,23 @@
   .sp-chain.is-anim .sp-step, .sp-chain.is-anim .sp-hop-line { animation: none; }
 }
 
-@media (max-width: 760px) {
+/* below 900 px: the two ends stack full width, each hop is its own card on the thread, one full-width flight */
+@media (max-width: 899.98px) {
   .sp-hero { padding: 6px 0 18px; }
+  .sp-options li { min-height: 48px; }
+  .sp-input-x { width: 40px; height: 40px; right: 3px; bottom: 3px; }
+  .sp-hop-b { margin: 6px 0 10px; padding: 12px 14px 14px; border: 1px solid var(--line-2); border-radius: 8px; background: var(--surface); }
+  .sp-hop.is-cross .sp-hop-b { border-color: var(--gilt-line); }
+  .sp-hop.is-review .sp-hop-b { border-style: dashed; }
+  .sp-res-hd { align-items: stretch; }
+  .sp-actions .btn { flex: 1 1 100%; justify-content: center; min-height: 46px; }
+  .sp-actions .share-actions { flex: 1 1 100%; }
+  .sp-actions .share-actions .btn { flex: 1 1 0; white-space: nowrap; }
+  .sp-locus { display: inline-flex; align-items: center; min-height: 32px; }
   .sp-lede { font-size: 15px; }
   .sp-form { padding: 14px 12px 12px; }
   .sp-ends { grid-template-columns: minmax(0, 1fr); gap: 8px; }
-  .sp-swap { justify-self: center; transform: rotate(90deg); height: 36px; width: 36px; }
+  .sp-swap { justify-self: center; transform: rotate(90deg); height: 44px; width: 44px; }
   .sp-input input { font-size: 16px; }
   .sp-node-l { font-size: 19px; }
   .sp-node-n { width: 34px; height: 34px; font-size: 12px; }
@@ -141,5 +152,5 @@
   .sp-node.is-verse .sp-node-n { width: 24px; height: 24px; margin: 0 5px; }
   .sp-res-q { grid-template-columns: minmax(0, 1fr); }
   .sp-actions { width: 100%; }
-  .sp-preset { height: 28px; padding: 0 11px; font-size: 12.5px; }
+  .sp-preset { height: 40px; padding: 0 14px; font-size: 13px; border-radius: 20px; }
 }

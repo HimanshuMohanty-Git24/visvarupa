@@ -142,7 +142,8 @@ export function createScene(o: SceneOptions): SceneApi {
 
   // ── renderer / camera / controls ──────────────────────────────────────────────────────────────────
   const renderer = new WebGLRenderer({ antialias: true, powerPreference: "high-performance" });
-  const PR = Math.min(window.devicePixelRatio || 1, 2);
+  // phones and tablets cap the pixel ratio at 1.75: a crisp sky at a steady 60 fps without heating the device
+  const PR = Math.min(window.devicePixelRatio || 1, matchMedia("(pointer: coarse)").matches || innerWidth < 1024 ? 1.75 : 2);
   renderer.setPixelRatio(PR);
   const bgC = new Color(o.palette.bg);
   renderer.setClearColor(bgC, 1);

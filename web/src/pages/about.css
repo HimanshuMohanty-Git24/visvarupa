@@ -97,7 +97,7 @@ a.ab-card-link:hover { border-bottom-color: var(--gilt); }
   background: rgba(6, 5, 4, 0.92); backdrop-filter: blur(4px); animation: ab-fade 180ms ease;
 }
 .ab-lb-fig { margin: 0; display: grid; gap: 10px; justify-items: center; max-width: 100%; max-height: 100%; }
-.ab-lb-fig img { max-width: min(92vw, 1100px); max-height: calc(100vh - 150px); width: auto; height: auto; object-fit: contain;
+.ab-lb-fig img { max-width: min(92vw, 1100px); max-height: calc(100dvh - 150px); width: auto; height: auto; object-fit: contain;
   border: 1px solid rgba(201, 164, 92, 0.45); background: #0b0a08; }
 .ab-lb-fig figcaption { display: flex; gap: 16px; justify-content: space-between; width: 100%; max-width: 900px;
   font: 400 13px/1.45 var(--f-sans); color: rgba(232, 221, 196, 0.78); }
