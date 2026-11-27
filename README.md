@@ -6,8 +6,8 @@
 
 **The cosmic form of Indian knowledge**
 
-An open-source, verse-cited knowledge graph of nine classical Indian Sacred Texts, open to the next one.<br />
-Every connection names the Sanskrit verse it stands on.
+A living, open-source knowledge graph of the Sacred Texts that grows with every text you add.<br />
+Nine so far, and every connection names the Sanskrit verse it stands on.
 
 [![Live site](https://img.shields.io/badge/live-visvarupa.vercel.app-c9a45c?style=flat-square&logo=vercel&logoColor=white)](https://visvarupa.vercel.app)
 [![MCP server](https://img.shields.io/badge/MCP-remote%2C%20keyless%2C%20read--only-c9a45c?style=flat-square)](#connect-your-ai-mcp-server)
@@ -55,9 +55,13 @@ Every connection names the Sanskrit verse it stands on.
 
 ## At a glance
 
-Viśvarūpa brings nine Sacred Texts into one federated graph: the **Vedic Saṃhitās**, the **Principal Upaniṣads**, the
-**Bhagavad Gītā**, the **Mahābhārata**, the **Vālmīki Rāmāyaṇa**, **Kashmir Śaivism (Trika)**, the **Aṣṭāvakra Gītā**,
-the **Devī Māhātmya** and **Patañjali's Yoga Sūtras**.
+Viśvarūpa brings nine Sacred Texts into one federated graph so far: the **Vedic Saṃhitās**, the **Principal
+Upaniṣads**, the **Bhagavad Gītā**, the **Mahābhārata**, the **Vālmīki Rāmāyaṇa**, **Kashmir Śaivism (Trika)**, the
+**Aṣṭāvakra Gītā**, the **Devī Māhātmya** and **Patañjali's Yoga Sūtras**.
+
+The canon is not closed. It grows with every text contributors add: each new text arrives as its own pack, joins the
+shared hubs, and appears across the site (shelf, atlas, 3D Cosmos, counts) without a line of web code. See
+[Open Renaissance](#open-renaissance-add-to-the-canon) to add the next one.
 
 Read any verse and see who speaks it, to whom, and every figure and idea it names. Trace a curse, boon or vow across
 hundreds of chapters. Find the same idea, such as Māyā, Śakti, Prāṇa or Samādhi, across every tradition at once.
