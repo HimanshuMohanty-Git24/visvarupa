@@ -4,7 +4,10 @@
 // into pushState navigations, so middle-click / ⌘-click / "copy link" keep working with real URLs.
 // Legacy #/… links (every link shared before Phase 10) are rewritten in place before the first paint (index.html)
 // and again on hashchange, so they keep landing where they always did.
-import { useEffect, useState } from "react";
+// A move to another page is a React transition: the current page stays on screen (with a progress hairline in the
+// header) until the next one – and its lazy chunk – is ready, so a navigation never flashes an empty placeholder.
+// Any path the app does not know is a "notfound" route (the 404 page), never a silent fall-through to the home page.
+import { useEffect, useLayoutEffect, useRef, useState, useTransition } from "react";
 
 /** Pack workspace tabs: the 2D studio graph (default), the Sacred Text inside the 3D Cosmos, books & shelf, and
  *  (Mahābhārata / Rāmāyaṇa only) the Karma Chains lens – curses, boons, vows, dharma conflicts traced verse by verse. */
@@ -23,7 +26,9 @@ export type Route =
   | { view: "chains"; slug?: string; chain?: string }
   | { view: "renaissance" }
   /** the maker's colophon (/about) */
-  | { view: "about" };
+  | { view: "about" }
+  /** any path the app does not know (the 404 page) */
+  | { view: "notfound"; path: string };
 
 /** Production origin for links that leave the browser (Copy Link, share cards, MCP snippets). */
 export const SITE_URL = (import.meta.env.VITE_SITE_URL as string | undefined)?.replace(/\/$/, "") || "https://visvarupa.vercel.app";
@@ -39,7 +44,7 @@ export function legacyHashPath(hash: string): string | null {
 export function parse(loc: { pathname: string; search: string }): Route {
   const seg = loc.pathname.split("/").filter(Boolean).map(safeDecode);
   const q = new URLSearchParams(loc.search);
-  switch (seg[0]) {
+  switch (seg[0] ?? "") {
     case "explore": {
       const r: Route = { view: "explore", slug: seg[1] };
       for (let i = 2; i + 1 < seg.length; i += 2) {
@@ -71,8 +76,11 @@ export function parse(loc: { pathname: string; search: string }): Route {
       return { view: "renaissance" };
     case "about":
       return { view: "about" };
-    default:
+    case "":
+    case "index.html":
       return q.get("hub") ? { view: "map", hub: q.get("hub")! } : { view: "map" };
+    default:
+      return { view: "notfound", path: loc.pathname };
   }
 }
 
@@ -125,6 +133,8 @@ export function href(r: Route): string {
       return "/renaissance";
     case "about":
       return "/about";
+    case "notfound":
+      return r.path;
     default:
       return r.view === "map" && r.hub ? `/?hub=${e(r.hub)}` : "/";
   }
@@ -170,14 +180,19 @@ function appTarget(e: MouseEvent): URL | null {
   return url;
 }
 
-export function useRoute(): Route {
+/** The current route, and whether a move to another page is still being prepared (its chunk loading). */
+export function useRouter(): { route: Route; pending: boolean } {
   const [route, setRoute] = useState<Route>(() => parse(location));
+  const [pending, startTransition] = useTransition();
+  const shown = useRef(location.pathname); // the path of the page on screen
   useEffect(() => {
     let lastPath = location.pathname;
     const sync = () => {
-      setRoute(parse(location));
-      if (location.pathname !== lastPath) window.scrollTo({ top: 0 }); // query-only changes (?v=, ?hub=, ?tab=) keep scroll
-      lastPath = location.pathname;
+      const next = parse(location);
+      if (location.pathname !== lastPath) {
+        lastPath = location.pathname;
+        startTransition(() => setRoute(next)); // a new page: keep this one until the next is ready
+      } else setRoute(next); // query-only changes (?v=, ?hub=, ?tab=, ?sel=) are immediate and keep scroll
     };
     const onHash = () => {
       const p = legacyHashPath(location.hash);
@@ -201,5 +216,13 @@ export function useRoute(): Route {
       document.removeEventListener("click", onClick);
     };
   }, []);
-  return route;
+  // a new page starts at the top once it is on screen (before any of its own effects scroll to a verse)
+  useLayoutEffect(() => {
+    if (location.pathname === shown.current) return;
+    shown.current = location.pathname;
+    window.scrollTo({ top: 0 });
+  }, [route]);
+  return { route, pending };
 }
+
+export const useRoute = (): Route => useRouter().route;

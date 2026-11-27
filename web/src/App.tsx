@@ -1,11 +1,15 @@
-import { lazy, Suspense, useCallback, useEffect, useState } from "react";
+import { lazy, Suspense, useCallback, useEffect, useLayoutEffect, useState } from "react";
 import { Emblem } from "./components/Asset";
-import { Loading } from "./components/Bits";
+import { NavProgress, RouteWait } from "./components/Bits";
 import { CommandPalette } from "./components/CommandPalette";
 import { Drawer } from "./components/Drawer";
+import { ErrorBoundary } from "./components/ErrorBoundary";
 import { NavSheet } from "./components/NavSheet";
 import { SiteAnalytics } from "./lib/analytics";
-import { href, useRoute, type Route } from "./lib/router";
+import { revealApp } from "./lib/boot";
+import { loadIndex } from "./lib/data";
+import { href, useRouter, type Route } from "./lib/router";
+import { HOME_TITLE, setDefaultTitle, titled } from "./lib/title";
 import { CREATOR } from "./lib/siteMeta";
 import { UIProvider, useUI } from "./lib/store";
 
@@ -20,6 +24,25 @@ const AboutPage = lazy(() => import("./pages/AboutPage"));
 const Paths = lazy(() => import("./views/Paths")); // the Sūtra Path finder (/paths)
 const Concepts = lazy(() => import("./views/Concepts")); // Concept Evolution tapestry (/concepts/<hub>)
 const McpModal = lazy(() => import("./components/McpModal")); // "Connect Viśvarūpa to your AI" (remote MCP server)
+const NotFound = lazy(() => import("./pages/NotFound")); // any path the app does not know
+
+/** the tab title of each view (a page that knows a better name – a pack, a chapter, a concept – sets its own) */
+const TITLES: Record<Route["view"], string | null> = {
+  map: null, observatory: "3D Cosmos", explore: "Sacred Texts", paths: "Sūtra Path", concepts: "Concept Evolution",
+  compare: "Comparator", chains: "Karma Chains", renaissance: "Open Renaissance", about: "About", notfound: "Page not found",
+};
+function defaultTitle(r: Route, packTitle: (slug: string) => string | undefined): string {
+  if (r.view === "map") return HOME_TITLE;
+  const t = (r.view === "explore" || r.view === "observatory" || r.view === "chains") && r.slug ? packTitle(r.slug) : undefined;
+  if (t) return titled(t, r.view === "explore" ? null : TITLES[r.view]);
+  return titled(TITLES[r.view]);
+}
+
+/** rendered inside the page's Suspense boundary: its first commit means the first page is on screen */
+function PageReady() {
+  useEffect(() => revealApp(), []);
+  return null;
+}
 
 // Five pillars and the colophon. The Comparator (/compare) and Karma Chains (/chains/…) stay reachable by link; the
 // chains themselves live inside the Mahābhārata / Rāmāyaṇa study workspace (tab "Karma Chains"). `pre` is the part
@@ -34,16 +57,24 @@ const NAV: { view: Route["view"]; label: string; pre?: string; route: Route; als
 ];
 
 function Shell() {
-  const route = useRoute();
+  const { route, pending } = useRouter();
   const { setPaletteOpen, scholarOpen, setScholarOpen, mcpOpen, setMcpOpen, theme, toggleTheme } = useUI();
   const fullBleed = route.view === "observatory";
   const [menuOpen, setMenuOpen] = useState(false);
   const closeMenu = useCallback(() => setMenuOpen(false), []);
   useEffect(() => setMenuOpen(false), [route]);
   const isOn = (n: (typeof NAV)[number]) => route.view === n.view || !!n.also?.includes(route.view);
+  // the path of the page on screen (not location: during a transition the URL is already the next page's)
+  const pathKey = href(route).split("?")[0];
+  const [packTitles, setPackTitles] = useState<ReadonlyMap<string, string>>(() => new Map());
+  useEffect(() => {
+    loadIndex().then((i) => setPackTitles(new Map(i.packs.map((p) => [p.slug, p.title.en ?? p.slug])))).catch(() => {});
+  }, []);
+  useLayoutEffect(() => setDefaultTitle(defaultTitle(route, (s) => packTitles.get(s))), [pathKey, packTitles]); // eslint-disable-line react-hooks/exhaustive-deps
   return (
     <>
       <nav className="topnav">
+        <NavProgress pending={pending} />
         <a className="wordmark" href="/"><Emblem size={28} /><b>Viśvarūpa</b><span>The cosmic form of Indian knowledge</span></a>
         <div className="navlinks">
           {NAV.map((n) => (
@@ -77,31 +108,36 @@ function Shell() {
         <NavSheet onClose={closeMenu} scholarOpen={scholarOpen} onScholar={() => setScholarOpen(!scholarOpen)} onMcp={() => setMcpOpen(true)}
           items={NAV.map((n) => ({ label: (n.pre ?? "") + n.label, href: href(n.route), on: isOn(n) }))} />
       ) : null}
-      <main>
-        <Suspense fallback={<div className="page"><Loading h={360} /></div>}>
-          {route.view === "map" && <CosmicMap route={route} />}
-          {route.view === "explore" && <Explorer route={route} />}
-          {route.view === "observatory" && <Observatory route={route} />}
-          {route.view === "compare" && <Comparator />}
-          {route.view === "chains" && <Chains route={route} />}
-          {route.view === "renaissance" && <Renaissance />}
-          {route.view === "about" && <AboutPage />}
-          {route.view === "paths" && <Paths route={route} />}
-          {route.view === "concepts" && <Concepts route={route} />}
+      <ErrorBoundary resetKey={pathKey}>
+        {/* page and footer wait together: a page still loading never shows the footer jumped up under a placeholder */}
+        <Suspense fallback={<RouteWait view={route.view} />}>
+          <main>
+            {route.view === "map" && <CosmicMap route={route} />}
+            {route.view === "explore" && <Explorer route={route} />}
+            {route.view === "observatory" && <Observatory route={route} />}
+            {route.view === "compare" && <Comparator />}
+            {route.view === "chains" && <Chains route={route} />}
+            {route.view === "renaissance" && <Renaissance />}
+            {route.view === "about" && <AboutPage />}
+            {route.view === "paths" && <Paths route={route} />}
+            {route.view === "concepts" && <Concepts route={route} />}
+            {route.view === "notfound" && <NotFound path={route.path} />}
+          </main>
+          {fullBleed ? null : (
+            <footer className="footer">
+              <Emblem size={18} />
+              <span>Every edge cites a verse. BORI Critical Edition (Mahābhārata) · RSVP / IIT Kanpur (Rāmāyaṇa) · Sanskrit Wikisource · public-domain English by K.M. Ganguli, M.N. Dutt & Swami Vivekananda.</span>
+              <span className="spacer" />
+              <span className="footer-links">
+                <a href={href({ view: "about" })}>About</a>
+                <a href={CREATOR.website} target="_blank" rel="noopener noreferrer">{CREATOR.websiteLabel} ↗</a>
+                <span>Code MIT · Graph data CC BY 4.0</span>
+              </span>
+            </footer>
+          )}
+          <PageReady />
         </Suspense>
-      </main>
-      {fullBleed ? null : (
-        <footer className="footer">
-          <Emblem size={18} />
-          <span>Every edge cites a verse. BORI Critical Edition (Mahābhārata) · RSVP / IIT Kanpur (Rāmāyaṇa) · Sanskrit Wikisource · public-domain English by K.M. Ganguli, M.N. Dutt & Swami Vivekananda.</span>
-          <span className="spacer" />
-          <span className="footer-links">
-            <a href={href({ view: "about" })}>About</a>
-            <a href={CREATOR.website} target="_blank" rel="noopener noreferrer">{CREATOR.websiteLabel} ↗</a>
-            <span>Code MIT · Graph data CC BY 4.0</span>
-          </span>
-        </footer>
-      )}
+      </ErrorBoundary>
       {scholarOpen ? <Suspense fallback={null}><Scholar /></Suspense> : null}
       <Drawer />
       <CommandPalette />

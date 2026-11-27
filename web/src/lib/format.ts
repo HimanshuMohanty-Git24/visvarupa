@@ -74,3 +74,9 @@ export function fold(s: string): string {
   return s.normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/sh/g, "s").replace(/ri/g, "r")
     .replace(/[^a-z0-9 ]/g, "");
 }
+
+/** Split a verse into half-lines on its daṇḍas (Devanāgarī । ॥ or IAST | ||), keeping each mark with its line. */
+export function halfLines(verse: string, script: "dev" | "iast"): string[] {
+  const re = script === "dev" ? /[^।॥]+[।॥]*/g : /[^|]+\|*/g;
+  return (verse.match(re) ?? [verse]).map((s) => s.trim()).filter(Boolean);
+}

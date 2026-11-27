@@ -6,6 +6,8 @@
 // the compiled manifest (layers.by_predicate / labels): Structural · Causal for the epics, Doctrinal or Anukramaṇī
 // for the other packs – never a hard-coded split.
 import { lazy, Suspense, useLayoutEffect, useMemo, useRef, useState, type CSSProperties } from "react";
+import { titled, useTitle } from "../../lib/title";
+import NotFound, { nearestIn } from "../../pages/NotFound";
 import { Loading, LocusBadge, Pill } from "../../components/Bits";
 import { CrossText } from "../../components/CrossText";
 import { ShareActions } from "../../components/ShareCard";
@@ -115,6 +117,7 @@ function FocusBody({ pack, table, ego, books, manifest, id, hubs, hubsReady, all
       unitName: (l: string) => names.get(`${l.split(":")[0]}:${unitOf(l)}`) ?? null,
     };
   }, [slug, id, table, row, books]);
+  useTitle(row ? titled(ctx.label, pack.title.en ?? pack.slug) : null);
 
   const byPred = manifest?.layers?.by_predicate;
   const labels = manifest?.layers?.labels ?? pack.layers;
@@ -174,6 +177,19 @@ function FocusBody({ pack, table, ego, books, manifest, id, hubs, hubsReady, all
   const showHubs = off.has("bridge") ? NO_HUBS : hubViews;
   const live = mode === "live";
 
+  // an id the pack's graph does not hold is a 404 with the nearest entities, not an empty neighbourhood
+  if (!row) {
+    const q = id.split("/").pop() ?? id;
+    const near = nearestIn(q, table.rows.map((r) => ({
+      label: r[1], href: href({ view: "explore", slug: pack.slug, focus: r[0] }), meta: r[2], keys: [r[1], r[0].split("/").pop() ?? r[0]],
+    })));
+    return (
+      <NotFound path={location.pathname} eyebrow="404 · No such entity" docTitle="Entity not found"
+        title={<>No entity “{q}” here.</>}
+        lede={<>The graph of {pack.title.en} holds {fmt(table.rows.length)} entities, and none has the id <code className="nf-path">{id}</code>.</>}
+        suggestions={[...near, { label: pack.title.en ?? pack.slug, href: href({ view: "explore", slug: pack.slug }), meta: "study graph" }]} />
+    );
+  }
   return (
     <>
       <div className={`page ex${live ? " ex-page-tight" : ""}`} style={pkStyle(slug)}>

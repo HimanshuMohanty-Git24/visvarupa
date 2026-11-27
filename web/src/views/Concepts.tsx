@@ -15,6 +15,8 @@ import { canonicalUrl, href, navigate, type Route } from "../lib/router";
 import { FLAGSHIP_CONCEPTS } from "../lib/presets";
 import { prefersReducedMotion, verseLines } from "./explorer/common";
 import { Column, type Col } from "./concepts/Column";
+import NotFoundPage from "../pages/NotFound";
+import { titled, useTitle } from "../lib/title";
 import "./concepts/concepts.css";
 
 type PackRow = Canon["packs"][number];
@@ -71,6 +73,7 @@ export default function Concepts({ route }: { route: Extract<Route, { view: "con
 function Tapestry({ data }: { data: Loaded }) {
   const { canon, result, slug } = data;
   const hub = result.hub;
+  useTitle(titled(hub.label, "Concept Evolution"));
   // the hub's Devanāgarī headword: a form its member nodes carry that spells the label back, else the label's own
   // deterministic transliteration (api-index `dev`, never retyped); absent → not shown
   const dev = (canon.hubs[data.hubIdx] as { dev?: string | null } | undefined)?.dev ?? null;
@@ -249,27 +252,21 @@ function NotFound({ canon, slug }: { canon: Canon; slug: string }) {
   const near = canon.search(slug.replace(/[-_]+/g, " "), { limit: 6 }).filter((h) => h.type === "hub" || h.type === "entity").slice(0, 6);
   const flags = FLAGSHIP_CONCEPTS.map((s) => canon.hubBySlug(s)).filter((i) => i >= 0).map((i) => canon.hubs[i]);
   return (
-    <div className="page cv cv-missing">
-      <div className="eyebrow">Concept Evolution</div>
-      <h1 className="display-2">No cross-text hub is named “{slug}”</h1>
-      <p className="muted">A concept page draws one hub across every Sacred Text that names it.{near.length ? " Perhaps one of these:" : ""}</p>
-      {near.length ? (
-        <ul className="cv-near">
-          {near.map((h) => (
-            <li key={h.id}>
-              <a href={h.type === "hub" ? href({ view: "concepts", hub: canon.hubSlug(h.id) }) : localPath(h.url)}>{h.label}</a>
-              <span className="small muted"> · {h.type === "hub" ? `cross-text hub · ${(h.texts ?? []).length} texts` : `${h.kind} · ${h.text}`}</span>
-            </li>
-          ))}
-        </ul>
-      ) : null}
-      <nav className="cv-switch" aria-label="Flagship concepts">
+    <NotFoundPage path={location.pathname} eyebrow="Concept Evolution · 404" docTitle="Concept not found"
+      title={<>No cross-text hub is named “{slug}”.</>}
+      lede="A concept page draws one hub across every Sacred Text that names it; none carries this name."
+      suggestions={near.map((h) => ({
+        label: h.label,
+        href: h.type === "hub" ? href({ view: "concepts", hub: canon.hubSlug(h.id) }) : localPath(h.url),
+        meta: h.type === "hub" ? `${(h.texts ?? []).length} texts` : h.text,
+      }))}>
+      <nav className="cv-switch nf-flags" aria-label="Flagship concepts">
         {flags.map((h) => (
           <a key={h.id} href={href({ view: "concepts", hub: canon.hubSlug(h.id) })} style={{ "--pk": packColor("vedas") } as CSSProperties}>
             {h.label}<span className="cv-switch-n">{h.packs}</span>
           </a>
         ))}
       </nav>
-    </div>
+    </NotFoundPage>
   );
 }

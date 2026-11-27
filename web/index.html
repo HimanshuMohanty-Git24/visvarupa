@@ -37,10 +37,54 @@
       // legacy #/… links (shared before clean URLs) → the same clean path, before the first paint
       if (location.hash.indexOf("#/") === 0) history.replaceState(null, "", location.hash.slice(1) || "/");
       try { var t = localStorage.getItem("vr-theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+      // the cosmic stages (home, 3D Cosmos) open on obsidian in both themes: the opening screen matches them
+      if (/^\/(?:cosmos|observatory)?(?:\/|$)/.test(location.pathname)) document.documentElement.classList.add("boot-obsidian");
     </script>
+    <style>
+      /* the opening screen (#boot): covers the page from the first paint until the first page is ready (src/lib/boot.ts),
+         so a reload never shows a half-built shell. Its seal appears only if the wait is long enough to notice. */
+      #boot { position: fixed; inset: 0; z-index: 1000; display: grid; place-items: center; background: #0b0a08;
+        transition: opacity .34s cubic-bezier(.2, .7, .2, 1), visibility 0s linear .34s; }
+      html[data-theme="light"] #boot { background: #f1ebdf; }
+      html.boot-obsidian #boot { background: #090807; }
+      #boot.is-done { opacity: 0; visibility: hidden; pointer-events: none; }
+      .boot-in { display: grid; justify-items: center; gap: 18px; opacity: 0; animation: boot-in .6s ease-out .24s forwards; }
+      .boot-seal { position: relative; display: grid; place-items: center; width: 64px; height: 64px; }
+      .boot-seal img { width: 34px; height: 34px; }
+      .boot-ring { position: absolute; inset: 0; border-radius: 50%; border: 1px solid rgba(201, 164, 92, .16);
+        border-top-color: #c9a45c; animation: boot-turn 1.4s linear infinite; }
+      .boot-t { padding-left: .28em; font: 500 10.5px/1 Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+        letter-spacing: .28em; text-transform: uppercase; color: #8f8775; }
+      .boot-slow { display: none; margin-top: 4px; font: 400 13px/1.4 Georgia, serif; font-style: italic; color: #8f8775; text-decoration: underline;
+        text-decoration-color: rgba(201, 164, 92, .45); text-underline-offset: 3px; }
+      #boot.is-slow .boot-slow { display: block; }
+      html[data-theme="light"]:not(.boot-obsidian) .boot-ring { border-color: rgba(142, 106, 36, .16); border-top-color: #8e6a24; }
+      html[data-theme="light"]:not(.boot-obsidian) .boot-t, html[data-theme="light"]:not(.boot-obsidian) .boot-slow { color: #716756; }
+      html[data-theme="light"]:not(.boot-obsidian) .boot-seal img { filter: brightness(.5) saturate(1.35) contrast(1.15); }
+      @keyframes boot-in { to { opacity: 1; } }
+      @keyframes boot-turn { to { transform: rotate(360deg); } }
+      @media (prefers-reduced-motion: reduce) { #boot { transition: none; } .boot-in { animation: none; opacity: 1; } .boot-ring { animation: none; } }
+    </style>
+    <noscript><style>#boot { display: none; }</style></noscript>
   </head>
   <body>
+    <div id="boot" aria-hidden="true">
+      <div class="boot-in">
+        <div class="boot-seal"><span class="boot-ring"></span><img src="/assets/visvarupa-mark.webp" width="34" height="34" alt="" fetchpriority="high" /></div>
+        <span class="boot-t">Viśvarūpa</span>
+        <a class="boot-slow" href="">Still opening · reload</a>
+      </div>
+    </div>
     <div id="root"></div>
+    <noscript>
+      <p style="max-width: 36rem; margin: 18vh auto; padding: 0 20px; font: 17px/1.6 Georgia, serif; text-align: center; color: #c3b9a4;">
+        Viśvarūpa is an interactive knowledge graph of the Sacred Texts and needs JavaScript to open.
+      </p>
+    </noscript>
+    <script>
+      // a network that never delivers the app still gets a way out, not an endless seal
+      setTimeout(function () { var b = document.getElementById("boot"); if (b) b.classList.add("is-slow"); }, 9000);
+    </script>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

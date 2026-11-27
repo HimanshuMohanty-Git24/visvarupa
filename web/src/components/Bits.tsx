@@ -1,5 +1,6 @@
 // Small shared building blocks used by every view.
-import type { ReactNode } from "react";
+import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from "react";
+import { holdBoot } from "../lib/boot";
 import { kindGlyph, kindVar, packColor } from "../lib/format";
 import { navigate } from "../lib/router";
 import { useUI } from "../lib/store";
@@ -44,13 +45,58 @@ export function Pill({ kind, children }: { kind?: string; children: ReactNode })
   return <span className={`pill ${kind ?? ""}`}>{children}</span>;
 }
 
+/** A placeholder of the size the content will take: a quiet panel whose gilt ring (and label) fade in only when the
+ *  wait is long enough to notice, so a fast load never flashes a spinner. On a first load it is never seen at all
+ *  unless its data is slow: the opening screen stays up while it is mounted (up to lib/boot's cap). */
 export function Loading({ h = 120, label }: { h?: number; label?: string }) {
+  useLayoutEffect(() => holdBoot(), []); // on a first load the opening screen waits for this content (lib/boot)
   return (
-    <div style={{ display: "grid", gap: 10 }} aria-busy="true">
-      <div className="skeleton" style={{ height: h }} />
-      {label ? <div className="empty small">{label}</div> : null}
+    <div className="loading" style={{ minHeight: h }} role="status" aria-busy="true">
+      <span className="loading-ring" aria-hidden />
+      {label ? <span className="loading-t">{label}</span> : <span className="sr-only">Loading</span>}
     </div>
   );
+}
+
+const WAIT: Partial<Record<string, string>> = {
+  map: "Gathering the Sacred Texts", observatory: "Opening the 3D Cosmos", explore: "Opening the Sacred Texts",
+  paths: "Opening the Sūtra Path", concepts: "Opening the concept", compare: "Opening the comparator",
+  chains: "Opening the karma chains", renaissance: "Opening the Renaissance", about: "Opening the colophon",
+};
+/** A whole page still loading (the shell's Suspense fallback): the opening screen's seal, in the page's place. The
+ *  cosmic stages (home, 3D Cosmos) wait on obsidian so the page that follows does not flash in from parchment. */
+export function RouteWait({ view }: { view: string }) {
+  const dark = view === "map" || view === "observatory";
+  return (
+    <div className={`route-wait${dark ? " obsidian" : ""}`} role="status" aria-busy="true">
+      <div className="route-wait-in">
+        <span className="route-wait-seal" aria-hidden><span className="loading-ring" /><Emblem size={34} className={dark ? "on-obsidian" : ""} /></span>
+        <span className="route-wait-t">{WAIT[view] ?? "Opening"}</span>
+      </div>
+    </div>
+  );
+}
+
+/** The header's progress hairline while the next page is being prepared: it waits 150 ms (an instant move shows
+ *  nothing), creeps towards the end, then completes and fades once the page is on screen. */
+export function NavProgress({ pending }: { pending: boolean }) {
+  const [state, setState] = useState<"idle" | "run" | "done">("idle");
+  const since = useRef(0);
+  useEffect(() => {
+    if (pending) {
+      since.current = performance.now();
+      setState("run");
+      return;
+    }
+    if (!since.current) return; // nothing was running (first mount)
+    const quick = performance.now() - since.current < 150;
+    since.current = 0;
+    if (quick) return setState("idle");
+    setState("done");
+    const t = window.setTimeout(() => setState("idle"), 420);
+    return () => clearTimeout(t);
+  }, [pending]);
+  return <span className={`nav-progress is-${state}`} aria-hidden />;
 }
 
 export function SectionHead({ eyebrow, title, children }: { eyebrow: string; title: ReactNode; children?: ReactNode }) {

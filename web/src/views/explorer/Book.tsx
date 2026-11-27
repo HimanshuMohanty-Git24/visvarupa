@@ -8,6 +8,7 @@ import { entityTable, loadBooks, loadCoverage, packBySlug, readRoute, unitOf, ty
 import { fmt } from "../../lib/format";
 import { Reveal } from "../../lib/motion";
 import { href } from "../../lib/router";
+import NotFound from "../../pages/NotFound";
 import type { EpicCoverage, PackIndexEntry, SpineSection } from "../../lib/types";
 import {
   bookCorpus, bookNo, cleanSection, cmpUnit, corpusLevels, corpusTitle, ExBar, Failure, firstSeg, levelName, rangeLabel,
@@ -25,7 +26,19 @@ export default function BookView({ slug, book }: { slug: string; book: string })
   if (!d.data) return <div className="page ex"><Loading h={140} /><div style={{ height: 24 }} /><Loading h={320} /></div>;
   const [pack, books, table] = d.data;
   const bi = books.books.findIndex((b) => b.n === book);
-  if (bi < 0) return <div className="page ex"><Failure what={`book “${book}” in ${pack.title.en}`} /></div>;
+  if (bi < 0) {
+    const bs = books.books, first = bs[0], last = bs[bs.length - 1];
+    return (
+      <NotFound path={location.pathname} eyebrow="404 · No such book" docTitle="Book not found"
+        title={<>No book “{book}” here.</>}
+        lede={<>{pack.title.en} holds {bs.length} {bs.length === 1 ? "book" : "books"}, and none is numbered <code className="nf-path">{book}</code>.</>}
+        suggestions={[
+          ...(first ? [{ label: first.name, href: href({ view: "explore", slug, book: first.n }), meta: `first · ${first.n}` }] : []),
+          ...(last && last !== first ? [{ label: last.name, href: href({ view: "explore", slug, book: last.n }), meta: `last · ${last.n}` }] : []),
+          { label: pack.title.en ?? slug, href: href({ view: "explore", slug }), meta: "Sacred Text" },
+        ]} />
+    );
+  }
   const epic = cov.data?.epics[slug];
   return <BookBody pack={pack} books={books} bi={bi} table={table} hl={hl} epic={epic} />;
 }

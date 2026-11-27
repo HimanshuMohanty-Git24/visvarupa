@@ -9,6 +9,8 @@
 // in and the source archive – and, when the verse has a row on the page, scrolls to it and pulses it once in gold.
 // Multi-corpus packs (Vedas rv/av/yv, Rāmāyaṇa vr/vr-ce) resolve the corpus from the verse or from "av:1.1" reads.
 import { Fragment, useEffect, useMemo, useRef, useState, type RefObject } from "react";
+import { titled, useTitle } from "../../lib/title";
+import NotFound from "../../pages/NotFound";
 import { EntityChip, Loading, LocusBadge, Pill } from "../../components/Bits";
 import { CrossText } from "../../components/CrossText";
 import { ShareActions } from "../../components/ShareCard";
@@ -234,6 +236,7 @@ function ReaderBody({ pack, books, table, manifest, index, read, locus }: {
     ? (/^\d+$/.test(bno!) && !book.name.startsWith(lvl0) ? `${lvl0} ${bno} · ${book.name}` : book.name)
     : cTitle;
   const title = urow?.[2] ?? (book && book.units.length === 1 ? book.name : `${unitLvl} ${unit.split(".").pop()}`);
+  useTitle(pos ? titled(title, pack.title.en ?? slug) : null);
   const crumbs: Crumb[] = [
     { label: "Canon", to: { view: "explore" } },
     { label: pack.title.en ?? slug, to: { view: "explore", slug } },
@@ -264,6 +267,31 @@ function ReaderBody({ pack, books, table, manifest, index, read, locus }: {
     for (const [c, u] of pairs) if (owns(c) && !seen.has(`${c}:${u}`)) { seen.add(`${c}:${u}`); alsoIn.push([c, u]); }
   }
 
+  // a hand-made or stale link whose ?v= verse is real but whose unit path is not (…/read/1?v=ks:ph.1): open the
+  // verse's own unit instead (replace, so Back skips the wrong address)
+  const fix = !pos && target ? readRoute(slug, target) : null;
+  const fixable = !!fix && flat.some((x) => x.corpus === target!.split(":")[0] && x.path === fix.read);
+  useEffect(() => {
+    if (fixable && fix) navigate(fix, { replace: true });
+  }, [fixable]); // eslint-disable-line react-hooks/exhaustive-deps
+  if (!pos && fixable) return <Loading h={480} />;
+  // a unit the spine does not hold (every compiled text shard is a unit of books.json) is a 404, not an empty page
+  if (!pos) {
+    const inCorpus = flat.filter((x) => x.corpus === corpus);
+    const first = inCorpus[0], last = inCorpus[inCorpus.length - 1];
+    const lvl = unitLvl.toLowerCase();
+    return (
+      <NotFound path={location.pathname} eyebrow={`404 · No such ${lvl}`} docTitle={`${unitLvl} not found`}
+        title={<>No {lvl} “{unit}” here.</>}
+        lede={<>{pack.title.en} holds {fmt(inCorpus.length)} {inCorpus.length === 1 ? lvl : unitLvls.toLowerCase()}, and none
+          is numbered <code className="nf-path">{unit}</code>.</>}
+        suggestions={[
+          ...(first ? [{ label: unitLabel(first), href: href(unitTo(first)), meta: `first · ${first.path}` }] : []),
+          ...(last && last !== first ? [{ label: unitLabel(last), href: href(unitTo(last)), meta: `last · ${last.path}` }] : []),
+          { label: pack.title.en ?? slug, href: href({ view: "explore", slug }), meta: "Sacred Text" },
+        ]} />
+    );
+  }
   return (
     <div className="page ex" style={pkStyle(slug)}>
       <ExBar crumbs={crumbs} level="Reader" />

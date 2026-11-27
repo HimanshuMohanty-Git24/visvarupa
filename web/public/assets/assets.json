@@ -6,75 +6,47 @@
   "q": null,
   "w": 64
  },
- "about/pilgrimage-ghat-600.webp": {
-  "bytes": 53500,
+ "about/art-dhyana-meadow-600.webp": {
+  "bytes": 35148,
   "h": 600,
   "ok": true,
   "q": 84,
-  "w": 486
+  "w": 278
  },
- "about/pilgrimage-ghat.webp": {
-  "bytes": 156772,
+ "about/art-dhyana-meadow.webp": {
+  "bytes": 78268,
   "h": 1200,
   "ok": true,
   "q": 84,
-  "w": 973
+  "w": 555
  },
- "about/pilgrimage-hanuman-600.webp": {
-  "bytes": 63292,
+ "about/art-dhyana-neon-600.webp": {
+  "bytes": 36512,
   "h": 600,
   "ok": true,
   "q": 84,
-  "w": 504
+  "w": 336
  },
- "about/pilgrimage-hanuman.webp": {
-  "bytes": 154884,
+ "about/art-dhyana-neon.webp": {
+  "bytes": 106704,
   "h": 1200,
+  "ok": true,
+  "q": 84,
+  "w": 673
+ },
+ "about/art-shiva-nandi-600.webp": {
+  "bytes": 63264,
+  "h": 600,
+  "ok": true,
+  "q": 84,
+  "w": 400
+ },
+ "about/art-shiva-nandi.webp": {
+  "bytes": 172494,
+  "h": 1104,
   "ok": true,
   "q": 80,
-  "w": 1008
- },
- "about/pilgrimage-nandi-600.webp": {
-  "bytes": 42856,
-  "h": 600,
-  "ok": true,
-  "q": 84,
-  "w": 337
- },
- "about/pilgrimage-nandi.webp": {
-  "bytes": 122106,
-  "h": 1200,
-  "ok": true,
-  "q": 84,
-  "w": 675
- },
- "about/pilgrimage-saffron-600.webp": {
-  "bytes": 41206,
-  "h": 600,
-  "ok": true,
-  "q": 84,
-  "w": 488
- },
- "about/pilgrimage-saffron.webp": {
-  "bytes": 97490,
-  "h": 1200,
-  "ok": true,
-  "q": 84,
-  "w": 975
- },
- "about/pilgrimage-tilak-600.webp": {
-  "bytes": 39844,
-  "h": 450,
-  "ok": true,
-  "q": 84,
-  "w": 600
- },
- "about/pilgrimage-tilak.webp": {
-  "bytes": 106286,
-  "h": 901,
-  "ok": true,
-  "q": 84,
-  "w": 1200
+  "w": 736
  },
  "about/portrait-main-600.webp": {
   "bytes": 40318,

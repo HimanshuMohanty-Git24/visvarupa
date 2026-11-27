@@ -41,31 +41,36 @@ button.ab-frame:focus-visible { outline: 2px solid var(--gilt); outline-offset: 
 
 .ab-rule { display: block; height: 12px; margin: clamp(20px, 3vw, 40px) auto; }
 
-/* 2 · a note of gratitude: a fine-press dedication leaf */
+/* 2 · a note of gratitude: a dedication leaf beside three paintings of meditation, hung like a gallery wall */
 .ab-grat {
-  display: grid; grid-template-columns: minmax(0, 1fr); max-width: 780px; margin-inline: auto;
-  align-items: center; padding: clamp(8px, 2vw, 24px) 0 clamp(40px, 5vw, 72px);
+  display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); gap: clamp(28px, 5vw, 80px); align-items: center;
+  max-width: 1180px; margin-inline: auto; padding: clamp(8px, 2vw, 24px) 0 clamp(48px, 6vw, 88px);
 }
-.ab-grat-txt { display: grid; gap: 18px; min-width: 0; }
-.ab-quote { margin: 0; padding: 4px 0 4px clamp(18px, 2.4vw, 32px); border-left: 1px solid var(--gilt-line); }
-.ab-quote p { margin: 0; font: italic 400 clamp(19px, 1.65vw, 25px)/1.62 var(--f-display); color: var(--text); text-wrap: pretty; }
-.ab-quote p::before { content: "“"; margin-left: -0.45em; color: var(--gilt); }
-.ab-quote p::after { content: "”"; color: var(--gilt); }
-.ab-sign { margin: 0; padding-left: clamp(18px, 2.4vw, 32px); font: 500 11.5px/1.4 var(--f-sans); letter-spacing: 0.2em; text-transform: uppercase; color: var(--text-3); }
+.ab-grat-txt { display: grid; gap: 18px; min-width: 0; padding-left: clamp(18px, 2.4vw, 32px); border-left: 1px solid var(--gilt-line); }
+.ab-grat-lead { margin: 0; font: italic 500 clamp(27px, 2.7vw, 40px)/1.14 var(--f-display); color: var(--text); text-wrap: balance; }
+.ab-note { display: grid; gap: 14px; }
+.ab-note p { margin: 0; max-width: 56ch; font: 400 clamp(16.5px, 1.25vw, 19px)/1.72 var(--f-serif); color: var(--text-2); text-wrap: pretty; }
+.ab-mantra {
+  margin: 6px 0 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px;
+  font: italic 500 clamp(19px, 1.6vw, 23px)/1.3 var(--f-display); color: var(--gilt);
+}
+.ab-mantra a { color: var(--gilt); border-bottom: 1px solid var(--gilt-line); transition: color .15s, border-color .15s; }
+.ab-mantra a:hover { color: var(--gilt-2); border-bottom-color: var(--gilt); }
+.ab-mantra-dot { font-style: normal; color: var(--text-4); }
+.ab-mantra-sub { margin: -12px 0 0; font: italic 400 16px/1.4 var(--f-serif); color: var(--text-3); }
+.ab-sign { margin: 0; font: 500 11.5px/1.4 var(--f-sans); letter-spacing: 0.2em; text-transform: uppercase; color: var(--text-3); }
 .ab-sign::before { content: "— "; color: var(--gilt); }
+.ab-art { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(10px, 1.3vw, 18px); align-items: start; min-width: 0; }
+.ab-art-cell { aspect-ratio: 9 / 16; padding: 7px; }
+.ab-art-cell.a1 { margin-top: clamp(28px, 4.5vw, 64px); } /* the plates step down and back: hung, not gridded */
+.ab-art-cell.a2 { margin-top: clamp(12px, 2vw, 28px); }
 
 /* section heads */
 .ab-sec-hd { display: grid; gap: 8px; margin-bottom: 22px; }
 .ab-sec-hd h2, .ab-sec-hd h3 { margin: 0; }
 .ab-sec-sub { margin: 0; max-width: 62ch; color: var(--text-3); font-size: 15px; line-height: 1.55; }
 
-/* 3 · moments along the path: 3 + (wide 2 + 1) on desktop, 2 + 2 + wide on phones – never an orphan cell */
-.ab-path { padding: clamp(28px, 4vw, 56px) 0; border-top: 1px solid var(--line); }
-.ab-gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(10px, 1.4vw, 18px); }
-.ab-cell { aspect-ratio: 4 / 5; padding: 8px; }
-.ab-cell.wide { grid-column: span 2; aspect-ratio: auto; height: 100%; }
-
-/* 4 · the journey to Viśvarūpa */
+/* 3 · the journey to Viśvarūpa */
 .ab-lineage { padding: clamp(36px, 5vw, 64px) 0 clamp(28px, 4vw, 48px); border-top: 1px solid var(--line); }
 .ab-cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; counter-reset: none; }
 .ab-card {
@@ -83,7 +88,7 @@ button.ab-frame:focus-visible { outline: 2px solid var(--gilt); outline-offset: 
 a.ab-card-link:hover { border-bottom-color: var(--gilt); }
 .ab-card-link.muted { color: var(--text-4); }
 
-/* 5 · colophon ledger */
+/* 4 · colophon ledger */
 .ab-colophon { padding: clamp(32px, 4vw, 56px) 0 8px; border-top: 1px solid var(--line); }
 .ab-ledger { margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 40px; }
 .ab-ledger > div { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--line); }
@@ -118,11 +123,10 @@ a.ab-card-link:hover { border-bottom-color: var(--gilt); }
 }
 @media (max-width: 900px) {
   .ab-hero, .ab-grat { grid-template-columns: minmax(0, 1fr); }
+  .ab-art { max-width: 600px; }
   .ab-portrait { justify-self: center; max-width: 440px; }
 }
 @media (max-width: 700px) {
-  .ab-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .ab-cell.wide { grid-column: 1 / -1; aspect-ratio: 4 / 3; height: auto; order: 5; }
   .ab-cards { grid-template-columns: minmax(0, 1fr); }
   .ab-ledger > div { grid-template-columns: minmax(0, 1fr); gap: 4px; }
   .ab-lb { padding: 56px 12px 72px; }

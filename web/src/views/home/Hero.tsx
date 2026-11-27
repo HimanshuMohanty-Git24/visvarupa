@@ -7,7 +7,7 @@ import { useEffect, useRef, useState } from "react";
 import { Art, Emblem } from "../../components/Asset";
 import { LocusBadge } from "../../components/Bits";
 import { loadIndex } from "../../lib/data";
-import { fmt } from "../../lib/format";
+import { fmt, halfLines } from "../../lib/format";
 import { Reveal, useCountUp, useInView, useParallax } from "../../lib/motion";
 import { href } from "../../lib/router";
 import type { Epigraph, SiteIndex } from "../../lib/types";
@@ -15,11 +15,7 @@ import "./home.css";
 import MiniCosmos from "./MiniCosmos";
 import { spellCap, total } from "./words";
 
-/** Split a verse into half-lines on its daṇḍas (Devanāgarī । ॥ or IAST | ||), keeping each mark with its line. */
-export function halfLines(verse: string, script: "dev" | "iast"): string[] {
-  const re = script === "dev" ? /[^।॥]+[।॥]*/g : /[^|]+\|*/g;
-  return (verse.match(re) ?? [verse]).map((s) => s.trim()).filter(Boolean);
-}
+export { halfLines }; // moved to lib/format (shared with the 404 page); Voices imports it from here
 
 /** "bg:11.13" → "Bhagavad Gītā 11.13", the work's name taken from the pack that owns the corpus */
 function citeLocus(idx: SiteIndex, locus: string): string {

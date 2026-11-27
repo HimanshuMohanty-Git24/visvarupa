@@ -27,6 +27,8 @@ export function pageOf(r: Route): { route: string; path: string } {
       return { route: "/paths", path: "/paths" };
     case "concepts":
       return r.hub ? { route: "/concepts/[hub]", path: `/concepts/${r.hub}` } : { route: "/concepts", path: "/concepts" };
+    case "notfound": // never the mistyped path itself: it may hold anything
+      return { route: "/404", path: "/404" };
     case "compare":
     case "renaissance":
     case "about":

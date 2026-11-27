@@ -965,6 +965,7 @@ button.ex-card-main:hover .ex-card-label { color: var(--gilt-2); }
   .ex-pulse::after { animation: none !important; opacity: 1 !important; transform: none !important; }
 }
 @media (max-width: 680px) {
+  .ex-readhead .display-1, .ex-focushead .display-1, .ex-bookhead .display-1 { font-size: clamp(34px, 10vw, 52px); }
   .ex-vfocus { padding: 14px 14px 16px; margin-bottom: 28px; }
   .ex-vfocus-ledger > div, .ex-vfocus-g { grid-template-columns: minmax(0, 1fr); gap: 6px; }
   .ex-kindlist li { grid-template-columns: 24px minmax(70px, 1fr) minmax(30px, 1fr) 52px 34px; gap: 10px; }

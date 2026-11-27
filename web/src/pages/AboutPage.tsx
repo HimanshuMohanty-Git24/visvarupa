@@ -1,9 +1,10 @@
-// #/about – the maker's colophon: who built Viśvarūpa and why, a note of gratitude, moments along the path (personal
-// photographs, optimised by pipeline/scripts/process_assets.py → public/assets/about/), the live Sacred Text graphs
-// that led here, and the scholarly colophon. Links live in lib/siteMeta.ts; corpus numbers come from index.json.
+// #/about – the maker's colophon: who built Viśvarūpa and why, a note of gratitude beside three paintings of
+// meditation (portrait and art optimised by pipeline/scripts/process_assets.py → public/assets/about/), the live
+// Sacred Text graphs that led here, and the scholarly colophon. Links live in lib/siteMeta.ts; corpus numbers come
+// from index.json. "Tat tvam asi" links to the verse itself (Chāndogya Upaniṣad 6.8.7) rather than being quoted.
 import { useCallback, useEffect, useRef, useState } from "react";
 import { ASSET_DIMS } from "../lib/assets.gen";
-import { loadIndex } from "../lib/data";
+import { loadIndex, readRoute } from "../lib/data";
 import { fmt } from "../lib/format";
 import { DrawRule, Reveal } from "../lib/motion";
 import { href } from "../lib/router";
@@ -18,18 +19,18 @@ interface Photo {
   alt: string;
   /** object-position: keeps faces (and the temple spire behind the portrait) inside every crop */
   pos: string;
-  wide?: boolean;
 }
 const PORTRAIT: Photo = { key: "portrait-main", alt: "Himanshu Mohanty before the temple spires, smiling, in a blue shirt", pos: "55% 0%" };
-const PATH: Photo[] = [
-  { key: "pilgrimage-saffron", alt: "In a saffron shawl, hands folded, inside a temple hall", pos: "50% 12%" },
-  { key: "pilgrimage-hanuman", alt: "Standing before a towering statue of Hanumān", pos: "50% 0%" },
-  { key: "pilgrimage-ghat", alt: "Hands folded beside a temple tank, a temple spire behind", pos: "60% 18%" },
-  { key: "pilgrimage-tilak", alt: "A selfie with a saffron Oṃ tilak on the forehead, a temple in the distance", pos: "42% 35%", wide: true },
-  { key: "pilgrimage-nandi", alt: "Thumbs up beside a statue of Nandī", pos: "50% 55%" },
+/** three paintings of a lone figure at rest in meditation, beside the note of gratitude */
+const ART: Photo[] = [
+  { key: "art-shiva-nandi", alt: "Śiva seated in meditation beside Nandī, in a haze of smoke under a crescent moon", pos: "50% 60%" },
+  { key: "art-dhyana-neon", alt: "A blue figure meditating above a glowing stream, a red sun setting over the mountains", pos: "50% 55%" },
+  { key: "art-dhyana-meadow", alt: "A lone figure meditating in a field of tall green grass, seen from above", pos: "50% 40%" },
 ];
-/** every photo on the page, in lightbox order */
-const ALL: Photo[] = [PORTRAIT, ...PATH];
+/** every picture on the page, in lightbox order */
+const ALL: Photo[] = [PORTRAIT, ...ART];
+/** tat tvam asi: the Upaniṣad's own verse, read in the Reader (never retyped here) */
+const TAT_TVAM_ASI = readRoute("upanishads", "up:chandogya.6.8.7");
 
 const dims = (key: string) => ASSET_DIMS[`about/${key}`] ?? [1200, 1200];
 
@@ -52,7 +53,7 @@ function Frame({ p, className = "", sizes, eager, onOpen }: { p: Photo; classNam
     </>
   );
   return onOpen ? (
-    <button type="button" className={`ab-frame ab-open ${className}`} onClick={onOpen} aria-label={`Enlarge photograph: ${p.alt}`}>{inner}</button>
+    <button type="button" className={`ab-frame ab-open ${className}`} onClick={onOpen} aria-label={`Enlarge: ${p.alt}`}>{inner}</button>
   ) : <figure className={`ab-frame ${className}`}>{inner}</figure>;
 }
 
@@ -73,10 +74,9 @@ export default function AboutPage() {
           <h1 className="ab-name">{CREATOR.name}</h1>
           <p className="ab-role">{CREATOR.role} · Builder</p>
           <p className="ab-bio">
-            I’m a software engineer working with a Data &amp; AI team, and above everything else, I simply love to build.
-            Spirituality has always been a quiet, steady compass in my life—and Viśvarūpa is where those two worlds meet:
-            using modern engineering and agentic systems to make India’s classical sacred texts navigable, interconnected,
-            and grounded in their original verses.
+            I’m Himanshu, a 23-year-old software engineer on a Data &amp; AI team, and more than anything, someone who just
+            loves to build things. Viśvarūpa is where that love meets something I care about deeply: India’s sacred texts,
+            made easy to explore, with every connection resting on the verse it came from.
           </p>
           <div className="ab-cta">
             <a className="btn gilt ab-primary" href={CREATOR.website} target="_blank" rel="noopener noreferrer">
@@ -91,37 +91,39 @@ export default function AboutPage() {
 
       <DrawRule ornament className="ab-rule" />
 
-      {/* 2 · a note of gratitude */}
-      <Reveal as="section" className="ab-grat">
+      {/* 2 · a note of gratitude, beside three paintings of meditation */}
+      <Reveal as="section" className="ab-grat" aria-labelledby="ab-grat-h">
         <div className="ab-grat-txt">
-          <div className="eyebrow">A note of gratitude · <span className="deva" lang="sa">समर्पण</span></div>
-          <blockquote className="ab-quote">
+          <div className="eyebrow" id="ab-grat-h">A note of gratitude · <span className="deva" lang="sa">समर्पण</span></div>
+          <p className="ab-grat-lead">I’m no saint. Just a curious soul who loves to build.</p>
+          <div className="ab-note">
             <p>
-              I don’t claim to be the greatest of sādhaks—far from it. I simply try to remain open and build whatever
-              Bhairav Baba chooses to channel through me. Every project, every line of code, and every verse connected here
-              exists out of deep gratitude to that Brahman, that Ek Oṅkār—that singular oneness from which all creativity
-              flows. All I hope to do is make the best and most honest use of what is given.
+              I’m 23, and honestly still a kid at heart: always learning, building and experimenting, and breaking a few
+              things along the way. Building is simply what I love most, and it is the reason anything here exists.
             </p>
-          </blockquote>
+            <p>
+              So this is my gratitude, in the only language I really speak. With every project, and Viśvarūpa most of all,
+              I try to channel the best of what I can do. To these texts, to everyone who kept them alive, and to Bhairav
+              Baba for everything: thank you.
+            </p>
+            <p>If something here helps you stay with a verse a little longer, that is more than enough.</p>
+          </div>
+          <p className="ab-mantra">
+            <a href={href(TAT_TVAM_ASI)} title="Chāndogya Upaniṣad 6.8.7: read the verse">Tat tvam asi</a>
+            <span className="ab-mantra-dot" aria-hidden>·</span>
+            <span>Satya-bodh</span>
+          </p>
+          <p className="ab-mantra-sub">in search of the Self</p>
           <p className="ab-sign">{CREATOR.name}</p>
         </div>
-      </Reveal>
-
-      {/* 3 · moments along the path */}
-      <Reveal as="section" className="ab-path" aria-labelledby="ab-path-h">
-        <header className="ab-sec-hd">
-          <div className="eyebrow">Pilgrimage</div>
-          <h2 className="display-2" id="ab-path-h">Moments along the path</h2>
-        </header>
-        <div className="ab-gallery">
-          {PATH.map((p) => (
-            <Frame key={p.key} p={p} className={`ab-cell${p.wide ? " wide" : ""}`}
-              sizes={p.wide ? "(max-width: 700px) 92vw, 820px" : "(max-width: 700px) 46vw, 420px"} onOpen={() => show(p.key)} />
+        <div className="ab-art" role="group" aria-label="Three paintings of meditation">
+          {ART.map((p, i) => (
+            <Frame key={p.key} p={p} className={`ab-art-cell a${i}`} sizes="(max-width: 900px) 31vw, 240px" onOpen={() => show(p.key)} />
           ))}
         </div>
       </Reveal>
 
-      {/* 4 · the journey to Viśvarūpa */}
+      {/* 3 · the journey to Viśvarūpa */}
       <Reveal as="section" className="ab-lineage" aria-labelledby="ab-lineage-h">
         <header className="ab-sec-hd">
           <div className="eyebrow">Lineage · one graph at a time</div>
@@ -147,7 +149,7 @@ export default function AboutPage() {
         </ol>
       </Reveal>
 
-      {/* 5 · colophon */}
+      {/* 4 · colophon */}
       <Reveal as="section" className="ab-colophon" aria-labelledby="ab-colophon-h">
         <header className="ab-sec-hd">
           <div className="eyebrow">Colophon</div>
@@ -200,13 +202,13 @@ function Lightbox({ photos, at, setAt }: { photos: Photo[]; at: number; setAt: (
     return () => window.removeEventListener("keydown", on);
   }, [go, setAt]);
   return (
-    <div className="ab-lb" role="dialog" aria-modal="true" aria-label="Photograph viewer" onClick={() => setAt(null)}>
+    <div className="ab-lb" role="dialog" aria-modal="true" aria-label="Picture viewer" onClick={() => setAt(null)}>
       <figure className="ab-lb-fig" onClick={(e) => e.stopPropagation()}>
         <img src={`${BASE}${p.key}.webp`} width={w} height={h} alt={p.alt} />
         <figcaption><span>{p.alt}</span><span className="mono">{at + 1} / {n}</span></figcaption>
       </figure>
-      <button type="button" className="ab-lb-btn prev" onClick={(e) => { e.stopPropagation(); go(-1); }} aria-label="Previous photograph">←</button>
-      <button type="button" className="ab-lb-btn next" onClick={(e) => { e.stopPropagation(); go(1); }} aria-label="Next photograph">→</button>
+      <button type="button" className="ab-lb-btn prev" onClick={(e) => { e.stopPropagation(); go(-1); }} aria-label="Previous picture">←</button>
+      <button type="button" className="ab-lb-btn next" onClick={(e) => { e.stopPropagation(); go(1); }} aria-label="Next picture">→</button>
       <button type="button" ref={closeRef} className="ab-lb-btn close" onClick={(e) => { e.stopPropagation(); setAt(null); }} aria-label="Close viewer">✕</button>
     </div>
   );

@@ -40,8 +40,7 @@ WIDE = ["hero-visvarupa", "arch-torana-frame", "banner-comparator", "banner-karm
 # contributor drops the art in and re-runs this script; a pack without a plate gets an engraved title plate in the app
 PLATES = sorted({p.stem for p in SRC.iterdir() if p.suffix.lower() in EXTS and p.stem.startswith("plate-")}) \
     if SRC.exists() else []
-ABOUT = ["portrait-main", "pilgrimage-saffron", "pilgrimage-hanuman", "pilgrimage-ghat",
-         "pilgrimage-tilak", "pilgrimage-nandi"]
+ABOUT = ["portrait-main", "art-shiva-nandi", "art-dhyana-neon", "art-dhyana-meadow"]
 
 KB = 1024
 BUDGET = {"icon": 15 * KB, "figure": 40 * KB, "plate": 120 * KB, "wide": 220 * KB, "emblem": 60 * KB,
