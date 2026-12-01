@@ -26,7 +26,7 @@ export const TRAILS = [
     route: { view: "explore", slug: "bhagavad-gita", read: "2", locus: "bg:2.19" } },
   { id: "bhishma-vow", title: "The Vow That Felled Bhīṣma", kicker: "Ambā → Śikhaṇḍin → Bhīṣma · karma chain",
     route: { view: "explore", slug: "mahabharata", tab: "chains", chain: "chain-006" } },
-  { id: "maya-evolution", title: "The Evolution of Māyā Across 8 Texts", kicker: "Concept Evolution · Māyā",
+  { id: "maya-evolution", title: "The Evolution of Māyā Across 8 Texts", kicker: "Across the texts · Māyā",
     route: { view: "concepts", hub: "maya" } },
   { id: "ashtavakra-karna", title: "Connect Aṣṭāvakra to Karṇa", kicker: "Sūtra Path · live, verse by verse",
     route: { view: "paths", from: "ashta:person/ashtavakra", to: "mbh:person/karna" } },

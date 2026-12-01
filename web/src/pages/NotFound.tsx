@@ -20,14 +20,14 @@ const GITA = "bhagavad-gita", VERSE = "bg:2.7";
 
 /** the site's own pages, with the words a visitor might type for them */
 const PAGES: { keys: string[]; label: string; href: string; meta: string }[] = [
-  { keys: ["home", "index", "atlas", "map", "visvarupa"], label: "Viśvarūpa", href: "/", meta: "home" },
+  { keys: ["home", "index", "atlas", "map", "visvarupa"], label: "Home", href: "/", meta: "start here" },
   { keys: ["cosmos", "observatory", "universe", "galaxy", "3d"], label: "3D Cosmos", href: "/cosmos", meta: "page" },
   { keys: ["explore", "texts", "sacredtexts", "canon", "library", "books", "shelf"], label: "Sacred Texts", href: "/explore", meta: "page" },
-  { keys: ["paths", "path", "sutrapath", "sutra", "thread"], label: "Sūtra Path", href: "/paths", meta: "page" },
-  { keys: ["concepts", "concept", "evolution"], label: "Concept Evolution", href: "/concepts", meta: "page" },
-  { keys: ["renaissance", "openrenaissance", "contribute"], label: "Open Renaissance", href: "/renaissance", meta: "page" },
+  { keys: ["paths", "path", "sutrapath", "sutra", "thread"], label: "Find Connections", href: "/paths", meta: "page" },
+  { keys: ["concepts", "concept", "evolution"], label: "Ideas across the texts", href: "/concepts", meta: "page" },
+  { keys: ["renaissance", "openrenaissance", "contribute"], label: "Contribute", href: "/renaissance", meta: "page" },
   { keys: ["about", "maker", "colophon", "author"], label: "About", href: "/about", meta: "page" },
-  { keys: ["compare", "comparator"], label: "Comparator", href: "/compare", meta: "page" },
+  { keys: ["compare", "comparator"], label: "Comparing the two epics", href: "/compare", meta: "page" },
   { keys: ["chains", "karma", "karmachains"], label: "Karma Chains", href: "/chains", meta: "page" },
 ];
 
@@ -146,10 +146,10 @@ export default function NotFound({ path, eyebrow, title, lede, suggestions, docT
           <Emblem size={64} className="on-obsidian nf-emblem" />
         </div>
         <div className="eyebrow nf-eyebrow">{eyebrow ?? "Error 404 · Page not found"}</div>
-        <h1 className="display-1 nf-title">{title ?? "This path is not in the canon."}</h1>
+        <h1 className="display-1 nf-title">{title ?? "This page doesn’t exist."}</h1>
         <p className="lede nf-lede">
-          {lede ?? <>Nothing stands at <code className="nf-path">{shortPath(path)}</code>. Every page of Viśvarūpa rests on a
-            cited verse; this address rests on none.</>}
+          {lede ?? <>There is nothing at <code className="nf-path">{shortPath(path)}</code>. The link may be old or mistyped. Try one
+            of these, or search for what you were looking for.</>}
         </p>
 
         {near.length ? (
@@ -167,8 +167,8 @@ export default function NotFound({ path, eyebrow, title, lede, suggestions, docT
         {children}
 
         <div className="nf-actions">
-          <a className="btn solid nf-home" href="/">Return to Viśvarūpa</a>
-          <button className="btn gilt" onClick={() => setPaletteOpen(true)}>Search the canon <span className="kbd">⌘K</span></button>
+          <a className="btn solid nf-home" href="/">Go to the home page</a>
+          <button className="btn gilt" onClick={() => setPaletteOpen(true)}>Search <span className="kbd">⌘K</span></button>
           <a className="btn" href="/explore">Sacred Texts</a>
           <a className="btn" href="/cosmos">3D Cosmos</a>
         </div>

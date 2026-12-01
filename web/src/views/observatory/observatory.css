@@ -227,6 +227,21 @@
 .obs-actions { gap: 8px; padding-bottom: 14px; border-bottom: 1px solid var(--line); }
 .obs-act-locus { font-size: 10.5px; opacity: .72; letter-spacing: 0; }
 .obs-legend { gap: 14px; }
+/* first-visit gesture hint over the sky (fades at the first drag, scroll or tap) */
+.obs-hint {
+  position: absolute; z-index: 4; left: 50%; bottom: 84px; transform: translateX(-50%); padding: 8px 16px; pointer-events: none;
+  border: 1px solid rgba(232, 221, 196, .16); border-radius: 999px; background: rgba(12, 10, 8, .74); backdrop-filter: blur(8px);
+  font: 500 12.5px/1.3 var(--f-sans); color: #d9cfb8; white-space: nowrap; transition: opacity .7s ease, transform .7s ease;
+}
+.obs-hint.is-gone { opacity: 0; transform: translate(-50%, 6px); }
+.obs-hint-touch { display: none; }
+@media (pointer: coarse) { .obs-hint-fine { display: none; } .obs-hint-touch { display: inline; } }
+@media (prefers-reduced-motion: reduce) { .obs-hint { transition: none; } }
+/* "What you are looking at" / "How to move around": short plain lines, the bold words first */
+.obs-legend-what, .obs-legend-how { margin: -4px 0 0; padding-left: 18px; display: flex; flex-direction: column; gap: 7px; font: 400 14px/1.5 var(--f-serif); color: var(--text-2); }
+.obs-legend-what li::marker, .obs-legend-how li::marker { color: var(--gilt); }
+.obs-legend-what b, .obs-legend-how b { color: var(--text); font-weight: 600; }
+.obs-legend .kv { grid-template-columns: minmax(0, 1fr) auto; }
 .obs-legend-pack {
   display: flex; align-items: center; gap: 10px; width: 100%; padding: 7px 8px; border: 1px solid transparent; border-radius: 2px;
   background: transparent; cursor: pointer; text-align: left; color: var(--text-2);

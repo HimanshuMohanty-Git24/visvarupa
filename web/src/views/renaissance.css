@@ -8,6 +8,26 @@
 .rn-banner-cta .btn.gilt:hover { background: rgba(201, 164, 92, .14); }
 
 /* the three layers: two complete, one open frontier */
+/* three ways to help: one card per kind of visitor, the no-code ones first */
+.rn-ways { display: grid; gap: 14px; padding: 34px 0 6px; }
+.rn-ways > .eyebrow { margin: 0; }
+.rn-ways-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.rn-way {
+  display: flex; flex-direction: column; gap: 10px; min-width: 0; padding: 22px 22px 20px;
+  border: 1px solid color-mix(in srgb, var(--gilt) 30%, var(--line-2)); border-radius: 10px; background: var(--surface);
+}
+.rn-way-tag {
+  align-self: flex-start; padding: 3px 10px; border-radius: 999px; border: 1px solid var(--line-2);
+  font: 600 11.5px/1.4 var(--f-sans); color: var(--text-2); background: var(--bg-2);
+}
+.rn-way-t { margin: 2px 0 0; font: 500 22px/1.25 var(--f-display); color: var(--text); }
+.rn-way p { margin: 0; font: 400 14.5px/1.6 var(--f-serif); color: var(--text-2); }
+.rn-way-cta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 6px; }
+@media (max-width: 1100px) { .rn-ways-grid { grid-template-columns: minmax(0, 1fr); } }
+.rn-studio-lede { margin: 0; max-width: 640px; font: 400 15px/1.6 var(--f-serif); color: var(--text-2); }
+.rn-mcp-what { display: flex; flex-direction: column; gap: 3px; font: 500 14px/1.3 var(--f-serif); }
+.rn-mcp-what .mono { font-size: 11px; color: var(--text-4); }
+
 .rn-layers { display: grid; gap: 14px; padding: 34px 0 6px; }
 .rn-layer-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
 .rn-layer {
@@ -19,7 +39,7 @@
 .rn-layer header { display: flex; align-items: baseline; gap: 10px; }
 .rn-layer-n { font: 500 30px/1 var(--f-display); color: var(--gilt); }
 .rn-layer.frontier .rn-layer-n { color: var(--causal); }
-.rn-layer-t { font: 500 11px/1.35 var(--f-sans); letter-spacing: .16em; text-transform: uppercase; color: var(--text-2); }
+.rn-layer-t { font: 500 18px/1.3 var(--f-display); color: var(--text); }
 .rn-layer-state { align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 999px;
   font: 600 12px/1.4 var(--f-sans); color: var(--gilt); background: var(--gilt-soft); border: 1px solid var(--gilt-line); }
 .rn-layer-state.frontier { color: var(--causal); background: color-mix(in srgb, var(--causal) 10%, transparent); border-color: color-mix(in srgb, var(--causal) 45%, transparent); }

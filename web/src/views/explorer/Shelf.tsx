@@ -6,7 +6,7 @@ import { useMemo, useState } from "react";
 import { Icon, iconFor } from "../../components/Asset";
 import { EntityChip, Loading, SectionHead } from "../../components/Bits";
 import { entityTable, loadBooks, loadCoverage, loadOverview, readRoute, type EntityTable } from "../../lib/data";
-import { fmt, kindGlyph, kindVar } from "../../lib/format";
+import { fmt, kindGlyph, kindNoun, kindVar } from "../../lib/format";
 import { Reveal } from "../../lib/motion";
 import { href } from "../../lib/router";
 import type { EpicCoverage, Metrics, Overview, PackIndexEntry, SpineSection } from "../../lib/types";
@@ -29,7 +29,7 @@ export default function ShelfTab({ pack, metrics }: { pack: PackIndexEntry; metr
   return (
     <div className="page ex ex-shelfpage">
       <section className="ex-section first">
-        <SectionHead eyebrow="The shelf" title={!shelf.data ? "Books" : multi ? "Books by extent" : `${levelName(groups[0]?.levels[0] ?? shelf.data.levels[0], true)} by extent`}>
+        <SectionHead eyebrow="The shelf · pick a book" title={!shelf.data ? "Books" : multi ? "Books, by length" : `${levelName(groups[0]?.levels[0] ?? shelf.data.levels[0], true)}, by length`}>
           {shelf.data ? <ShelfLegend books={shelf.data} epic={epic} pack={pack} groups={groups.length} /> : null}
         </SectionHead>
         {shelf.error ? <Failure what="the books" error={shelf.error} /> : null}
@@ -58,22 +58,22 @@ export default function ShelfTab({ pack, metrics }: { pack: PackIndexEntry; metr
       <div className={`ex-shelfgrid${hasSections ? "" : " single"}`}>
         {hasSections ? (
           <section className="ex-section">
-            <SectionHead eyebrow="Named sections" title="Sections & embedded texts" />
+            <SectionHead eyebrow="Named parts" title="Sections &amp; texts within the text" />
             <Sections slug={slug} sections={shelf.data!.sections} />
           </section>
         ) : null}
         {metrics ? (
           <section className="ex-section">
-            <SectionHead eyebrow="Who and what" title="Entities by kind" />
+            <SectionHead eyebrow="Who and what" title="People, places &amp; ideas, by kind" />
             <KindLedger metrics={metrics} />
           </section>
         ) : null}
       </div>
 
       <section className="ex-section">
-        <SectionHead eyebrow="Constellation" title="Communities of the graph">
-          <p className="ex-note">The {con.data ? con.data[0].nodes.length : "most-connected"} most-connected entities, grouped by
-            community. Each column is labelled by its strongest member; members are ranked by connections.</p>
+        <SectionHead eyebrow="Constellation" title="Groups that belong together">
+          <p className="ex-note">The {con.data ? con.data[0].nodes.length : "most-connected"} most-connected people, places and ideas, grouped by
+            how closely the verses tie them together. Each column is named after its best-connected member.</p>
         </SectionHead>
         {con.error ? <Failure what="the overview" error={con.error} /> : null}
         {con.data ? <Constellation slug={slug} overview={con.data[0]} table={con.data[1]} hl={hl} /> : con.loading ? <Loading h={260} /> : null}
@@ -90,7 +90,7 @@ function KindLedger({ metrics }: { metrics: Metrics }) {
   return (
     <div className="stack" style={{ gap: 22 }}>
       <div className="ex-kinds-bar" aria-hidden>
-        {kinds.map(([k, n]) => <span key={k} style={{ flexGrow: n, background: kindVar(k) }} title={`${k}: ${fmt(n)}`} />)}
+        {kinds.map(([k, n]) => <span key={k} style={{ flexGrow: n, background: kindVar(k) }} title={`${kindNoun(k)}: ${fmt(n)}`} />)}
       </div>
       <ol className="ex-kindlist">
         {kinds.map(([k, n], i) => {
@@ -118,10 +118,10 @@ function ShelfLegend({ books, epic, pack, groups }: { books: Books; epic?: EpicC
   const others = groups > 1 ? [] : pack?.corpora.filter((c) => c.id !== shown) ?? [];
   return (
     <div className="ex-note">
-      Width ∝ verses · {fmt(total)} in all{groups > 1 ? `, across ${groups} corpora` : ""}.
-      {epic ? <> <span className="ex-legend-cov" aria-hidden /> extraction coverage{groups > 1 && shown ? <> of <span className="mono">{shown}</span></> : null}{" "}
-        {fmt(epic.totals.pct, 1)}% of {fmt(epic.totals.batches)} batches · {fmt(epic.totals.causal_edges)} causal edges.</> : null}
-      {others.length && shown ? <> Spine shows <span className="mono">{shown}</span>; {others.map((c) => c.title).join(", ")} cited by address.</> : null}
+      Each book’s width shows how many verses it has · {fmt(total)} in all{groups > 1 ? `, across ${groups} collections` : ""}.
+      {epic ? <> <span className="ex-legend-cov" aria-hidden /> read in depth for cause and effect{groups > 1 && shown ? <> (<span className="mono">{shown}</span>)</> : null}:{" "}
+        {fmt(epic.totals.pct, 1)}% of {fmt(epic.totals.batches)} batches · {fmt(epic.totals.causal_edges)} cause-and-effect links.</> : null}
+      {others.length && shown ? <> The shelf shows <span className="mono">{shown}</span>; {others.map((c) => c.title).join(", ")} is cited by reference only.</> : null}
     </div>
   );
 }
@@ -144,8 +144,8 @@ export function Shelf({ slug, books, list, levels, corpus: corpusIn, epic, hl, c
           // extraction coverage is per spine book (the epics' workqueues follow the spine corpus)
           const c = corpus === spine ? epic?.books.find((x) => String(x.n) === no) : undefined;
           const lit = hl.book(corpus, no);
-          const tip = `${/^\d+$/.test(no) && !b.name.startsWith(lvl) ? `${lvl} ${no} · ` : ""}${b.name} · ${fmt(b.chapters)} units · ${fmt(b.verses)} verses`
-            + (c ? ` · extraction ${c.done}/${c.batches} batches (${fmt(c.pct, 1)}%) · ${fmt(c.causal_edges)} causal, ${fmt(c.review_edges)} review` : "");
+          const tip = `${/^\d+$/.test(no) && !b.name.startsWith(lvl) ? `${lvl} ${no} · ` : ""}${b.name} · ${fmt(b.chapters)} ${levelName(lv[1], b.chapters !== 1).toLowerCase()} · ${fmt(b.verses)} verses`
+            + (c ? ` · read in depth: ${c.done} of ${c.batches} batches (${fmt(c.pct, 1)}%) · ${fmt(c.causal_edges)} cause-and-effect links, ${fmt(c.review_edges)} under review` : "");
           return (
             <a key={b.n} href={href({ view: "explore", slug, book: b.n })} title={tip} aria-label={tip}
               className={`ex-spine${current === b.n ? " on" : ""}${lit ? " hl" : ""}`} style={{ flexGrow: b.verses }}>
@@ -184,7 +184,7 @@ function Sections({ slug, sections }: { slug: string; sections: SpineSection[] }
         <div className="ex-featured">
           {featured.map((s) => (
             <a key={s.name + s.from} className="ex-featured-item sheen" href={href(readRoute(slug, s.from))}>
-              <span className="eyebrow">{s.kind.replace(/-/g, " ")}</span>
+              <span className="eyebrow">{s.kind === "embedded-text" ? "a text within the text" : s.kind === "upaparvan" ? "part (upaparvan)" : s.kind.replace(/-/g, " ")}</span>
               <span className="display-3">{s.name.replace(/\s*\((embedded[^)]*)\)\s*$/i, "")}</span>
               <span className="mono gilt">{rangeLabel(s.from, s.to)}</span>
               {s.note ? <span className="small muted">{s.note}</span> : null}
@@ -240,7 +240,7 @@ function Constellation({ slug, overview, table, hl }: { slug: string; overview: 
     <div className="ex-cols">
       {main.map((g, i) => (
         <Column key={g.c} slug={slug} table={table} kinds={kinds} hl={hl} members={g.members}
-          eyebrow={`Community ${String(i + 1).padStart(2, "0")} · ${g.members.length}`}
+          eyebrow={`Group ${String(i + 1).padStart(2, "0")} · ${g.members.length}`}
           title={table.label(g.members[0])} meter={g.members.length / max} />
       ))}
       {rest.length ? (
@@ -273,7 +273,7 @@ function Column({ slug, table, kinds, hl, members, eyebrow, title, meter }: {
           return (
             <li key={i} className={hl.has(r[0]) ? "hl" : ""}>
               <EntityChip slug={slug} id={r[0]} label={r[1]} kind={kinds.get(i) ?? r[2]} />
-              <span className="mono muted" title="cited edges">{fmt(r[4])}</span>
+              <span className="mono muted" title="verse-cited links">{fmt(r[4])}</span>
             </li>
           );
         })}

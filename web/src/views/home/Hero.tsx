@@ -13,7 +13,7 @@ import { href } from "../../lib/router";
 import type { Epigraph, SiteIndex } from "../../lib/types";
 import "./home.css";
 import MiniCosmos from "./MiniCosmos";
-import { spellCap, total } from "./words";
+import { spell, total } from "./words";
 
 export { halfLines }; // moved to lib/format (shared with the 404 page); Voices imports it from here
 
@@ -72,7 +72,7 @@ function Counter({ n, label, start }: { n: number; label: string; start: boolean
   );
 }
 
-const COUNT_LABELS = ["Sacred Texts", "Verses Indexed", "Entities", "Cited Connections"];
+const COUNT_LABELS = ["Sacred Texts", "Verses", "People & ideas", "Verse-cited links"];
 
 // ───────────────────────────────────────────────────────────── hero
 export default function Hero({ onExplore }: { onExplore: () => void }) {
@@ -120,6 +120,10 @@ export default function Hero({ onExplore }: { onExplore: () => void }) {
             <span className="vh-sub-dash" aria-hidden> — </span>
             <span className="vh-sub-en">The Cosmic Form of Indian Knowledge</span>
           </Reveal>
+          <Reveal as="p" className="vh-what" delay={5}>
+            Read {idx ? `${spell(idx.packs.length)} of India’s great scriptures` : "India’s great scriptures"} in Sanskrit and English,
+            ask questions and get answers that cite the exact verse, and see how their people and ideas connect.
+          </Reveal>
         </div>
 
         <Reveal as="figure" className="vh-epi" delay={7} aria-busy={!idx}>
@@ -161,12 +165,15 @@ export default function Hero({ onExplore }: { onExplore: () => void }) {
         </Reveal>
 
         <Reveal className="vh-ctas" delay={13}>
-          <a className="vh-cta sheen" href={href({ view: "observatory" })}>
-            <span>Enter the 3D Cosmos</span>
+          <a className="vh-cta sheen" href={href({ view: "explore" })}>
+            <span>Start reading</span>
             <span className="vh-cta-arrow" aria-hidden>→</span>
           </a>
-          <button type="button" className="vh-cta-2" onClick={onExplore}>
-            Explore the {idx ? `${spellCap(idx.packs.length)} ` : ""}Sacred Texts <span aria-hidden>↓</span>
+          <a className="vh-cta-2" href={href({ view: "observatory" })}>
+            Enter the 3D Cosmos <span aria-hidden>→</span>
+          </a>
+          <button type="button" className="vh-cta-2 vh-new" onClick={onExplore}>
+            New here? See what you can do <span aria-hidden>↓</span>
           </button>
         </Reveal>
       </div>

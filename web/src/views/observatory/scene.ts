@@ -784,7 +784,7 @@ export function createScene(o: SceneOptions): SceneApi {
     L.pack = -1;
   };
   const kindName = (i: number) => u.kinds[m.kind[i]];
-  const hubSub = (h: number) => `shared hub · ${u.hubs[h][3]} Sacred Texts`;
+  const hubSub = (h: number) => `shared by ${u.hubs[h][3]} Sacred Texts`;
   // galaxy headers (clickable: fly into that Sacred Text)
   const onHeader = (e: MouseEvent) => {
     const pi = Number((e.currentTarget as HTMLElement).dataset.pack);
@@ -792,7 +792,7 @@ export function createScene(o: SceneOptions): SceneApi {
   };
   const packLabs = u.packs.map((p, pi) => {
     const L = mkLab("pack");
-    setText(L, p.title, `${fmt(m.packs[pi].entities)} entities`);
+    setText(L, p.title, `${fmt(m.packs[pi].entities)} people & ideas`);
     const c = m.packs[pi].center;
     L.x = c[0]; L.y = c[1]; L.z = c[2];
     L.r = m.packs[pi].radius;
@@ -864,7 +864,7 @@ export function createScene(o: SceneOptions): SceneApi {
         } else {
           anchorHub(L, q.index);
           L.r = hubCoreR(q.index) * 1.7;
-          setText(L, u.hub_labels[q.index], `${String(k + 1).padStart(2, "0")} · shared hub`);
+          setText(L, u.hub_labels[q.index], `${String(k + 1).padStart(2, "0")} · shared across texts`);
           L.el.style.setProperty("--pk", o.palette.gilt2);
         }
       });

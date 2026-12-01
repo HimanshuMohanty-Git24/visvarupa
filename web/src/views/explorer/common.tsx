@@ -71,6 +71,8 @@ export function useLoad<T>(key: string | null, fn: () => Promise<T>): Loaded<T> 
 // ---------------------------------------------------------------- chrome
 const LEVELS = ["Canon", "Pack", "Book", "Focus", "Reader"] as const;
 export type ZoomLevel = (typeof LEVELS)[number];
+/** what each zoom level is called on screen (the level keys stay internal) */
+const LEVEL_LABEL: Record<ZoomLevel, string> = { Canon: "All texts", Pack: "Text", Book: "Book", Focus: "Figure or idea", Reader: "Verses" };
 
 export interface Crumb {
   label: ReactNode;
@@ -90,8 +92,8 @@ export function ExBar({ crumbs, level }: { crumbs: Crumb[]; level: ZoomLevel }) 
           ))}
         </ol>
       </nav>
-      <div className="ex-ladder" aria-label={`Zoom level: ${level}`}>
-        {LEVELS.map((l) => <span key={l} className={l === level ? "on" : ""}>{l}</span>)}
+      <div className="ex-ladder" aria-label={`You are at: ${LEVEL_LABEL[level]}`}>
+        {LEVELS.map((l) => <span key={l} className={l === level ? "on" : ""}>{LEVEL_LABEL[l]}</span>)}
       </div>
     </div>
   );
@@ -174,12 +176,29 @@ export function rangeLabel(from: string, to: string): string {
 export const firstSeg = (locus: string): string => (locus.split(":")[1] ?? "").split(".")[0];
 
 // ---------------------------------------------------------------- vocabulary
+/** Spine levels in plain English (a parvan or kāṇḍa is a book, an adhyāya or sarga a chapter, a sūkta a hymn, a śloka
+ *  or ṛc a verse); the Sanskrit name stays available through sanskritLevel() for a quiet second mention. */
 const LEVEL_NAMES: Record<string, [string, string]> = {
-  parvan: ["Parvan", "Parvans"], adhyaya: ["Adhyāya", "Adhyāyas"], shloka: ["Śloka", "Ślokas"],
-  kanda: ["Kāṇḍa", "Kāṇḍas"], sarga: ["Sarga", "Sargas"], mandala: ["Maṇḍala", "Maṇḍalas"], sukta: ["Sūkta", "Sūktas"],
-  rc: ["Ṛc", "Ṛcas"], upanishad: ["Upaniṣad", "Upaniṣads"], part: ["Part", "Parts"], section: ["Section", "Sections"],
-  mantra: ["Mantra", "Mantras"], text: ["Text", "Texts"], verse: ["Verse", "Verses"],
+  parvan: ["Book", "Books"], adhyaya: ["Chapter", "Chapters"], shloka: ["Verse", "Verses"],
+  kanda: ["Book", "Books"], sarga: ["Chapter", "Chapters"], mandala: ["Book", "Books"], sukta: ["Hymn", "Hymns"],
+  rc: ["Verse", "Verses"], upanishad: ["Upaniṣad", "Upaniṣads"], part: ["Part", "Parts"], section: ["Section", "Sections"],
+  mantra: ["Verse", "Verses"], text: ["Text", "Texts"], verse: ["Verse", "Verses"], prakarana: ["Chapter", "Chapters"],
+  pada: ["Chapter", "Chapters"], sutra: ["Sūtra", "Sūtras"],
 };
+const SANSKRIT_LEVEL: Record<string, [string, string]> = {
+  parvan: ["parvan", "parvans"], adhyaya: ["adhyāya", "adhyāyas"], shloka: ["śloka", "ślokas"], kanda: ["kāṇḍa", "kāṇḍas"],
+  sarga: ["sarga", "sargas"], mandala: ["maṇḍala", "maṇḍalas"], sukta: ["sūkta", "sūktas"], rc: ["ṛc", "ṛcas"],
+  mantra: ["mantra", "mantras"], prakarana: ["prakaraṇa", "prakaraṇas"], pada: ["pāda", "pādas"],
+};
+/** words used in per-text level notes ("levels: adhyāya › vallī › mantra"), folded → a LEVEL_NAMES key */
+const NOTE_LEVEL: Record<string, string> = {
+  adhyaya: "adhyaya", mantra: "mantra", khanda: "section", valli: "section", brahmana: "section", mundaka: "part", prapathaka: "part",
+};
+/** the Sanskrit name of a level ("ślokas"), or null when the English name already is the word (text, section …) */
+export function sanskritLevel(level: string | undefined, plural = false): string | null {
+  const n = level ? SANSKRIT_LEVEL[level] : undefined;
+  return n ? n[plural ? 1 : 0] : null;
+}
 export function levelName(level: string | undefined, plural = false): string {
   if (!level) return plural ? "Units" : "Unit";
   const n = LEVEL_NAMES[level];
@@ -237,7 +256,11 @@ export function unitLevelName(unit: string, corpus: string, levels: string[], se
       const depth = segs.length - 1; // segs[0] is the text itself
       if (depth === 0) return levelName(levels[0], plural);
       const w = lv[Math.min(depth - 1, Math.max(0, lv.length - 2))];
-      if (w) return cap(w) + (plural ? "s" : "");
+      if (w) {
+        // the note's Sanskrit word in English where it has one (adhyāya → Chapter, khaṇḍa → Section, mantra → Verse)
+        const en = LEVEL_NAMES[NOTE_LEVEL[w.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase()] ?? ""];
+        return en ? en[plural ? 1 : 0] : cap(w) + (plural ? "s" : "");
+      }
     }
   }
   return levelName(levels[Math.min(segs.length - 1, Math.max(0, levels.length - 2))], plural);

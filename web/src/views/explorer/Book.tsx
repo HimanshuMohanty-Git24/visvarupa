@@ -29,9 +29,9 @@ export default function BookView({ slug, book }: { slug: string; book: string })
   if (bi < 0) {
     const bs = books.books, first = bs[0], last = bs[bs.length - 1];
     return (
-      <NotFound path={location.pathname} eyebrow="404 · No such book" docTitle="Book not found"
-        title={<>No book “{book}” here.</>}
-        lede={<>{pack.title.en} holds {bs.length} {bs.length === 1 ? "book" : "books"}, and none is numbered <code className="nf-path">{book}</code>.</>}
+      <NotFound path={location.pathname} eyebrow="404 · Not found" docTitle="Book not found"
+        title={<>There is no book “{book}” here.</>}
+        lede={<>The {(pack.title.en ?? "").replace(/^The\s+/, "")} has {bs.length} {bs.length === 1 ? "book" : "books"}, and none is numbered <code className="nf-path">{book}</code>. Perhaps one of these:</>}
         suggestions={[
           ...(first ? [{ label: first.name, href: href({ view: "explore", slug, book: first.n }), meta: `first · ${first.n}` }] : []),
           ...(last && last !== first ? [{ label: last.name, href: href({ view: "explore", slug, book: last.n }), meta: `last · ${last.n}` }] : []),
@@ -75,7 +75,7 @@ function BookBody({ pack, books, bi, table, hl, epic }: {
     <div className="ex ex-bookpage">
       <PlateBand slug={slug} title={pack.title} compact>
         <ExBar crumbs={[
-          { label: "Canon", to: { view: "explore" } },
+          { label: "All texts", to: { view: "explore" } },
           { label: pack.title.en ?? slug, to: { view: "explore", slug } },
           { label: named(b) },
         ]} level="Book" />
@@ -96,9 +96,9 @@ function BookBody({ pack, books, bi, table, hl, epic }: {
             <div><dt>{lvl1}</dt><dd className="num">{fmt(b.chapters)}</dd></div>
             <div><dt>{verseLevelName(levels, true)}</dt><dd className="num">{fmt(b.verses)}</dd></div>
             {cov ? <>
-              <div><dt>Extraction</dt><dd className="num">{fmt(cov.pct, 1)}%</dd><dd className="small muted">{cov.done} of {cov.batches} batches</dd></div>
-              <div className="ex-ledger-layer"><dt><span className="ex-ledger-sw" style={{ borderTopColor: "var(--causal)" }} aria-hidden />Causal edges</dt><dd className="num">{fmt(cov.causal_edges)}</dd></div>
-              <div><dt>Review-flagged</dt><dd className="num">{fmt(cov.review_edges)}</dd></div>
+              <div><dt title="How much of this book has been read in depth for cause and effect">Read in depth</dt><dd className="num">{fmt(cov.pct, 1)}%</dd><dd className="small muted">{cov.done} of {cov.batches} batches</dd></div>
+              <div className="ex-ledger-layer"><dt title="Curses, boons, vows and other causes traced verse by verse"><span className="ex-ledger-sw" style={{ borderTopColor: "var(--causal)" }} aria-hidden />Cause &amp; effect links</dt><dd className="num">{fmt(cov.causal_edges)}</dd></div>
+              <div><dt title="Low-confidence links still being checked">Under review</dt><dd className="num">{fmt(cov.review_edges)}</dd></div>
             </> : null}
           </dl>
         </div>
@@ -109,17 +109,17 @@ function BookBody({ pack, books, bi, table, hl, epic }: {
       <div className="page ex ex-bookbody">
       <div className="ex-split">
         <section className="ex-section" style={{ marginTop: 0 }}>
-          <SectionHead eyebrow={single ? "The chapter" : `${fmt(b.units.length)} ${lvl1.toLowerCase()}`} title="Chapter grid">
-            <p className="ex-note">Bar ∝ {verseLevelName(levels, true).toLowerCase()}. Select {/^[aeiouāīūṛ]/i.test(unitLvl) ? "an" : "a"} {unitLvl.toLowerCase()} to read it.</p>
+          <SectionHead eyebrow={single ? "The chapter" : `${fmt(b.units.length)} ${lvl1.toLowerCase()}`} title="Pick a chapter">
+            <p className="ex-note">Each bar’s length shows how many {verseLevelName(levels, true).toLowerCase()} it has. Pick {/^[aeiouāīūṛ]/i.test(unitLvl) ? "an" : "a"} {unitLvl.toLowerCase()} to read it.</p>
           </SectionHead>
           <ChapterGrid slug={slug} books={books} corpus={corpus} b={b} sections={books.sections} hl={hl} />
         </section>
         <aside className="ex-aside">
           {b.top.length ? (
             <section>
-              <div className="eyebrow ex-aside-hd">Where its cast sits in the {pack.title.en} graph</div>
+              <div className="eyebrow ex-aside-hd">Who appears most in this {lvl0.toLowerCase()}</div>
               <MiniGraph slug={slug} focus={b.top.slice(0, 40)} height={300}
-                caption={`The ${Math.min(40, b.top.length)} entities most present in this ${lvl0.toLowerCase()}, in colour; the rest of the pack in grey. Click one to study it.`} />
+                caption={`The ${Math.min(40, b.top.length)} people, places and ideas most present in this ${lvl0.toLowerCase()} are in colour, on the map of the whole ${(pack.title.en ?? "text").replace(/^The\s+/, "")}; everything else is grey. Click one to open it.`} />
             </section>
           ) : null}
           <section>
@@ -128,7 +128,7 @@ function BookBody({ pack, books, bi, table, hl, epic }: {
           </section>
           {sections.length ? (
             <section>
-              <div className="eyebrow ex-aside-hd">Sections it intersects</div>
+              <div className="eyebrow ex-aside-hd">Named parts in this book</div>
               <ul className="ex-isect">
                 {sections.map((s) => (
                   <li key={s.name + s.from} className={s.kind === "upaparvan" ? "compact" : ""}>
@@ -164,7 +164,7 @@ function TopEntities({ slug, b, table, hl }: { slug: string; b: BookInfo; table:
   const top = b.top.filter(([i]) => table.rows[i]);
   const shown = all ? top.slice(0, 40) : top.slice(0, 15);
   const max = Math.max(1, ...top.map(([, n]) => n));
-  if (!top.length) return <p className="empty small">No entities recorded for this book yet.</p>;
+  if (!top.length) return <p className="empty small">No people or ideas are recorded for this book yet.</p>;
   return (
     <>
       <ol className="ex-top">

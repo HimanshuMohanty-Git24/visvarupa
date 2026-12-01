@@ -71,7 +71,7 @@ export function Spine({ chain }: { chain: Chain }) {
 
 export function RatioBar({ r }: { r: number }) {
   return (
-    <span className="kc-ratio" title={`${pct(r)} of hops are explicit in the text`}>
+    <span className="kc-ratio" title={`${pct(r)} of the steps are stated outright in the text (the rest are implied)`}>
       <span className="kc-ratio-track"><span style={{ transform: `scaleX(${r})` }} /></span>
       <span className="mono">{pct(r)}</span>
     </span>
@@ -147,7 +147,7 @@ export function ChainList({ chains, selectedId, filters, setFilters, bookName, u
     <>
       {compact ? (
         <div className="kc-filters compact" role="group" aria-label="Filter chains">
-          <div className="kc-mtogs" role="group" aria-label="Mechanic present">
+          <div className="kc-mtogs" role="group" aria-label="Includes">
             {MECH.map((m) => (
               <button key={m} className="kc-mtog" aria-pressed={filters.mech.includes(m)} disabled={!mechCount[m]}
                 onClick={() => toggle(m)} title={`${m}: ${mechCount[m] ?? 0} chains`} aria-label={`${m}, ${mechCount[m] ?? 0} chains`}>
@@ -158,7 +158,7 @@ export function ChainList({ chains, selectedId, filters, setFilters, bookName, u
           </div>
           <div className="kc-f-sel">
             <label>
-              <span className="eyebrow">Hops ≥</span>
+              <span className="eyebrow">At least · steps</span>
               <select className="field" value={Math.min(filters.minLen, maxLen)} onChange={(e) => setFilters({ ...filters, minLen: Number(e.target.value) })}>
                 {lens.map((n) => <option key={n} value={n}>{n}</option>)}
               </select>
@@ -171,7 +171,7 @@ export function ChainList({ chains, selectedId, filters, setFilters, bookName, u
               </select>
             </label>
             <label>
-              <span className="eyebrow">Explicit</span>
+              <span className="eyebrow">Stated in the text</span>
               <select className="field" value={filters.minRatio} onChange={(e) => setFilters({ ...filters, minRatio: Number(e.target.value) })}>
                 {RATIOS.map((v) => <option key={v} value={v}>{v === 0 ? "any" : v === 1 ? "100%" : `≥ ${pct(v)}`}</option>)}
               </select>
@@ -185,7 +185,7 @@ export function ChainList({ chains, selectedId, filters, setFilters, bookName, u
       ) : (
         <div className="kc-filters">
           <div className="kc-f-row">
-            <span className="eyebrow">Mechanic present</span>
+            <span className="eyebrow">Includes</span>
             <div className="kc-togs">
               {MECH.map((m) => (
                 <button key={m} className="kc-tog" aria-pressed={filters.mech.includes(m)} disabled={!mechCount[m]}
@@ -198,7 +198,7 @@ export function ChainList({ chains, selectedId, filters, setFilters, bookName, u
           </div>
           <div className="kc-f-grid">
             <label className="kc-f-row">
-              <span className="eyebrow">Min. hops <b className="mono">{Math.min(filters.minLen, maxLen)}</b></span>
+              <span className="eyebrow">At least · steps <b className="mono">{Math.min(filters.minLen, maxLen)}</b></span>
               <input type="range" min={1} max={maxLen} value={Math.min(filters.minLen, maxLen)}
                 onChange={(e) => setFilters({ ...filters, minLen: Number(e.target.value) })} />
             </label>
@@ -211,8 +211,8 @@ export function ChainList({ chains, selectedId, filters, setFilters, bookName, u
             </label>
           </div>
           <div className="kc-f-row">
-            <span className="eyebrow">Explicit ratio</span>
-            <div className="seg" role="group" aria-label="Minimum explicit ratio">
+            <span className="eyebrow">Stated in the text</span>
+            <div className="seg" role="group" aria-label="How much is stated outright in the text">
               {RATIOS.map((v) => (
                 <button key={v} className={filters.minRatio === v ? "on" : ""} aria-pressed={filters.minRatio === v}
                   onClick={() => setFilters({ ...filters, minRatio: v })}>{v === 0 ? "any" : v === 1 ? "100%" : `≥ ${pct(v)}`}</button>

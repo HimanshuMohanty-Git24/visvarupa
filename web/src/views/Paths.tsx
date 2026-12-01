@@ -64,25 +64,25 @@ export default function Paths({ route }: { route: Extract<Route, { view: "paths"
   return (
     <div className="page sp">
       <header className="sp-hero">
-        <span className="eyebrow">Sūtra Path · the thread between any two</span>
+        <span className="eyebrow">Find Connections · Sūtra Path</span>
         <h1 className="display-1">Six degrees of Indian philosophy</h1>
         <p className="sp-lede">
-          Pick any two figures, places or concepts in the nine Sacred Texts. Viśvarūpa draws the shortest thread (sūtra) between them
-          through shared hubs, verse parallels, doctrinal resonances and the ties inside each text, and every hop stands on the verse
-          it cites.
+          Pick any two people, places or ideas from the Sacred Texts. Viśvarūpa finds the shortest chain of links between them (a
+          sūtra, a thread), and every step points to the verse it comes from. The chain can run through ideas shared by several
+          texts, verses repeated in another text, or ties inside one text.
         </p>
       </header>
 
-      <section className="sp-form plate" aria-label="Choose the two ends">
+      <section className="sp-form plate" aria-label="Choose the two names">
         <div className="sp-ends">
-          <NodeInput canon={canon} value={from} label="From" placeholder="From any figure, concept, or place…"
+          <NodeInput canon={canon} value={from} label="From" placeholder="Start: any person, place or idea…"
             onChoose={(c) => { setFrom(c); if (c) go(c.id, to?.id ?? toQ); }} autoFocus={!fromQ} />
-          <button type="button" className="btn icon sp-swap" title="Swap the two ends" aria-label="Swap the two ends"
+          <button type="button" className="btn icon sp-swap" title="Swap the two names" aria-label="Swap the two names"
             onClick={() => go(toQ ?? to?.id, fromQ ?? from?.id)} disabled={!fromQ && !toQ}>⇄</button>
-          <NodeInput canon={canon} value={to} label="To" placeholder="To any figure, concept, or place…"
+          <NodeInput canon={canon} value={to} label="To" placeholder="End: any person, place or idea…"
             onChoose={(c) => { setTo(c); if (c) go(from?.id ?? fromQ, c.id); }} />
         </div>
-        <div className="sp-presets" role="group" aria-label="Curated Sūtra Paths">
+        <div className="sp-presets" role="group" aria-label="Example connections">
           <span className="sp-presets-k">Try</span>
           {PATH_PRESETS.map((p) => {
             const on = p.from === fromQ && p.to === toQ;
@@ -94,7 +94,7 @@ export default function Paths({ route }: { route: Extract<Route, { view: "paths"
         </div>
       </section>
 
-      {loadErr ? <div className="empty">Could not load the canon index ({loadErr}).</div> : null}
+      {loadErr ? <div className="empty">Could not load the list of names ({loadErr}). Please reload the page.</div> : null}
       {!canon && !loadErr ? (
         <div className="sp-loading" aria-busy="true">
           <div className="skeleton" style={{ height: 22, width: "42%" }} />
@@ -103,7 +103,7 @@ export default function Paths({ route }: { route: Extract<Route, { view: "paths"
       ) : null}
 
       {canon && !fromQ && !toQ ? (
-        <p className="sp-hint muted">Choose two ends above, or start from one of the curated paths.</p>
+        <p className="sp-hint muted">Type two names above, or tap one of the examples to see how it works.</p>
       ) : null}
 
       {traced?.err ? (
@@ -114,7 +114,7 @@ export default function Paths({ route }: { route: Extract<Route, { view: "paths"
       ) : null}
       {traced?.res && !traced.res.hops.length ? (
         <div className="sp-note plate" role="status">
-          <p>{traced.res.note ?? "No verse-cited path joins these two in the compiled graph."}</p>
+          <p>{traced.res.note ?? "No chain of verse-cited links joins these two yet. Try a related name."}</p>
         </div>
       ) : null}
 
@@ -147,15 +147,15 @@ function Result({ canon, res }: { canon: Canon; res: PathResult }) {
   const ids = { view: "paths" as const, from: res.from.id, to: res.to.id };
   const cross = res.hops.filter((h) => h.cross_text).length;
   return (
-    <section className="sp-result" aria-label="The traced path">
+    <section className="sp-result" aria-label="The connection">
       <header className="sp-res-hd">
         <div className="stack" style={{ gap: 8 }}>
-          <span className="eyebrow">The thread</span>
+          <span className="eyebrow">The connection</span>
           <h2 className="display-2 sp-res-title">{cap(res.from.label)} <span className="sp-arr">→</span> {cap(res.to.label)}</h2>
           <div className="sp-meta">
-            <span><b className="num">{fmt(res.hops.length)}</b> {res.hops.length === 1 ? "hop" : "hops"}</span>
-            <span><b className="num">{fmt(cross)}</b> across texts</span>
-            <span><b className="num">{res.ms}</b> ms in your browser</span>
+            <span><b className="num">{fmt(res.hops.length)}</b> {res.hops.length === 1 ? "step" : "steps"}</span>
+            {cross ? <span><b className="num">{fmt(cross)}</b> into another text</span> : null}
+            <span>found in <b className="num">{res.ms}</b> ms</span>
           </div>
           {texts.length ? (
             <div className="sp-texts" aria-label="Sacred Texts on the path">
@@ -167,14 +167,14 @@ function Result({ canon, res }: { canon: Canon; res: PathResult }) {
           ) : null}
         </div>
         <div className="sp-actions">
-          <a className="btn solid" href={href({ view: "observatory", path: `${res.from.id}|${res.to.id}` })}>Fly This Path in 3D →</a>
-          <ShareActions what="path" spec={spec} url={canonicalUrl(ids)} saveLabel="Save Path Card" copyLabel="Copy Path Link" />
+          <a className="btn solid" href={href({ view: "observatory", path: `${res.from.id}|${res.to.id}` })}>See it in 3D →</a>
+          <ShareActions what="path" spec={spec} url={canonicalUrl(ids)} saveLabel="Save as image" copyLabel="Copy link" />
         </div>
       </header>
       <Chain canon={canon} res={res} animate />
       <p className="sp-foot small muted">
-        Shortest path by a hub-penalised Dijkstra over the compiled, verse-cited graph: specific ties are preferred over passing
-        through the most famous names. Dashed hops are a curator&rsquo;s reading (review). Every locus opens its verse in the Reader.
+        This is the shortest chain we could find. It prefers specific links over passing through the most famous names. Dashed steps
+        are a scholar&rsquo;s reading that is still being checked. Click any reference to read its verse.
       </p>
     </section>
   );

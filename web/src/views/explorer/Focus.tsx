@@ -15,7 +15,7 @@ import { packAccent } from "../../lib/bookplateCard";
 import {
   entityTable, loadBooks, loadEgo, loadHubs, loadManifest, packBySlug, packs, prettyId, readRoute, unitOf, type EntityTable,
 } from "../../lib/data";
-import { fmt, humanPred, kindGlyph, kindVar, layerKey, layerLabel, layerVar, packColor } from "../../lib/format";
+import { fmt, humanPred, kindGlyph, kindNoun, kindVar, layerKey, layerVar, packColor, plainLayer, plainPred } from "../../lib/format";
 import { canonicalUrl, href, navigate } from "../../lib/router";
 import { useUI } from "../../lib/store";
 import type { Books, EgoRecord, Hub, PackIndexEntry, PackManifest } from "../../lib/types";
@@ -24,6 +24,11 @@ import {
 } from "./common";
 
 const LiveGraph = lazy(() => import("./LiveGraph"));
+
+const article = (w: string) => (/^[aeiouāīūṛ]/i.test(w) ? "an" : "a");
+const capFirst = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
+/** neighbours that make a poor "most often linked with" (books, episodes, metres, index entries) */
+const NOT_PEERS = new Set(["text", "story", "verse", "meter", "ascription"]);
 const MODES = ["cards", "live"] as const;
 type Mode = (typeof MODES)[number];
 
@@ -176,6 +181,17 @@ function FocusBody({ pack, table, ego, books, manifest, id, hubs, hubsReady, all
   const hubViews = useHubViews(hubs, id, allPacks);
   const showHubs = off.has("bridge") ? NO_HUBS : hubViews;
   const live = mode === "live";
+  // "most often linked with": the figures and ideas that recur most across this entity's links
+  const peers = useMemo(() => {
+    const c = new Map<string, { n: number; label: string; kind: string }>();
+    for (const nb of everyone) {
+      if (nb.isLocus || nb.tid === id || NOT_PEERS.has(nb.kind)) continue;
+      const x = c.get(nb.tid) ?? { n: 0, label: nb.label, kind: nb.kind };
+      x.n++;
+      c.set(nb.tid, x);
+    }
+    return [...c.entries()].sort((a, b) => b[1].n - a[1].n || a[1].label.localeCompare(b[1].label)).slice(0, 6);
+  }, [everyone, id]);
 
   // an id the pack's graph does not hold is a 404 with the nearest entities, not an empty neighbourhood
   if (!row) {
@@ -184,17 +200,18 @@ function FocusBody({ pack, table, ego, books, manifest, id, hubs, hubsReady, all
       label: r[1], href: href({ view: "explore", slug: pack.slug, focus: r[0] }), meta: r[2], keys: [r[1], r[0].split("/").pop() ?? r[0]],
     })));
     return (
-      <NotFound path={location.pathname} eyebrow="404 · No such entity" docTitle="Entity not found"
-        title={<>No entity “{q}” here.</>}
-        lede={<>The graph of {pack.title.en} holds {fmt(table.rows.length)} entities, and none has the id <code className="nf-path">{id}</code>.</>}
-        suggestions={[...near, { label: pack.title.en ?? pack.slug, href: href({ view: "explore", slug: pack.slug }), meta: "study graph" }]} />
+      <NotFound path={location.pathname} eyebrow="404 · Not found" docTitle="Not found"
+        title={<>Nothing called “{q}” here.</>}
+        lede={<>The {(pack.title.en ?? pack.slug).replace(/^The\s+/, "")} has {fmt(table.rows.length)} people, places and ideas, and none
+          matches <code className="nf-path">{id}</code>. Perhaps one of these:</>}
+        suggestions={[...near, { label: pack.title.en ?? pack.slug, href: href({ view: "explore", slug: pack.slug }), meta: "the whole text" }]} />
     );
   }
   return (
     <>
       <div className={`page ex${live ? " ex-page-tight" : ""}`} style={pkStyle(slug)}>
         <ExBar crumbs={[
-          { label: "Canon", to: { view: "explore" } },
+          { label: "All texts", to: { view: "explore" } },
           { label: pack.title.en ?? slug, to: { view: "explore", slug } },
           { label: ctx.label },
         ]} level="Focus" />
@@ -203,20 +220,20 @@ function FocusBody({ pack, table, ego, books, manifest, id, hubs, hubsReady, all
           <div className="stack" style={{ gap: 12 }}>
             <div className="eyebrow">
               <span style={{ color: kindVar(ctx.kind), marginRight: 6 }}>{kindGlyph(ctx.kind)}</span>
-              {ctx.kind}{ctx.cls ? ` · ${ctx.cls}` : ""} · {pack.title.en}
+              {capFirst(kindNoun(ctx.kind, ctx.cls))} · {pack.title.en}
             </div>
             <h1 className={`display-1${hl.has(id) ? " ex-lit-text" : ""}`}>{ctx.label}</h1>
             <div className="row">
-              {ctx.degree !== null ? <span className="ex-stat" title="verse-cited edge records touching this entity"><span className="num">{fmt(ctx.degree)}</span> cited edges</span> : null}
-              {ctx.first ? <span className="row" style={{ gap: 6 }}><span className="small muted">first cited</span><LocusBadge locus={ctx.first} /></span> : null}
+              {ctx.degree !== null ? <span className="ex-stat" title="Every link here names the verse it comes from"><span className="num">{fmt(ctx.degree)}</span> verse-cited links</span> : null}
+              {ctx.first ? <span className="row" style={{ gap: 6 }}><span className="small muted">first named at</span><LocusBadge locus={ctx.first} /></span> : null}
             </div>
           </div>
           <div className="row ex-focus-actions">
-            <button className="btn gilt" onClick={() => openDrawer({ type: "node", slug, id })}>Open in drawer</button>
             {ctx.first ? (
-              <a className="btn" href={href(readRoute(slug, ctx.first))}>Read first appearance</a>
+              <a className="btn gilt" href={href(readRoute(slug, ctx.first))}>Read where first named</a>
             ) : null}
-            <a className="btn" href={href({ view: "explore", slug, sel: id })}>Find in pack graph</a>
+            <a className="btn" href={href({ view: "explore", slug, sel: id })}>Show on the map</a>
+            <button className="btn" onClick={() => openDrawer({ type: "node", slug, id })}>Details</button>
             <ShareActions what="entity" url={canonicalUrl({ view: "explore", slug, focus: id })}
               spec={() => ({
                 type: "entity", id, slug, label: ctx.label, kind: ctx.kind, packTitle: pack.title.en ?? slug, accent: packAccent(slug),
@@ -225,48 +242,73 @@ function FocusBody({ pack, table, ego, books, manifest, id, hubs, hubsReady, all
               })} />
           </div>
         </header>
+        <section className="ex-brief" aria-label={`${ctx.label} in brief`}>
+          <span className="eyebrow">In brief</span>
+          <p className="ex-brief-lede">
+            <b>{ctx.label}</b> is {article(kindNoun(ctx.kind, ctx.cls))} {kindNoun(ctx.kind, ctx.cls)} in the{" "}
+            {(pack.title.en ?? pack.slug).replace(/^The\s+/, "")}.
+            {ctx.degree !== null ? <> The graph records <b>{fmt(ctx.degree)}</b> links for {ctx.label}, each tied to the verse it comes from.</> : null}
+          </p>
+          {peers.length ? (
+            <div className="ex-brief-row">
+              <span className="ex-brief-k">Most often linked with</span>
+              <span className="ex-brief-v">
+                {peers.map(([pid, x]) => (
+                  <a key={pid} className="chip" href={href({ view: "explore", slug, focus: pid })} title={`Open ${x.label}`}>
+                    <span style={{ color: kindVar(x.kind) }} aria-hidden>{kindGlyph(x.kind)}</span> {x.label}
+                  </a>
+                ))}
+              </span>
+            </div>
+          ) : null}
+          <p className="ex-brief-how">
+            <b>Reading the cards below:</b> each card is one link recorded in a verse. On the left, how others relate to {ctx.label}; on
+            the right, how {ctx.label} relates to others. Click a name to open it, or the small link label under it to see its verse.
+          </p>
+        </section>
+
         <div className="ex-focus-xt"><CrossText entity={id} max={6} /></div>
 
-        <div className="ex-controls" role="toolbar" aria-label="Focus graph controls">
+        <div className="ex-controls" role="toolbar" aria-label="What to show">
           <div className="seg ex-mode" role="group" aria-label="View">
             <button className={!live ? "on" : ""} aria-pressed={!live} onClick={() => setMode("cards")}>
-              <ModeGlyph live={false} /> Lineage cards
+              <ModeGlyph live={false} /> Cards
             </button>
             <button className={live ? "on" : ""} aria-pressed={live} onClick={() => setMode("live")}>
-              <ModeGlyph live /> Live graph
+              <ModeGlyph live /> Graph
             </button>
           </div>
-          <div className="seg" role="group" aria-label="Layers">
+          <div className="seg" role="group" aria-label="Kinds of link">
             {layerKeys.map((k) => (
               <button key={k} className={!off.has(k) ? "on" : ""} aria-pressed={!off.has(k)} onClick={() => toggle(k)}
-                title={`${off.has(k) ? "Show" : "Hide"} ${layerLabel(k, labels).toLowerCase()} ties`}>
-                <Swatch layer={k} /> {layerLabel(k, labels)} <span className="ex-count">{counts.by[k] ?? 0}</span>
+                title={`${off.has(k) ? "Show" : "Hide"} links about ${plainLayer(k, labels).toLowerCase()}`}>
+                <Swatch layer={k} /> {plainLayer(k, labels)} <span className="ex-count">{counts.by[k] ?? 0}</span>
               </button>
             ))}
             <button className={!off.has("bridge") ? "on" : ""} aria-pressed={!off.has("bridge")} disabled={hubsReady && !hubs.length}
-              onClick={() => toggle("bridge")}>
-              <Swatch layer="bridge" /> Bridge <span className="ex-count">{hubs.length}</span>
+              onClick={() => toggle("bridge")} title="The same figure or idea in other Sacred Texts">
+              <Swatch layer="bridge" /> In other texts <span className="ex-count">{hubs.length}</span>
             </button>
           </div>
           <button className={`btn${showReview ? "" : " ex-off"}`} aria-pressed={showReview} onClick={() => setShowReview(!showReview)}
-            disabled={!counts.review}>
-            <Swatch layer="review" /> {showReview ? "Showing" : "Hiding"} review-flagged <span className="ex-count">{counts.review}</span>
+            disabled={!counts.review} title="Links still being checked are drawn dashed">
+            <Swatch layer="review" /> {showReview ? "Showing" : "Hiding"} links under review <span className="ex-count">{counts.review}</span>
           </button>
           <span className="spacer" />
           <span className="small muted">
             {live
-              ? `${liveItems.length} entity neighbours drawn${ego ? ` · ${fmt(totalEdges)} edges in the graph` : ""}`
-              : `${chosen.length} of ${filtered.length} shown${ego ? ` · ${fmt(totalEdges)} edges in the graph` : ""}`}
+              ? `${liveItems.length} linked figures and ideas drawn${ego ? ` · ${fmt(totalEdges)} links in all` : ""}`
+              : `Showing ${chosen.length} of ${filtered.length}${ego ? ` · ${fmt(totalEdges)} links in all` : ""}`}
           </span>
           {!live && filtered.length > DEFAULT_N ? (
             <button className="btn" onClick={() => setAll(!all)} aria-expanded={all}>
-              {all ? `Show ${DEFAULT_N}` : `Show all (${Math.min(MAX_N, filtered.length)})`}
+              {all ? `Show fewer (${DEFAULT_N})` : `Show more (${Math.min(MAX_N, filtered.length)})`}
             </button>
           ) : null}
         </div>
 
-        {!ego ? <p className="empty ex-gap">No neighbourhood is recorded for this entity in the compiled shards.</p> : null}
-        {ego && !chosen.length && !live ? <p className="empty ex-gap">No neighbours in the selected layers. Toggle a layer above.</p> : null}
+        {!ego ? <p className="empty ex-gap">No links are recorded for {ctx.label} yet.</p> : null}
+        {ego && !chosen.length && !live ? <p className="empty ex-gap">Nothing to show with these choices. Turn a kind of link back on above.</p> : null}
 
         {!live ? <Board ctx={ctx} left={left} right={right} hubs={showHubs} ego={ego} hl={hl} /> : null}
       </div>
@@ -486,12 +528,12 @@ function Board({ ctx, left, right, hubs, ego, hl }: {
             {lay.wires.map((w) => w.edge ? (
               <path key={`hit-${w.key}`} d={w.d} className="ex-hit" onClick={() => openEdge(w.edge!)}
                 onMouseEnter={() => setHover(w.key)} onMouseLeave={() => setHover(null)}>
-                <title>{`${humanPred(w.edge.p)} · open edge provenance`}</title>
+                <title>{`${humanPred(w.edge.p)} · see the verse`}</title>
               </path>
             ) : null)}
           </svg>
-          {left.length ? <div className="ex-cap" style={{ left: lay.lx, width: lay.sideW }}>Incoming · source → {ctx.label}</div> : null}
-          {right.length ? <div className="ex-cap right" style={{ left: lay.rx, width: lay.sideW }}>Outgoing · {ctx.label} → target</div> : null}
+          {left.length ? <div className="ex-cap" style={{ left: lay.lx, width: lay.sideW }}>How others relate to {ctx.label}</div> : null}
+          {right.length ? <div className="ex-cap right" style={{ left: lay.rx, width: lay.sideW }}>How {ctx.label} relates to others</div> : null}
           {[...lay.L.heads.map((h) => ({ h, side: "l" as const })), ...lay.R.heads.map((h) => ({ h, side: "r" as const }))].map(({ h, side }) => (
             <GroupHead key={`${side}-${h.item.p}`} g={h.item} side={side} ego={ego} style={{ left: h.x, top: h.y, width: h.w, height: h.h }} />
           ))}
@@ -510,19 +552,19 @@ function Board({ ctx, left, right, hubs, ego, hl }: {
           {centreCard()}
           {left.length ? (
             <section>
-              <div className="ex-cap flow">Incoming · source → {ctx.label}</div>
+              <div className="ex-cap flow">How others relate to {ctx.label}</div>
               {left.map((g) => <FlowGroup key={g.p} g={g} side="l" ctx={ctx} ego={ego} hl={hl} onEdge={openEdge} />)}
             </section>
           ) : null}
           {right.length ? (
             <section>
-              <div className="ex-cap flow">Outgoing · {ctx.label} → target</div>
+              <div className="ex-cap flow">How {ctx.label} relates to others</div>
               {right.map((g) => <FlowGroup key={g.p} g={g} side="r" ctx={ctx} ego={ego} hl={hl} onEdge={openEdge} />)}
             </section>
           ) : null}
           {hubs.length ? (
             <section>
-              <div className="ex-cap flow">Across the canon</div>
+              <div className="ex-cap flow">In other texts</div>
               <div className="stack">{hubs.map((h) => <HubCard key={h.hub.id} h={h} />)}</div>
             </section>
           ) : null}
@@ -538,11 +580,11 @@ function CentreCard({ ctx, style, lit }: { ctx: FocusCtx; style?: CSSProperties;
   const { openDrawer } = useUI();
   return (
     <div className={`ex-centre plate bookplate${style ? " abs" : ""}${lit ? " hl" : ""}`} style={style}>
-      <div className="eyebrow"><span style={{ color: kindVar(ctx.kind) }}>{kindGlyph(ctx.kind)}</span> {ctx.kind}{ctx.cls ? ` · ${ctx.cls}` : ""}</div>
+      <div className="eyebrow"><span style={{ color: kindVar(ctx.kind) }}>{kindGlyph(ctx.kind)}</span> {kindNoun(ctx.kind, ctx.cls)}</div>
       <div className="ex-centre-label" title={ctx.label}>{ctx.label}</div>
       <div className="row ex-centre-foot">
-        {ctx.degree !== null ? <span className="small muted">{fmt(ctx.degree)} cited edges</span> : null}
-        <button className="ex-linkbtn" onClick={() => openDrawer({ type: "node", slug: ctx.slug, id: ctx.id })}>drawer ↗</button>
+        {ctx.degree !== null ? <span className="small muted">{fmt(ctx.degree)} links</span> : null}
+        <button className="ex-linkbtn" onClick={() => openDrawer({ type: "node", slug: ctx.slug, id: ctx.id })}>details ↗</button>
       </div>
     </div>
   );
@@ -551,11 +593,11 @@ function CentreCard({ ctx, style, lit }: { ctx: FocusCtx; style?: CSSProperties;
 function GroupHead({ g, side, ego, style }: { g: Group; side: "l" | "r"; ego: EgoRecord | null; style?: CSSProperties }) {
   const total = ego?.total[g.p] ?? g.items.length;
   const inShard = ego?.n[g.p]?.length ?? g.items.length;
-  const tip = `${g.items.length} shown here · ${inShard} in this ego shard · ${total} in the graph`;
+  const tip = `${g.items.length} shown here · ${fmt(Math.max(total, inShard))} “${humanPred(g.p)}” links in all`;
   return (
     <div className={`ex-ghead ${side}${style ? " abs" : ""}`} style={style} title={tip}>
       <span className={`ex-ghead-rule ${g.layer}`} aria-hidden />
-      <span className="ex-ghead-p">{side === "l" ? `${humanPred(g.p)} →` : `→ ${humanPred(g.p)}`}</span>
+      <span className="ex-ghead-p">{side === "l" ? `${plainPred(g.p)} →` : `→ ${plainPred(g.p)}`}</span>
       <span className="mono muted">{g.items.length}{total > g.items.length ? ` of ${fmt(total)}` : ""}</span>
     </div>
   );
@@ -578,15 +620,15 @@ function NbCard({ nb, ctx, side, lit, hot, onHover, onEdge, style }: {
           {unitName ? <span className="ex-card-sub">{unitName}</span> : null}
         </div>
       ) : (
-        <button className="ex-card-main" onClick={() => navigate({ view: "explore", slug: ctx.slug, focus: nb.tid })} title={`Focus ${nb.label}`}>
+        <button className="ex-card-main" onClick={() => navigate({ view: "explore", slug: ctx.slug, focus: nb.tid })} title={`Open ${nb.label}`}>
           <span className="g" style={{ color: kindVar(nb.kind) }}>{kindGlyph(nb.kind)}</span>
           <span className="ex-card-label">{nb.label}</span>
         </button>
       )}
-      <button className="ex-card-edge" onClick={() => onEdge(nb)} title={`Edge provenance: ${s} ${humanPred(nb.p)} ${t}`}>
-        <span>{humanPred(nb.p)}</span>
+      <button className="ex-card-edge" onClick={() => onEdge(nb)} title={`See the verse: ${s} ${humanPred(nb.p)} ${t}`}>
+        <span>{plainPred(nb.p)}</span>
         {nb.locus && nb.locus !== nb.tid ? <span className="mono">{nb.locus}</span> : null}
-        {nb.review ? <span className="ex-rv">review</span> : null}
+        {nb.review ? <span className="ex-rv">under review</span> : null}
       </button>
     </div>
   );
@@ -612,25 +654,25 @@ function HubCard({ h, style, onHover }: { h: HubView; style?: CSSProperties; onH
   const key = `hub:${h.hub.id}`;
   return (
     <div className={`ex-hub${style ? " abs" : ""}`} style={style} onMouseEnter={() => onHover?.(key)} onMouseLeave={() => onHover?.(null)}>
-      <button className="ex-hub-hd" onClick={() => openDrawer({ type: "hub", id: h.hub.id })} title="Open shared hub">
+      <button className="ex-hub-hd" onClick={() => openDrawer({ type: "hub", id: h.hub.id })} title="The same figure or idea across the Sacred Texts">
         <span className="gilt">✺</span>
         <span className="ex-hub-label">{h.hub.label}</span>
-        <Pill kind="bridge">{h.hub.origin === "curated" ? "curated" : "epics"}</Pill>
+        <Pill kind="bridge">{h.hub.origin === "curated" || h.hub.members.every((m) => m.status === "approved") ? "verified" : "matched by name"}</Pill>
       </button>
       {h.others.length ? (
         <ul>
           {h.others.map((m) => (
             <li key={m.id}>
               <button disabled={!m.slug} onClick={() => navigate({ view: "explore", slug: m.slug, focus: m.id })}
-                title={`${m.label} in ${m.packTitle}${m.same ? " (alias in this pack)" : ""}`}>
+                title={`${m.label} in ${m.packTitle}${m.same ? " (another name in this text)" : ""}`}>
                 <span className="dot" style={{ background: m.slug ? packColor(m.slug) : "var(--text-4)" }} />
                 <span className="ex-hub-m">{m.label}</span>
-                <span className="ex-hub-p">{m.same ? "alias" : m.packTitle}</span>
+                <span className="ex-hub-p">{m.same ? "also called" : m.packTitle}</span>
               </button>
             </li>
           ))}
         </ul>
-      ) : <p className="small muted ex-hub-empty">No members in other packs yet.</p>}
+      ) : <p className="small muted ex-hub-empty">Not found in other texts yet.</p>}
     </div>
   );
 }

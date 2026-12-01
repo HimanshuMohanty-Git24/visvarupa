@@ -28,18 +28,18 @@ export default function Chains({ route }: { route: Route }) {
       <EditorialBanner
         art="banner-karma-chains" className="kc-banner"
         alt="Copperplate engraving: a dharma wheel releasing golden threads that knot and branch across a starry field."
-        eyebrow={<>Karma Chain Tracer · {epic.label}</>}
+        eyebrow={<>Karma chains · cause and effect · {epic.label}</>}
         title={<>Every boon is a debt<br />that comes <i>due</i></>}
       />
       <header className="kc-hero">
         <div className="stack" style={{ gap: 16 }}>
           <p className="lede kc-lede">
-            Follow a curse, a boon or a vow from the deed that earned it to the field where it is paid. Each hop is a
-            graph edge with its verse address and a verbatim Sanskrit quote; dashed hops are implied causation, still in review.
-            Step through a chain and its thread ignites, hop by hop, up to the verse you are reading.
+            Follow a curse, a boon or a vow from the deed that earned it to the moment it is paid back. Each step names the verse
+            it comes from and quotes its Sanskrit word for word; dashed steps are implied rather than stated, and still being
+            checked. Use the arrows to walk a chain one step at a time.
           </p>
           <a className="kc-ws-link small" href={href({ view: "explore", slug, tab: "chains", chain: r.chain })}>
-            Study these chains beside the {epic.label} graph, in its Sacred Text workspace <span aria-hidden>→</span>
+            See these chains next to the {epic.label}’s map of people and ideas <span aria-hidden>→</span>
           </a>
         </div>
         <div className="kc-hero-side">
@@ -54,8 +54,8 @@ export default function Chains({ route }: { route: Route }) {
           {stats ? (
             <dl className="kc-stats">
               <div><dt>chains</dt><dd className="num">{fmt(stats.chains)}</dd></div>
-              <div><dt>mechanics</dt><dd className="num">{fmt(stats.mech)}</dd></div>
-              <div><dt>explicit hops</dt><dd className="num">{pct(stats.ratio)}</dd></div>
+              <div><dt>curses, boons &amp; vows</dt><dd className="num">{fmt(stats.mech)}</dd></div>
+              <div><dt>stated in the text</dt><dd className="num">{pct(stats.ratio)}</dd></div>
             </dl>
           ) : null}
         </div>

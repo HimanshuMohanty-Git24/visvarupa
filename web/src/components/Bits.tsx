@@ -10,7 +10,7 @@ import { Emblem } from "./Asset";
 export function LocusBadge({ locus, to, onClick }: { locus: string; to?: string; onClick?: () => void }) {
   const { openDrawer } = useUI();
   return (
-    <button className="locus" title="Open verse provenance" onClick={(e) => {
+    <button className="locus" title="See this verse" onClick={(e) => {
       e.stopPropagation();
       if (onClick) onClick();
       else openDrawer({ type: "locus", locus });
@@ -60,8 +60,8 @@ export function Loading({ h = 120, label }: { h?: number; label?: string }) {
 
 const WAIT: Partial<Record<string, string>> = {
   map: "Gathering the Sacred Texts", observatory: "Opening the 3D Cosmos", explore: "Opening the Sacred Texts",
-  paths: "Opening the Sūtra Path", concepts: "Opening the concept", compare: "Opening the comparator",
-  chains: "Opening the karma chains", renaissance: "Opening the Renaissance", about: "Opening the colophon",
+  paths: "Opening Find Connections", concepts: "Following it across the texts", compare: "Opening the comparison",
+  chains: "Opening the karma chains", renaissance: "Opening Contribute", about: "Opening About",
 };
 /** A whole page still loading (the shell's Suspense fallback): the opening screen's seal, in the page's place. The
  *  cosmic stages (home, 3D Cosmos) wait on obsidian so the page that follows does not flash in from parchment. */

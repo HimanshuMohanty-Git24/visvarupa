@@ -10,7 +10,7 @@ import { ShareActions } from "../components/ShareCard";
 import { packAccent, type ConceptCard } from "../lib/bookplateCard";
 import { loadCanon, localPath, type Canon, type ConceptResult } from "../lib/canon";
 import { canonRank } from "../lib/concepts";
-import { fmt, kindGlyph, kindVar, packColor } from "../lib/format";
+import { fmt, kindGlyph, kindNoun, kindVar, packColor, plainPred } from "../lib/format";
 import { canonicalUrl, href, navigate, type Route } from "../lib/router";
 import { FLAGSHIP_CONCEPTS } from "../lib/presets";
 import { prefersReducedMotion, verseLines } from "./explorer/common";
@@ -63,7 +63,7 @@ export default function Concepts({ route }: { route: Extract<Route, { view: "con
       <div className="page cv" aria-busy="true">
         <div className="skeleton" style={{ height: 14, width: 260, marginBottom: 22 }} />
         <div className="skeleton" style={{ height: 64, width: "min(560px, 80%)", marginBottom: 30 }} />
-        <Loading h={420} label="Reading the concept across the Sacred Texts…" />
+        <Loading h={420} label="Following it across the Sacred Texts…" />
       </div>
     );
   }
@@ -130,21 +130,23 @@ function Tapestry({ data }: { data: Loaded }) {
     <div className="page cv">
       <header className="cv-head">
         <div className="cv-head-main">
-          <div className="eyebrow">Concept Evolution · {hub.kind} hub · <span className={hub.status === "review" ? "cv-st-review" : "gilt"}>{hub.status === "verified" ? "identity verified" : hub.status}</span></div>
+          <div className="eyebrow">Across the texts · {kindNoun(hub.kind)} · <span className={hub.status === "review" ? "cv-st-review" : "gilt"}>{hub.status === "verified" ? "the same in every text (verified)" : hub.status === "review" ? "under review" : hub.status}</span></div>
           <h1 className="display-1 cv-title">{hub.label}</h1>
           {dev ? <p className="deva cv-dev-title" lang="sa">{dev}</p> : null}
           <p className="cv-span">
-            across <b>{attested.length}</b> Sacred Text{attested.length === 1 ? "" : "s"} · <b>{fmt(verses)}</b> anchoring verse{verses === 1 ? "" : "s"}
-            {result.resonances.length ? <> · <b>{result.resonances.length}</b> curated resonance{result.resonances.length === 1 ? "" : "s"}</> : null}
-            {echoes ? <> · {echoes} echo{echoes === 1 ? "" : "es"} beyond the hub</> : null}
+            in <b>{attested.length}</b> Sacred Text{attested.length === 1 ? "" : "s"} · <b>{fmt(verses)}</b> key verse{verses === 1 ? "" : "s"}
+            {result.resonances.length ? <> · <b>{result.resonances.length}</b> similar teaching{result.resonances.length === 1 ? "" : "s"}</> : null}
+            {echoes ? <> · echoed in {echoes} more text{echoes === 1 ? "" : "s"}</> : null}
           </p>
+          <p className="cv-how">Read left to right: each card is one Sacred Text, in traditional order, showing what {hub.label} is called
+            there and the verse that names it. Use the arrows or swipe to move between texts.</p>
           {hub.note ? <p className="cv-note">{hub.note}</p> : null}
           {hub.homonym_note ? (
-            <p className="cv-note cv-note-review"><Pill kind="review">review</Pill> Same name, perhaps different figures: {hub.homonym_note}.</p>
+            <p className="cv-note cv-note-review"><Pill kind="review">under review</Pill> Same name, perhaps different figures: {hub.homonym_note}.</p>
           ) : null}
           {result.kept_apart.length ? (
             <p className="cv-note">
-              <span className="eyebrow">Kept apart</span>{" "}
+              <span className="eyebrow">Kept separate</span>{" "}
               {result.kept_apart.map((k, i) => (
                 <span key={k.id}>{i ? " · " : ""}<a href={localPath(k.url)}>{k.label}</a> ({k.text}): {k.why}</span>
               ))}
@@ -153,8 +155,8 @@ function Tapestry({ data }: { data: Loaded }) {
         </div>
         <div className="cv-head-actions">
           <ShareActions what="concept" spec={card} url={canonicalUrl({ view: "concepts", hub: slug })} />
-          <a className="btn" href={href({ view: "map", hub: hub.id })}>✺ In the atlas</a>
-          <a className="btn" href={href({ view: "paths", from: hub.id })}>Trace a Sūtra Path →</a>
+          <a className="btn" href={href({ view: "map", hub: hub.id })} title="See it on the home page map of what the texts share">✺ On the map</a>
+          <a className="btn" href={href({ view: "paths", from: hub.id })}>Find its connections →</a>
         </div>
       </header>
 
@@ -175,11 +177,11 @@ function Tapestry({ data }: { data: Loaded }) {
 
       <footer className="cv-foot">
         <p>
-          Columns follow the canonical sequence of the Sacred Texts. Each plate is the entity the cross-text hub joins in that text and
-          the verse it is anchored to; Sanskrit and Indian public-domain English appear only where the text may be reproduced, and the
-          epics are cited by address. <span className="cv-res-key">Resonances</span> are curated readings that one verse answers another
-          (status <i>review</i>), kept apart from the verbatim parallels; an <span className="cv-echo-key">echo</span> plate is a text reached
-          only through such a resonance.
+          The cards follow the traditional order of the Sacred Texts. Each shows what this idea or figure is called in that text and the
+          verse that names it. Sanskrit and public-domain English appear wherever the text may be reproduced; the two epics are cited by
+          reference. <span className="cv-res-key">Similar teachings</span> are a scholar&rsquo;s reading that one verse answers another
+          (still under review), kept separate from verses that are word-for-word the same. An <span className="cv-echo-key">echo</span> card
+          is a text that does not name it but teaches something close.
         </p>
       </footer>
     </div>
@@ -213,7 +215,7 @@ function Switcher({ canon, current }: { canon: Canon; current: string }) {
   const items = FLAGSHIP_CONCEPTS.map((s) => canon.hubBySlug(s)).filter((i) => i >= 0).map((i) => canon.hubs[i]);
   if (!items.length) return null;
   return (
-    <nav className="cv-switch" aria-label="Flagship concepts">
+    <nav className="cv-switch" aria-label="Other ideas to follow across the texts">
       {items.map((h) => (
         <a key={h.id} href={href({ view: "concepts", hub: canon.hubSlug(h.id) })} className={h.id === current ? "on" : ""}
           aria-current={h.id === current ? "page" : undefined}>
@@ -228,14 +230,14 @@ function Switcher({ canon, current }: { canon: Canon; current: string }) {
 function Doctrinal({ rows }: { rows: Record<string, unknown>[] }) {
   return (
     <section className="cv-doc" aria-labelledby="cv-doc-h">
-      <div className="eyebrow" id="cv-doc-h">Doctrinal and textual bridges</div>
+      <div className="eyebrow" id="cv-doc-h">Related teachings and texts</div>
       <ul>
         {rows.slice(0, 10).map((b, i) => {
           const other = String(b.other ?? "");
           const isVerse = /^[a-z][a-z0-9-]*:[^/]+$/.test(other);
           return (
             <li key={i} className={b.status === "review" ? "rv" : ""}>
-              <span className="cv-doc-p">{String(b.predicate ?? "").toLowerCase().replace(/_/g, " ")}</span>
+              <span className="cv-doc-p">{plainPred(String(b.predicate ?? ""))}</span>
               {isVerse ? <LocusBadge locus={other} /> : <a href={localPath(String(b.url ?? ""))}>{String(b.other_label ?? other)}</a>}
               <span className="small muted">{String(b.text ?? "")}</span>
               {b.why ? <p>{String(b.why)}</p> : null}
@@ -252,15 +254,15 @@ function NotFound({ canon, slug }: { canon: Canon; slug: string }) {
   const near = canon.search(slug.replace(/[-_]+/g, " "), { limit: 6 }).filter((h) => h.type === "hub" || h.type === "entity").slice(0, 6);
   const flags = FLAGSHIP_CONCEPTS.map((s) => canon.hubBySlug(s)).filter((i) => i >= 0).map((i) => canon.hubs[i]);
   return (
-    <NotFoundPage path={location.pathname} eyebrow="Concept Evolution · 404" docTitle="Concept not found"
-      title={<>No cross-text hub is named “{slug}”.</>}
-      lede="A concept page draws one hub across every Sacred Text that names it; none carries this name."
+    <NotFoundPage path={location.pathname} eyebrow="Across the texts · 404" docTitle="Not found"
+      title={<>Nothing shared across the texts is called “{slug}”.</>}
+      lede="This page follows one idea or figure through every Sacred Text that names it, and none goes by this name. Perhaps one of these:"
       suggestions={near.map((h) => ({
         label: h.label,
         href: h.type === "hub" ? href({ view: "concepts", hub: canon.hubSlug(h.id) }) : localPath(h.url),
         meta: h.type === "hub" ? `${(h.texts ?? []).length} texts` : h.text,
       }))}>
-      <nav className="cv-switch nf-flags" aria-label="Flagship concepts">
+      <nav className="cv-switch nf-flags" aria-label="Ideas to follow across the texts">
         {flags.map((h) => (
           <a key={h.id} href={href({ view: "concepts", hub: canon.hubSlug(h.id) })} style={{ "--pk": packColor("vedas") } as CSSProperties}>
             {h.label}<span className="cv-switch-n">{h.packs}</span>

@@ -20,6 +20,18 @@ const LAYER_DEFAULT: Record<string, string> = { structural: "Structural", causal
 export function layerLabel(key: string, labels?: Record<string, string>): string {
   return labels?.[key] ?? LAYER_DEFAULT[key] ?? key;
 }
+/** A layer named for readers, by what its links are about (the pack's own label stays the fallback):
+ *  structural → who appears and speaks; causal → what happens between figures; bridge → the same thing in another text. */
+const LAYER_PLAIN: Record<string, string> = {
+  structural: "Appearances & speech", causal: "Events & relationships", bridge: "In other texts", "co-cited": "Named together",
+  curated: "Hand-checked",
+};
+const LABEL_PLAIN: Record<string, string> = { Doctrinal: "Teachings", "Anukramaṇī": "Hymn index (anukramaṇī)" };
+export function plainLayer(key: string, labels?: Record<string, string>): string {
+  if (LAYER_PLAIN[key]) return LAYER_PLAIN[key];
+  const l = layerLabel(key, labels);
+  return LABEL_PLAIN[l] ?? l;
+}
 /** CSS colour for a layer key */
 export function layerVar(key: string): string {
   return key === "structural" ? "var(--structural)" : key === "causal" ? "var(--causal)" : key === "semantic" ? "var(--semantic)"
@@ -29,6 +41,16 @@ export function layerVar(key: string): string {
 export function humanPred(p: string): string {
   return p.toLowerCase().replace(/_/g, " ");
 }
+/** A predicate in reader's words where the raw name is jargon (the Vedic index, Trika terms); else humanPred().
+ *  Direction-neutral, so it reads the same on a verse and on an entity page. */
+const PRED_PLAIN: Record<string, string> = {
+  HAS_RISHI: "seer", HAS_DEVATA: "addressed to", HAS_DEVATA_ASCRIPTION: "addressed to", HAS_CHANDAS: "metre",
+  MENTIONS_DEVATA: "mentions deity", MENTIONS_CHARACTER: "mentions", MAPS_TO_TATTVA: "principle (tattva)",
+  USES_UPAYA: "means (upāya)", CO_OCCURS_WITH: "appears with", PART_OF_TEXT: "part of",
+};
+export function plainPred(p: string): string {
+  return PRED_PLAIN[p] ?? humanPred(p);
+}
 
 export const KIND_GLYPH: Record<string, string> = {
   person: "●", group: "◍", lineage: "⌘", place: "◆", object: "▲", concept: "◇", event: "■", text: "▤",
@@ -36,6 +58,23 @@ export const KIND_GLYPH: Record<string, string> = {
   practice: "✧", meter: "♪", ascription: "∴", theme: "○", verse: "¶", hub: "✺",
 };
 export const kindGlyph = (k: string) => KIND_GLYPH[k] ?? "·";
+
+/** what kind of thing an entity is, in words ("seer (ṛṣi)", "idea", "river"); a sub-kind is used where it is a noun */
+const KIND_NOUN: Record<string, string> = {
+  person: "person", group: "group", lineage: "family line", place: "place", object: "object", concept: "idea", event: "event",
+  text: "text or chapter", curse: "curse", boon: "boon", vow: "vow", conflict: "conflict of duties", prophecy: "prophecy",
+  dilemma: "dilemma", emotion: "emotion or state of mind", story: "episode", practice: "practice", meter: "metre",
+  ascription: "index entry", theme: "theme",
+};
+const CLS_NOUN: Record<string, string> = {
+  rishi: "seer (ṛṣi)", deva: "god (deva)", devi: "goddess (devī)", rakshasa: "rākṣasa", asura: "asura", vanara: "vānara",
+  city: "city", mountain: "mountain", river: "river", forest: "forest", kingdom: "kingdom", weapon: "weapon",
+  dharana: "meditation practice (dhāraṇā)",
+};
+const CLS_KINDS = new Set(["person", "place", "object", "practice"]);
+export function kindNoun(kind: string, cls?: string | null): string {
+  return (cls && CLS_KINDS.has(kind) ? CLS_NOUN[cls] : undefined) ?? KIND_NOUN[kind] ?? kind;
+}
 
 /** CSS variable name for a kind's colour (defined in styles.css) */
 export const kindVar = (k: string) => `var(--k-${["curse", "boon", "vow", "conflict", "prophecy"].includes(k) ? "mech" : k in KIND_GLYPH ? k : "other"})`;

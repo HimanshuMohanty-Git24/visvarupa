@@ -15,10 +15,10 @@ export interface Col { key: string; pack: PackRow; apps: Appearance[]; res: ColR
 
 /** why a text shows no Sanskrit (its edition is cited by verse address only) */
 const ADDRESS_ONLY: Record<string, string> = {
-  mbh: "The BORI Critical Edition is cited by verse address and short quotation only.",
-  ram: "The vulgate Vālmīki Rāmāyaṇa is cited by verse address only.",
-  veda: "This verse's Saṃhitā text is withheld (its Wikisource page does not match the spine here); it is cited by its address.",
-  trika: "This verse's Sanskrit is withheld (its Wikisource page does not match the spine here); it is cited by its address.",
+  mbh: "The Sanskrit of this edition (BORI Critical Edition) is under copyright, so this verse is cited by its reference.",
+  ram: "The Sanskrit of this edition is not licensed for reuse, so this verse is cited by its reference.",
+  veda: "The Sanskrit for this verse could not be matched safely to its source yet, so it is cited by its reference.",
+  trika: "The Sanskrit for this verse could not be matched safely to its source yet, so it is cited by its reference.",
 };
 /** packs whose public-domain English is a section-aligned gloss (Ganguli, Dutt) */
 const SECTION_GLOSS = new Set(["mbh", "ram"]);
@@ -37,19 +37,19 @@ export function Column({ col, n, canon, concept, lit, onGo, verseLines }: {
         <span className="cv-col-n num">{pad2(n)}</span>
         <div className="cv-col-t">
           <span className="cv-col-text">{pack.title}</span>
-          <span className="cv-col-sub">{echo ? "echo · resonance only" : `${apps.length} entit${apps.length === 1 ? "y" : "ies"} · ${apps[0]?.status === "approved" ? "verified" : apps[0]?.status ?? ""}`}</span>
+          <span className="cv-col-sub">{echo ? "echo · a similar teaching" : `${apps.length === 1 ? "named once" : `${apps.length} names`} · ${apps[0]?.status === "approved" ? "verified" : apps[0]?.status === "review" ? "under review" : apps[0]?.status === "auto" ? "matched by name" : apps[0]?.status ?? ""}`}</span>
         </div>
       </header>
 
       {apps.map((a) => <AppearanceView key={a.entity.id} a={a} pack={pack} canon={canon} verseLines={verseLines} />)}
 
       {echo ? (
-        <p className="cv-echo-note">Not named as {concept} here: this text is reached through a curated doctrinal resonance.</p>
+        <p className="cv-echo-note">This text does not name {concept}, but one of its verses teaches something close.</p>
       ) : null}
 
       {res.length ? (
-        <section className="cv-res" aria-label="Doctrinal resonances">
-          <div className="cv-sec">Resonances · {res.length}</div>
+        <section className="cv-res" aria-label="Similar teachings">
+          <div className="cv-sec">Similar teachings · {res.length}</div>
           <ul>
             {res.map((x, i) => (
               <li key={i} className="cv-res-item">
@@ -103,7 +103,7 @@ function AppearanceView({ a, pack, canon, verseLines }: { a: Appearance; pack: P
         <span className="cv-ent-g" style={{ color: kindVar(a.entity.kind) }} aria-hidden>{kindGlyph(a.entity.kind)}</span>
         <a className="cv-ent-l" href={localPath(a.entity.url)} title={`${a.entity.label} in the ${pack.title}`}>{a.entity.label}</a>
         <Pill>{a.entity.kind}</Pill>
-        {st === "review" ? <Pill kind="review">review</Pill> : st === "verified" ? <Pill kind="bridge">verified</Pill> : <Pill>{st}</Pill>}
+        {st === "review" ? <Pill kind="review">under review</Pill> : st === "verified" ? <Pill kind="bridge">verified</Pill> : <Pill>{st === "auto" ? "matched by name" : st}</Pill>}
       </div>
       {a.split_note ? <p className="cv-split">{a.split_note}</p> : null}
 
@@ -125,7 +125,7 @@ function AppearanceView({ a, pack, canon, verseLines }: { a: Appearance; pack: P
               {SECTION_GLOSS.has(pack.id) ? <EnglishPeek canon={canon} locus={a.locus} /> : null}
             </>
           ) : null}
-          {a.verse_url ? <a className="btn cv-read" href={localPath(a.verse_url)}>Open in Reader →</a> : null}
+          {a.verse_url ? <a className="btn cv-read" href={localPath(a.verse_url)}>Read it in its chapter →</a> : null}
         </div>
       ) : null}
 
@@ -161,11 +161,11 @@ function EnglishPeek({ canon, locus }: { canon: Canon; locus: string }) {
     return (
       <div className="cv-peek">
         <p className="cv-en cv-en-sec">{st.text}</p>
-        <span className="cv-en-by">{st.by}{st.section ? ` · ${st.section}` : ""} · public domain · aligned by section, not by verse</span>
+        <span className="cv-en-by">{st.by}{st.section ? ` · ${st.section}` : ""} · public domain · translation of the whole section</span>
       </div>
     );
   }
-  if (st?.none) return <p className="cv-addr small">No public-domain English is aligned to this section.</p>;
+  if (st?.none) return <p className="cv-addr small">No public-domain English is available for this section.</p>;
   return (
     <button className="cv-link cv-peek-btn" disabled={st?.busy} onClick={() => {
       setSt({ busy: true });
@@ -173,6 +173,6 @@ function EnglishPeek({ canon, locus }: { canon: Canon; locus: string }) {
         const e = v.english as { excerpt?: string; text?: string; translator?: string; section?: string } | null;
         setSt(e && (e.excerpt || e.text) ? { text: e.excerpt ?? e.text, by: e.translator, section: e.section } : { none: true });
       }).catch(() => setSt({ none: true }));
-    }}>{st?.busy ? "Loading the public-domain English…" : "Show the public-domain English (section) ↓"}</button>
+    }}>{st?.busy ? "Loading the English…" : "Show the English for this section ↓"}</button>
   );
 }

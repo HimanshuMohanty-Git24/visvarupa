@@ -28,8 +28,8 @@ const NotFound = lazy(() => import("./pages/NotFound")); // any path the app doe
 
 /** the tab title of each view (a page that knows a better name – a pack, a chapter, a concept – sets its own) */
 const TITLES: Record<Route["view"], string | null> = {
-  map: null, observatory: "3D Cosmos", explore: "Sacred Texts", paths: "Sūtra Path", concepts: "Concept Evolution",
-  compare: "Comparator", chains: "Karma Chains", renaissance: "Open Renaissance", about: "About", notfound: "Page not found",
+  map: null, observatory: "3D Cosmos", explore: "Sacred Texts", paths: "Find Connections", concepts: "Across the texts",
+  compare: "Comparing the two epics", chains: "Karma Chains", renaissance: "Contribute", about: "About", notfound: "Page not found",
 };
 function defaultTitle(r: Route, packTitle: (slug: string) => string | undefined): string {
   if (r.view === "map") return HOME_TITLE;
@@ -44,16 +44,19 @@ function PageReady() {
   return null;
 }
 
-// Five pillars and the colophon. The Comparator (/compare) and Karma Chains (/chains/…) stay reachable by link; the
-// chains themselves live inside the Mahābhārata / Rāmāyaṇa study workspace (tab "Karma Chains"). `pre` is the part
-// of a label a narrow desktop header drops ("3D Cosmos" → "Cosmos"); below 900 px the links move into the ☰ sheet.
-const NAV: { view: Route["view"]; label: string; pre?: string; route: Route; also?: Route["view"][] }[] = [
-  { view: "map", label: "Viśvarūpa", route: { view: "map" }, also: ["concepts"] },
-  { view: "observatory", label: "Cosmos", pre: "3D ", route: { view: "observatory" } },
-  { view: "explore", label: "Texts", pre: "Sacred ", route: { view: "explore" }, also: ["chains", "compare"] },
-  { view: "paths", label: "Sūtra Path", route: { view: "paths" } },
-  { view: "renaissance", label: "Renaissance", pre: "Open ", route: { view: "renaissance" } },
-  { view: "about", label: "About", route: { view: "about" } },
+// Five pillars and the colophon, named by what a visitor does there (the page itself keeps its own name: Sūtra Path,
+// Open Renaissance). The Comparator (/compare) and Karma Chains (/chains/…) stay reachable by link; the chains
+// themselves live inside the Mahābhārata / Rāmāyaṇa study workspace (tab "Karma Chains"). `pre` is the part of a label
+// a narrow desktop header drops ("3D Cosmos" → "Cosmos"); below 900 px the links move into the ☰ sheet, where `hint`
+// says in one line what each page is for (it is also the desktop tooltip).
+const NAV: { view: Route["view"]; label: string; pre?: string; route: Route; also?: Route["view"][]; hint: string }[] = [
+  { view: "map", label: "Home", route: { view: "map" }, also: ["concepts"], hint: "What Viśvarūpa is, and where to begin" },
+  { view: "explore", label: "Texts", pre: "Sacred ", route: { view: "explore" }, also: ["chains", "compare"],
+    hint: "Read each scripture chapter by chapter, in Sanskrit with English" },
+  { view: "observatory", label: "Cosmos", pre: "3D ", route: { view: "observatory" }, hint: "Fly through every text, figure and idea in 3D" },
+  { view: "paths", label: "Connections", pre: "Find ", route: { view: "paths" }, hint: "Pick any two names and see how the verses link them" },
+  { view: "renaissance", label: "Contribute", route: { view: "renaissance" }, hint: "Use Viśvarūpa in your AI, suggest a text, or add one" },
+  { view: "about", label: "About", route: { view: "about" }, hint: "Who made this, and the sources it rests on" },
 ];
 
 function Shell() {
@@ -78,7 +81,7 @@ function Shell() {
         <a className="wordmark" href="/"><Emblem size={28} /><b>Viśvarūpa</b><span>The cosmic form of Indian knowledge</span></a>
         <div className="navlinks">
           {NAV.map((n) => (
-            <a key={n.view} href={href(n.route)} className={isOn(n) ? "on" : ""} aria-current={isOn(n) ? "page" : undefined}>
+            <a key={n.view} href={href(n.route)} className={isOn(n) ? "on" : ""} aria-current={isOn(n) ? "page" : undefined} title={n.hint}>
               {n.pre ? <span className="nav-long">{n.pre}</span> : null}{n.label}
             </a>
           ))}
@@ -91,9 +94,10 @@ function Shell() {
             </svg>
             <span className="nav-search-t">Search</span> <span className="kbd">⌘K</span>
           </button>
-          <button className={`btn nav-wide ${scholarOpen ? "solid" : "gilt"}`} onClick={() => setScholarOpen(!scholarOpen)}>Scholar</button>
-          <button className={`btn nav-wide mcp-pill ${mcpOpen ? "solid" : "gilt"}`} onClick={() => setMcpOpen(true)}
-            title="Connect Viśvarūpa to your AI (remote MCP server)" aria-haspopup="dialog">MCP</button>
+          <button className={`btn nav-wide ${scholarOpen ? "solid" : "gilt"}`} onClick={() => setScholarOpen(!scholarOpen)}
+            title="Scholar: ask in plain English, get a short answer with the verses it rests on"><span>Ask<span className="nav-long"> a question</span></span></button>
+          <button className={`btn nav-wide nav-xwide ${mcpOpen ? "solid" : ""}`} onClick={() => setMcpOpen(true)}
+            title="Use Viśvarūpa inside Claude, Cursor, Codex and other AI apps (remote MCP server)" aria-haspopup="dialog">Add to your AI</button>
           <button className="btn icon nav-theme" onClick={toggleTheme} title="Toggle ink / parchment"
             aria-label={theme === "dark" ? "Switch to parchment (light) theme" : "Switch to ink (dark) theme"}>{theme === "dark" ? "☾" : "☼"}</button>
           <button className={`btn icon nav-menu${menuOpen ? " on" : ""}`} onClick={() => setMenuOpen(true)}
@@ -106,7 +110,7 @@ function Shell() {
       </nav>
       {menuOpen ? (
         <NavSheet onClose={closeMenu} scholarOpen={scholarOpen} onScholar={() => setScholarOpen(!scholarOpen)} onMcp={() => setMcpOpen(true)}
-          items={NAV.map((n) => ({ label: (n.pre ?? "") + n.label, href: href(n.route), on: isOn(n) }))} />
+          items={NAV.map((n) => ({ label: (n.pre ?? "") + n.label, hint: n.hint, href: href(n.route), on: isOn(n) }))} />
       ) : null}
       <ErrorBoundary resetKey={pathKey}>
         {/* page and footer wait together: a page still loading never shows the footer jumped up under a placeholder */}
@@ -126,7 +130,7 @@ function Shell() {
           {fullBleed ? null : (
             <footer className="footer">
               <Emblem size={18} />
-              <span>Every edge cites a verse. BORI Critical Edition (Mahābhārata) · RSVP / IIT Kanpur (Rāmāyaṇa) · Sanskrit Wikisource · public-domain English by K.M. Ganguli, M.N. Dutt & Swami Vivekananda.</span>
+              <span>Every link names the verse it comes from. Sources: BORI Critical Edition (Mahābhārata) · RSVP / IIT Kanpur (Rāmāyaṇa) · Sanskrit Wikisource · public-domain English by K.M. Ganguli, M.N. Dutt & Swami Vivekananda.</span>
               <span className="spacer" />
               <span className="footer-links">
                 <a href={href({ view: "about" })}>About</a>

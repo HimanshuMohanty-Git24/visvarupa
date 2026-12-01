@@ -10,7 +10,7 @@ import { spellCap } from "../home/words";
 import { DrawRule, Reveal, reducedMotion } from "../../lib/motion";
 import { href } from "../../lib/router";
 import type { PackIndexEntry } from "../../lib/types";
-import { ExBar, Failure, kb, pkStyle, roman, traditionLabel, useHighlight, useLoad } from "./common";
+import { ExBar, Failure, pkStyle, roman, traditionLabel, useHighlight, useLoad } from "./common";
 
 export default function Canon() {
   const idx = useLoad("index", loadIndex);
@@ -19,14 +19,14 @@ export default function Canon() {
   const br = idx.data?.bridges;
   return (
     <div className="page ex ex-canonpage">
-      <ExBar crumbs={[{ label: "Canon" }]} level="Canon" />
+      <ExBar crumbs={[{ label: "All texts" }]} level="Canon" />
       <header className="ex-hero">
-        <Reveal className="eyebrow">Explorer · the canon, shelved</Reveal>
-        <Reveal delay={1}><h1 className="display-1">{packs.length ? `${spellCap(packs.length)} libraries` : "The libraries"}, one cited graph</h1></Reveal>
+        <Reveal className="eyebrow">{packs.length ? `${spellCap(packs.length)} Sacred Texts` : "The Sacred Texts"}</Reveal>
+        <Reveal delay={1}><h1 className="display-1">Choose a text to read and explore</h1></Reveal>
         <Reveal delay={2}>
           <p className="lede">
-            Each Sacred Text is compiled as its own pack, and every edge cites a verse. Choose a bookplate to descend:
-            pack, book, entity, then the verse itself.
+            Each text opens with its chapters to read (the Sanskrit, with English wherever a translation exists), a map of its people
+            and ideas, and the links that tie it to the other texts. Every link names the verse it comes from.
           </p>
         </Reveal>
       </header>
@@ -41,9 +41,9 @@ export default function Canon() {
       ) : null}
       {br ? (
         <Reveal as="p" className="ex-colophon">
-          <span className="num">{fmt(br.hubs)}</span> shared hubs ({fmt(br.hubs_multi_pack)} spanning two or more packs) and{" "}
-          <span className="num">{fmt(br.textual_links)}</span> textual links bind the shelves together.{" "}
-          <a className="gilt" href={href({ view: "map" })}>See them on the Viśvarūpa map →</a>
+<span className="num">{fmt(br.hubs_multi_pack)}</span> ideas, figures and places appear in more than one text, and{" "}
+          <span className="num">{fmt(br.textual_links)}</span> verses echo one another across them.{" "}
+          <a className="gilt" href={href({ view: "map" })}>See what the texts share →</a>
         </Reveal>
       ) : null}
     </div>
@@ -71,7 +71,7 @@ function Bookplate({ p, n, lit }: { p: PackIndexEntry; n: number; lit: boolean }
   };
   return (
     <Reveal as="a" delay={n} className={`ex-plate plate bookplate sheen${lit ? " hl" : ""}`} href={href({ view: "explore", slug: p.slug })}
-      style={pkStyle(p.slug)} aria-label={`Open ${p.title.en ?? p.slug}`} onPointerMove={onMove} onPointerLeave={onLeave}>
+      style={pkStyle(p.slug)} aria-label={`Read and explore the ${(p.title.en ?? p.slug).replace(/^The\s+/, "")}`} onPointerMove={onMove} onPointerLeave={onLeave}>
       <div className="ex-plate-art" aria-hidden>
         <div className="ex-plate-art-in" ref={art}>
           <PackArt p={p} sizes="(min-width: 1200px) 34vw, (min-width: 700px) 50vw, 100vw" />
@@ -89,14 +89,13 @@ function Bookplate({ p, n, lit }: { p: PackIndexEntry; n: number; lit: boolean }
       </div>
       <p className="ex-plate-thesis">{p.thesis}</p>
       <dl className="ex-plate-ledger">
-        <div><dt>Entities</dt><dd className="num">{fmt(p.counts.entities)}</dd></div>
-        <div><dt title="Every verse-cited edge record">Cited edges</dt><dd className="num">{fmt(p.counts.edges)}</dd></div>
-        {p.counts.cited_verses ? <div><dt>Cited verses</dt><dd className="num">{fmt(p.counts.cited_verses)}</dd></div> : null}
-        {p.counts.karma_chains ? <div><dt>Chains</dt><dd className="num">{fmt(p.counts.karma_chains)}</dd></div> : null}
+        {p.counts.spine_verses ? <div><dt>Verses</dt><dd className="num">{fmt(p.counts.spine_verses)}</dd></div> : null}
+        <div><dt title="People, places, ideas and more, named in this text">People &amp; ideas</dt><dd className="num">{fmt(p.counts.entities)}</dd></div>
+        <div><dt title="Every link in this text names the verse it comes from">Links</dt><dd className="num">{fmt(p.counts.edges)}</dd></div>
+        {p.counts.karma_chains ? <div><dt title="Curses, boons and vows traced from cause to consequence">Karma chains</dt><dd className="num">{fmt(p.counts.karma_chains)}</dd></div> : null}
       </dl>
       <div className="ex-plate-foot">
-        <span className="mono">{p.corpora.map((c) => c.id).join(" · ")} · {kb(p.first_load_gz)} first load</span>
-        <span className="ex-plate-open">Open the pack <span aria-hidden>→</span></span>
+        <span className="ex-plate-open">Read &amp; explore <span aria-hidden>→</span></span>
       </div>
     </Reveal>
   );

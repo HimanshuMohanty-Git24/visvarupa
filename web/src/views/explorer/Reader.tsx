@@ -20,13 +20,14 @@ import {
   entityTable, loadBooks, loadChains, loadFrames, loadGloss, loadIndex, loadManifest, loadText, loadTextual, packBySlug,
   readRoute, sortKey, cmp, unitOf, type EntityTable,
 } from "../../lib/data";
-import { fmt, fold, humanPred, packColor } from "../../lib/format";
+import { fmt, fold, humanPred, packColor, plainPred } from "../../lib/format";
+import { bridgePhrase, locusPlace } from "../../lib/places";
 import { canonicalUrl, href, navigate } from "../../lib/router";
 import { useUI } from "../../lib/store";
 import type { Chain, ChainLink, FrameRow, GlossSection, PackIndexEntry, Passage, SiteIndex, TextualLink } from "../../lib/types";
 import {
   bookCorpus, bookNo, cleanSection, corpusLevels, corpusTitle, ExBar, Failure, isLocus, levelName, normLocus, paragraphs,
-  pkStyle, prefersReducedMotion, rangeLabel, splitRead, unitInRange, unitLevelName, unitRoute, useHighlight, useLoad,
+  pkStyle, prefersReducedMotion, rangeLabel, sanskritLevel, splitRead, unitInRange, unitLevelName, unitRoute, useHighlight, useLoad,
   verseLevelName, verseLines, type BookInfo, type Books, type Crumb, type Highlight, type ManifestX, type SourceRef,
 } from "./common";
 import { dedupeSections } from "./Shelf";
@@ -64,10 +65,17 @@ interface Pos {
   path: string;
   corpus: string;
 }
-const INVERSE: Record<string, string> = {
-  CONTAINS_TEXT: "contained in", RETELLS: "retold in", QUOTES: "quoted in", COMMENTS_ON: "commented on in",
+/** "Same verse in", "Part of", "Quoted in" … – reads before the other text's name */
+const parLabel = (x: Par) => bridgePhrase(x.p, x.kind, !!x.inverse);
+/** what a named section of the spine is, in words */
+const SECTION_KIND: Record<string, string> = { "embedded-text": "a text within the epic", upaparvan: "part (upaparvan)", episode: "episode" };
+/** a verse's links read from the verse: the speaker link is "spoken by" (on an entity page the same edge reads "spoke") */
+const versePred = (p: string) => (p === "SPOKE" ? "spoken by" : plainPred(p));
+/** a chapter-level summary row ("72 matching verses in the Mahābhārata") by predicate */
+const AGG_PLAIN: Record<string, [string, string]> = {
+  PARALLEL: ["matching verse in", "matching verses in"], RESONATES_WITH: ["similar teaching in", "similar teachings in"],
+  RELATED_TO: ["related verse in", "related verses in"], QUOTES: ["quotation in", "quotations in"],
 };
-const parLabel = (x: Par) => (x.inverse ? INVERSE[x.p] ?? `${humanPred(x.p)} (from)` : humanPred(x.p));
 
 interface Par {
   inverse?: boolean;
@@ -87,6 +95,11 @@ const SOURCES: Record<string, string> = {
 const EDITIONS: Record<string, string> = {
   mbh: "The Sanskrit of the BORI Critical Edition is not reproduced here",
   ram: "The Sanskrit of the Vālmīki Rāmāyaṇa (RSVP / IIT Kanpur) is not reproduced here",
+};
+/** the same, said to a reader on the chapter page: why there is no Sanskrit, and what the page shows instead */
+const EDITION_PLAIN: Record<string, string> = {
+  mbh: "The Sanskrit of this chapter (the BORI Critical Edition) is under copyright, so it is not shown here.",
+  ram: "The Sanskrit of this chapter (RSVP / IIT Kanpur) is not licensed for reuse, so it is not shown here.",
 };
 /** the verse-level English's attribution for a share card: a study rendering reads "Study rendering · Viśvarūpa";
  *  a translation, its translator ("… tr. Swami Vivekananda; …" or the source's author → "Swami Vivekananda (tr.)") */
@@ -120,6 +133,15 @@ function ReaderBody({ pack, books, table, manifest, index, read, locus }: {
   const next = at >= 0 && at < flat.length - 1 && flat[at + 1].corpus === corpus ? flat[at + 1] : null;
   const unitLabel = (x: Pos) => books.books[x.bi].units[x.ui][2] ?? `${x.corpus}:${x.path}`;
   const unitTo = (x: Pos) => unitRoute(slug, books, x.corpus, x.path);
+  /** the pager's words: "Chapter 23", or "Book 7, Chapter 1" when the step crosses into another book */
+  const stepLabel = (x: Pos) => {
+    const b = books.books[x.bi];
+    const n = x.path.split(".").pop() ?? x.path;
+    const lv = unitLevelName(x.path, x.corpus, levels, books.sections);
+    const across = !pos || x.bi === pos.bi || !x.path.includes(".") ? ""
+      : /^\d+$/.test(bookNo(b)) ? `${levelName(levels[0])} ${bookNo(b)}, ` : `${b.name}, `;
+    return x.path.includes(".") || /^\d+$/.test(x.path) ? `${across}${lv} ${n}` : b.units[x.ui][2] ?? b.name;
+  };
 
   // data for this unit
   // a unit outside the spine has no shard: never request it (the host answers /data misses with a real 404)
@@ -152,6 +174,8 @@ function ReaderBody({ pack, books, table, manifest, index, read, locus }: {
   const [chosen, setChosen] = useReadingLayers();
   const shown = effectiveLayers(chosen, avail);
   const hasLayers = LAYERS.some((k) => avail[k]);
+  // the graph links under each verse: on by default, off for distraction-free reading (remembered per viewer)
+  const [linksOn, setLinksOn] = useRemembered("vr-reader-links", true);
 
   const segs = useMemo<Seg[]>(() => {
     if (frames.data) {
@@ -239,11 +263,11 @@ function ReaderBody({ pack, books, table, manifest, index, read, locus }: {
   const title = urow?.[2] ?? (book && book.units.length === 1 ? book.name : `${unitLvl} ${unit.split(".").pop()}`);
   useTitle(pos ? titled(title, pack.title.en ?? slug) : null);
   const crumbs: Crumb[] = [
-    { label: "Canon", to: { view: "explore" } },
+    { label: "All texts", to: { view: "explore" } },
     { label: pack.title.en ?? slug, to: { view: "explore", slug } },
   ];
   if (book) crumbs.push({ label: multi && corpus !== books.corpus ? `${book.name} · ${corpus}` : book.name, to: { view: "explore", slug, book: book.n } });
-  if (!book || book.units.length > 1 || urow?.[2] !== book.name) crumbs.push({ label: urow?.[2] ?? `${corpus}:${unit}` });
+  if (!book || book.units.length > 1 || urow?.[2] !== book.name) crumbs.push({ label: urow?.[2] ?? title });
   const verseCount = urow?.[1] ?? (verses.length || null);
   // the edition note names the spine edition; a secondary corpus (e.g. the Baroda CE Rāmāyaṇa) is named by its own title
   const edition = corpus === books.corpus || !multi ? EDITIONS[pack.id] : EDITIONS[pack.id] ? `The Sanskrit of the ${cTitle} is not reproduced here` : undefined;
@@ -304,15 +328,19 @@ function ReaderBody({ pack, books, table, manifest, index, read, locus }: {
           </div>
           <h1 className="display-1">{title}</h1>
           <div className="row">
-            {verseCount ? <span className="ex-stat"><span className="num">{fmt(verseCount)}</span> {verseLevelName(levels, verseCount !== 1).toLowerCase()}</span> : null}
+            {verseCount ? (
+              <span className="ex-stat"><span className="num">{fmt(verseCount)}</span> {verseLevelName(levels, verseCount !== 1).toLowerCase()}
+                {sanskritLevel(levels[levels.length - 1], verseCount !== 1) ? <span className="muted"> ({sanskritLevel(levels[levels.length - 1], verseCount !== 1)})</span> : null}
+              </span>
+            ) : null}
             {sections.map((s) => (
               <Pill key={s.name + s.from} kind={s.kind === "embedded-text" ? "bridge" : undefined}>
-                {cleanSection(s.name)} · {s.kind === "embedded-text" ? "embedded text" : s.kind}
+                {cleanSection(s.name)}{s.kind === "upanishad" || fold(s.name).includes(fold(s.kind)) ? "" : ` · ${SECTION_KIND[s.kind] ?? s.kind}`}
               </Pill>
             ))}
           </div>
         </div>
-        <Pager prev={prev} next={next} label={unitLabel} to={unitTo} />
+        <Pager prev={prev} next={next} label={unitLabel} step={stepLabel} to={unitTo} />
       </header>
 
       <div className={`ex-reader${segs.length || frames.loading ? " has-lane" : ""}`}>
@@ -320,18 +348,18 @@ function ReaderBody({ pack, books, table, manifest, index, read, locus }: {
           {segs.length || frames.loading ? (
             <button className={`ex-rdrawer${companion === "lane" ? " on" : ""}`} aria-expanded={companion === "lane"} aria-controls="ex-lane"
               onClick={() => toggleCompanion("lane")}>
-              Speakers <span className="n">({frames.loading ? "…" : fmt(segs.length)})</span><span className="chev" aria-hidden>▾</span>
+              Who speaks <span className="n">({frames.loading ? "…" : fmt(segs.length)})</span><span className="chev" aria-hidden>▾</span>
             </button>
           ) : null}
           <button className={`ex-rdrawer${companion === "canon" ? " on" : ""}`} aria-expanded={companion === "canon"} aria-controls="ex-canon"
             onClick={() => toggleCompanion("canon")}>
-            Cross-Text Links <span className="n">({textual.loading ? "…" : fmt(pars.unitLevel.length + pars.byOtherUnit.reduce((a, x) => a + x.count, 0))})</span>
+            In other texts <span className="n">({textual.loading ? "…" : fmt(pars.unitLevel.length + pars.byOtherUnit.reduce((a, x) => a + x.count, 0))})</span>
             <span className="chev" aria-hidden>▾</span>
           </button>
         </div>
         {segs.length || frames.loading ? (
-          <aside id="ex-lane" className={`ex-lane${companion === "lane" ? " is-open" : ""}`} aria-label="Speakers">
-            <div className="eyebrow ex-lane-hd">{frames.data ? "Narrative frames" : "Speakers"}</div>
+          <aside id="ex-lane" className={`ex-lane${companion === "lane" ? " is-open" : ""}`} aria-label="Who speaks">
+            <div className="eyebrow ex-lane-hd">{frames.data ? "Who speaks to whom" : "Who speaks"}</div>
             {frames.loading ? <Loading h={140} /> : (
               <ol>
                 {segs.map((s, i) => {
@@ -345,7 +373,7 @@ function ReaderBody({ pack, books, table, manifest, index, read, locus }: {
                         <span className="serif">{s.speaker ?? "Narration"}</span>
                         {s.addressee ? <><span className="ex-arrow">→</span><span className="serif">{s.addressee}</span></> : null}
                       </div>
-                      {s.narrator ? <div className="small muted">within {s.narrator}’s narration</div> : null}
+                      {s.narrator ? <div className="small muted">as told by {s.narrator}</div> : null}
                     </li>
                   );
                 })}
@@ -355,7 +383,10 @@ function ReaderBody({ pack, books, table, manifest, index, read, locus }: {
         ) : null}
 
         <div className="ex-text">
-          {hasLayers ? <LayerToggle avail={avail} shown={shown} onToggle={(k) => setChosen(toggled(chosen, avail, k))} /> : null}
+          {hasLayers ? (
+            <LayerToggle avail={avail} shown={shown} onToggle={(k) => setChosen(toggled(chosen, avail, k))}
+              links={linksOn} onLinks={() => setLinksOn(!linksOn)} hasLinks={full && verses.some(([, v]) => !!v.links?.length)} />
+          ) : null}
           {target ? (
             <VerseFocus cardRef={cardRef} pack={pack} table={table} manifest={manifest} corpus={corpus} unit={unit} shown={shown}
               target={target} levels={levels} unitLvl={unitLvl} unitName={urow?.[2] ?? null} bookName={book?.name ?? null}
@@ -368,7 +399,7 @@ function ReaderBody({ pack, books, table, manifest, index, read, locus }: {
           {full ? (
             <>
             {glossList.length ? (
-              <JumpPills items={[["ex-verses", "Sanskrit verses", "↑"], ["gloss-0", `${TRANSLATOR[glossList[0].src] ?? "English"} · English`, "↓"]]} />
+              <JumpPills items={[["ex-verses", "Sanskrit verses", "↑"], ["gloss-0", `English · ${TRANSLATOR[glossList[0].src] ?? "translation"}`, "↓"]]} />
             ) : null}
             {alsoIn.length ? <AlsoIn slug={slug} books={books} pack={pack} items={alsoIn} sanskrit={false} /> : null}
             <div className="ex-verses" id="ex-verses">
@@ -391,8 +422,8 @@ function ReaderBody({ pack, books, table, manifest, index, read, locus }: {
                         <p className="ex-takeaway">{v.props.takeaway as string}
                           {typeof v.props.takeaway_basis === "string" ? <span className="muted"> · {v.props.takeaway_basis as string}</span> : null}</p>
                       ) : null}
-                      <Links slug={slug} links={v.links} table={table} hl={hl} />
-                      <VersePars list={pars.byVerse.get(l)} />
+                      {linksOn ? <Links slug={slug} links={v.links} table={table} hl={hl} /> : null}
+                      <VersePars list={pars.byVerse.get(l)} index={index} />
                     </div>
                   </article>
                 );
@@ -400,8 +431,8 @@ function ReaderBody({ pack, books, table, manifest, index, read, locus }: {
             </div>
             {glossList.length ? (
               <p className="ex-licence ex-licence-after">
-                The English below is {TRANSLATOR[glossList[0].src] ?? "a public-domain translator"}’s public-domain translation of the
-                matching vulgate sarga, aligned by sarga through the verse concordance, not verse by verse.
+                Below is {TRANSLATOR[glossList[0].src] ?? "a public-domain translator"}’s English translation (public domain) of the same
+                chapter in the traditional edition. It follows the chapter as a whole, not verse by verse.
               </p>
             ) : null}
             {glossList.map((g, i) => <Gloss key={g.ref + g.src} g={g} id={`gloss-${i}`} sources={manifest.sources} via={corpus !== books.corpus} />)}
@@ -411,19 +442,23 @@ function ReaderBody({ pack, books, table, manifest, index, read, locus }: {
               {edition || (!pack.has_passages && !text.loading) ? (
                 <p className="ex-licence">
                   {edition
-                    ? `${edition}; verses are cited by address and short quotation on each edge.`
-                    : "The Sanskrit text is not bundled with this pack; its verses are cited by address, with the entities each one is linked to."}
-                  {glossList.length ? " The English below is a public-domain gloss aligned by section, not by verse." : null}
+                    ? EDITION_PLAIN[pack.id] ?? `${edition}.`
+                    : "The Sanskrit of this text is not included here."}
+                  {glossList.length
+                    ? ` Below is ${TRANSLATOR[glossList[0].src] ?? "a public-domain translator"}’s English translation of the whole chapter (public domain), then the verses the graph cites, each with who and what it names.`
+                    : verses.length ? " Below are the verses the graph cites, each with who and what it names." : null}
                 </p>
               ) : null}
               {alsoIn.length ? <AlsoIn slug={slug} books={books} pack={pack} items={alsoIn} sanskrit /> : null}
-              {glossList.length && verses.length ? <JumpPills items={[["gloss-0", "English chapter text", "↑"], ["ex-linked", "Cited verses", "↓"]]} /> : null}
+              {glossList.length && verses.length ? <JumpPills items={[["gloss-0", "Read the English", "↑"], ["ex-linked", "Verses the graph cites", "↓"]]} /> : null}
               {gloss.loading ? <Loading h={360} label="Loading the public-domain gloss…" /> : null}
               {glossList.map((g, i) => <Gloss key={g.ref + g.src} g={g} id={`gloss-${i}`} sources={manifest.sources} />)}
               {text.loading ? <Loading h={120} /> : null}
               {verses.length ? (
                 <section className="ex-linked" id="ex-linked">
-                  <div className="eyebrow ex-linked-hd">{verseLevelName(levels, true)} linked in the graph · {verses.length}</div>
+                  <div className="eyebrow ex-linked-hd">{verseLevelName(levels, true)} the graph cites · {verses.length}</div>
+                  <p className="ex-linked-lede">Each row is one {verseLevelName(levels).toLowerCase()}: its reference (click it to see the verse)
+                    and the people, places and ideas it names.</p>
                   {verses.map(([l, v]) => {
                     const anuk = v.en ? null : anukramani(v.links, table);
                     return (
@@ -446,25 +481,25 @@ function ReaderBody({ pack, books, table, manifest, index, read, locus }: {
           )}
         </div>
 
-        <aside id="ex-canon" className={`ex-canon${hasPars ? " has-pars" : ""}${companion === "canon" ? " is-open" : ""}`} aria-label="Across the canon">
+        <aside id="ex-canon" className={`ex-canon${hasPars ? " has-pars" : ""}${companion === "canon" ? " is-open" : ""}`} aria-label="In other texts">
           <section className="ex-canon-sec">
-            <div className="eyebrow ex-canon-hd"><span className="gilt" aria-hidden>∥</span> Across the canon</div>
+            <div className="eyebrow ex-canon-hd"><span className="gilt" aria-hidden>∥</span> In other texts</div>
             {hasPars ? <Parallels pars={pars} index={index} /> : (
               <p className="ex-canon-none">
-                {textual.loading ? "Looking for textual bridges…" : `No textual bridge to another Sacred Text is recorded for this ${unitLvl.toLowerCase()}.`}
+                {textual.loading ? "Looking in the other texts…" : `No verse of this ${unitLvl.toLowerCase()} is matched in another Sacred Text yet.`}
               </p>
             )}
           </section>
           {topLinked.length ? (
             <section className="ex-canon-sec ex-canon-extra">
-              <div className="eyebrow ex-canon-hd">Most linked in this {unitLvl.toLowerCase()}</div>
+              <div className="eyebrow ex-canon-hd">Named most in this {unitLvl.toLowerCase()}</div>
               <ol className="ex-canon-top">
                 {topLinked.map(([i, n, seer]) => {
                   const r = table.rows[i];
                   return (
                     <li key={i} className={hl.has(r[0]) ? "hl" : ""}>
                       <EntityChip slug={slug} id={r[0]} label={r[1]} kind={r[2]} title={seer ? seerTitle(seer, table) : undefined} />
-                      <span className="mono muted" title={`${verseLevelName(levels, true).toLowerCase()} linking it here`}>{fmt(n)}</span>
+                      <span className="mono muted" title={`named in ${fmt(n)} ${verseLevelName(levels, n !== 1).toLowerCase()} here`}>{fmt(n)}</span>
                     </li>
                   );
                 })}
@@ -473,7 +508,7 @@ function ReaderBody({ pack, books, table, manifest, index, read, locus }: {
           ) : null}
           {sections.length ? (
             <section className="ex-canon-sec ex-canon-extra">
-              <div className="eyebrow ex-canon-hd">Within</div>
+              <div className="eyebrow ex-canon-hd">Part of</div>
               <ul className="ex-canon-secs">
                 {sections.map((s) => (
                   <li key={s.name + s.from}>
@@ -495,7 +530,7 @@ function ReaderBody({ pack, books, table, manifest, index, read, locus }: {
       </div>
 
       <div className="ex-pager-foot">
-        <Pager prev={prev} next={next} label={unitLabel} to={unitTo} />
+        <Pager prev={prev} next={next} label={unitLabel} step={stepLabel} to={unitTo} />
       </div>
     </div>
   );
@@ -506,21 +541,17 @@ function inSeg(l: string, s: Seg): boolean {
   return cmp(sortKey(s.from), k) <= 0 && cmp(k, sortKey(s.to)) <= 0;
 }
 
-function Pager({ prev, next, label, to }: {
-  prev: Pos | null; next: Pos | null; label: (x: Pos) => string; to: (x: Pos) => ReturnType<typeof unitRoute>;
+function Pager({ prev, next, label, step, to }: {
+  prev: Pos | null; next: Pos | null; label: (x: Pos) => string; step: (x: Pos) => string; to: (x: Pos) => ReturnType<typeof unitRoute>;
 }) {
   if (!prev && !next) return null;
   return (
     <nav className="ex-pager" aria-label="Chapter navigation">
       {prev ? (
-        <a className="btn" href={href(to(prev))} title={label(prev)} rel="prev">
-          ← <span className="mono">{prev.path}</span>
-        </a>
+        <a className="btn" href={href(to(prev))} title={`Previous: ${label(prev)}`} rel="prev">← {step(prev)}</a>
       ) : <span />}
       {next ? (
-        <a className="btn" href={href(to(next))} title={label(next)} rel="next">
-          <span className="mono">{next.path}</span> →
-        </a>
+        <a className="btn" href={href(to(next))} title={`Next: ${label(next)}`} rel="next">{step(next)} →</a>
       ) : null}
     </nav>
   );
@@ -528,9 +559,10 @@ function Pager({ prev, next, label, to }: {
 
 // ---------------------------------------------------------------- the "Cited verse" card
 /** Index (anukramaṇī) and doctrinal predicates shown as a labelled ledger before the other links. */
+const SEER = "Seer (ṛṣi)";
 const LEDGER: [string, string][] = [
-  ["HAS_RISHI", "Ṛṣi"], ["HAS_DEVATA", "Devatā"], ["HAS_DEVATA_ASCRIPTION", "Devatā"], ["HAS_CHANDAS", "Chandas"],
-  ["MAPS_TO_TATTVA", "Tattva"], ["USES_UPAYA", "Upāya"],
+  ["HAS_RISHI", SEER], ["HAS_DEVATA", "Addressed to (devatā)"], ["HAS_DEVATA_ASCRIPTION", "Addressed to (devatā)"],
+  ["HAS_CHANDAS", "Metre (chandas)"], ["MAPS_TO_TATTVA", "Principle (tattva)"], ["USES_UPAYA", "Means (upāya)"],
 ];
 const LEDGER_P = new Map(LEDGER);
 
@@ -570,7 +602,7 @@ function VerseFocus({ cardRef, pack, table, manifest, corpus, unit, target, leve
     }
     const order = [...new Set(LEDGER.map(([, l]) => l))];
     // one seer recorded under two names (yv:1.1) shows as one chip; the other id stays in its tooltip
-    const items = (l: string, ids: number[]): Seer[] => (l === "Ṛṣi" ? dedupeSeers(ids, table) : ids.map((i) => ({ i, also: [] })));
+    const items = (l: string, ids: number[]): Seer[] => (l === SEER ? dedupeSeers(ids, table) : ids.map((i) => ({ i, also: [] })));
     return {
       ledger: order.filter((l) => led.has(l)).map((l) => [l, items(l, led.get(l)!)] as const),
       groups: [...grp.entries()].sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0])),
@@ -620,14 +652,14 @@ function VerseFocus({ cardRef, pack, table, manifest, corpus, unit, target, leve
     <section ref={cardRef} className="ex-vfocus plate" aria-label={`Cited verse ${target}`}>
       <header className="ex-vfocus-hd">
         <div className="ex-vfocus-id">
-          <span className="eyebrow">Cited verse</span>
+          <span className="eyebrow">The verse you opened</span>
           <LocusBadge locus={target} />
         </div>
         <span className="ex-vfocus-share"><ShareActions what="verse" spec={card} url={canonicalUrl(readRoute(slug, target))} /></span>
         <nav className="ex-vfocus-nav" aria-label="Verse navigation">
           {prevL ? <a className="btn icon" href={href(readRoute(slug, prevL))} title={`Previous ${vLvl.toLowerCase()} · ${prevL}`} aria-label={`Previous ${vLvl.toLowerCase()}`}>←</a> : null}
           {nextL ? <a className="btn icon" href={href(readRoute(slug, nextL))} title={`Next ${vLvl.toLowerCase()} · ${nextL}`} aria-label={`Next ${vLvl.toLowerCase()}`}>→</a> : null}
-          <button className="btn icon" onClick={onClear} title="Close the verse focus" aria-label="Close the verse focus">✕</button>
+          <button className="btn icon" onClick={onClear} title="Close this card and read the whole chapter" aria-label="Close this card">✕</button>
         </nav>
       </header>
       <p className="ex-vfocus-pos">
@@ -636,14 +668,14 @@ function VerseFocus({ cardRef, pack, table, manifest, corpus, unit, target, leve
         <span className="muted"> · {unitWords}</span>
       </p>
 
-      <CrossText locus={target} title="Across the canon" />
+      <CrossText locus={target} title="In other texts" />
 
       {frame || speaker ? (
         <div className="ex-vfocus-frame">
-          <span className="eyebrow">Speaker</span>
+          <span className="eyebrow">{frame?.addressee ? "Who speaks, to whom" : "Who speaks"}</span>
           <span className="serif">{frame?.speaker ?? speaker ?? "Narration"}</span>
           {frame?.addressee ? <><span className="ex-arrow">→</span><span className="serif">{frame.addressee}</span></> : null}
-          {frame?.narrator ? <span className="small muted">within {frame.narrator}’s narration{frame.depth > 1 ? ` (depth ${frame.depth})` : ""}</span> : null}
+          {frame?.narrator ? <span className="small muted">as told by {frame.narrator}</span> : null}
         </div>
       ) : null}
 
@@ -674,15 +706,15 @@ function VerseFocus({ cardRef, pack, table, manifest, corpus, unit, target, leve
 
       {groups.length ? (
         <div className="ex-vfocus-groups">
-          <div className="eyebrow">Linked in the graph</div>
+          <div className="eyebrow">Who and what this verse names</div>
           {groups.map(([p, items]) => (
             <div key={p} className="ex-vfocus-g">
-              <span className="ex-links-p">{humanPred(p)}</span>
+              <span className="ex-links-p">{versePred(p)}</span>
               <span className="ex-vfocus-chips">
                 {items.slice(0, 16).map(([i, rv]) => {
                   const r = table.rows[i];
                   return (
-                    <span key={i} className={`ex-chipwrap${rv ? " rv" : ""}${hl.has(r[0]) ? " hl" : ""}`} title={rv ? "review-flagged link" : undefined}>
+                    <span key={i} className={`ex-chipwrap${rv ? " rv" : ""}${hl.has(r[0]) ? " hl" : ""}`} title={rv ? "Link under review" : undefined}>
                       <EntityChip slug={slug} id={r[0]} label={r[1]} kind={r[2]} />
                     </span>
                   );
@@ -696,7 +728,7 @@ function VerseFocus({ cardRef, pack, table, manifest, corpus, unit, target, leve
 
       {chainHits.length ? (
         <div className="ex-vfocus-chains">
-          <div className="eyebrow">In the karma chains</div>
+          <div className="eyebrow">Cause and effect (karma chains)</div>
           {chainHits.map(({ cs, l }, k) => {
             const c = cs[0];
             const lab = (id: string) => c.steps.find((s) => s.id === id)?.label ?? table.label(id);
@@ -705,7 +737,8 @@ function VerseFocus({ cardRef, pack, table, manifest, corpus, unit, target, leve
                 href={href({ view: "explore", slug, tab: "chains", chain: c.id })} title={`Open ${c.id} in the Karma Chains tab`}>
                 <span className="ex-vfocus-chain-t">{lab(l.from)} <i>{humanPred(l.p)}</i> {lab(l.to)}</span>
                 {l.quote ? <span className="iast ex-vfocus-quote" lang="sa-Latn">“{l.quote}”</span> : null}
-                <span className="small muted">{l.causal ?? "unmarked"}{l.status === "review" ? " · review" : ""} · {c.title}
+                <span className="small muted">{l.causal === "explicit" ? "stated in the text" : l.causal === "implied" ? "implied" : "not marked"}
+                  {l.status === "review" ? " · under review" : ""} · {c.title}
                   {cs.length > 1 ? ` · and ${cs.length - 1} more ${cs.length === 2 ? "chain" : "chains"}` : ""} →</span>
               </a>
             );
@@ -715,7 +748,7 @@ function VerseFocus({ cardRef, pack, table, manifest, corpus, unit, target, leve
 
       {firstHere.length ? (
         <div className="ex-vfocus-g">
-          <span className="ex-links-p">first cited here</span>
+          <span className="ex-links-p">first named here</span>
           <span className="ex-vfocus-chips">
             {firstHere.map((s) => {
               const r = table.rows[s.i];
@@ -727,7 +760,7 @@ function VerseFocus({ cardRef, pack, table, manifest, corpus, unit, target, leve
 
       {gloss.length ? (
         <div className="ex-vfocus-gloss">
-          <div className="eyebrow">Public-domain English · aligned by section, not by verse</div>
+          <div className="eyebrow">English translation of the whole section · public domain</div>
           {gloss.map((g, i) => (
             <div key={g.ref + g.src} className="ex-vfocus-gloss-row">
               <span className="serif">{TRANSLATOR[g.src] ?? sourceTitle(manifest.sources, g.src)}</span>
@@ -743,14 +776,14 @@ function VerseFocus({ cardRef, pack, table, manifest, corpus, unit, target, leve
 
       {nothing ? (
         <p className="ex-vfocus-none">
-          No entity is linked to this {vLvl.toLowerCase()} yet; it is part of the {corpusTitle(pack, corpus)} spine and can be cited by
-          its address.
+          Nothing in the graph points to this {vLvl.toLowerCase()} yet. It is part of the {corpusTitle(pack, corpus)}, and you can still
+          cite it by its reference.
         </p>
       ) : null}
 
       {sources.length ? (
         <footer className="ex-vfocus-src">
-          <span className="eyebrow">Source archive</span>
+          <span className="eyebrow">Where this text comes from</span>
           {sources.map((s) => (
             <a key={s.id} href={s.url ?? undefined} target="_blank" rel="noopener noreferrer" title={s.licence ?? undefined}>
               {s.title} <span aria-hidden>↗</span>
@@ -811,11 +844,11 @@ function Links({ slug, links, table, hl }: { slug: string; links?: [string, numb
     <div className="ex-links">
       {groups.map(([p, items]) => (
         <span key={p} className="ex-links-g">
-          <span className="ex-links-p">{humanPred(p)}</span>
+          <span className="ex-links-p">{versePred(p)}</span>
           {items.map((s) => {
             const r = table.rows[s.i];
             return (
-              <span key={s.i} className={`ex-chipwrap${s.rv ? " rv" : ""}${hl.has(r[0]) ? " hl" : ""}`} title={s.rv ? "review-flagged link" : undefined}>
+              <span key={s.i} className={`ex-chipwrap${s.rv ? " rv" : ""}${hl.has(r[0]) ? " hl" : ""}`} title={s.rv ? "Link under review" : undefined}>
                 <EntityChip slug={slug} id={r[0]} label={r[1]} kind={r[2]} title={seerTitle(s, table)} />
               </span>
             );
@@ -836,8 +869,21 @@ const LAYERS: LayerKey[] = ["dev", "sa", "en"];
 const ALL_LAYERS: Layers = { dev: true, sa: true, en: true };
 const LAYERS_KEY = "vr-reader-layers";
 const LAYER_LABEL: [LayerKey, string, string][] = [
-  ["dev", "Devanāgarī", "Sanskrit in Devanāgarī"], ["sa", "IAST", "Sanskrit in IAST transliteration"], ["en", "English", "English"],
+  ["dev", "Devanāgarī", "Sanskrit in Devanāgarī script"], ["sa", "Romanised", "Sanskrit in Roman letters (IAST transliteration)"],
+  ["en", "English", "English"],
 ];
+
+/** a per-viewer on/off setting kept in localStorage (a convenience: blocked storage simply forgets it) */
+function useRemembered(key: string, initial: boolean): [boolean, (v: boolean) => void] {
+  const [v, setV] = useState<boolean>(() => {
+    try { const s = localStorage.getItem(key); return s === null ? initial : s === "1"; } catch { return initial; }
+  });
+  const set = (n: boolean) => {
+    setV(n);
+    try { localStorage.setItem(key, n ? "1" : "0"); } catch { /* not remembered */ }
+  };
+  return [v, set];
+}
 
 function readLayers(): Layers {
   try {
@@ -871,12 +917,14 @@ function toggled(chosen: Layers, avail: Layers, k: LayerKey): Layers {
   return { dev: avail.dev ? n.dev : chosen.dev, sa: avail.sa ? n.sa : chosen.sa, en: avail.en ? n.en : chosen.en };
 }
 
-function LayerToggle({ avail, shown, onToggle }: { avail: Layers; shown: Layers; onToggle: (k: LayerKey) => void }) {
+function LayerToggle({ avail, shown, onToggle, links, onLinks, hasLinks }: {
+  avail: Layers; shown: Layers; onToggle: (k: LayerKey) => void; links: boolean; onLinks: () => void; hasLinks: boolean;
+}) {
   const on = LAYERS.filter((k) => avail[k] && shown[k]);
   return (
     <div className="ex-layers">
       <span className="eyebrow">Show</span>
-      <div className="ex-layers-seg" role="group" aria-label="Reading layers">
+      <div className="ex-layers-seg" role="group" aria-label="What to show for each verse">
         {LAYER_LABEL.map(([k, label, what]) => {
           const pressed = avail[k] && shown[k];
           const last = pressed && on.length === 1;
@@ -888,6 +936,12 @@ function LayerToggle({ avail, shown, onToggle }: { avail: Layers; shown: Layers;
             </button>
           );
         })}
+        {hasLinks ? (
+          <button type="button" aria-pressed={links} className="ex-layers-links" onClick={onLinks}
+            title={links ? "Hide the people, places and ideas linked under each verse" : "Show the people, places and ideas linked under each verse"}>
+            <span className="ex-layers-tick" aria-hidden />Links
+          </button>
+        ) : null}
       </div>
     </div>
   );
@@ -969,13 +1023,13 @@ function Gloss({ g, id, sources, via }: { g: GlossSection; id: string; sources?:
   return (
     <section className="ex-gloss" id={id}>
       <div className="ex-gloss-src">
-        <span className="eyebrow">Public-domain English</span>
+        <span className="eyebrow">English translation · public domain</span>
         <span className="small">{SOURCES[g.src] ?? sourceTitle(sources, g.src)}</span>
         <span className="small muted">
-          {[g.title, g.upaparvan ? `${g.upaparvan} upaparvan` : null, g.ce?.length ? `aligned to CE ${g.ce.join(", ")}` : null,
-            g.sarga ? `${via ? "vulgate " : ""}sarga ${g.sarga}` : null].filter(Boolean).join(" · ")}
+          {[g.title, g.upaparvan ? `${g.upaparvan} upaparvan` : null, g.ce?.length ? `matches Critical Edition ${g.ce.join(", ")}` : null,
+            g.sarga ? `${via ? "traditional-edition " : ""}chapter ${g.sarga}` : null].filter(Boolean).join(" · ")}
         </span>
-        {g.quality === "ocr" ? <Pill kind="review">OCR · uncorrected</Pill> : g.quality ? <Pill>{g.quality}</Pill> : null}
+        {g.quality === "ocr" ? <Pill kind="review">scanned text · not yet corrected</Pill> : g.quality ? <Pill>{g.quality}</Pill> : null}
       </div>
       <div className="ex-prose">
         {paras.map((p, i) => {
@@ -990,11 +1044,11 @@ function Gloss({ g, id, sources, via }: { g: GlossSection; id: string; sources?:
 function VerseIndex({ slug, corpus, unit, count, active, pulse, verseLvl }: {
   slug: string; corpus: string; unit: string; count: number; active: string | null; pulse: string | null; verseLvl: string;
 }) {
-  if (!count) return <p className="empty">No text, gloss or verse links are compiled for this unit.</p>;
+  if (!count) return <p className="empty">Nothing is available for this chapter yet.</p>;
   return (
     <section className="ex-linked">
-      <div className="eyebrow ex-linked-hd">Cite a {verseLvl.toLowerCase().replace(/s$/, "")} · {count}</div>
-      <p className="small muted">No gloss or linked {verseLvl.toLowerCase()} are compiled for this unit; each address opens its verse focus.</p>
+      <div className="eyebrow ex-linked-hd">{verseLvl} · {count}</div>
+      <p className="small muted">This chapter has no text or translation here yet. Each reference below opens that {verseLvl.toLowerCase().replace(/s$/, "")}.</p>
       <div className="ex-vindex">
         {Array.from({ length: count }, (_, i) => {
           const l = `${corpus}:${unit}.${i + 1}`;
@@ -1059,24 +1113,24 @@ function Parallels({ pars, index }: { pars: ParIndex; index: SiteIndex }) {
       <ul>
         {pars.unitLevel.map((x, i) => (
           <li key={`u${i}`}>
-            <span className="ex-pars-p">{parLabel(x)}</span>
+            <span className="ex-pars-p">{parLabel(x)} the {locusPlace(index.packs, x.other)?.name ?? packOfLocusIn(index, x.other)?.title.en}</span>
             <LocusBadge locus={x.other} to={x.otherTo} onClick={() => goLocus(index, x.other)} />
-            <span className="small muted">{packOfLocusIn(index, x.other)?.title.en}</span>
             {x.why ? <span className="ex-pars-why">{x.why}</span> : null}
           </li>
         ))}
         {pars.byOtherUnit.map((x) => {
           const p = packOfLocusIn(index, x.first);
+          const place = locusPlace(index.packs, `${x.first.split(":")[0]}:${unitOf(x.first)}`);
+          const words = AGG_PLAIN[x.p] ?? ["related verse in", "related verses in"];
           return (
             <li key={x.key}>
-              <span className="ex-pars-p">{humanPred(x.p)}</span>
-              <span className="small">{x.count} {x.count === 1 ? "verse" : "verses"} in</span>
+              <span className="small">{fmt(x.count)} {words[x.count === 1 ? 0 : 1]}</span>
               <span className="row" style={{ gap: 6 }}>
                 {p ? <span className="dot" style={{ background: packColor(p.slug) }} /> : null}
-                <span className="serif">{p?.title.en ?? x.first.split(":")[0]}</span>
+                <span className="serif">the {place?.name ?? p?.title.en ?? x.first.split(":")[0]}</span>
               </span>
               <a className="ex-linkbtn" href={p ? href(readRoute(p.slug, x.first)) : undefined}>
-                read <span className="mono">{x.first.split(":")[0]}:{unitOf(x.first)}</span> →
+                Read {place?.label ?? `${x.first.split(":")[0]}:${unitOf(x.first)}`} →
               </a>
             </li>
           );
@@ -1086,17 +1140,21 @@ function Parallels({ pars, index }: { pars: ParIndex; index: SiteIndex }) {
   );
 }
 
-function VersePars({ list }: { list?: Par[] }) {
+/** under a verse: "Same verse in the Mahābhārata 6.24.1" – opens that verse in the side panel */
+function VersePars({ list, index }: { list?: Par[]; index: SiteIndex }) {
   const { openDrawer } = useUI();
   if (!list?.length) return null;
   return (
     <div className="ex-vpars">
-      {list.map((x, i) => (
-        <span key={i} className="row" style={{ gap: 6 }} title={x.why ?? humanPred(x.p)}>
-          <span className="ex-pars-p">∥ {x.kind ?? parLabel(x)}</span>
-          <LocusBadge locus={x.other} onClick={() => openDrawer({ type: "locus", locus: x.other })} />
-        </span>
-      ))}
+      {list.map((x, i) => {
+        const place = locusPlace(index.packs, x.other);
+        return (
+          <button key={i} type="button" className="ex-vpar" title={x.why ?? `Open ${x.other}`} onClick={() => openDrawer({ type: "locus", locus: x.other })}>
+            <span className="gilt" aria-hidden>∥</span> {parLabel(x)} <b>the {place?.name ?? x.other.split(":")[0]}</b>{" "}
+            <span className="mono">{place?.where ?? x.other}</span>
+          </button>
+        );
+      })}
     </div>
   );
 }
@@ -1128,11 +1186,11 @@ function AlsoIn({ slug, books, pack, items, sanskrit }: {
   return (
     <aside className={`ex-alsoin${sanskrit ? " sa" : ""}`}>
       <div className="ex-alsoin-txt">
-        <span className="eyebrow">{sanskrit ? "Read the Sanskrit" : "Same sarga in the vulgate"}</span>
+        <span className="eyebrow">{sanskrit ? "Read the Sanskrit" : "The same chapter in the traditional edition"}</span>
         <span className="serif">
           {sanskrit
-            ? <>This sarga’s verses survive in the <i>{title}</i>: Devanāgarī and IAST, with this English alongside.</>
-            : <>The <i>{title}</i> carries this sarga’s narrative frames, cited verses and karma-chain links.</>}
+            ? <>You can read this chapter’s Sanskrit in the <i>{title}</i>, in Devanāgarī and Roman letters, with this English alongside.</>
+            : <>The <i>{title}</i> has this chapter’s speakers, cited verses and cause-and-effect links.</>}
         </span>
       </div>
       <div className="ex-alsoin-go">

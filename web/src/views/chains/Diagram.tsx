@@ -7,7 +7,7 @@ import { EntityChip, Pill } from "../../components/Bits";
 import { ShareActions } from "../../components/ShareCard";
 import { packAccent } from "../../lib/bookplateCard";
 import { packBySlug } from "../../lib/data";
-import { humanPred } from "../../lib/format";
+import { kindNoun, plainPred } from "../../lib/format";
 import { canonicalUrl } from "../../lib/router";
 import { reducedMotion } from "../../lib/motion";
 import { useUI } from "../../lib/store";
@@ -97,7 +97,7 @@ export function ChainDiagram({ chain, slug, bookName, entity, compact }: {
   return (
     <section className={`kc-diagram${compact ? " compact" : ""}`} aria-label={`Karma chain ${chain.id}`}>
       <header className="kc-d-head">
-        <div className="eyebrow">Karma chain · <span className="mono">{chain.id}</span> · {chain.books.map(bookName).join(", ")}</div>
+        <div className="eyebrow" title={chain.id}>Karma chain · cause and effect · {chain.books.map(bookName).join(", ")}</div>
         <div className="kc-d-titlerow">
           <h2 className="display-2 kc-d-title">{first.label} <span className="kc-arr">→</span> {last.label}</h2>
           <FigureStack figs={figs} size={compact ? 34 : 40} />
@@ -133,13 +133,13 @@ export function ChainDiagram({ chain, slug, bookName, entity, compact }: {
           </div>
           <span className="kc-hop mono" aria-live="polite">
             {active === 0
-              ? <>origin · {hopsLabel(hops)} ahead</>
-              : <>hop {active} of {hops} · thread lit to {chain.links[active - 1]?.locus ?? chain.steps[active].locus ?? "this step"}</>}
+              ? <>the start · {hopsLabel(hops)} ahead</>
+              : <>step {active} of {hops} · up to {chain.links[active - 1]?.locus ?? chain.steps[active].locus ?? "this step"}</>}
           </span>
         </div>
         <div className="kc-stepper-r">
           <button className={`btn kc-ignite-btn${playing ? " on" : ""}`} onClick={ignite} aria-pressed={playing}
-            title={playing ? "Pause" : "Light the whole thread, hop by hop"}>
+            title={playing ? "Pause" : "Light up the whole chain, step by step"}>
             <span aria-hidden>{playing ? "❚❚" : "▸"}</span><span className="kc-hide-sm">{playing ? "Pause" : active >= n - 1 ? "Replay" : "Ignite"}</span>
           </button>
           <button className="btn" onClick={() => go(active + 1)} disabled={active === n - 1} aria-label="Next step"><span className="kc-hide-sm">Next </span>→</button>
@@ -163,8 +163,8 @@ export function ChainDiagram({ chain, slug, bookName, entity, compact }: {
         })}
       </ol>
       <p className="small muted kc-legend">
-        <span className="kc-lg lit" /> thread lit up to the active verse <span className="kc-lg explicit" /> explicit in the text
-        <span className="kc-lg implied" /> implied (review) · click a hop for its provenance, a figure for its study, a verse
+        <span className="kc-lg lit" /> the chain so far <span className="kc-lg explicit" /> stated in the text
+        <span className="kc-lg implied" /> implied (under review) · click a step to see its verse, a figure to open it, a verse
         address to read it.
       </p>
     </section>
@@ -176,7 +176,7 @@ function StepNode({ step, i, active, out, onPick }: { step: ChainStep; i: number
     <div className={`kc-rail ${out ? (out.causal === "explicit" ? "explicit" : "implied") : "end"}`}>
       <span className="kc-num mono">{pad2(i + 1)}</span>
       <button className={`kc-node${active ? " on" : ""}`} onClick={onPick}
-        aria-label={`Step ${i + 1}: ${step.kind} – ${step.label}`} aria-current={active ? "step" : undefined}>
+        aria-label={`Step ${i + 1}: ${kindNoun(step.kind)} – ${step.label}`} aria-current={active ? "step" : undefined}>
         <KindMark kind={step.kind} size={isMech(step.kind) ? 26 : 22} />
       </button>
       {out ? <span className="kc-rail-line" /> : null}
@@ -201,10 +201,10 @@ function StepCard({ step, slug, entity, onPick }: { step: ChainStep; slug: strin
     <article className={`kc-card${figs.length ? " has-figs" : ""}${hit ? " hit" : ""}`} onClick={onPick}>
       <div className="kc-card-main">
         <div className="kc-card-top">
-          <span className="eyebrow kc-card-kind"><KindMark kind={step.kind} size={18} />{step.kind}</span>
+          <span className="eyebrow kc-card-kind"><KindMark kind={step.kind} size={18} />{kindNoun(step.kind)}</span>
           <span className="spacer" />
           {step.locus ? <VerseLink slug={slug} locus={step.locus} /> : null}
-          <button className="kc-ent" title="Entity details" aria-label={`Entity details: ${step.label}`}
+          <button className="kc-ent" title="Details" aria-label={`Details: ${step.label}`}
             onClick={(e) => { e.stopPropagation(); openDrawer({ type: "node", slug, id: step.id }); }}>ⓘ</button>
         </div>
         <h3 className="kc-card-title">{step.label}</h3>
@@ -212,7 +212,7 @@ function StepCard({ step, slug, entity, onPick }: { step: ChainStep; slug: strin
           <dl className="kc-cast">
             {roles.map(([role, people]) => (
               <div key={role}>
-                <dt>{humanPred(role)}</dt>
+                <dt>{plainPred(role)}</dt>
                 <dd>
                   {people.map((p) => (
                     <span key={p.id} className={p.id === entity ? "kc-cast-hit" : undefined}>
@@ -228,7 +228,7 @@ function StepCard({ step, slug, entity, onPick }: { step: ChainStep; slug: strin
       {figs.length ? (
         <div className="kc-card-figs">
           {figs.map((f) => (
-            <button key={f.name} className="kc-fig" title={`${f.label} – open study`} aria-label={`${f.label}: open study`}
+            <button key={f.name} className="kc-fig" title={`Open ${f.label}`} aria-label={`Open ${f.label}`}
               onClick={(e) => { e.stopPropagation(); openDrawer({ type: "node", slug, id: f.id }); }}>
               <Medallion name={f.name} size={64} alt="" />
               <span>{f.label}</span>
@@ -256,18 +256,18 @@ function Connector({ link, forward, slug, from, to }: { link: ChainLink; forward
       <div className={`kc-link ${explicit ? "explicit" : "implied"}`} onClick={open}>
         <div className="kc-link-hd">
           <button className="kc-pred" onClick={(e) => { e.stopPropagation(); open(); }}
-            title={forward ? `${from.label} ${humanPred(link.p)} ${to.label}` : `Recorded as: ${to.label} ${humanPred(link.p)} ${from.label}`}
-            aria-label={`Hop provenance: ${forward ? from.label : to.label} ${humanPred(link.p)} ${forward ? to.label : from.label}`}>
-            {humanPred(link.p)}
+            title={forward ? `${from.label} ${plainPred(link.p)} ${to.label}` : `Recorded as: ${to.label} ${plainPred(link.p)} ${from.label}`}
+            aria-label={`See the verse: ${forward ? from.label : to.label} ${plainPred(link.p)} ${forward ? to.label : from.label}`}>
+            {plainPred(link.p)}
           </button>
-          {!forward ? <span className="kc-dir small muted" title="Stored mechanic → event; read upward, cause above effect">↑ read upward</span> : null}
-          <Pill kind={explicit ? "explicit" : "implied"}>{link.causal ?? "unmarked"}</Pill>
-          {link.status === "review" ? <Pill kind="review">review</Pill> : null}
+          {!forward ? <span className="kc-dir small muted" title="This link is recorded the other way round: read it upward, cause above effect">↑ read upward</span> : null}
+          <Pill kind={explicit ? "explicit" : "implied"}>{explicit ? "stated in the text" : link.causal === "implied" ? "implied" : "not marked"}</Pill>
+          {link.status === "review" ? <Pill kind="review">under review</Pill> : null}
         </div>
         {link.quote ? <blockquote className="quote kc-quote" lang="sa">{link.quote}</blockquote> : null}
         <div className="row kc-link-ft">
           <VerseLink slug={slug} locus={link.locus} />
-          <button className="kc-prov small" onClick={(e) => { e.stopPropagation(); open(); }}>provenance ↗</button>
+          <button className="kc-prov small" onClick={(e) => { e.stopPropagation(); open(); }}>see the verse ↗</button>
         </div>
       </div>
     </>

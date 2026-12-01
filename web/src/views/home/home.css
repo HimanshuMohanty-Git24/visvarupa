@@ -75,6 +75,9 @@
 .vh-sub-deva { font-family: var(--f-deva); font-size: clamp(19px, 1.7vw, 27px); color: var(--gilt-2); line-height: 1.3; }
 .vh-sub-dash { color: var(--gilt); font-family: var(--f-display); font-size: clamp(18px, 1.6vw, 26px); }
 .vh-sub-en { font-family: var(--f-display); font-style: italic; font-weight: 500; font-size: clamp(19px, 1.75vw, 29px); color: var(--text-2); letter-spacing: 0.005em; }
+/* what the site is for, in one plain sentence */
+.vh-what { margin: 2px 0 0; max-width: 60ch; text-align: center; font: 400 clamp(15px, 1.12vw, 18px)/1.5 var(--f-serif); color: #e8dfca; }
+.vh-cta-2.vh-new { text-transform: none; letter-spacing: 0.02em; font-size: 13px; border-bottom-color: transparent; color: var(--text-3); }
 
 /* ── epigraph (index.json → epigraph; never retyped) ───────────────────── */
 .vh-epi { margin: 0; display: flex; flex-direction: column; align-items: center; gap: 12px; max-width: 880px; }

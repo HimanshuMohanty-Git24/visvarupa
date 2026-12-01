@@ -1,7 +1,7 @@
 // ⌘K / Ctrl+K – instant search across all packs, hubs and karma chains (search shards load on first open).
 import { useEffect, useMemo, useRef, useState } from "react";
 import { entityTable, loadChains, loadHubs, loadSearch, packs } from "../lib/data";
-import { fold, kindGlyph, kindVar, packColor } from "../lib/format";
+import { fold, kindGlyph, kindNoun, kindVar, packColor } from "../lib/format";
 import { conceptRoute, multiText } from "../lib/concepts";
 import { FLAGSHIP_CONCEPTS } from "../lib/presets";
 import { navigate } from "../lib/router";
@@ -25,12 +25,18 @@ let corpus: Promise<Item[]> | null = null;
 /** Site pages, searchable at once (no shard to wait for): one entry per keyword, collapsed to one result. */
 const PAGES: Item[] = [
   ...ABOUT_KEYWORDS.map((k): Item => ({
-    kind: "page", key: fold(k), label: `About · ${CREATOR.name}`, meta: "the maker’s colophon · /about", color: "var(--gilt)",
+    kind: "page", key: fold(k), label: `About · ${CREATOR.name}`, meta: "who made this · /about", color: "var(--gilt)",
     glyph: "✦", glyphColor: "var(--gilt)", rank: 950, go: () => navigate({ view: "about" }),
   })),
-  ...["Sūtra Path", "Sutra Path", "paths", "path finder", "shortest path", "six degrees", "connect two figures"].map((k): Item => ({
-    kind: "page", key: fold(k), label: "Sūtra Path", meta: "trace the verse-cited thread between any two · /paths", color: "var(--gilt)",
+  ...["Sūtra Path", "Sutra Path", "paths", "path finder", "shortest path", "six degrees", "connect two figures", "find connections",
+    "connections"].map((k): Item => ({
+    kind: "page", key: fold(k), label: "Find Connections · Sūtra Path", meta: "see how the verses link any two names · /paths", color: "var(--gilt)",
     glyph: "⌇", glyphColor: "var(--gilt)", rank: 960, go: () => navigate({ view: "paths" }),
+  })),
+  ...["Contribute", "Open Renaissance", "Renaissance", "help", "suggest a text", "report a mistake", "add a scripture", "MCP",
+    "add to your AI"].map((k): Item => ({
+    kind: "page", key: fold(k), label: "Contribute · Open Renaissance", meta: "use it in your AI, suggest a text, or add one · /renaissance",
+    color: "var(--gilt)", glyph: "✦", glyphColor: "var(--gilt)", rank: 955, go: () => navigate({ view: "renaissance" }),
   })),
 ];
 
@@ -48,7 +54,7 @@ function buildCorpus(openLocus: (l: string) => void): Promise<Item[]> {
           const first = !seen.has(i);
           seen.add(i);
           items.push({
-            kind: "entity", key: fold(key), label: r[1], meta: `${p.title.en} · ${r[2]}`, color: packColor(p.slug),
+            kind: "entity", key: fold(key), label: r[1], meta: `${p.title.en} · ${kindNoun(r[2])}`, color: packColor(p.slug),
             glyph: kindGlyph(r[2]), glyphColor: kindVar(r[2]), rank: r[4] + (first ? 0.5 : 0),
             go: () => navigate({ view: "explore", slug: p.slug, focus: r[0] }),
           });
@@ -58,7 +64,7 @@ function buildCorpus(openLocus: (l: string) => void): Promise<Item[]> {
         const c = await loadChains(p.slug);
         for (const ch of c.chains) {
           items.push({
-            kind: "chain", key: fold(ch.title), label: ch.title, meta: `${p.title.en} · karma chain · ${ch.length} hops`,
+            kind: "chain", key: fold(ch.title), label: ch.title, meta: `${p.title.en} · karma chain · ${ch.length} steps`,
             color: packColor(p.slug), glyph: "⟿", glyphColor: "var(--vermilion)", rank: ch.length * 10,
             go: () => navigate({ view: "chains", slug: p.slug, chain: ch.id }),
           });
@@ -72,7 +78,7 @@ function buildCorpus(openLocus: (l: string) => void): Promise<Item[]> {
         const flagship = FLAGSHIP_CONCEPTS.includes(slug);
         for (const k of [h.label, `${h.label} concept evolution`, ...(flagship ? ["concept evolution", "evolution"] : [])]) {
           items.push({
-            kind: "page", key: fold(k), label: `${h.label} · Concept Evolution`,
+            kind: "page", key: fold(k), label: `${h.label} · across the texts`,
             meta: `across ${new Set(h.members.map((m) => m.pack)).size} Sacred Texts · /concepts/${slug}`, color: "var(--gilt)",
             glyph: "≋", glyphColor: "var(--gilt)", rank: flagship ? 990 : 940, go: () => navigate(conceptRoute(h.id, hubs)),
           });
@@ -81,7 +87,7 @@ function buildCorpus(openLocus: (l: string) => void): Promise<Item[]> {
     }
     for (const h of hubs) {
       items.push({
-        kind: "hub", key: fold(h.label), label: h.label, meta: `shared hub · ${new Set(h.members.map((m) => m.pack)).size} Sacred Texts`,
+        kind: "hub", key: fold(h.label), label: h.label, meta: `shared by ${new Set(h.members.map((m) => m.pack)).size} Sacred Texts`,
         color: "var(--gilt)", glyph: "✺", glyphColor: "var(--gilt)", rank: 1000 + h.members.length,
         go: () => navigate({ view: "map", hub: h.id }),
       });
@@ -135,7 +141,7 @@ export function CommandPalette() {
   return (
     <div className="palette-scrim" onClick={() => setPaletteOpen(false)}>
       <div className="palette" onClick={(e) => e.stopPropagation()} role="dialog" aria-label="Search">
-        <input ref={input} value={q} placeholder="Search figures, places, concepts, hubs, karma chains — or a verse like mbh:6.24.47"
+        <input ref={input} value={q} placeholder="Search people, places, ideas, karma chains — or a verse like bg:2.47"
           onChange={(e) => { setQ(e.target.value); setSel(0); }}
           onKeyDown={(e) => {
             if (e.key === "ArrowDown") { e.preventDefault(); setSel((s) => Math.min(s + 1, results.length - 1)); }

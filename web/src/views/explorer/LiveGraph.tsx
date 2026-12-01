@@ -6,7 +6,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { GraphCanvas, type GEdge, type GNode, type GraphCanvasHandle } from "../../components/GraphCanvas";
 import { StudyInspector } from "../../components/StudyInspector";
 import { loadFullGraph } from "../../lib/data";
-import { fmt, humanPred, kindVar, layerLabel, layerVar } from "../../lib/format";
+import { fmt, humanPred, kindVar, layerVar, plainLayer } from "../../lib/format";
 import { href } from "../../lib/router";
 import type { DrawerState } from "../../lib/store";
 import { useLoad } from "./common";
@@ -172,17 +172,17 @@ export default function LiveGraph({ ctx, items, preds, hubs, labels }: {
       {node.role === "nb" ? (
         <>
           <div className="ex-insp-actions">
-            <a className="btn gilt" href={href({ view: "explore", slug, focus: node.id })}>Focus {node.label}</a>
-            <a className="btn" href={href({ view: "explore", slug, sel: node.id })}>Find in pack graph</a>
+            <a className="btn gilt" href={href({ view: "explore", slug, focus: node.id })}>Open {node.label}</a>
+            <a className="btn" href={href({ view: "explore", slug, sel: node.id })}>Show on the map</a>
           </div>
           <div className="ex-insp-rels">
-            <div className="eyebrow">Cited edges with {ctx.label} · provenance</div>
+            <div className="eyebrow">Links with {ctx.label} · click one to see its verse</div>
             {node.rels.map((r) => (
               <button key={r.key} className={`ex-rel ${r.layer}${r.review ? " review" : ""}`}
                 onClick={() => setEdgeState({ type: "edge", slug, s: r.dir === ">" ? ctx.id : r.tid, p: r.p, t: r.dir === ">" ? r.tid : ctx.id })}>
                 <span className="ex-rel-p">{r.dir === ">" ? `${humanPred(r.p)} →` : `← ${humanPred(r.p)}`}</span>
                 {r.locus ? <span className="mono">{r.locus}</span> : null}
-                {r.review ? <span className="ex-rv">review</span> : null}
+                {r.review ? <span className="ex-rv">under review</span> : null}
               </button>
             ))}
           </div>
@@ -198,10 +198,10 @@ export default function LiveGraph({ ctx, items, preds, hubs, labels }: {
         <GraphCanvas ref={ref} nodes={nodes} edges={edges} selected={sel} highlight={highlight} labelDensity={2.4}
           edgeAlpha={0.5} fitPadding={narrow ? 0.2 : 0.1} minZoomFactor={0.6} maxZoomFactor={8}
           onSelect={setSel}
-          ariaLabel={`Live neighbourhood of ${ctx.label}: ${nbCount} neighbours. Click a node to inspect it.`} />
+          ariaLabel={`Graph of ${ctx.label}: ${nbCount} linked figures and ideas. Click a dot to see its links.`} />
 
-        <div className="hud ex-hud-groups" role="group" aria-label="Predicate groups">
-          <div className="ex-hud-hd"><span className="eyebrow">Neighbours by predicate</span>
+        <div className="hud ex-hud-groups" role="group" aria-label="Kinds of link">
+          <div className="ex-hud-hd"><span className="eyebrow">Linked by</span>
             {pinned !== null ? <button className="ex-hud-link" onClick={() => setPinned(null)}>Clear</button> : null}</div>
           {model.groups.map((g, gi) => (
             <button key={g.key} className={`ex-gpill${group === gi ? " on" : ""}`} aria-pressed={pinned === gi}
@@ -209,11 +209,11 @@ export default function LiveGraph({ ctx, items, preds, hubs, labels }: {
               onClick={() => setPinned(pinned === gi ? null : gi)}>
               <svg width="18" height="6" aria-hidden><line x1="0" y1="3" x2="18" y2="3" style={{ stroke: g.layer === "bridge" ? "var(--bridge)" : layerVar(g.layer) }} /></svg>
               <span className="ex-gpill-t">{g.title}</span>
-              <span className="ex-gpill-l">{g.layer === "bridge" ? "bridge" : layerLabel(g.layer, labels)}</span>
+              <span className="ex-gpill-l">{plainLayer(g.layer, labels)}</span>
               <span className="ex-kpill-n">{g.members.length}</span>
             </button>
           ))}
-          {!model.groups.length ? <p className="ex-hud-empty">No entity neighbours in the selected layers.</p> : null}
+          {!model.groups.length ? <p className="ex-hud-empty">Nothing to show with these choices.</p> : null}
         </div>
 
         <div className="hud ex-hud-zoom" role="group" aria-label="Zoom">
@@ -224,26 +224,27 @@ export default function LiveGraph({ ctx, items, preds, hubs, labels }: {
           </button>
         </div>
         <div className="ex-hud-count">
-          <span><b className="num">{fmt(nbCount)}</b> neighbours{hubs.length ? <> · <b className="num">{fmt(hubs.length)}</b> bridges</> : null} · <b className="num">{fmt(ties)}</b> connections drawn</span>
+          <span><b className="num">{fmt(nbCount)}</b> linked{hubs.length ? <> · <b className="num">{fmt(hubs.length)}</b> in other texts</> : null} · <b className="num">{fmt(ties)}</b> lines drawn</span>
         </div>
       </div>
-      <StudyInspector state={state} onClose={() => setSel(null)} header={header} label={`${ctx.label} · live neighbourhood`}
+      <StudyInspector state={state} onClose={() => setSel(null)} header={header} label={`${ctx.label} · graph`}
         empty={(
           <div className="ex-legend">
             <div className="stack" style={{ gap: 8 }}>
-              <div className="eyebrow">Live neighbourhood</div>
+              <div className="eyebrow">Graph view</div>
               <p className="ex-legend-lede">
-                {ctx.label} sits at the centre. Each predicate holds its own sector of the ring
+                {ctx.label} sits at the centre. Each kind of link has its own slice of the ring
                 {model.groups.some((g) => g.layer === "structural") && model.groups.some((g) => g.layer !== "structural" && g.layer !== "bridge")
-                  ? `; ${layerLabel("structural", labels).toLowerCase()} connections ride the outer ring` : ""}. Faint lines join neighbours that are connected to one another.
+                  ? `; ${plainLayer("structural", labels).toLowerCase()} sit on the outer ring` : ""}. Faint lines join figures and ideas that are
+                linked to each other.
               </p>
             </div>
             <ul className="ex-legend-how">
-              <li><b>Click</b> a neighbour to open it here, with every cited edge to {ctx.label} and its verse.</li>
-              <li><b>Hover</b> a predicate in the panel to ring its sector; click to pin it.</li>
-              <li>Cited verses stay in the lineage cards: verses are never drawn as dots.</li>
+              <li><b>Click</b> a dot to open it here, with every link to {ctx.label} and its verse.</li>
+              <li><b>Hover</b> a kind of link in the panel to light up its slice; click to pin it.</li>
+              <li>The verses themselves are in the Cards view; they are never drawn as dots.</li>
             </ul>
-            <button className="btn gilt" style={{ alignSelf: "flex-start" }} onClick={() => setSel(0)}>Inspect {ctx.label}</button>
+            <button className="btn gilt" style={{ alignSelf: "flex-start" }} onClick={() => setSel(0)}>About {ctx.label}</button>
           </div>
         )} />
     </div>

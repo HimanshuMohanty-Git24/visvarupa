@@ -4,7 +4,7 @@
 import { useEffect, useRef } from "react";
 import { Emblem } from "./Asset";
 
-export interface NavItem { label: string; href: string; on: boolean }
+export interface NavItem { label: string; href: string; on: boolean; /** one plain line: what the page is for */ hint?: string }
 
 export function NavSheet({ items, onClose, onMcp, onScholar, scholarOpen }: {
   items: NavItem[];
@@ -49,18 +49,19 @@ export function NavSheet({ items, onClose, onMcp, onScholar, scholarOpen }: {
         <nav className="navsheet-links" aria-label="Primary">
           {items.map((n) => (
             <a key={n.href} href={n.href} className={n.on ? "on" : ""} aria-current={n.on ? "page" : undefined} onClick={onClose}>
-              <span>{n.label}</span><span className="navsheet-arr" aria-hidden>›</span>
+              <span className="navsheet-l"><span>{n.label}</span>{n.hint ? <span className="navsheet-hint">{n.hint}</span> : null}</span>
+              <span className="navsheet-arr" aria-hidden>›</span>
             </a>
           ))}
         </nav>
         <div className="navsheet-actions">
-          <button className="navsheet-act gilt" onClick={() => { onClose(); onMcp(); }} aria-haspopup="dialog">
-            <span className="navsheet-act-k mono">MCP</span>
-            <span className="navsheet-act-t"><b>Connect to AI</b><span>Remote MCP server for Claude Code, Cursor, Codex and more</span></span>
-          </button>
-          <button className={`navsheet-act${scholarOpen ? " on" : ""}`} onClick={() => { onClose(); onScholar(); }} aria-pressed={scholarOpen}>
+          <button className={`navsheet-act gilt${scholarOpen ? " on" : ""}`} onClick={() => { onClose(); onScholar(); }} aria-pressed={scholarOpen}>
             <span className="navsheet-act-k mono">✦</span>
-            <span className="navsheet-act-t"><b>Scholar</b><span>Ask the Sacred Texts · bring your own key</span></span>
+            <span className="navsheet-act-t"><b>Ask a question</b><span>A short answer with the verses it rests on · needs a free AI key</span></span>
+          </button>
+          <button className="navsheet-act" onClick={() => { onClose(); onMcp(); }} aria-haspopup="dialog">
+            <span className="navsheet-act-k mono">AI</span>
+            <span className="navsheet-act-t"><b>Add to your AI</b><span>Let Claude, Cursor or Codex quote these texts</span></span>
           </button>
         </div>
       </div>

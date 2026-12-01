@@ -44,17 +44,17 @@ function within(l: string, a: string, z: string): boolean {
 }
 
 const RELATION: Record<string, string> = {
-  identical: "the same verse", parallel: "shared verse-run", variant: "variant of the same verse", echo: "echo",
-  doctrinal: "doctrinal parallel",
+  identical: "same verse", parallel: "shared passage", variant: "a variant of the verse", echo: "an echo",
+  doctrinal: "a similar teaching",
 };
 function textualRelation(x: TextualLink, inverse: boolean): string {
   const k = typeof x.props?.kind === "string" ? (x.props.kind as string) : "";
-  if (x.p === "PARALLEL") return RELATION[k] ?? "parallel";
+  if (x.p === "PARALLEL") return RELATION[k] ?? "shared passage";
   if (x.p === "QUOTES") return inverse ? "quoted in" : "quotes";
-  if (x.p === "CONTAINS_TEXT") return inverse ? "contained in" : "contains";
+  if (x.p === "CONTAINS_TEXT") return inverse ? "part of" : "contains";
   if (x.p === "RETELLS") return inverse ? "retold in" : "retells";
   if (x.p === "COMMENTS_ON") return inverse ? "commented on in" : "comments on";
-  if (x.p === "RELATED_TO" && k === "doctrinal") return "doctrinal parallel";
+  if (k === "doctrinal" || x.p === "RESONATES_WITH") return "a similar teaching";
   return humanPred(x.p);
 }
 
@@ -111,7 +111,7 @@ async function collect(index: SiteIndex, hubs: Hub[], entity?: string, locus?: s
 }
 
 /** The spotlight. Renders nothing while loading or when nothing crosses into another Sacred Text. */
-export function CrossText({ entity, locus, max = 8, title = "Cross-text connections" }: {
+export function CrossText({ entity, locus, max = 8, title = "In other Sacred Texts" }: {
   entity?: string; locus?: string; max?: number; title?: string;
 }) {
   const [items, setItems] = useState<XItem[] | null>(null);
@@ -143,14 +143,14 @@ export function CrossText({ entity, locus, max = 8, title = "Cross-text connecti
     <section className="xt" aria-label={title}>
       <header className="xt-hd">
         <span className="eyebrow"><span className="gilt" aria-hidden>∥</span> {title}</span>
-        <span className="xt-n">{items.length} in {texts} other Sacred {texts === 1 ? "Text" : "Texts"}</span>
+        <span className="xt-n">{items.length} {items.length === 1 ? "match" : "matches"} in {texts} other {texts === 1 ? "text" : "texts"}</span>
       </header>
       {evo.length ? (
         <div className="xt-evo">
           {evo.map(({ hub, hubs }) => (
             <a key={hub.id} className="xt-evo-a" href={href(conceptRoute(hub.id, hubs))}>
               <span className="gilt" aria-hidden>✺</span> {hub.label} · {new Set(hub.members.map((m) => m.pack)).size} Sacred Texts
-              <span className="xt-evo-go">View Concept Evolution →</span>
+              <span className="xt-evo-go">See it across the texts →</span>
             </a>
           ))}
         </div>
@@ -166,7 +166,7 @@ export function CrossText({ entity, locus, max = 8, title = "Cross-text connecti
                   <span className="xt-ent"><span style={{ color: kindVar(i.kind ?? "concept") }}>{kindGlyph(i.kind ?? "concept")}</span> {i.title}</span>
                 ) : i.locus ? <LocusBadge locus={i.locus} to={i.locusTo} /> : null}
                 <span className="xt-pack">{i.pack.title.en}</span>
-                {i.status === "approved" ? <Pill kind="bridge">verified</Pill> : i.status === "review" ? <Pill kind="review">review</Pill> : null}
+                {i.status === "approved" ? <Pill kind="bridge">verified</Pill> : i.status === "review" ? <Pill kind="review">under review</Pill> : null}
               </div>
               {i.quote ? <div className="xt-quote iast" lang="sa-Latn">“{i.quote}”</div> : null}
               {i.why ? <div className="xt-why">{i.why}</div> : null}

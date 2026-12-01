@@ -8,6 +8,7 @@
 .cv-dev-title { margin: -4px 0 0; font-size: 26px; line-height: 1.3; color: var(--gilt); }
 .cv-span { margin: 0; font: 400 16px/1.5 var(--f-serif); color: var(--text-2); }
 .cv-span b { font: 600 19px/1 var(--f-display); color: var(--gilt); font-variant-numeric: lining-nums; }
+.cv-how { margin: 4px 0 0; max-width: 64ch; font: 400 14.5px/1.55 var(--f-serif); color: var(--text-3); }
 .cv-note { margin: 0; max-width: 78ch; font: 400 14px/1.55 var(--f-serif); color: var(--text-2); }
 .cv-note a { color: var(--gilt); }
 .cv-note-review { display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; }

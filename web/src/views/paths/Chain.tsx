@@ -3,6 +3,7 @@
 // stands on, a click from the Reader. Review hops (a curator's reading) are drawn dashed.
 import type { CSSProperties } from "react";
 import type { Canon, NodeRef, PathHop, PathResult } from "../../lib/canon";
+import { kindNoun } from "../../lib/format";
 import { appPath, BRIDGE_TEXT, cap } from "./bridge";
 
 const key = (l: string) => (l.split(":")[1] ?? "").split(".").map((x) => (/^\d+$/.test(x) ? x.padStart(5, "0") : x)).join(".");
@@ -24,8 +25,17 @@ export function slugOfNode(canon: Canon, n: NodeRef): string | null {
   }
   return null;
 }
+/** the engine's sentence for a step, said for readers (the MCP server keeps the engine's own wording) */
+export function plainStatement(s: string): string {
+  return s
+    .replace(/ \(cross-text hub\)/g, " (shared across texts)")
+    .replace(/ is an instance of /g, " is the same idea as ")
+    .replace(/ co occurs with /g, " appears with ")
+    .replace(/ mentions character /g, " mentions ");
+}
+
 export function textOfNode(canon: Canon, n: NodeRef): string {
-  if (n.type === "hub") return `Cross-text hub · ${n.texts ?? 0} ${n.texts === 1 ? "Sacred Text" : "Sacred Texts"}`;
+  if (n.type === "hub") return `Shared across ${n.texts ?? 0} ${n.texts === 1 ? "Sacred Text" : "Sacred Texts"}`;
   if (n.type === "verse") {
     const s = slugOfNode(canon, n);
     return s ? canon.packBySlug.get(s)?.title ?? "verse" : "verse";
@@ -41,7 +51,7 @@ function Node({ canon, n, k, last }: { canon: Canon; n: NodeRef; k: number; last
       <span className="sp-node-n" aria-hidden>{String(k + 1).padStart(2, "0")}</span>
       <div className="sp-node-b">
         <a className="sp-node-l" href={appPath(n.url)}>{n.type === "verse" ? n.label : cap(n.label)}</a>
-        <span className="sp-node-t"><i className="sp-dot" aria-hidden />{textOfNode(canon, n)}{n.type === "entity" && n.kind ? <span className="sp-node-kind"> · {n.kind}</span> : null}</span>
+        <span className="sp-node-t"><i className="sp-dot" aria-hidden />{textOfNode(canon, n)}{n.type === "entity" && n.kind ? <span className="sp-node-kind"> · {kindNoun(n.kind)}</span> : null}</span>
       </div>
     </div>
   );
@@ -55,11 +65,11 @@ function Hop({ h }: { h: PathHop }) {
       <div className="sp-hop-b">
         <div className="sp-hop-hd">
           <span className="sp-bridge">{BRIDGE_TEXT[h.bridge] ?? h.bridge}</span>
-          {h.cross_text ? <span className="sp-cross" title="This hop crosses from one Sacred Text to another">↔ across texts</span> : null}
-          {h.review ? <span className="sp-review" title="A curator's reading, open to review">review</span> : null}
-          {h.locus ? <a className="sp-locus mono" href={appPath(h.verse_url)} title={`Open ${h.locus} in the Reader`}>{h.locus}</a> : null}
+          {h.cross_text ? <span className="sp-cross" title="This step crosses from one Sacred Text to another">↔ into another text</span> : null}
+          {h.review ? <span className="sp-review" title="A scholar's reading, still being checked">under review</span> : null}
+          {h.locus ? <a className="sp-locus mono" href={appPath(h.verse_url)} title={`Read ${h.locus}`}>{h.locus}</a> : null}
         </div>
-        <p className="sp-stmt">{h.statement}</p>
+        <p className="sp-stmt">{plainStatement(h.statement)}</p>
         {r ? (
           <div className="sp-res">
             {r.why ? <p className="sp-res-why">{r.why}</p> : null}
@@ -80,7 +90,7 @@ function Hop({ h }: { h: PathHop }) {
 
 export function Chain({ canon, res, animate }: { canon: Canon; res: PathResult; animate: boolean }) {
   return (
-    <ol className={`sp-chain${animate ? " is-anim" : ""}`} aria-label={`Sūtra Path, ${res.hops.length} hops`}>
+    <ol className={`sp-chain${animate ? " is-anim" : ""}`} aria-label={`The connection, ${res.hops.length} steps`}>
       {res.nodes.map((n, k) => (
         <li key={`${n.type}:${n.id}:${k}`} className="sp-step" style={{ "--i": k } as CSSProperties}>
           {k > 0 ? <Hop h={res.hops[k - 1]} /> : null}

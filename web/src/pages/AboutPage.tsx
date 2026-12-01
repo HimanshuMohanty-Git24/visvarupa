@@ -156,17 +156,17 @@ export default function AboutPage() {
           <h2 className="display-3" id="ab-colophon-h">Editions, translations &amp; licences</h2>
         </header>
         <dl className="ab-ledger">
-          <div><dt>Mahābhārata</dt><dd>BORI Critical Edition as the verse spine, cited by address · Brodbeck &amp; Black concordance
+          <div><dt>Mahābhārata</dt><dd>BORI Critical Edition for verse numbering, cited by reference (its Sanskrit is under copyright) · Brodbeck &amp; Black concordance
             (MIT) · K. M. Ganguli’s and M. N. Dutt’s English (public domain)</dd></div>
-          <div><dt>Rāmāyaṇa</dt><dd>RSVP southern vulgate via IIT Kanpur, cited by address · Baroda Critical Edition via the Digital
+          <div><dt>Rāmāyaṇa</dt><dd>RSVP traditional (southern) edition via IIT Kanpur, cited by reference · Baroda Critical Edition via the Digital
             Corpus of Sanskrit (CC BY 4.0, shown in full) · M. N. Dutt’s English (public domain)</dd></div>
-          <div><dt>Bhagavad Gītā</dt><dd>Sanskrit from the gita/gita corpus (Unlicense)</dd></div>
+          <div><dt>Bhagavad Gītā</dt><dd>Sanskrit from the open gita/gita project (Unlicense) · Swami Swarupananda’s English (1909, public domain)</dd></div>
           <div><dt>Upaniṣads</dt><dd>upanishads.org.in and Sanskrit Wikisource (CC BY-SA 4.0)</dd></div>
-          <div><dt>Vedas</dt><dd>GRETIL saṃhitā e-texts and Sanskrit Wikisource, cited by address · the Anukramaṇī indexes of ṛṣi,
-            devatā and chandas</dd></div>
-          <div><dt>Kashmir Śaivism</dt><dd>GRETIL and raw Sanskrit e-texts of the Trika works, cited by address</dd></div>
+          <div><dt>Vedas</dt><dd>GRETIL saṃhitā e-texts and Sanskrit Wikisource · the Anukramaṇī indexes of seer (ṛṣi), deity
+            (devatā) and metre (chandas)</dd></div>
+          <div><dt>Kashmir Śaivism</dt><dd>GRETIL and plain Sanskrit e-texts of the Trika works</dd></div>
           <div className="ab-lic"><dt>Licences</dt><dd>Code MIT · Graph data CC BY 4.0 · every source keeps its own licence, recorded
-            in its pack's manifest</dd></div>
+            with that text in the project</dd></div>
         </dl>
       </Reveal>
 

@@ -33,8 +33,8 @@ export default function Glimpse({ idx }: { idx: SiteIndex | null }) {
         </Reveal>
         <Reveal as="p" className="cg-lede" delay={2}>
           {idx ? (
-            <>Every one of the {fmt(total(idx.packs, "entities"))} entities, each Sacred Text its own constellation, laid out
-              when the graph is compiled. The {fmt(idx.bridges.hubs_multi_pack)} hubs they share burn gold at the centre. Fly
+            <>All {fmt(total(idx.packs, "entities"))} people, places and ideas as points of light, each Sacred Text its own
+              cluster of stars. The {fmt(idx.bridges.hubs_multi_pack)} that several texts share glow gold at the centre. Fly
               through all of it, or start inside one text.</>
           ) : (
             <span className="cg-lede-sk" aria-hidden />

@@ -61,7 +61,7 @@ async function copyText(text: string): Promise<boolean> {
 }
 
 /** The pair. `spec` is built lazily (it may need a fetch, e.g. the pack title) the first time the popover opens. */
-export function ShareActions({ spec, url, compact, what = "card", saveLabel = "Save Card", copyLabel = "Copy Link" }: {
+export function ShareActions({ spec, url, compact, what = "card", saveLabel = "Save as image", copyLabel = "Copy link" }: {
   spec: () => BookplateSpec | Promise<BookplateSpec>;
   /** absolute canonical URL (router canonicalUrl) */
   url: string;
@@ -85,7 +85,7 @@ export function ShareActions({ spec, url, compact, what = "card", saveLabel = "S
   return (
     <span className={`share-actions${compact ? " compact" : ""}`}>
       <button ref={btn} type="button" className={`btn share-btn${open ? " on" : ""}`} aria-haspopup="dialog" aria-expanded={open}
-        title={`Save this ${what} as a bookplate card (PNG)`} aria-label={compact ? `Save ${what} card` : undefined}
+        title={`Save this ${what} as a picture you can share (PNG)`} aria-label={compact ? `Save ${what} card` : undefined}
         onClick={(e) => { e.stopPropagation(); setOpen((v) => !v); }}>
         <CardIcon />{compact ? null : <span>{saveLabel}</span>}
       </button>
@@ -215,7 +215,7 @@ function SharePopover({ anchor, spec, onClose }: {
     <div ref={pop} className={`share-pop${sheet ? " sheet" : ""}`} style={pos} role="dialog" aria-label="Save a bookplate card"
       onClick={(e) => e.stopPropagation()}>
       <div className="share-pop-hd">
-        <span className="eyebrow">Bookplate card</span>
+        <span className="eyebrow">Picture to share</span>
         <button type="button" className="btn icon share-x" onClick={onClose} aria-label="Close">✕</button>
       </div>
       <div className="seg share-seg" role="radiogroup" aria-label="Card format">
@@ -230,7 +230,7 @@ function SharePopover({ anchor, spec, onClose }: {
         {data ? <canvas ref={prev} aria-label="Card preview" /> : <div className="skeleton share-prev-sk" />}
       </div>
       <div className="share-pop-ft">
-        <button type="button" className="btn solid" onClick={save} disabled={!data || status?.kind === "busy"}>Download PNG</button>
+        <button type="button" className="btn solid" onClick={save} disabled={!data || status?.kind === "busy"}>Download picture</button>
         {canShare ? <button type="button" className="btn" onClick={share} disabled={!data || status?.kind === "busy"}>Share…</button> : null}
       </div>
       {status ? <p className={`share-status ${status.kind}`} role="status">{status.text}</p> : null}

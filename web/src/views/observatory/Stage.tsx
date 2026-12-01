@@ -112,6 +112,22 @@ export default function Stage({ slug, focus, onSelect, variant, height, onRoute,
   const [drone, setDrone] = useState(false);
   const droneRef = useRef<Drone | null>(null);
   const compact = size === "compact";
+  // a first-visit gesture hint over the sky, gone at the first drag, scroll or tap (or on its own after a few
+  // seconds, so the labels it keeps clear of come back even for a visitor who only looks)
+  const [touched, setTouched] = useState(false);
+  useEffect(() => {
+    const el = glRef.current;
+    if (!el || touched || status !== "ready") return;
+    const on = () => setTouched(true);
+    const t = window.setTimeout(on, 7000);
+    el.addEventListener("pointerdown", on, { capture: true, once: true });
+    el.addEventListener("wheel", on, { capture: true, once: true, passive: true });
+    return () => {
+      clearTimeout(t);
+      el.removeEventListener("pointerdown", on, { capture: true });
+      el.removeEventListener("wheel", on, { capture: true });
+    };
+  }, [touched, status]);
 
   // ── boot: universe + scene module in parallel; three is fetched here and only here ───────────────
   useEffect(() => {
@@ -362,7 +378,7 @@ export default function Stage({ slug, focus, onSelect, variant, height, onRoute,
   useEffect(() => {
     const id = requestAnimationFrame(() => apiRef.current?.relayout());
     return () => cancelAnimationFrame(id);
-  }, [hudOpen, size, iso, colorBy, status, noInspector, hiddenGroups]);
+  }, [hudOpen, size, iso, colorBy, status, noInspector, hiddenGroups, touched]);
 
   useEffect(() => {
     const st = studioRef.current;
@@ -431,16 +447,16 @@ export default function Stage({ slug, focus, onSelect, variant, height, onRoute,
   const header: ReactNode = info?.type === "node" ? (
     <div className="row obs-actions">
       {info.first ? (
-        <a className="btn gilt" href={href(readRoute(info.slug, info.first))} title={`Open ${info.first} in the Reader`}>
-          Read first verse <span className="mono obs-act-locus">{info.first}</span>
+        <a className="btn gilt" href={href(readRoute(info.slug, info.first))} title={`Read ${info.first}, where it is first named`}>
+          Read where first named <span className="mono obs-act-locus">{info.first}</span>
         </a>
       ) : null}
-      <a className="btn" href={href({ view: "explore", slug: info.slug, sel: info.id })}>Open 2D Study</a>
+      <a className="btn" href={href({ view: "explore", slug: info.slug, focus: info.id })}>See all links</a>
     </div>
   ) : info?.type === "hub" && model && sel?.type === "hub" && model.u.hubs[sel.index][3] >= 2 ? (
     <div className="row obs-actions">
       <a className="btn gilt" href={href({ view: "concepts", hub: hubSlugOf(model.u.hub_ids, info.id) })}
-        title="Every Sacred Text that attests it, in canonical order, each with its verse">View Concept Evolution →</a>
+        title="Every Sacred Text that names it, in order, each with its verse">See it across the texts →</a>
     </div>
   ) : null;
 
@@ -470,8 +486,9 @@ export default function Stage({ slug, focus, onSelect, variant, height, onRoute,
       <div className="obs-fallback obsidian" data-theme="dark" style={variant === "embed" ? { height } : undefined}>
         <div className="obs-fallback-in">
           <div className="eyebrow">3D Cosmos</div>
-          <h2 className="display-2">The cosmos needs WebGL.</h2>
-          <p className="lede">This browser or device cannot open a WebGL canvas, so the three-dimensional Cosmos is unavailable here. Every Sacred Text is also drawn as a full 2D graph, with the same entities, edges and verse citations:</p>
+          <h2 className="display-2">The 3D view can’t open on this device.</h2>
+          <p className="lede">This browser or device can’t draw 3D graphics (WebGL), so the Cosmos isn’t available here. Every Sacred Text also
+            has a flat map with the same people, places, ideas and verses:</p>
           <div className="row">
             {fallbackPacks.map((p) => (
               <a key={p.slug} className="btn" href={href({ view: "explore", slug: p.slug })}>
@@ -489,20 +506,20 @@ export default function Stage({ slug, focus, onSelect, variant, height, onRoute,
 
   const counts = ready ? (
     <span className="obs-counts" aria-live="polite">
-      <span><b>{fmt(shown)}</b>{shown !== totalEntities ? ` of ${fmt(totalEntities)}` : ""} entities</span>
-      <span><b>{fmt(shownEdges)}</b>{shownEdges !== totalEdges ? ` of ${fmt(totalEdges)}` : ""} edges</span>
-      {iso === null ? <span><b>{fmt(u.stats.hubs)}</b> hubs</span> : null}
+      <span><b>{fmt(shown)}</b>{shown !== totalEntities ? ` of ${fmt(totalEntities)}` : ""} people &amp; ideas</span>
+      <span><b>{fmt(shownEdges)}</b>{shownEdges !== totalEdges ? ` of ${fmt(totalEdges)}` : ""} links</span>
+      {iso === null ? <span><b>{fmt(u.stats.hubs)}</b> shared across texts</span> : null}
     </span>
   ) : null;
   const orbitBtn = (short: boolean) => (
     <>
       <button className={`btn${auto ? " on" : ""}`} aria-pressed={auto} onClick={() => setAuto((v) => !v)}
-        title="A slow cinematic orbit. Any drag, scroll or touch hands the camera back to you.">
-        <span className={`obs-orbit-ico${auto ? " spin" : ""}`} aria-hidden="true" />{short ? "Orbit" : "Cinematic Auto-Orbit"}
+        title="Turn the sky slowly by itself. Any drag, scroll or touch hands the camera back to you.">
+        <span className={`obs-orbit-ico${auto ? " spin" : ""}`} aria-hidden="true" />{short ? "Rotate" : "Auto-rotate"}
       </button>
       <button className={`btn obs-drone${drone ? " on" : ""}`} aria-pressed={drone} onClick={toggleDrone}
-        title="A tanpura drone on D (Sa · Pa · Sa), synthesised in your browser. Off by default.">
-        <span aria-hidden="true" className={`obs-drone-ico${drone ? " live" : ""}`}>♪</span> Drone
+        title="Play a soft tanpura drone on D (Sa · Pa · Sa), made in your browser. Off by default.">
+        <span aria-hidden="true" className={`obs-drone-ico${drone ? " live" : ""}`}>♪</span> Sound
       </button>
     </>
   );
@@ -525,12 +542,12 @@ export default function Stage({ slug, focus, onSelect, variant, height, onRoute,
           {ready ? (
             <div ref={barRef} className="obs-galaxybar" role="group" aria-label="Fly the camera to a Sacred Text" data-obs-avoid="" data-obs-inset="">
               <button className={iso === null ? "on" : ""} aria-pressed={iso === null} onClick={() => goGalaxy(null)}
-                title={`All ${spell(u.packs.length)} Sacred Texts · ${fmt(u.stats.entities)} entities`}>
+                title={`All ${spell(u.packs.length)} Sacred Texts · ${fmt(u.stats.entities)} people, places & ideas`}>
                 All {u.packs.length} Texts
               </button>
               {model.barOrder.map((i) => (
                 <button key={u.packs[i].slug} className={iso === i ? "on" : ""} aria-pressed={iso === i} onClick={() => goGalaxy(i)}
-                  title={`${u.packs[i].title} · ${fmt(model.packs[i].entities)} entities`} style={{ "--pk": pal.pack[i] } as CSSProperties}>
+                  title={`Fly to the ${u.packs[i].title.replace(/^The\s+/, "")} · ${fmt(model.packs[i].entities)} people, places & ideas`} style={{ "--pk": pal.pack[i] } as CSSProperties}>
                   <span className="obs-gdot" aria-hidden="true" />{model.packs[i].bar}
                 </button>
               ))}
@@ -545,16 +562,23 @@ export default function Stage({ slug, focus, onSelect, variant, height, onRoute,
           {ready && !compact ? (
             <div className="hud obs-hud-tr" data-obs-avoid="" data-obs-inset="">
               {orbitBtn(size === "mid")}
-              <button className="btn" onClick={() => apiRef.current?.fit()} title="Fly back to the framing of this view">Fit view</button>
+              <button className="btn" onClick={() => apiRef.current?.fit()} title="Fly back to the starting view">Reset view</button>
             </div>
           ) : null}
           {ready && compact ? (
             <button className="btn icon obs-fit-c" data-obs-avoid="" data-obs-inset="" onClick={() => apiRef.current?.fit()}
-              aria-label="Fit view" title="Fly back to the framing of this view">
+              aria-label="Reset view" title="Fly back to the starting view">
               <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden><path d="M2 6V2h4M10 2h4v4M14 10v4h-4M6 14H2v-4" /></svg>
             </button>
           ) : null}
         </div>
+
+        {ready && !path && variant === "page" ? (
+          <div className={`obs-hint${touched ? " is-gone" : ""}`} aria-hidden="true" data-obs-avoid={touched ? undefined : ""}>
+            <span className="obs-hint-fine">Drag to turn the sky · scroll to zoom · click a point to see what it is</span>
+            <span className="obs-hint-touch">Drag to turn · pinch to zoom · tap a point</span>
+          </div>
+        ) : null}
 
         {status === "loading" ? (
           <div className="obs-loading" role="status">
@@ -567,7 +591,7 @@ export default function Stage({ slug, focus, onSelect, variant, height, onRoute,
           <div className={`hud obs-hud${hudOpen ? " is-open" : ""}`} data-obs-avoid="" data-obs-inset={compact && hudOpen ? undefined : ""}>
             <div className="obs-bar">
               <button className={`btn obs-hud-toggle${hudOpen ? " on" : ""}`} aria-expanded={hudOpen} onClick={() => setHudOpen((v) => !v)}
-                title={hudOpen ? "Hide the view controls" : "Colour, entity kinds and layers"}>
+                title={hudOpen ? "Hide these choices" : "Colours, what kinds of things to show, and which lines to draw"}>
                 <span className="obs-tune" aria-hidden="true"><i /><i /><i /></span>
                 {compact ? "Filters" : "View"} <span aria-hidden="true" className="obs-chev">{hudOpen ? "▾" : "▴"}</span>
               </button>
@@ -600,7 +624,7 @@ export default function Stage({ slug, focus, onSelect, variant, height, onRoute,
                     </span>
                   </div>
                 ) : null}
-                <div className="obs-row obs-kinds" role="group" aria-label="Entity kinds (click to filter)">
+                <div className="obs-row obs-kinds" role="group" aria-label="What to show (click to hide or show a kind)">
                   {model.groups.map((g, gi) => {
                     const off = hiddenGroups.has(gi);
                     return (
@@ -617,17 +641,18 @@ export default function Stage({ slug, focus, onSelect, variant, height, onRoute,
                   })}
                 </div>
                 <div className="obs-row obs-foot">
-                  <span className="obs-k">Show</span>
-                  <button className={`btn obs-tog${showEdges ? " on" : ""}`} aria-pressed={showEdges} onClick={() => setShowEdges((v) => !v)}>
-                    <span className="obs-sw-line" />Edges within a text
+                  <span className="obs-k">Lines</span>
+                  <button className={`btn obs-tog${showEdges ? " on" : ""}`} aria-pressed={showEdges} onClick={() => setShowEdges((v) => !v)}
+                    title="Links between people, places and ideas inside each text">
+                    <span className="obs-sw-line" />Links within a text
                   </button>
                   <button className={`btn obs-tog${showBridges ? " on" : ""}`} aria-pressed={showBridges} onClick={() => setShowBridges((v) => !v)}
-                    title={`${fmt(model.textualLinks)} verse-level textual links between Sacred Texts`}>
-                    <span className="obs-sw-line gold" />Bridges between texts
+                    title={`${fmt(model.textualLinks)} verses that are repeated, retold or echoed from one text to another`}>
+                    <span className="obs-sw-line gold" />Verses shared between texts
                   </button>
                   <button className={`btn obs-tog${showHubArcs ? " on" : ""}`} aria-pressed={showHubArcs} onClick={() => setShowHubArcs((v) => !v)}
-                    title={`${fmt(u.stats.hub_arcs)} arcs from entities to ${fmt(u.stats.hubs)} shared hubs`}>
-                    <span className="obs-sw-line gold arc" />Hub arcs
+                    title={`${fmt(u.stats.hub_arcs)} threads tying each figure or idea to the ${fmt(u.stats.hubs)} shared across texts`}>
+                    <span className="obs-sw-line gold arc" />Threads to shared ideas
                   </button>
                   {compact ? counts : null}
                 </div>
@@ -662,11 +687,11 @@ function PathPanel({ res, err, open, onToggle, onClear, path, compact }: {
   const [from, to] = (path ?? "").split("|");
   const back = href({ view: "paths", from: from || undefined, to: to || undefined });
   return (
-    <div className={`hud obs-path${open ? " is-open" : ""}${compact ? " is-compact" : ""}`} data-obs-avoid="" role="region" aria-label="Sūtra Path">
+    <div className={`hud obs-path${open ? " is-open" : ""}${compact ? " is-compact" : ""}`} data-obs-avoid="" role="region" aria-label="The connection">
       <div className="obs-path-hd">
-        <span className="eyebrow">Sūtra Path{res?.hops.length ? ` · ${res.hops.length} ${res.hops.length === 1 ? "hop" : "hops"}` : ""}</span>
+        <span className="eyebrow">The connection{res?.hops.length ? ` · ${res.hops.length} ${res.hops.length === 1 ? "step" : "steps"}` : ""}</span>
         <span className="spacer" />
-        <button className="btn icon obs-path-tog" onClick={onToggle} aria-expanded={open} title={open ? "Fold the path" : "Show the path"}>{open ? "▾" : "▴"}</button>
+        <button className="btn icon obs-path-tog" onClick={onToggle} aria-expanded={open} title={open ? "Fold the steps" : "Show the steps"}>{open ? "▾" : "▴"}</button>
       </div>
       {res && res.hops.length ? (
         <div className="obs-path-title serif">{cap(res.from.label)} <span className="obs-path-arr">→</span> {cap(res.to.label)}</div>
@@ -686,15 +711,15 @@ function PathPanel({ res, err, open, onToggle, onClear, path, compact }: {
                 ) : null}
                 <span className="obs-path-n mono">{String(k + 1).padStart(2, "0")}</span>
                 <span className="obs-path-l">{cap(nd.label)}</span>
-                <span className="obs-path-t small">{nd.type === "hub" ? "cross-text hub" : nd.type === "verse" ? "verse" : nd.text}</span>
+                <span className="obs-path-t small">{nd.type === "hub" ? "shared across texts" : nd.type === "verse" ? "verse" : nd.text}</span>
               </li>
             );
           })}
         </ol>
       ) : null}
       <div className="row obs-path-act">
-        <a className="btn gilt" href={back}>← Back to Sūtra Path</a>
-        <button className="btn" onClick={onClear}>Clear path</button>
+        <a className="btn gilt" href={back} title="Back to Find Connections (Sūtra Path)">← Back to Find Connections</a>
+        <button className="btn" onClick={onClear}>Clear</button>
       </div>
     </div>
   );
@@ -705,18 +730,27 @@ function Legend({ model, pal, iso, onGalaxy }: { model: Model; pal: Palette; iso
   return (
     <div className="stack obs-legend">
       <h3 className="display-3">{iso !== null ? u.packs[iso].title : "Viśvarūpa"}</h3>
-      <p className="small muted" style={{ margin: 0 }}>
-        Every star is an entity cited in a verse, larger and brighter the more central it stands in its own Sacred Text.
-        The golden core is made of the hubs the texts share; gold arcs carry each entity to its hub, gold ribbons
-        join the texts that retell one another, and the higher ivory arches are curated doctrinal resonances between
-        their verses.
-      </p>
+      <div className="eyebrow">What you are looking at</div>
+      <ul className="obs-legend-what">
+        <li><b>Each point of light</b> is a person, place or idea named in a verse. The bigger and brighter it is, the more
+          connected it is in its own text.</li>
+        <li><b>Each coloured cluster</b> is one Sacred Text. Click its name, or use the bar at the top, to fly there.</li>
+        <li><b>The golden ball in the middle</b> holds the ideas and figures that several texts share; gold threads tie each one
+          to where it appears in each text.</li>
+        <li><b>Gold ribbons and high pale arches</b> join verses that are repeated, retold or teach the same thing in two texts.</li>
+      </ul>
+      <div className="eyebrow">How to move around</div>
+      <ul className="obs-legend-how">
+        <li><b>Drag</b> to turn the sky. <b>Scroll</b> or <b>pinch</b> to zoom.</li>
+        <li><b>Right-drag</b> or slide <b>two fingers</b> to move sideways.</li>
+        <li><b>Click a point</b> to see what it is, then read its verse. <span className="kbd">Esc</span> clears it.</li>
+      </ul>
       <dl className="kv">
-        <dt>Entities</dt><dd>{fmt(u.stats.entities)}</dd>
-        <dt>Edges</dt><dd>{fmt(u.stats.edges)}</dd>
-        <dt>Shared hubs</dt><dd>{fmt(u.stats.hubs)}</dd>
-        <dt>Hub arcs</dt><dd>{fmt(u.stats.hub_arcs)}</dd>
-        <dt>Textual links</dt><dd>{fmt(model.textualLinks)}</dd>
+        <dt>People, places &amp; ideas</dt><dd>{fmt(u.stats.entities)}</dd>
+        <dt>Links drawn</dt><dd>{fmt(u.stats.edges)}</dd>
+        <dt>Shared across texts</dt><dd>{fmt(u.stats.hubs)}</dd>
+        <dt>Threads to shared ideas</dt><dd>{fmt(u.stats.hub_arcs)}</dd>
+        <dt>Verses shared between texts</dt><dd>{fmt(model.textualLinks)}</dd>
       </dl>
       <div className="eyebrow">{spellCap(u.packs.length)} Sacred Texts</div>
       <div className="stack" style={{ gap: 4 }}>
@@ -725,15 +759,10 @@ function Legend({ model, pal, iso, onGalaxy }: { model: Model; pal: Palette; iso
             <span className="dot" style={{ background: pal.pack[i] }} />
             <span className="serif">{u.packs[i].title}</span>
             <span className="spacer" />
-            <span className="mono muted">{fmt(model.packs[i].entities)}</span>
+            <span className="mono muted" title="people, places & ideas">{fmt(model.packs[i].entities)}</span>
           </button>
         ))}
       </div>
-      <div className="eyebrow">How to look</div>
-      <p className="small muted" style={{ margin: 0 }}>
-        Drag to orbit · scroll or pinch to zoom · right-drag or two fingers to pan · the bar above flies to a Sacred Text ·
-        click a star or a hub to study it · <span className="kbd">Esc</span> clears.
-      </p>
     </div>
   );
 }

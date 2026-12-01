@@ -4,14 +4,14 @@
 // chain live in the URL (?tab=…&sel=…&chain=…, replace – no Back spam).
 import { lazy, Suspense, useEffect, useRef, type ReactNode } from "react";
 import { Loading } from "../../components/Bits";
-import { entityTable, loadChains, loadIndex, loadMetrics, packBySlug } from "../../lib/data";
-import { fmt, layerLabel, layerVar } from "../../lib/format";
+import { entityTable, loadBooks, loadChains, loadIndex, loadMetrics, packBySlug } from "../../lib/data";
+import { fmt, layerVar, plainLayer } from "../../lib/format";
 import { DrawRule, Reveal } from "../../lib/motion";
 import { href, navigate, type PackTab } from "../../lib/router";
 import type { Metrics, PackIndexEntry } from "../../lib/types";
 import { spell } from "../home/words";
 import { CountUp, PlateBand } from "./Band";
-import { ExBar, Failure, prefersReducedMotion, traditionLabel, useLoad, type ExploreRoute } from "./common";
+import { ExBar, Failure, prefersReducedMotion, traditionLabel, unitRoute, useLoad, type ExploreRoute } from "./common";
 import ShelfTab from "./Shelf";
 import Studio from "./Studio";
 
@@ -21,9 +21,9 @@ const ObservatoryEmbed = lazy(() => import("../observatory/Embed"));
 const ChainsLens = lazy(() => import("../chains/ChainsLens"));
 
 const TABS: { key: PackTab; long: string; short: string; icon: ReactNode }[] = [
-  { key: "graph", long: "Interactive 2D Graph", short: "2D Graph", icon: <TabGlyph d="M4 15 L9 6 L15 12 L20 5 M4 15 L15 12" dots={[[4, 15], [9, 6], [15, 12], [20, 5]]} /> },
-  { key: "3d", long: "3D Universe", short: "3D", icon: <TabGlyph d="M12 3 L20 7.5 L20 16.5 L12 21 L4 16.5 L4 7.5 Z M4 7.5 L12 12 L20 7.5 M12 12 L12 21" /> },
-  { key: "shelf", long: "Books & Shelf", short: "Shelf", icon: <TabGlyph d="M4 20 H20 M6 19 V6 M9.5 19 V4 M13 19 V8 M16.5 19 V5.5" /> },
+  { key: "graph", long: "Map of people & ideas", short: "Map", icon: <TabGlyph d="M4 15 L9 6 L15 12 L20 5 M4 15 L15 12" dots={[[4, 15], [9, 6], [15, 12], [20, 5]]} /> },
+  { key: "3d", long: "3D view", short: "3D", icon: <TabGlyph d="M12 3 L20 7.5 L20 16.5 L12 21 L4 16.5 L4 7.5 Z M4 7.5 L12 12 L20 7.5 M12 12 L12 21" /> },
+  { key: "shelf", long: "Books & chapters", short: "Chapters", icon: <TabGlyph d="M4 20 H20 M6 19 V6 M9.5 19 V4 M13 19 V8 M16.5 19 V5.5" /> },
   { key: "chains", long: "Karma Chains", short: "Chains", icon: <TabGlyph d="M3 12 H7 M10 12 H14 M17 12 H21 M7 9.5 L10 12 L7 14.5 M14 9.5 L17 12 L14 14.5" dots={[[3, 12], [21, 12]]} /> },
 ];
 /** the Karma Chains tab exists only where the compiled pack has chains (the two epics) */
@@ -51,21 +51,21 @@ export default function PackView({ route }: { route: ExploreRoute }) {
   const metrics = head.data?.[1];
   const setTab = (t: PackTab) => navigate({ ...route, tab: t === "graph" ? undefined : t }, { replace: true });
   const tabs = TABS.filter((t) => t.key !== "chains" || hasChains(pack));
-  const openChains = () => {
-    setTab("chains");
+  const openTab = (t: PackTab) => {
+    setTab(t);
     requestAnimationFrame(() => ws.current?.scrollIntoView({ block: "start", behavior: prefersReducedMotion() ? "auto" : "smooth" }));
   };
 
   return (
     <div className="ex ex-packpage">
-      {pack ? <PackHeader pack={pack} metrics={metrics} onChains={openChains} /> : (
+      {pack ? <PackHeader pack={pack} metrics={metrics} onTab={openTab} /> : (
         <div className="page ex"><div className="skeleton" style={{ height: 18, width: 260, marginBottom: 40 }} /><Loading h={300} /></div>
       )}
 
       <section className="ex-workspace" ref={ws} aria-label="Interactive study workspace">
         <div className="ex-tabs">
           <div className="ex-tabs-inner">
-            <span className="eyebrow ex-tabs-eyebrow">Study workspace</span>
+            <span className="eyebrow ex-tabs-eyebrow">Explore this text</span>
             <div className="ex-tablist" role="tablist" aria-label="Workspace views">
               {tabs.map((t) => (
                 <button key={t.key} role="tab" id={`ex-tab-${t.key}`} aria-selected={tab === t.key} aria-controls="ex-tabpanel"
@@ -100,10 +100,10 @@ export default function PackView({ route }: { route: ExploreRoute }) {
 }
 
 function tabNote(tab: PackTab, pack: PackIndexEntry, nTexts: number): string {
-  if (tab === "graph") return `Every entity · layout computed once at compile time`;
+  if (tab === "graph") return "Every person, place and idea in this text · click a dot to see its verses";
   if (tab === "3d") return `${pack.title.en ?? pack.slug} among ${nTexts ? `the ${spell(nTexts)}` : "all the"} Sacred Texts`;
   if (tab === "chains") return `${fmt(pack.counts.karma_chains)} chains of curses, boons, vows and conflicts · every link cites a verse`;
-  return "Books by extent · named sections · communities";
+  return "Every book and chapter, and who appears in each";
 }
 
 /** The Karma Chains tab: the lens (lazy) with ?chain= mirrored into the URL. A selection carried over from the graph
@@ -143,13 +143,18 @@ function TabGlyph({ d, dots }: { d: string; dots?: [number, number][] }) {
 }
 
 // ---------------------------------------------------------------- header
-function PackHeader({ pack, metrics, onChains }: { pack: PackIndexEntry; metrics?: Metrics; onChains: () => void }) {
+function PackHeader({ pack, metrics, onTab }: { pack: PackIndexEntry; metrics?: Metrics; onTab: (t: PackTab) => void }) {
   const layers = metrics ? Object.entries(metrics.by_layer).sort((a, b) => b[1] - a[1]) : [];
   const spine = pack.counts.spine_verses ?? metrics?.spine_verses;
   const cited = pack.counts.cited_verses ?? metrics?.cited_verses;
+  // "Start reading" opens the first chapter of the first book in the Reader
+  const books = useLoad(`books|${pack.slug}`, () => loadBooks(pack.slug).catch(() => null)).data ?? null;
+  const first = books?.books[0];
+  const firstUnit = first?.units[0]?.[0];
+  const start = first && firstUnit ? unitRoute(pack.slug, books, first.corpus ?? books.corpus ?? "", firstUnit) : null;
   return (
     <PlateBand slug={pack.slug} title={pack.title}>
-      <ExBar crumbs={[{ label: "Canon", to: { view: "explore" } }, { label: pack.title.en ?? pack.slug }]} level="Pack" />
+      <ExBar crumbs={[{ label: "All texts", to: { view: "explore" } }, { label: pack.title.en ?? pack.slug }]} level="Pack" />
       <div className="ex-packhead">
         <Reveal className="eyebrow ex-packhead-eyebrow"><span className="dot" style={{ background: "var(--pk)" }} /> {traditionLabel(pack.tradition)}</Reveal>
         <Reveal delay={1}><h1 className="display-1 ex-packhead-h">{pack.title.en}</h1></Reveal>
@@ -159,26 +164,31 @@ function PackHeader({ pack, metrics, onChains }: { pack: PackIndexEntry; metrics
         </Reveal>
         <DrawRule ornament className="ex-packhead-rule" width={100} />
         <Reveal delay={3}><p className="lede ex-packhead-thesis">{pack.thesis}</p></Reveal>
-        <Reveal delay={4} className="ex-packhead-corpora">
+        <Reveal delay={4} className="ex-packhead-cta">
+          {start ? <a className="btn solid" href={href(start)}>Start reading <span aria-hidden>→</span></a> : null}
+          <button type="button" className="btn gilt" onClick={() => onTab("shelf")}>Browse the chapters</button>
+          <button type="button" className="btn" onClick={() => onTab("graph")}>See the map</button>
+        </Reveal>
+        <Reveal delay={5} className="ex-packhead-corpora">
           {pack.corpora.map((c) => <span key={c.id}><span className="mono">{c.id}</span> {c.title}</span>)}
         </Reveal>
       </div>
 
       <dl className="ex-ledger ex-packledger">
-        <div><dt>Entities</dt><dd className="num"><CountUp n={pack.counts.entities} /></dd></div>
-        <div><dt title="Every verse-cited edge record in the pack">Cited edges</dt><dd className="num"><CountUp n={pack.counts.edges} /></dd></div>
+        <div><dt title="People, places, ideas and more, named in this text">People &amp; ideas</dt><dd className="num"><CountUp n={pack.counts.entities} /></dd></div>
+        <div><dt title="Every link in this text names the verse it comes from">Verse-cited links</dt><dd className="num"><CountUp n={pack.counts.edges} /></dd></div>
         {layers.map(([l, n]) => (
           <div key={l} className="ex-ledger-layer">
-            <dt><span className="ex-ledger-sw" style={{ borderTopColor: layerVar(l) }} aria-hidden />{layerLabel(l, pack.layers)}</dt>
+            <dt><span className="ex-ledger-sw" style={{ borderTopColor: layerVar(l) }} aria-hidden />{plainLayer(l, pack.layers)}</dt>
             <dd className="num"><CountUp n={n} /></dd>
           </div>
         ))}
-        {spine ? <div><dt title="Every verse the pack's corpora define">Spine verses</dt><dd className="num"><CountUp n={spine} /></dd></div> : null}
-        {cited ? <div><dt title="Distinct verses at least one edge stands on">Cited verses</dt><dd className="num"><CountUp n={cited} /></dd></div> : null}
+        {spine ? <div><dt title="Every verse in this text">Verses</dt><dd className="num"><CountUp n={spine} /></dd></div> : null}
+        {cited ? <div><dt title="Verses that at least one link points to">Verses cited</dt><dd className="num"><CountUp n={cited} /></dd></div> : null}
         {pack.counts.karma_chains ? (
-          <div><dt>Karma chains</dt><dd className="num">
+          <div><dt title="Curses, boons and vows traced from cause to consequence">Karma chains</dt><dd className="num">
             <a href={href({ view: "explore", slug: pack.slug, tab: "chains" })} className="gilt"
-              onClick={(e) => { e.preventDefault(); onChains(); }}>{fmt(pack.counts.karma_chains)} →</a>
+              onClick={(e) => { e.preventDefault(); onTab("chains"); }}>{fmt(pack.counts.karma_chains)} →</a>
           </dd></div>
         ) : null}
       </dl>

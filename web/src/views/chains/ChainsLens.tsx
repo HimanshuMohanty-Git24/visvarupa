@@ -87,14 +87,14 @@ export function ChainsTracer({ slug, chain, onChain, entity, variant, link }: Ch
       {embed ? (
         <header className="kc-lens-hd">
           <div className="kc-lens-id">
-            <span className="eyebrow">Karma Chain Tracer · {title}</span>
-            <span className="kc-lens-sub">Curses, boons, vows and dilemmas traced hop by hop – every hop cites a verse.</span>
+            <span className="eyebrow">Karma chains · cause and effect · {title}</span>
+            <span className="kc-lens-sub">Curses, boons, vows and dilemmas, traced step by step from cause to consequence. Every step names its verse.</span>
           </div>
           {stats ? (
             <dl className="kc-stats compact">
               <div><dt>chains</dt><dd className="num">{fmt(stats.chains)}</dd></div>
-              <div><dt>mechanics</dt><dd className="num">{fmt(stats.mech)}</dd></div>
-              <div><dt>explicit hops</dt><dd className="num">{pct(stats.ratio)}</dd></div>
+              <div><dt>curses, boons &amp; vows</dt><dd className="num">{fmt(stats.mech)}</dd></div>
+              <div><dt>stated in the text</dt><dd className="num">{pct(stats.ratio)}</dd></div>
             </dl>
           ) : null}
           <a className="btn kc-lens-full" href={href({ view: "chains", slug, chain: selected?.id })}>Full page <span aria-hidden>↗</span></a>
@@ -119,7 +119,7 @@ export function ChainsTracer({ slug, chain, onChain, entity, variant, link }: Ch
               <section className="kc-section compact" aria-label="Featured chains">
                 <div className="kc-feat-hd">
                   <span className="eyebrow">Featured</span>
-                  <span className="small muted kc-hint">Chosen for length and mechanics · <span className="kbd">←</span> <span className="kbd">→</span> step through a chain</span>
+                  <span className="small muted kc-hint">The longest and richest chains · <span className="kbd">←</span> <span className="kbd">→</span> step through a chain</span>
                 </div>
                 <div className="kc-featured compact">
                   {featured.map((c) => (
@@ -131,7 +131,7 @@ export function ChainsTracer({ slug, chain, onChain, entity, variant, link }: Ch
             ) : (
               <section className="kc-section">
                 <SectionHead eyebrow="Featured" title={`${THREADS[featured.length] ?? "Threads"} of consequence`}>
-                  <span className="small muted kc-hint">Chosen for length and mechanics · <span className="kbd">←</span> <span className="kbd">→</span> step through a chain</span>
+                  <span className="small muted kc-hint">The longest and richest chains · <span className="kbd">←</span> <span className="kbd">→</span> step through a chain</span>
                 </SectionHead>
                 <div className="kc-featured">
                   {featured.map((c) => (

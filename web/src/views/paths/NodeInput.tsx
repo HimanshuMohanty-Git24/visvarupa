@@ -2,6 +2,7 @@
 // too), backed by the same search the MCP server's search_canon runs. ↑ ↓ choose · Enter picks · Esc closes.
 import { useEffect, useId, useMemo, useRef, useState, type KeyboardEvent } from "react";
 import type { Canon, SearchHit } from "../../lib/canon";
+import { kindNoun } from "../../lib/format";
 import { cap } from "./bridge";
 
 export interface Chosen { id: string; label: string }
@@ -71,7 +72,7 @@ export function NodeInput({ canon, value, onChoose, placeholder, label, autoFocu
                 <span className="sp-opt-dot" style={{ background: h.type === "hub" ? "var(--gilt-2)" : slug ? `var(--pk-${slug})` : "var(--text-3)" }} aria-hidden />
                 <span className="sp-opt-l">{cap(h.label)}</span>
                 <span className="sp-opt-m">
-                  {h.type === "hub" ? `cross-text hub · ${(h.texts ?? []).length} texts` : `${h.kind ?? "entity"} · ${h.text ?? ""}`}
+                  {h.type === "hub" ? `shared across ${(h.texts ?? []).length} texts` : `${kindNoun(h.kind ?? "concept")} · ${h.text ?? ""}`}
                 </span>
               </li>
             );

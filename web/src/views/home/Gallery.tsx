@@ -9,7 +9,7 @@ import { href } from "../../lib/router";
 import type { PackIndexEntry, SiteIndex } from "../../lib/types";
 import { spellCap } from "./words";
 
-/** id="sacred-texts" is the hero's "Explore the N Sacred Texts" scroll target */
+/** id="sacred-texts": an in-page anchor for the library */
 export default function Gallery({ idx }: { idx: SiteIndex | null }) {
   const packs = idx ? orderPacks(idx.packs) : [];
   return (
@@ -20,8 +20,8 @@ export default function Gallery({ idx }: { idx: SiteIndex | null }) {
           {idx ? `The ${spellCap(idx.packs.length)} Sacred Texts` : "The Sacred Texts"}
         </Reveal>
         <Reveal as="p" className="lede" delay={2}>
-          Each Sacred Text is its own self-contained graph, read in its own order and cited verse by verse. Open one to walk
-          its books, read its verses and trace who acts, speaks and teaches where.
+          Open any text to read it chapter by chapter, see who speaks and acts where, and follow its people and ideas through a
+          map where every link names its verse.
         </Reveal>
       </header>
       <ul className="sg-grid">
@@ -35,10 +35,10 @@ export default function Gallery({ idx }: { idx: SiteIndex | null }) {
 
 function Plate({ p, i }: { p: PackIndexEntry; i: number }) {
   const c = p.counts;
-  const figs: [number | undefined, string][] = [[c.spine_verses, "verses"], [c.entities, "entities"], [c.edges, "connections"]];
+  const figs: [number | undefined, string][] = [[c.spine_verses, "verses"], [c.entities, "people & ideas"], [c.edges, "links"]];
   return (
     <Reveal as="li" className="sg-item" delay={1 + (i % 3)} style={{ "--pk": packColor(p.slug) } as CSSProperties}>
-      <a className="sg-card" href={href({ view: "explore", slug: p.slug })} aria-label={`${p.title.en}: open in the Explorer`}>
+      <a className="sg-card" href={href({ view: "explore", slug: p.slug })} aria-label={`Read and explore the ${p.title.en}`}>
         <span className="sg-art" aria-hidden>
           <PackArt p={p} sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 560px" />
         </span>
@@ -53,7 +53,7 @@ function Plate({ p, i }: { p: PackIndexEntry; i: number }) {
               <span key={l} className="sg-count"><b className="num">{fmt(n)}</b> {l}</span>
             ))}
           </span>
-          <span className="sg-go">Explore <span aria-hidden>→</span></span>
+          <span className="sg-go">Read &amp; explore <span aria-hidden>→</span></span>
         </span>
       </a>
     </Reveal>

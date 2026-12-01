@@ -7,7 +7,7 @@ import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { FIGURES, Medallion, type FigureName } from "../../components/Asset";
 import { LocusBadge } from "../../components/Bits";
 import { entityTable, loadIndex, readRoute } from "../../lib/data";
-import { humanPred, packColor } from "../../lib/format";
+import { packColor, plainPred } from "../../lib/format";
 import { Reveal, useInView } from "../../lib/motion";
 import { href } from "../../lib/router";
 import type { PackIndexEntry } from "../../lib/types";
@@ -57,12 +57,11 @@ export default function Voices() {
   return (
     <section className="vc" ref={ref} aria-labelledby="vc-title">
       <header className="hm-head">
-        <Reveal className="eyebrow">{spellCap(FIGURES.length)} figures · every line verbatim from the data</Reveal>
-        <Reveal as="h2" id="vc-title" className="display-2" delay={1}>Voices of the Canon</Reveal>
+        <Reveal className="eyebrow">{spellCap(FIGURES.length)} figures · every line quoted word for word</Reveal>
+        <Reveal as="h2" id="vc-title" className="display-2" delay={1}>Voices of the Sacred Texts</Reveal>
         <Reveal as="p" className="lede" delay={2}>
-          Seers, heroes and teachers the Sacred Texts keep returning to. Each line is printed exactly as the graph holds it:
-          a verse the figure speaks, or the Sanskrit words one of their cited connections stands on, with its verse address.
-          Each portrait opens that figure’s page.
+          Seers, heroes and teachers the Sacred Texts keep returning to. Each line is quoted exactly: a verse the figure speaks, or
+          the Sanskrit words that one of their links rests on, with its reference. Tap a portrait to open that figure’s page.
         </Reveal>
       </header>
 
@@ -92,7 +91,7 @@ export default function Voices() {
                       {v.kind === "spoken" ? (
                         <>Spoken by {v.speaker}{packOf(v.slug) ? <> · {shortTitle(packOf(v.slug)!)}</> : null}</>
                       ) : v.edge ? (
-                        <>Cited for <span className="vc-q-edge">{v.edge.sLabel} <i>{humanPred(v.edge.p)}</i> {v.edge.tLabel}</span></>
+                        <>Quoted for <span className="vc-q-edge">{v.edge.sLabel} <i>{plainPred(v.edge.p)}</i> {v.edge.tLabel}</span></>
                       ) : null}
                     </figcaption>
                   </figure>

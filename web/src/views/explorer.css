@@ -88,7 +88,7 @@
 .ex-plate-ledger div:first-child { border-left: 0; }
 .ex-plate-ledger dt { font: 500 9.5px/1.2 var(--f-sans); letter-spacing: .14em; text-transform: uppercase; color: var(--text-3); }
 .ex-plate-ledger dd { margin: 6px 0 0; font-size: 21px; color: var(--text); white-space: nowrap; }
-.ex-plate-foot { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; color: var(--text-3); }
+.ex-plate-foot { display: flex; justify-content: flex-end; align-items: center; gap: 10px; flex-wrap: wrap; color: var(--text-3); }
 .ex-plate-foot .mono { font-size: 11px; }
 .ex-plate-open { font: 500 12px/1 var(--f-sans); color: var(--gilt); }
 .ex-plate-open span { display: inline-block; transition: transform .3s var(--ease-out); }
@@ -119,6 +119,8 @@
 .ex-packhead-sub .iast { font-size: 17px; color: var(--text-3); }
 .ex-packhead-rule { max-width: 340px; margin: 2px 0; }
 .ex-packhead-thesis { font-size: 18.5px; max-width: 52ch; }
+.ex-packhead-cta { display: flex; flex-wrap: wrap; gap: 8px; margin: 2px 0 4px; }
+.ex-packhead-cta .btn { height: 40px; padding: 0 16px; font-size: 13px; }
 .ex-packhead-corpora { display: flex; flex-wrap: wrap; gap: 6px 20px; font-size: 12px; color: var(--text-3); }
 .ex-packhead-corpora .mono { color: var(--gilt); margin-right: 4px; }
 
@@ -307,6 +309,27 @@ svg line.dash { stroke: var(--review); stroke-dasharray: 3 3; stroke-width: 1.6;
   font: 500 12px/1.2 var(--f-sans); color: var(--hud-text-2); pointer-events: none;
 }
 .ex-hud-count .num { font-size: 17px; color: var(--hud-text); }
+
+/* "From your question": the entities a Scholar answer sent to this map */
+.ex-hud-asked {
+  position: absolute; z-index: 6; left: 14px; bottom: 62px; display: flex; flex-direction: column; gap: 8px; width: min(440px, calc(100% - 90px));
+  padding: 10px 12px; border: 1px solid color-mix(in srgb, var(--hud-gilt) 45%, transparent); border-radius: 3px;
+  background: rgba(12, 10, 8, .86); backdrop-filter: blur(10px); box-shadow: 0 14px 34px -16px rgba(0, 0, 0, .9);
+  font: 500 12px/1.3 var(--f-sans); color: var(--hud-text-2);
+}
+.ex-asked-hd { display: inline-flex; align-items: center; gap: 8px; color: var(--hud-gilt); }
+.ex-asked-dot { width: 9px; height: 9px; border-radius: 50%; box-shadow: 0 0 0 2px var(--hud-gilt); }
+.ex-asked-list { display: flex; flex-wrap: wrap; gap: 5px; align-items: center; }
+.ex-asked-ent {
+  height: 26px; padding: 0 9px; border: 1px solid var(--hud-line); border-radius: 13px; background: transparent; cursor: pointer;
+  font: 500 12.5px/1 var(--f-serif); color: var(--hud-text);
+}
+.ex-asked-ent:hover, .ex-asked-ent.on { border-color: var(--hud-gilt); color: var(--hud-gilt); background: var(--hud-on); }
+.ex-asked-more { color: var(--hud-text-3); }
+.ex-asked-acts { display: flex; gap: 6px; }
+.ex-asked-acts .btn { height: 28px; padding: 0 10px; font-size: 12px; color: var(--hud-text); border-color: var(--hud-line); background: transparent; }
+.ex-asked-acts .btn:hover { border-color: var(--hud-gilt); color: var(--hud-gilt); }
+.studio.ex-studio.is-full .ex-hud-asked { bottom: calc(62px + var(--sab)); }
 .ex-hud-hover { display: inline-flex; align-items: center; gap: 7px; min-width: 0; padding-left: 16px; border-left: 1px solid var(--hud-line); color: var(--hud-text); font: 500 13px/1.2 var(--f-serif); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .ex-hud-hover i { font: italic 400 11.5px/1 var(--f-sans); color: var(--hud-text-3); }
 .ex-hud-empty { margin: 4px 6px; font: italic 13px/1.4 var(--f-serif); color: var(--hud-text-3); }
@@ -660,6 +683,19 @@ button.ex-card-main:hover .ex-card-label { color: var(--gilt-2); }
 .ex-licence-after { margin-top: 44px; }
 .ex-focus-xt { max-width: 860px; margin: 0 0 22px; }
 .ex-focus-xt:empty { display: none; }
+/* "In brief": who or what this is, in plain words, before any graph */
+.ex-brief {
+  display: flex; flex-direction: column; gap: 12px; max-width: 860px; margin: 0 0 22px; padding: 18px 20px;
+  border: 1px solid var(--gilt-line); border-radius: var(--r); background: color-mix(in srgb, var(--gilt) 5%, var(--surface));
+}
+.ex-brief > .eyebrow { color: var(--gilt); }
+.ex-brief-lede { margin: 0; font: 400 17px/1.6 var(--f-serif); color: var(--text); }
+.ex-brief-lede b { font-weight: 600; }
+.ex-brief-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 12px; }
+.ex-brief-k { font: 500 12.5px/1.4 var(--f-sans); color: var(--text-3); }
+.ex-brief-v { display: flex; flex-wrap: wrap; gap: 6px; }
+.ex-brief-how { margin: 0; padding-top: 10px; border-top: 1px solid var(--line); font: 400 13.5px/1.55 var(--f-serif); color: var(--text-3); }
+.ex-brief-how b { color: var(--text-2); font-weight: 600; }
 /* the same sarga in the pack's other edition (vulgate ⇄ Baroda CE) */
 .ex-alsoin {
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 22px;
@@ -741,12 +777,23 @@ button.ex-card-main:hover .ex-card-label { color: var(--gilt-2); }
 .ex-layers-seg button[aria-pressed="true"] .ex-layers-tick { background: var(--gilt); border-color: var(--gilt); }
 .ex-links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; }
 .ex-links-g { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px; min-width: 0; }
-.ex-links-p, .ex-pars-p { font: 500 10px/1.2 var(--f-sans); letter-spacing: .14em; text-transform: uppercase; color: var(--text-3); }
-.ex-pars-p { color: var(--gilt); }
+/* link labels read as quiet words ("defines concept", "spoke"), so the verse stays the loudest thing on the page */
+.ex-links-p { font: italic 400 13px/1.2 var(--f-serif); color: var(--text-3); }
+.ex-pars-p { font: 500 12.5px/1.35 var(--f-sans); color: var(--gilt); }
 .ex-chipwrap { display: inline-flex; max-width: 100%; }
 .ex-chipwrap.rv .chip { border-style: dashed; border-color: var(--review); }
 .ex-chipwrap.hl .chip { border-color: var(--gilt); background: var(--gilt-soft); }
-.ex-vpars { display: flex; flex-wrap: wrap; gap: 8px 16px; }
+.ex-vpars { display: flex; flex-wrap: wrap; gap: 6px 10px; }
+/* "∥ Same verse in the Mahābhārata 6.24.1" */
+.ex-vpar {
+  display: inline-flex; align-items: baseline; gap: 5px; padding: 3px 10px; border: 1px solid var(--gilt-line); border-radius: 999px;
+  background: transparent; cursor: pointer; font: 400 12.5px/1.35 var(--f-sans); color: var(--text-2); transition: background-color .15s, color .15s;
+}
+.ex-vpar b { font-weight: 600; color: var(--text); }
+.ex-vpar .mono { font-size: 11px; color: var(--gilt); }
+.ex-vpar:hover, .ex-vpar:focus-visible { background: var(--gilt-soft); color: var(--text); }
+.ex-linked-lede { margin: 10px 0 2px; font: 400 13.5px/1.5 var(--f-serif); color: var(--text-3); }
+.ex-layers-seg .ex-layers-links { margin-left: 6px; border-left: 1px solid var(--line-2); border-radius: 0 999px 999px 0; }
 
 .ex-linked { margin-top: 28px; }
 .ex-linked-hd { padding-bottom: 10px; border-bottom: 1px solid var(--line-2); }
@@ -915,6 +962,8 @@ button.ex-card-main:hover .ex-card-label { color: var(--gilt-2); }
   .ex-filters-btn, .ex-hud-fit { display: inline-flex; }
   .ex-filters-btn { gap: 7px; padding: 0 11px; }
   .ex-hud-zoom, .ex-hud-count, .ex-hud-hover { display: none; }
+  .ex-hud-asked { top: 62px; bottom: auto; left: 10px; right: 10px; width: auto; padding: 8px 10px; gap: 6px; }
+  .studio.ex-studio.is-full .ex-hud-asked { top: calc(62px + var(--sat)); bottom: auto; }
   .ex-viewseg { display: inline-flex; }
   .ex-list { display: flex; }
   .studio.ex-studio.is-full .ex-hud-search { top: calc(10px + var(--sat)); }
@@ -1017,6 +1066,11 @@ button.ex-card-main:hover .ex-card-label { color: var(--gilt-2); }
   .ex-sacred .ex-en, .ex-en, .ex-prose { font-size: 16.5px; }
   .ex-layers { justify-content: flex-start; }
   .ex-layers-seg button { height: 44px; padding: 0 15px 0 13px; font-size: 13px; }
+  /* four choices on a phone: tighter pills, and the row scrolls sideways rather than running off the screen */
+  .ex-layers { min-width: 0; max-width: 100%; }
+  .ex-layers-seg { max-width: 100%; overflow-x: auto; scrollbar-width: none; }
+  .ex-layers-seg::-webkit-scrollbar { display: none; }
+  .ex-layers-seg button { flex: none; padding: 0 11px 0 10px; gap: 6px; }
   .ex-pager .btn, .ex-vfocus-nav .btn.icon, .ex-alsoin-go .btn { min-height: 44px; }
   .ex-vfocus-nav .btn.icon { width: 44px; }
   .ex-jump-pill { height: 40px; }

@@ -8,7 +8,7 @@ import { Icon } from "../components/Asset";
 import { Loading, Pill, SectionHead } from "../components/Bits";
 import { MCP_URL } from "../lib/mcp";
 import { loadCoverage, loadHubs, loadIndex } from "../lib/data";
-import { fmt, layerLabel, layerVar, PACK_ORDER, packColor } from "../lib/format";
+import { fmt, layerVar, PACK_ORDER, packColor, plainLayer } from "../lib/format";
 import { Reveal } from "../lib/motion";
 import { href } from "../lib/router";
 import { useUI } from "../lib/store";
@@ -70,15 +70,14 @@ export default function Renaissance() {
       <EditorialBanner
         art="banner-renaissance" className="rn-banner"
         alt="Copperplate engraving: bound palm-leaf manuscripts and a stylus, their lines unwinding into a luminous constellation graph."
-        eyebrow="Live coverage · contribute"
+        eyebrow="Contribute · open source"
         title={<>Open <i>Renaissance</i></>}
       >
-        <p className="rn-banner-sub">The canon, graphed in the open: every edge a pull request, every hop a verse.</p>
-        <div className="row rn-banner-cta">
-          <button className="btn gilt" onClick={() => openStudio("add")}>Add a new scripture</button>
-          <button className="btn" onClick={() => openStudio("deepen")}>Deepen an epic chapter</button>
-        </div>
+        <p className="rn-banner-sub">Viśvarūpa is built in the open, and anyone can help it grow. Pick the way that suits you below:
+          the first two need no coding at all.</p>
       </EditorialBanner>
+
+      <WaysToHelp idx={idx} onAdd={() => openStudio("add")} onDeepen={() => openStudio("deepen")} />
 
       <ThreeLayers idx={idx} cov={cov} onAdd={() => openStudio("add")} onDeepen={() => openStudio("deepen")} />
 
@@ -89,8 +88,10 @@ export default function Renaissance() {
       <section className="rn-section rn-studio" id="rn-studio" aria-labelledby="rn-studio-h">
         <header className="rn-studio-hd">
           <div className="stack" style={{ gap: 8 }}>
-            <span className="eyebrow">Contributor studio · open source, PR-first</span>
+            <span className="eyebrow">For contributors with a coding assistant · open source</span>
             <h2 className="display-2" id="rn-studio-h">Add to the canon</h2>
+            <p className="rn-studio-lede">Three steps: copy the project once, choose a scripture, then paste one prompt into Claude Code,
+              Cursor, Codex or OpenCode. The assistant does the work and checks it; you review it and open a pull request.</p>
           </div>
           <StudioTabs tab={tab} setTab={setTab} />
         </header>
@@ -112,10 +113,10 @@ export default function Renaissance() {
       </section>
 
       <Reveal as="section" className="rn-section">
-        <SectionHead eyebrow="Sacred Text packs" title={cov ? `${countWord(cov.packs.length)} Sacred Texts, one graph` : "Sacred Texts, one graph"}>
+        <SectionHead eyebrow="Every text, in numbers" title={cov ? `${countWord(cov.packs.length)} Sacred Texts, one graph` : "Sacred Texts, one graph"}>
           {idx ? (
             <span className="small muted">
-              Bridge layer · {fmt(idx.bridges.hubs)} shared hubs · {fmt(idx.bridges.hub_links)} hub links · {fmt(idx.bridges.textual_links)} textual links
+              Shared across texts · {fmt(idx.bridges.hubs)} ideas &amp; figures · {fmt(idx.bridges.hub_links)} threads to them · {fmt(idx.bridges.textual_links)} verses shared between texts
             </span>
           ) : null}
         </SectionHead>
@@ -125,8 +126,51 @@ export default function Renaissance() {
   );
 }
 
+// ── three ways to help, for three kinds of visitor (two need no code) ───────────────────────────────────────────
+function WaysToHelp({ idx, onAdd, onDeepen }: { idx: SiteIndex | null; onAdd: () => void; onDeepen: () => void }) {
+  const { setMcpOpen } = useUI();
+  const repo = (idx?.repo ?? "").replace(/\/$/, "");
+  return (
+    <section className="rn-ways" aria-labelledby="rn-ways-h">
+      <h2 className="eyebrow" id="rn-ways-h">Three ways to help</h2>
+      <ol className="rn-ways-grid">
+        <li className="rn-way">
+          <span className="rn-way-tag">No coding · a few minutes</span>
+          <h3 className="rn-way-t">Use it inside your AI assistant</h3>
+          <p>Connect Viśvarūpa to Claude, Cursor, Codex or another AI app, so its answers about these texts quote the real verses
+            instead of guessing. It is free and needs no key.</p>
+          <div className="rn-way-cta"><button type="button" className="btn gilt" onClick={() => setMcpOpen(true)}>Add to your AI</button></div>
+        </li>
+        <li className="rn-way">
+          <span className="rn-way-tag">No coding · needs a GitHub account</span>
+          <h3 className="rn-way-t">Suggest a text, or report a mistake</h3>
+          <p>Tell us which scripture you would like added next, or point out a link or verse that looks wrong. Every report is read,
+            and fixes are made in the open.</p>
+          <div className="rn-way-cta">
+            {repo ? <a className="btn gilt" href={`${repo}/issues/new`} target="_blank" rel="noopener noreferrer">Write a suggestion ↗</a>
+              : <span className="small muted">Suggestions open once the repository link is published.</span>}
+          </div>
+        </li>
+        <li className="rn-way">
+          <span className="rn-way-tag">Needs a coding assistant</span>
+          <h3 className="rn-way-t">Add a scripture, or read a chapter in depth</h3>
+          <p>With Claude Code, Cursor, Codex or OpenCode you can add a whole new text, or trace the causes and consequences in an
+            epic chapter. We hand you the exact prompt to paste, and the project checks every result.</p>
+          <div className="rn-way-cta">
+            <button type="button" className="btn gilt" onClick={onAdd}>Add a scripture</button>
+            <button type="button" className="btn" onClick={onDeepen}>Deepen a chapter</button>
+          </div>
+        </li>
+      </ol>
+    </section>
+  );
+}
+
 // ── the remote MCP server: Viśvarūpa as a citation backend for any AI (opens the "Connect" modal) ─────────────────
-const MCP_TOOLS = ["search_canon", "get_verse", "get_entity_network", "compare_concept", "trace_karma_chain", "find_sutra_path"];
+const MCP_TOOLS: [string, string][] = [
+  ["search_canon", "Search every text"], ["get_verse", "Read a verse"], ["get_entity_network", "See who and what a figure is linked to"],
+  ["compare_concept", "Compare an idea across texts"], ["trace_karma_chain", "Follow cause and effect"], ["find_sutra_path", "Connect any two names"],
+];
 function McpCard({ idx }: { idx: SiteIndex | null }) {
   const { setMcpOpen } = useUI();
   const [copied, setCopied] = useState(false);
@@ -140,24 +184,27 @@ function McpCard({ idx }: { idx: SiteIndex | null }) {
   return (
     <section className="rn-mcp obsidian" aria-labelledby="rn-mcp-h">
       <div className="rn-mcp-copy">
-        <span className="eyebrow">Remote MCP server · no key · no install</span>
-        <h2 className="display-2" id="rn-mcp-h">Let any AI cite the canon</h2>
+        <span className="eyebrow">For AI assistants · free · no key needed</span>
+        <h2 className="display-2" id="rn-mcp-h">Let your AI quote the real verses</h2>
         <p>
-          Plug Viśvarūpa into Claude Code, Claude Desktop, Cursor, Codex, OpenCode or Windsurf. Six grounded tools search {texts} Sacred
-          Texts, read verses, compare concepts, trace karma chains and find the verse-cited thread between any two figures, and every
-          answer carries the exact verse locus and link.
+          Connect Viśvarūpa to Claude Desktop, Claude Code, Cursor, Codex, OpenCode or Windsurf through MCP, the standard way to give an
+          AI assistant new tools. It can then search {texts} Sacred Texts, read verses, compare ideas, follow cause and effect and connect
+          any two figures, and every answer links to the exact verse it comes from.
         </p>
         <div className="rn-mcp-cmd">
           <code className="mono">{cmd}</code>
           <button type="button" className={`btn${copied ? " gilt" : ""}`} onClick={async () => setCopied(await copyText(cmd))}>{copied ? "Copied ✓" : "Copy"}</button>
         </div>
         <div className="row rn-mcp-cta">
-          <button type="button" className="btn solid" onClick={() => setMcpOpen(true)}>Connect your AI · test a live call</button>
+          <button type="button" className="btn solid" onClick={() => setMcpOpen(true)}>Step-by-step setup · test it live</button>
           <a className="btn" href="/llms.txt" target="_blank" rel="noopener">llms.txt ↗</a>
         </div>
       </div>
-      <ol className="rn-mcp-tools" aria-label="The six tools">
-        {MCP_TOOLS.map((t, i) => <li key={t}><span className="rn-mcp-n">{String(i + 1).padStart(2, "0")}</span><span className="mono">{t}</span></li>)}
+      <ol className="rn-mcp-tools" aria-label={`What your AI can do: ${MCP_TOOLS.length} tools`}>
+        {MCP_TOOLS.map(([t, what], i) => (
+          <li key={t}><span className="rn-mcp-n">{String(i + 1).padStart(2, "0")}</span>
+            <span className="rn-mcp-what">{what}<span className="mono">{t}</span></span></li>
+        ))}
       </ol>
     </section>
   );
@@ -182,33 +229,33 @@ function ThreeLayers({ idx, cov, onAdd, onDeepen }: { idx: SiteIndex | null; cov
   const coverage = arcs.map(({ e, books, lit }) => (allLit ? `${books.length} ${e.unit.toLowerCase()}s` : `${lit} of ${books.length} ${e.unit.toLowerCase()}s`));
   return (
     <section className="rn-layers" aria-labelledby="rn-layers-h">
-      <div className="eyebrow" id="rn-layers-h">The three layers of Viśvarūpa</div>
+      <div className="eyebrow" id="rn-layers-h">How far the project has come</div>
       <div className="rn-layer-grid">
         <article className="rn-layer done">
-          <header><span className="rn-layer-n">1</span><span className="rn-layer-t">Canonical verse spine</span></header>
+          <header><span className="rn-layer-n">1</span><span className="rn-layer-t">Every verse has an address</span></header>
           <div className="rn-layer-state"><span className="rn-ok" aria-hidden>✓</span> Complete</div>
           <p className="rn-layer-big"><span className="num">{fmt(sum("spine_verses"))}</span> verses indexed</p>
-          <p className="rn-layer-sub">Every verse of {countWord(texts).toLowerCase()} Sacred Texts has a citable address, from the Ṛgveda to the
-            Uttarakāṇḍa. Every edge on this site stands on one of them.</p>
+          <p className="rn-layer-sub">Every verse of {countWord(texts).toLowerCase()} Sacred Texts, from the Ṛgveda to the Uttarakāṇḍa, has a
+            reference you can cite, like a page number. Every link on this site points to one of them.</p>
         </article>
         <article className="rn-layer done">
-          <header><span className="rn-layer-n">2</span><span className="rn-layer-t">Entities, mentions &amp; cross-text atlas</span></header>
+          <header><span className="rn-layer-n">2</span><span className="rn-layer-t">People, places &amp; ideas, linked across texts</span></header>
           <div className="rn-layer-state"><span className="rn-ok" aria-hidden>✓</span> Complete</div>
-          <p className="rn-layer-big"><span className="num">{fmt(sum("entities"))}</span> entities · <span className="num">{fmt(sum("edges"))}</span> cited connections</p>
+          <p className="rn-layer-big"><span className="num">{fmt(sum("entities"))}</span> people, places &amp; ideas · <span className="num">{fmt(sum("edges"))}</span> verse-cited links</p>
           <p className="rn-layer-sub">
-            {fmt(idx.bridges.hubs_multi_pack)} hubs shared across texts and {fmt(idx.bridges.textual_links)} verse-to-verse links,
-            built deterministically from the Sanskrit (0 LLM tokens) over every verse of every text.
+            {fmt(idx.bridges.hubs_multi_pack)} ideas and figures shared between texts, and {fmt(idx.bridges.textual_links)} verses that echo
+            one another, found by code straight from the Sanskrit, with no AI guesswork.
           </p>
         </article>
         <article className="rn-layer frontier">
-          <header><span className="rn-layer-n">3</span><span className="rn-layer-t">Deep causal reading &amp; new texts</span></header>
+          <header><span className="rn-layer-n">3</span><span className="rn-layer-t">Cause &amp; effect, read in depth</span></header>
           <div className="rn-layer-state frontier">{allLit ? <><span className="rn-ok" aria-hidden>✓</span> Every book covered · open to deepen</> : "Open community frontier"}</div>
           <p className="rn-layer-big">
             <span className="num">{fmt(sum("karma_chains"))}</span> karma chains · {allLit ? "all " : ""}{coverage.join(" & ")} covered
           </p>
           <p className="rn-layer-sub">
-            {allLit ? "Signature arcs of every book mapped verse by verse" : "Signature arcs mapped verse by verse"} · {fmt(done)} of {fmt(batches)} chapters
-            deep-read. Claim any remaining chapter to deepen the graph.
+            Curses, boons and vows traced from cause to consequence, verse by verse{allLit ? ", in every book" : ""} · {fmt(done)} of {fmt(batches)} chapters
+            read in depth so far. Anyone with a coding assistant can take on another.
           </p>
           <div className="rn-arcs">
             {arcs.map(({ e, books, best, lit }) => (
@@ -338,12 +385,12 @@ function AddScripture({ idx }: { idx: SiteIndex | null }) {
     <div className="rn-add">
       <ol className="rn-steps">
         <li className="rn-step">
-          <div className="rn-step-hd"><span className="rn-step-n">1</span><span className="rn-step-t">Clone once</span>
-            <span className="rn-assure">No API keys required: it runs inside your own Claude Code, Cursor, Codex or OpenCode session.</span></div>
+          <div className="rn-step-hd"><span className="rn-step-n">1</span><span className="rn-step-t">Copy the project to your computer (once)</span>
+            <span className="rn-assure">No API keys or payments: the work runs inside your own Claude Code, Cursor, Codex or OpenCode session.</span></div>
           <CodeLine cmd={clone} />
         </li>
         <li className="rn-step">
-          <div className="rn-step-hd"><span className="rn-step-n">2</span><span className="rn-step-t">Pick a scripture and your coding agent</span></div>
+          <div className="rn-step-hd"><span className="rn-step-n">2</span><span className="rn-step-t">Choose a scripture and your coding assistant</span></div>
           <div className="rn-scrips" role="radiogroup" aria-label="Scripture">
             {open.map((s, i) => {
               const on = !custom.trim() && pick === i;
@@ -371,15 +418,15 @@ function AddScripture({ idx }: { idx: SiteIndex | null }) {
             <input type="text" value={custom} onChange={(e) => setCustom(e.target.value)} maxLength={80}
               placeholder="Rāmacaritamānasa, Lalitā Sahasranāma, Gītagovinda, Tukārām's Abhaṅgas…" />
           </label>
-          <div className="seg rn-tools" role="radiogroup" aria-label="Coding agent">
+          <div className="seg rn-tools" role="radiogroup" aria-label="Coding assistant">
             {TOOLS.map((x) => (
               <button key={x.key} role="radio" aria-checked={tool === x.key} className={tool === x.key ? "on" : ""} onClick={() => setTool(x.key)}>{x.label}</button>
             ))}
           </div>
         </li>
         <li className="rn-step">
-          <div className="rn-step-hd"><span className="rn-step-n">3</span><span className="rn-step-t">Paste one prompt, then watch it build and bridge</span>
-            <span className="small muted">Open with <span className="mono">{t.launch}</span> at the repository root</span></div>
+          <div className="rn-step-hd"><span className="rn-step-n">3</span><span className="rn-step-t">Paste one prompt, then watch it build the text and link it in</span>
+            <span className="small muted">Start it with <span className="mono">{t.launch}</span> inside the project folder</span></div>
           <div className="rn-prompt-box">
             <p className="rn-prompt-txt mono" ref={promptRef} aria-live="polite">{prompt}</p>
             <div className="row rn-prompt-act">
@@ -390,10 +437,10 @@ function AddScripture({ idx }: { idx: SiteIndex | null }) {
         </li>
       </ol>
       <ul className="rn-auto" aria-label="What Viśvarūpa automates for you">
-        <li><b>Authentic verse spine</b><span>built from the source's own numbering; every claim must cite a verse and quote it verbatim</span></li>
-        <li><b>Auto-bridging</b><span>{idx ? fmt(idx.bridges.hubs_multi_pack) : "…"} shared hubs (Dharma, Ātman, Śiva, Śakti, Prāṇa…) link the new text in</span></li>
-        <li><b>Instantly explorable</b><span>a new galaxy in the 3D Cosmos, a shelf and reader in the 2D Explorer</span></li>
-        <li><b>One-command validation</b><span><span className="mono">visvarupa validate</span> checks provenance, licences and budgets before your PR</span></li>
+        <li><b>Every verse numbered</b><span>from the source’s own numbering; every link must name a verse and quote it word for word</span></li>
+        <li><b>Linked in automatically</b><span>{idx ? fmt(idx.bridges.hubs_multi_pack) : "…"} ideas and figures the texts already share (Dharma, Ātman, Śiva, Śakti, Prāṇa…) tie the new text to the others</span></li>
+        <li><b>Ready to explore</b><span>its own cluster in the 3D Cosmos, plus chapters to read and a map of its people and ideas</span></li>
+        <li><b>Checked in one command</b><span><span className="mono">visvarupa validate</span> checks every citation, every licence and the size limits before you open a pull request</span></li>
       </ul>
     </div>
   );
@@ -409,7 +456,7 @@ function EpicPlate({ epic, ec, on, onClaim }: { epic: (typeof EPICS)[number]; ec
     <article className={`rn-epic plate${on ? " on" : ""}`}>
       <header className="rn-epic-hd">
         <div className="stack" style={{ gap: 6 }}>
-          <span className="eyebrow">{epic.unit}s · prompt {ec.prompt_version} · updated {fmtDate(ec.updated)}</span>
+          <span className="eyebrow">{epic.unit === "Parvan" ? "Books (parvans)" : "Books (kāṇḍas)"} · updated {fmtDate(ec.updated)}</span>
           <h3 className="display-3 row" style={{ gap: 10 }}>
             <span className="dot" style={{ background: packColor(epic.slug) }} />{epic.label}
             <span className="deva rn-sa" lang="sa">{epic.sa}</span>
@@ -422,22 +469,22 @@ function EpicPlate({ epic, ec, on, onClaim }: { epic: (typeof EPICS)[number]; ec
       </header>
       <div className="rn-totals">
         <div>
-          <span className="eyebrow">batches</span>
+          <span className="eyebrow">chapters read in depth</span>
           <span><span className="num rn-big">{fmt(t.done)}</span><span className="muted"> / {fmt(t.batches)}</span></span>
           <span className="small muted">{pctLabel(t.done, t.batches)} read</span>
         </div>
         <div>
-          <span className="eyebrow">causal edges</span>
+          <span className="eyebrow">cause &amp; effect links</span>
           <span className="num rn-big" style={{ color: "var(--causal)" }}>{fmt(t.causal_edges)}</span>
           <span className="small muted">causal-priority {fmt(causalD)} / {fmt(causalB)}</span>
         </div>
         <div>
-          <span className="eyebrow">review</span>
+          <span className="eyebrow">under review</span>
           <span className="num rn-big" style={{ color: "var(--review)" }}>{fmt(t.review_edges)}</span>
           <span className="small muted">dashed in the graph</span>
         </div>
         <div className="rn-mechs">
-          <span className="eyebrow">mechanics</span>
+          <span className="eyebrow">curses, boons &amp; vows</span>
           <span className="rn-mech-row">
             {MECH.map((m) => (
               <span key={m} className={`rn-mech${(t.mechanics[m] ?? 0) === 0 ? " zero" : ""}`} title={m}>
@@ -457,8 +504,8 @@ function EpicPlate({ epic, ec, on, onClaim }: { epic: (typeof EPICS)[number]; ec
               <th scope="col" className="rn-n">#</th>
               <th scope="col">{epic.unit}</th>
               <th scope="col" className="rn-barcol">Progress</th>
-              <th scope="col" className="rn-r rn-hide-xs">Causal edges</th>
-              <th scope="col" className="rn-r rn-hide-sm">Review</th>
+              <th scope="col" className="rn-r rn-hide-xs">Cause &amp; effect links</th>
+              <th scope="col" className="rn-r rn-hide-sm">Under review</th>
               <th scope="col" className="rn-r"><span className="sr-only">Prompt</span></th>
             </tr>
           </thead>
@@ -529,10 +576,10 @@ function PacksTable({ cov, idx }: { cov: GlobalCoverage; idx: SiteIndex | null }
           <tr>
             <th scope="col">Sacred Text</th>
             <th scope="col">Status</th>
-            <th scope="col" className="rn-r">Entities</th>
-            <th scope="col" className="rn-r">Edges</th>
-            <th scope="col" className="rn-layercol">Edges by layer</th>
-            <th scope="col" className="rn-r rn-hide-sm">Chains</th>
+            <th scope="col" className="rn-r">People &amp; ideas</th>
+            <th scope="col" className="rn-r">Verse-cited links</th>
+            <th scope="col" className="rn-layercol">Kinds of link</th>
+            <th scope="col" className="rn-r rn-hide-sm">Karma chains</th>
           </tr>
         </thead>
         <tbody>
@@ -542,7 +589,7 @@ function PacksTable({ cov, idx }: { cov: GlobalCoverage; idx: SiteIndex | null }
             // the index says what each layer is called in this pack (Vedas: Anukramaṇī; Gītā/Upaniṣads/Trika: Doctrinal)
             const keys = Object.keys(p.by_layer).filter((k) => p.by_layer[k] > 0)
               .sort((a, b) => layerRank(a) - layerRank(b) || a.localeCompare(b));
-            const layers = keys.map((k) => ({ key: k, label: layerLabel(k, entry?.layers), color: layerVar(k) }));
+            const layers = keys.map((k) => ({ key: k, label: plainLayer(k, entry?.layers), color: layerVar(k) }));
             const extracting = p.status === "extracting";
             return (
               <tr key={p.slug}>
@@ -631,10 +678,10 @@ function ClaimCard({ epic, setEpic, cov }: { epic: EpicSlug; setEpic: (e: EpicSl
     <article className="rn-claim plate bookplate">
       <header className="rn-claim-hd">
         <div className="stack" style={{ gap: 6, minWidth: 0 }}>
-          <span className="eyebrow">Contribute · no API keys, no paid batch jobs</span>
-          <h2 className="rn-claim-title">Claim a batch</h2>
+          <span className="eyebrow">For coding assistants · no API keys, nothing to pay</span>
+          <h2 className="rn-claim-title">Take a batch of chapters</h2>
         </div>
-        <div className="seg" role="group" aria-label="Epic">
+        <div className="seg" role="group" aria-label="Which epic">
           {EPICS.map((e) => (
             <button key={e.slug} className={epic === e.slug ? "on" : ""} aria-pressed={epic === e.slug} onClick={() => setEpic(e.slug)}>
               <span className="dot" style={{ background: packColor(e.slug), marginRight: 7 }} />{e.short}
@@ -646,12 +693,12 @@ function ClaimCard({ epic, setEpic, cov }: { epic: EpicSlug; setEpic: (e: EpicSl
         {ec ? (
           <>
             <b className="num">{fmt(open)}</b> {meta.short} batches open
-            {next ? <> · next causal-priority work in <b>{next.name}</b></> : null}
+            {next ? <> · start with <b>{next.name}</b>, where the most curses, boons and vows wait</> : null}
           </>
-        ) : <span className="muted">Reading the queue…</span>}
+        ) : <span className="muted">Checking what is left to read…</span>}
       </p>
 
-      <div className="rn-atabs" role="tablist" aria-label="Coding agent" onKeyDown={onTabKey}>
+      <div className="rn-atabs" role="tablist" aria-label="Coding assistant" onKeyDown={onTabKey}>
         {AGENTS.map((x, i) => (
           <button key={x.key} ref={(el) => { tabs.current[i] = el; }} role="tab" id={`rn-tab-${x.key}`} aria-controls="rn-apanel"
             aria-selected={agent === x.key} tabIndex={agent === x.key ? 0 : -1}
@@ -672,14 +719,14 @@ function ClaimCard({ epic, setEpic, cov }: { epic: EpicSlug; setEpic: (e: EpicSl
           <li>
             <span className="rn-cmd-n num" aria-hidden>2</span>
             <div className="rn-cmd-b">
-              <span className="rn-cmd-k">Paste the brief <span className="muted">· claims 4 batches, extracts, gates each</span></span>
-              <CodeLine cmd={brief} prompt={false} clamp label="Copy brief" />
+              <span className="rn-cmd-k">Paste these instructions <span className="muted">· takes 4 batches, reads them, checks each one</span></span>
+              <CodeLine cmd={brief} prompt={false} clamp label="Copy instructions" />
             </div>
           </li>
           <li>
             <span className="rn-cmd-n num" aria-hidden>3</span>
             <div className="rn-cmd-b">
-              <span className="rn-cmd-k">Land it <span className="muted">· then open a PR; list any review items</span></span>
+              <span className="rn-cmd-k">Publish the results <span className="muted">· then open a pull request and list anything under review</span></span>
               <CodeLine cmd={land} />
             </div>
           </li>
@@ -687,7 +734,7 @@ function ClaimCard({ epic, setEpic, cov }: { epic: EpicSlug; setEpic: (e: EpicSl
       </div>
 
       <details className="rn-more">
-        <summary><span>Run the queue by hand</span><span className="muted small">status · claim · gate</span></summary>
+        <summary><span>Do it step by step instead</span><span className="muted small">check · take · verify</span></summary>
         <ul className="rn-cmds rn-cmds-plain">
           {byHand.map((c) => (
             <li key={c.k}>
@@ -700,7 +747,7 @@ function ClaimCard({ epic, setEpic, cov }: { epic: EpicSlug; setEpic: (e: EpicSl
         </ul>
       </details>
       <details className="rn-more">
-        <summary><span>First time on this machine?</span><span className="muted small">set up the workqueue once</span></summary>
+        <summary><span>First time on this computer?</span><span className="muted small">a one-time setup</span></summary>
         <div className="rn-cmd-b rn-setup">
           <span className="rn-cmd-k muted">
             Batches embed staged source text, so the workqueue is gitignored and rebuilt locally

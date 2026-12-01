@@ -205,13 +205,13 @@ button { font: inherit; color: inherit; }
 .navactions { display: flex; align-items: center; gap: 8px; }
 .nav-search-ico { display: none; }
 .navactions .nav-menu { display: none; }
-.btn.mcp-pill { font: 600 11.5px/1 var(--f-mono); letter-spacing: .08em; padding: 0 11px; }
-/* the subtitle yields first, so the six links never clip (≈1100–1280 px) */
-@media (max-width: 1280px) { .wordmark span { display: none; } .topnav { gap: 18px; } }
+/* the subtitle yields first (below 1600 px), so the six links and three actions never clip */
+@media (max-width: 1599.98px) { .wordmark span { display: none; } }
+@media (max-width: 1280px) { .topnav { gap: 18px; } }
 /* a narrower desktop header keeps one balanced row: Search becomes its icon (900–1199 px), and below 1024 px the
    long labels shorten ("3D Cosmos" → "Cosmos") */
 @media (min-width: 900px) and (max-width: 1199.98px) {
-  .nav-search-t, .navactions .kbd { display: none; }
+  .nav-search-t, .navactions .kbd, .navactions .btn.nav-xwide { display: none; }
   .nav-search-ico { display: block; }
   .btn.nav-search { width: 32px; padding: 0; justify-content: center; }
 }
@@ -537,6 +537,8 @@ svg.title-plate { display: block; width: 100%; height: 100%; aspect-ratio: 3 / 2
 .navsheet-links a:hover { color: var(--text); background: var(--surface-2); }
 .navsheet-links a.on { color: var(--text); border-left-color: var(--gilt); background: var(--gilt-soft); }
 .navsheet-arr { font: 400 20px/1 var(--f-sans); color: var(--text-4); }
+.navsheet-l { display: flex; flex-direction: column; gap: 3px; padding: 8px 0; }
+.navsheet-hint { font: 400 13px/1.35 var(--f-sans); color: var(--text-3); }
 .navsheet-links a.on .navsheet-arr { color: var(--gilt); }
 .navsheet-actions { display: grid; gap: 10px; margin-top: auto; padding: 16px 16px 20px; border-top: 1px solid var(--line); }
 .navsheet-act {

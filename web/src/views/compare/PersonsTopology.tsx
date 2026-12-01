@@ -130,7 +130,7 @@ export function PersonsTopology({ slug, topo, name, gloss, scope, plate }: {
   // brokers + hubs from comparator.json → always labelled, gold-ringed
   const keyIds = useMemo(() => {
     const m = new Map<string, string[]>();
-    (topo.top_brokers ?? []).forEach((b, k) => m.set(b.id, [...(m.get(b.id) ?? []), `broker #${k + 1}`]));
+    (topo.top_brokers ?? []).forEach((b, k) => m.set(b.id, [...(m.get(b.id) ?? []), `connector #${k + 1}`]));
     (topo.top_hubs ?? []).forEach((h, k) => m.set(h.id, [...(m.get(h.id) ?? []), `hub #${k + 1}`]));
     return m;
   }, [topo]);
@@ -177,16 +177,16 @@ export function PersonsTopology({ slug, topo, name, gloss, scope, plate }: {
       <header className="cp-tp-hd">
         <div className="stack" style={{ gap: 8, minWidth: 0 }}>
           <span className="cp-rule" />
-          <div className="eyebrow">
-            {scope ?? "persons"} graph{g ? <> · {fmt(g.nodes.length)} persons · {fmt(g.edges.length)} ties drawn</> : null}
+          <div className="eyebrow" title={scope ? `What is counted: ${scope}` : undefined}>
+            Map of people{g ? <> · {fmt(g.nodes.length)} people · {fmt(g.edges.length)} relationships drawn</> : null}
           </div>
           <h2 className="display-2">{name}</h2>
           {gloss ? <p className="cp-side-lab">{gloss}</p> : null}
         </div>
         <dl className="cp-tp-stats">
-          <div><dt>degree centr.</dt><dd className="num">{fmt(topo.degree_centralization, 3)}</dd></div>
-          <div><dt>density</dt><dd className="num">{fmt(topo.density, 3)}</dd></div>
-          <div><dt>avg path</dt><dd className="num">{fmt(topo.avg_path_length, 2)}</dd></div>
+          <div><dt title="degree centralization">centred on one</dt><dd className="num">{fmt(topo.degree_centralization, 3)}</dd></div>
+          <div><dt title="density">closely knit</dt><dd className="num">{fmt(topo.density, 3)}</dd></div>
+          <div><dt title="average path length">avg steps</dt><dd className="num">{fmt(topo.avg_path_length, 2)}</dd></div>
         </dl>
       </header>
 
@@ -208,12 +208,12 @@ export function PersonsTopology({ slug, topo, name, gloss, scope, plate }: {
             onHover={setHover}
             labelDensity={1.15}
             fitPadding={0.07}
-            ariaLabel={`${name} persons graph: ${g.nodes.length} persons, ${g.edges.length} ties. Drag to pan, scroll or +/- to zoom, 0 to fit, click a person to open the study drawer.`}
+            ariaLabel={`${name} map of people: ${g.nodes.length} people, ${g.edges.length} relationships. Drag to move, scroll or +/- to zoom, 0 to reset, click a person to learn more.`}
           />
         ) : null}
 
         <div className="cp-hud" role="toolbar" aria-label={`${name} graph controls`}>
-          <button className="btn" onClick={() => canvas.current?.fit()} title="Fit to view (0)">Fit</button>
+          <button className="btn" onClick={() => canvas.current?.fit()} title="Reset the view (0)">Reset</button>
           <button className="btn icon" onClick={() => canvas.current?.zoomBy(1.45)} aria-label="Zoom in" title="Zoom in (+)">+</button>
           <button className="btn icon" onClick={() => canvas.current?.zoomBy(1 / 1.45)} aria-label="Zoom out" title="Zoom out (−)">−</button>
           {only !== null ? <button className="btn gilt" onClick={() => setOnly(null)}>Show all</button> : null}
@@ -239,11 +239,11 @@ export function PersonsTopology({ slug, topo, name, gloss, scope, plate }: {
       </div>
 
       <footer className="cp-tp-legend">
-        <div className="cp-comm-keys" role="group" aria-label="Communities – click to isolate one">
+        <div className="cp-comm-keys" role="group" aria-label="Groups – click one to show only it">
           {shown.map((c) => (
             <button key={c.c} className={`cp-ckey${only === c.c ? " on" : ""}${only !== null && only !== c.c ? " off" : ""}`}
               aria-pressed={only === c.c} onClick={() => setOnly(only === c.c ? null : c.c)}
-              title={only === c.c ? "Show every community" : `Isolate this community (${c.size} persons)`}>
+              title={only === c.c ? "Show every group" : `Show only this group (${c.size} people)`}>
               <span className="dot" style={{ background: c.color }} />
               <span className="cp-ckey-lead">{c.lead.join(" · ")}</span>
               <span className="num cp-ckey-n">{c.size}</span>
@@ -252,11 +252,11 @@ export function PersonsTopology({ slug, topo, name, gloss, scope, plate }: {
           {rest > 0 ? <span className="cp-ckey static muted"><span className="dot" style={{ background: OTHER }} />{rest} smaller · {restSize}</span> : null}
         </div>
         <div className="cp-marks small muted">
-          <span><i className="cp-m-ring" />top brokers &amp; hubs (always named)</span>
-          {g?.causal ? <span><i className="cp-m-causal" />causal tie · {fmt(g.causal)}</span> : null}
-          {g?.review ? <span><i className="cp-m-review" />in review · {fmt(g.review)}</span> : null}
-          <span>size ∝ rank</span>
-          {g?.satellites ? <span>{g.satellites} {g.satellites === 1 ? "person" : "persons"} outside the main component, set at the edge</span> : null}
+          <span><i className="cp-m-ring" />key connectors (always named)</span>
+          {g?.causal ? <span><i className="cp-m-causal" />cause &amp; effect · {fmt(g.causal)}</span> : null}
+          {g?.review ? <span><i className="cp-m-review" />under review · {fmt(g.review)}</span> : null}
+          <span>bigger dot = more connected</span>
+          {g?.satellites ? <span>{g.satellites} {g.satellites === 1 ? "person" : "people"} with no link to the rest, set at the edge</span> : null}
         </div>
       </footer>
     </article>

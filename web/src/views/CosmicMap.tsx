@@ -18,7 +18,7 @@ import { useEffect, useMemo, useRef, useState, type CSSProperties, type Keyboard
 import { PackArt } from "../components/Asset";
 import { EntityChip, Loading, LocusBadge, Pill } from "../components/Bits";
 import { cmp, entityTable, loadHubs, loadIndex, loadTextual, prettyId, readRoute, sortKey, unitOf } from "../lib/data";
-import { fmt, humanPred, kindVar, orderPacks, packColor, ringPacks } from "../lib/format";
+import { fmt, humanPred, kindNoun, kindVar, orderPacks, packColor, ringPacks } from "../lib/format";
 import { DrawRule, Reveal, reducedMotion } from "../lib/motion";
 import { href, replaceQuietly, type Route } from "../lib/router";
 import { conceptRoute } from "../lib/concepts";
@@ -27,6 +27,7 @@ import type { BridgesSummary, Hub, PackIndexEntry, SiteIndex, TextualLink } from
 import Gallery from "./home/Gallery";
 import Glimpse from "./home/Glimpse";
 import Hero from "./home/Hero";
+import StartHere from "./home/StartHere";
 import Trails from "./home/Trails";
 import Voices from "./home/Voices";
 import { shortTitle, spell, spellCap } from "./home/words";
@@ -491,8 +492,8 @@ export default function CosmicMap({ route }: { route: Route }) {
   // land on the drawing itself (toolbar + map + panel), so the whole constellation is in view
   const scrollToMap = (smooth: boolean) =>
     (stageRef.current ?? mapRef.current)?.scrollIntoView({ behavior: smooth && !reducedMotion() ? "smooth" : "auto", block: "start" });
-  const scrollToTexts = () =>
-    document.getElementById("sacred-texts")?.scrollIntoView({ behavior: reducedMotion() ? "auto" : "smooth", block: "start" });
+  const scrollToStart = () =>
+    document.getElementById("start-here")?.scrollIntoView({ behavior: reducedMotion() ? "auto" : "smooth", block: "start" });
 
   // arriving with ?hub= (a shared link, the palette, the drawer): bring the map into view
   const seenHub = useRef<string | undefined>(undefined);
@@ -552,9 +553,10 @@ export default function CosmicMap({ route }: { route: Route }) {
 
   return (
     <div className="home">
-      <Hero onExplore={scrollToTexts} />
+      <Hero onExplore={scrollToStart} />
 
       <div className="page cm">
+        <StartHere idx={idx} />
         <Trails idx={idx} />
         <Glimpse idx={idx} />
         <Gallery idx={idx} />
@@ -564,16 +566,19 @@ export default function CosmicMap({ route }: { route: Route }) {
         <section className="cm-map" id="cosmic-map" ref={mapRef} aria-labelledby="cm-title">
           <header className="cm-head">
             <div className="cm-head-t">
-              <Reveal className="eyebrow">{ordered.length ? `${spellCap(ordered.length)} Sacred Texts and what they share` : "What the Sacred Texts share"}</Reveal>
-              <Reveal as="h2" id="cm-title" className="display-2" delay={1}>Unified Cross-Text Atlas</Reveal>
+              <Reveal className="eyebrow">The cross-text atlas</Reveal>
+              <Reveal as="h2" id="cm-title" className="display-2" delay={1}>
+                {ordered.length ? `What the ${spell(ordered.length)} Sacred Texts share` : "What the Sacred Texts share"}
+              </Reveal>
             </div>
             {data && counts ? (
               <Reveal as="p" className="lede cm-lede" delay={2}>
                 In the eleventh chapter of the Gītā, Arjuna is shown the whole universe held in a single form. This map attempts something
-                humbler: {spell(ordered.length)} Sacred Texts — {ordered.map((p, i) => (
+                humbler. Around the edge sit the texts ({ordered.map((p, i) => (
                   <span key={p.id}>{i ? (i === ordered.length - 1 ? " and " : ", ") : ""}<span className="cm-lede-pk" style={{ "--pk": packColor(p.slug) } as CSSProperties}>{shortTitle(p)}</span></span>
-                ))} — compiled into one federated graph of {fmt(counts.entities)} entities and {fmt(counts.edges)} edges, in which
-                every edge cites a verse. Hubs join the same idea, figure or place across Sacred Texts; gilt bridges join text to text, verse to verse.
+                ))}); each point inside is an idea, figure or place that appears in more than one of them, and its lines show which.
+                Gold arcs join verses that echo each other from text to text. Every link names the verse it comes from: {fmt(counts.entities)} people,
+                places and ideas, and {fmt(counts.edges)} verse-cited links in all.
               </Reveal>
             ) : (
               <div className="cm-lede"><Loading h={96} /></div>
@@ -586,15 +591,15 @@ export default function CosmicMap({ route }: { route: Route }) {
             <div className="cm-main">
               <div className="cm-toolbar">
                 <span className="cm-hint">
-                  <span className="cm-hint-fine">Hover a hub to trace it across the Sacred Texts · click to read its members · click a plate to open that text.</span>
-                  <span className="cm-hint-touch">Tap a hub to trace it and read its members · tap a plate to open that text · swipe sideways to pan.</span>
+                  <span className="cm-hint-fine">Point at a mark to see which texts share it · click it to see where it appears · click a picture to open that text.</span>
+                  <span className="cm-hint-touch">Tap a mark to see where it appears · tap a picture to open that text · swipe sideways to move.</span>
                 </span>
-                <div className="seg" role="group" aria-label="Which hubs to show">
+                <div className="seg" role="group" aria-label="Which shared marks to show">
                   <button className={!showAuto ? "on" : ""} aria-pressed={!showAuto} onClick={() => toggleAuto(false)}>
-                    Curated <span className="cm-seg-n">{counts ? counts.curated : "·"}</span>
+                    Checked by hand <span className="cm-seg-n">{counts ? counts.curated : "·"}</span>
                   </button>
                   <button className={showAuto ? "on" : ""} aria-pressed={showAuto} onClick={() => toggleAuto(true)}>
-                    + Shared epic figures <span className="cm-seg-n">{counts ? counts.auto : "·"}</span>
+                    + Figures of both epics <span className="cm-seg-n">{counts ? counts.auto : "·"}</span>
                   </button>
                 </div>
               </div>
@@ -607,7 +612,7 @@ export default function CosmicMap({ route }: { route: Route }) {
                     {L && data && ctx ? (
                       <>
                         <svg className="cm-svg" viewBox={`0 0 ${W} ${H}`} role="group"
-                          aria-label={`${spellCap(L.plates.length)} Sacred Text plates around concentric rings of shared hubs`}
+                          aria-label={`${spellCap(L.plates.length)} Sacred Texts around rings of the ideas, figures and places they share`}
                           onMouseLeave={() => setHover(null)}>
                           {/* ring guides */}
                           {L.rings.map((r) => <ellipse key={r.kind} className="cm-ring" cx={CX} cy={CY} rx={r.rx} ry={r.ry} />)}
@@ -632,7 +637,7 @@ export default function CosmicMap({ route }: { route: Route }) {
                             const isSel = sel?.type === "bridge" && sel.id === a.bridge.id;
                             return (
                               <g key={a.key} className={`cm-bridge${focus ? (lit ? " lit" : " cm-dim") : ""}${isSel ? " sel" : ""}`} role="button" tabIndex={0}
-                                aria-label={`Textual bridge: ${a.bridge.title} — ${a.bridge.meta(ctx)}`} aria-pressed={isSel}
+                                aria-label={`Text inside another: ${a.bridge.title} — ${a.bridge.meta(ctx)}`} aria-pressed={isSel}
                                 onMouseEnter={() => setHover({ bridge: a.bridge.id })} onMouseLeave={() => setHover(null)}
                                 onFocus={() => setHover({ bridge: a.bridge.id })} onBlur={() => setHover(null)}
                                 onClick={() => selectBridge(isSel ? null : a.bridge.id)} onKeyDown={onKey(() => selectBridge(isSel ? null : a.bridge.id))}>
@@ -658,7 +663,7 @@ export default function CosmicMap({ route }: { route: Route }) {
                             return (
                               <g key={hp.hub.id} className={`cm-hub${hp.auto ? " auto" : ""}${hp.center ? " center" : ""}${focus ? (lit ? " lit" : " cm-dim") : ""}`}
                                 transform={`translate(${f1(hp.x)},${f1(hp.y)})`} role="button" tabIndex={0} aria-pressed={isSel}
-                                aria-label={`${hp.hub.label}: ${hp.hub.kind} hub across ${n} Sacred Text${n === 1 ? "" : "s"}`}
+                                aria-label={`${hp.hub.label}: a shared ${kindNoun(hp.hub.kind)}, named in ${n} Sacred Text${n === 1 ? "" : "s"}`}
                                 onMouseEnter={() => setHover({ hub: hp.hub.id })} onMouseLeave={() => setHover(null)}
                                 onFocus={() => setHover({ hub: hp.hub.id })} onBlur={() => setHover(null)}
                                 onClick={() => selectHub(isSel ? null : hp.hub.id)} onKeyDown={onKey(() => selectHub(isSel ? null : hp.hub.id))}>
@@ -703,7 +708,7 @@ export default function CosmicMap({ route }: { route: Route }) {
                                   "--pk": packColor(p.slug), left: pct(pl.x - L.pw / 2, W), top: pct(pl.y - L.ph / 2, H), width: pct(L.pw, W), height: pct(L.ph, H),
                                   ...(L.scale < 1 ? { "--u": `calc(100cqw / ${W} * ${L.scale.toFixed(3)})` } : {}),
                                 } as CSSProperties}
-                                aria-label={`${p.title.en}: ${fmt(p.counts.entities)} entities, ${fmt(p.counts.edges)} edges. Open in the Explorer`}
+                                aria-label={`${p.title.en}: ${fmt(p.counts.entities)} people, places and ideas. Open this text`}
                                 onMouseEnter={() => setHover({ pack: p.id })} onMouseLeave={() => setHover(null)}
                                 onFocus={() => setHover({ pack: p.id })} onBlur={() => setHover(null)}>
                                 <span className="cm-plate-art" aria-hidden>
@@ -715,7 +720,7 @@ export default function CosmicMap({ route }: { route: Route }) {
                                   <span className="cm-plate-iast">{p.title.iast}</span>
                                   {p.title.sa ? <span className="cm-plate-deva" lang="sa">{p.title.sa}</span> : null}
                                 </span>
-                                <span className="cm-plate-m">{fmt(p.counts.entities)} entities · {fmt(p.counts.edges)} edges</span>
+                                <span className="cm-plate-m">{fmt(p.counts.entities)} people &amp; ideas</span>
                               </a>
                             );
                           })}
@@ -734,7 +739,7 @@ export default function CosmicMap({ route }: { route: Route }) {
             {/* ── side panel (on a phone the Hub Explorer above shows the chosen hub; bridges still open here) ── */}
             <aside className={`cm-panel plate bookplate${selHub ? " is-hub" : ""}`} aria-live="polite">
               {!data || !ctx ? (
-                <div className="cm-panel-bd"><Loading h={240} label="Loading hubs and bridges…" /></div>
+                <div className="cm-panel-bd"><Loading h={240} label="Loading what the texts share…" /></div>
               ) : selHub ? (
                 <HubPanel key={selHub.id} hub={selHub} data={data} ctx={ctx} onClear={() => selectHub(null)} onHub={selectHub} />
               ) : selBridge ? (
@@ -774,7 +779,7 @@ function HubExplorer({ data, showAuto, sel, onHub }: { data: Loaded; showAuto: b
   })).filter((g) => g.m);
   return (
     <div className="cm-hx">
-      <div className="cm-hx-pills" role="group" aria-label="Hubs shared across the Sacred Texts">
+      <div className="cm-hx-pills" role="group" aria-label="Ideas, figures and places shared across the Sacred Texts">
         {pills.map(({ h, n }) => (
           <button key={h.id} className={`cm-hx-pill${h === chosen.h ? " on" : ""}`} aria-pressed={h === chosen.h} onClick={() => onHub(h.id)}>
             <svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden><HubGlyph kind={h.kind} r={3.6} hollow={h.origin !== "curated"} /></svg>
@@ -789,7 +794,7 @@ function HubExplorer({ data, showAuto, sel, onHub }: { data: Loaded; showAuto: b
       </div>
       <article className="cm-hx-card plate" aria-live="polite">
         <header className="cm-hx-hd">
-          <span className="eyebrow">{chosen.h.kind} hub · in {texts.length} Sacred Texts</span>
+          <span className="eyebrow">Shared {kindNoun(chosen.h.kind)} · in {texts.length} Sacred Texts</span>
           <h3 className="display-3">{chosen.h.label}</h3>
         </header>
         <ul className="cm-hx-texts">
@@ -797,16 +802,16 @@ function HubExplorer({ data, showAuto, sel, onHub }: { data: Loaded; showAuto: b
             <li key={p.id}>
               <a className="cm-hx-text" style={{ "--pk": packColor(p.slug) } as CSSProperties}
                 href={href(m!.locus ? readRoute(p.slug, m!.locus) : { view: "explore", slug: p.slug, sel: m!.id })}
-                title={m!.locus ? `Read ${m!.locus}` : `Open ${chosen.h.label} in the ${shortTitle(p)} study graph`}>
+                title={m!.locus ? `Read ${m!.locus}` : `Open ${chosen.h.label} in the ${shortTitle(p)}`}>
                 <span className="dot" aria-hidden />
                 <span className="cm-hx-t">{shortTitle(p)}</span>
-                {m!.locus ? <span className="mono cm-hx-v">{m!.locus}</span> : <span className="cm-hx-v">study graph</span>}
+                {m!.locus ? <span className="mono cm-hx-v">{m!.locus}</span> : <span className="cm-hx-v">open</span>}
                 <span className="cm-hx-go" aria-hidden>›</span>
               </a>
             </li>
           ))}
         </ul>
-        <a className="btn solid cm-hx-evo" href={href(conceptRoute(chosen.h.id, data.hubs))}>View Concept Evolution →</a>
+        <a className="btn solid cm-hx-evo" href={href(conceptRoute(chosen.h.id, data.hubs))}>Follow it across the texts →</a>
       </article>
     </div>
   );
@@ -830,18 +835,18 @@ function Legend() {
   return (
     <div className="cm-legend" aria-label="Legend">
       <div className="cm-legend-group">
-        <span className="eyebrow">Hubs</span>
-        <span className="cm-key">{glyph("concept")}Concept · inner ring</span>
+        <span className="eyebrow">Marks</span>
+        <span className="cm-key">{glyph("concept")}Idea · inner ring</span>
         <span className="cm-key">{glyph("person")}Person · middle ring</span>
         <span className="cm-key">{glyph("place")}Place · outer ring</span>
         <span className="cm-key">{glyph("text")}Text · centre</span>
-        <span className="cm-key">{glyph("person", true)}Shared epic figure (auto)</span>
-        <span className="cm-key muted">Mark size = Sacred Texts spanned · each hub leans towards the texts it joins · unlabelled marks name themselves on hover</span>
+        <span className="cm-key">{glyph("person", true)}Figure of both epics (matched by name)</span>
+        <span className="cm-key muted">Bigger mark = named in more texts · each mark sits nearer the texts it joins · unnamed marks show their name when you point at them</span>
       </div>
       <div className="cm-legend-group">
         <span className="eyebrow">Lines</span>
-        <span className="cm-key"><svg width="30" height="10" aria-hidden><line x1="1" y1="5" x2="29" y2="5" stroke="var(--pk-mahabharata)" strokeOpacity=".7" /></svg>Spoke · hub → Sacred Text, in that text’s colour</span>
-        <span className="cm-key"><svg width="30" height="12" aria-hidden><path d="M1,10 Q15,0 29,10" fill="none" stroke="var(--gilt)" strokeWidth="1.4" /></svg>Textual bridge · verse to verse</span>
+        <span className="cm-key"><svg width="30" height="10" aria-hidden><line x1="1" y1="5" x2="29" y2="5" stroke="var(--pk-mahabharata)" strokeOpacity=".7" /></svg>From a shared mark to a text that names it, in that text’s colour</span>
+        <span className="cm-key"><svg width="30" height="12" aria-hidden><path d="M1,10 Q15,0 29,10" fill="none" stroke="var(--gilt)" strokeWidth="1.4" /></svg>One text inside, retelling or commenting on another</span>
         <span className="cm-key muted">Search everything <span className="kbd">⌘K</span></span>
       </div>
     </div>
@@ -854,13 +859,14 @@ function IntroPanel({ data, ctx, onHub, onBridge }: { data: Loaded; ctx: Ctx; on
   const widest = data.hubs.filter((h) => h.origin === "curated" && span(h) > 1).sort((a, b) => span(b) - span(a) || byLabel(a, b)).slice(0, 7);
   return (
     <div className="cm-panel-bd">
-      <span className="eyebrow">Reading the map</span>
+      <span className="eyebrow">How to read this map</span>
       <p className="cm-panel-p">
-        Each plate is a Sacred Text. Inside, every hub is one idea, figure or place recognised in more than one of them, joined to each
-        by a hairline spoke. Gilt arcs are textual bridges: one text containing, retelling or commenting on another.
+        Each picture around the edge is a Sacred Text. Each mark inside is an idea, figure or place that appears in more than one of
+        them, with a thin line to every text that names it. Gold arcs show one text containing, retelling or commenting on another.
+        Click any mark to see where it appears.
       </p>
       <div className="stack" style={{ gap: 8 }}>
-        <span className="eyebrow">Widest hubs</span>
+        <span className="eyebrow">Shared by the most texts</span>
         <ul className="cm-list">
           {widest.map((h) => (
             <li key={h.id}>
@@ -874,7 +880,7 @@ function IntroPanel({ data, ctx, onHub, onBridge }: { data: Loaded; ctx: Ctx; on
         </ul>
       </div>
       <div className="stack" style={{ gap: 8 }}>
-        <span className="eyebrow">Textual bridges</span>
+        <span className="eyebrow">Texts inside other texts</span>
         <ul className="cm-list">
           {BRIDGES.map((b) => (
             <li key={b.id}>
@@ -912,9 +918,9 @@ function HubPanel({ hub, data, ctx, onClear, onHub }: { hub: Hub; data: Loaded; 
   const bridge = bridgeOfHub(hub.id);
   return (
     <div className="cm-panel-bd">
-      <PanelHead eyebrow={`${hub.kind} hub · ${hub.origin === "curated" ? "curated" : "shared epic figure"}`} title={hub.label} onClear={onClear} />
+      <PanelHead eyebrow={`Shared ${kindNoun(hub.kind)} · ${hub.origin === "curated" ? "checked by hand" : "a figure of both epics"}`} title={hub.label} onClear={onClear} />
       <p className="cm-panel-meta">
-        {n ? <>Recognised in <b>{n}</b> Sacred Text{n === 1 ? "" : "s"} · {hub.members.length} member entit{hub.members.length === 1 ? "y" : "ies"}</> : "A text that binds Sacred Texts together rather than an entity inside one."}
+        {n ? <>Named in <b>{n}</b> Sacred Text{n === 1 ? "" : "s"}{hub.members.length > n ? <>, under {hub.members.length} names</> : null}</> : "A text that links Sacred Texts together, rather than something inside one of them."}
       </p>
       {groups.map(({ p, members }) => (
         <section key={p!.id} className="cm-group" style={{ "--pk": packColor(p!.slug) } as CSSProperties}>
@@ -929,8 +935,8 @@ function HubPanel({ hub, data, ctx, onClear, onHub }: { hub: Hub; data: Loaded; 
       ))}
       {bridge ? <BridgeLinks b={bridge} data={data} ctx={ctx} onHub={onHub} /> : null}
       <div className="row">
-        {n >= 2 ? <a className="btn solid" href={href(conceptRoute(hub.id, data.hubs))}>View Concept Evolution →</a> : null}
-        <button className="btn gilt" onClick={() => openDrawer({ type: "hub", id: hub.id })}>Open in drawer</button>
+        {n >= 2 ? <a className="btn solid" href={href(conceptRoute(hub.id, data.hubs))}>Follow it across the texts →</a> : null}
+        <button className="btn gilt" onClick={() => openDrawer({ type: "hub", id: hub.id })}>Details</button>
       </div>
     </div>
   );
@@ -940,7 +946,7 @@ function BridgePanel({ b, data, ctx, onClear, onHub }: { b: BridgeDef; data: Loa
   const hub = b.hub ? data.hubs.find((h) => h.id === b.hub) : undefined;
   return (
     <div className="cm-panel-bd">
-      <PanelHead eyebrow="Textual bridge" title={b.title} onClear={onClear} />
+      <PanelHead eyebrow="A text inside another" title={b.title} onClear={onClear} />
       <p className="cm-panel-meta">{b.meta(ctx)}</p>
       <p className="cm-panel-p">{b.lead}</p>
       <BridgeLinks b={b} data={data} ctx={ctx} onHub={onHub} />
@@ -974,10 +980,10 @@ function BridgeLinks({ b, data, ctx, onHub }: { b: BridgeDef; data: Loaded; ctx:
             <div className="cm-pair-hd">
               <span className="mono">{pair.replace("~", " ⇄ ")}</span>
               <span className="row" style={{ gap: 6 }}>
-                {Object.entries(c.by).map(([p, n]) => <Pill key={p} kind="bridge">{humanPred(p)} {fmt(n)}</Pill>)}
+                {Object.entries(c.by).map(([p, n]) => <Pill key={p} kind="bridge">{LINK_WORD[p] ?? humanPred(p)} {fmt(n)}</Pill>)}
               </span>
             </div>
-            {!ls ? <Loading h={96} /> : ls.length === 0 ? <div className="empty small">No links in this file.</div> : (
+            {!ls ? <Loading h={96} /> : ls.length === 0 ? <div className="empty small">No links recorded yet.</div> : (
               <ul className="cm-links">
                 {sampleLinks(ls, per).map((l, i) => <LinkRow key={i} l={l} data={data} onHub={onHub} />)}
               </ul>
@@ -998,16 +1004,25 @@ function sampleLinks(ls: TextualLink[], k: number): TextualLink[] {
   return [...head.slice(0, k), ...picks];
 }
 
+/** a verse-to-verse link in reader's words */
+const LINK_WORD: Record<string, string> = {
+  PARALLEL: "matches", CONTAINS_TEXT: "contains", RETELLS: "retells", QUOTES: "quotes", COMMENTS_ON: "comments on",
+  RESONATES_WITH: "echoes", RELATED_TO: "relates to",
+};
+const KIND_WORD: Record<string, string> = {
+  identical: "same verse", parallel: "shared passage", variant: "variant", echo: "echo", doctrinal: "similar teaching",
+};
+
 function LinkRow({ l, data, onHub }: { l: TextualLink; data: Loaded; onHub: (id: string) => void }) {
   const kind = typeof l.props?.kind === "string" ? l.props.kind : null;
   return (
     <li className="cm-link">
       <div className="cm-link-hd">
         <LinkEnd v={l.s} to={l.s_to} data={data} onHub={onHub} />
-        <span className="cm-pred">{humanPred(l.p)}</span>
+        <span className="cm-pred">{LINK_WORD[l.p] ?? humanPred(l.p)}</span>
         <LinkEnd v={l.t} to={l.t_to} data={data} onHub={onHub} />
-        {kind ? <Pill>{kind}</Pill> : null}
-        {l.status === "review" ? <Pill kind="review">review</Pill> : null}
+        {kind ? <Pill>{KIND_WORD[kind] ?? kind}</Pill> : null}
+        {l.status === "review" ? <Pill kind="review">under review</Pill> : null}
       </div>
       {l.why ? <p className="cm-why">{l.why}</p> : null}
       {l.cite ? <p className="cm-cite">{l.cite}</p> : null}

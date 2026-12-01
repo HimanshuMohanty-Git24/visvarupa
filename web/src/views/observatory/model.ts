@@ -75,8 +75,8 @@ export interface Model {
 }
 
 const GROUP_LABEL: Record<string, string> = {
-  person: "People", place: "Places", object: "Objects", concept: "Concepts", text: "Texts & metres", event: "Events",
-  curse: "Curses", boon: "Boons", vow: "Vows", conflict: "Conflicts", prophecy: "Prophecies", bridge: "Hubs", other: "Other",
+  person: "People", place: "Places", object: "Objects", concept: "Ideas", text: "Texts & metres", event: "Events",
+  curse: "Curses", boon: "Boons", vow: "Vows", conflict: "Conflicts of duty", prophecy: "Prophecies", bridge: "Shared across texts", other: "Other",
 };
 const GROUP_ORDER = ["person", "place", "object", "event", "concept", "text", "curse", "boon", "vow", "conflict", "prophecy", "other"];
 

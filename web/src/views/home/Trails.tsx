@@ -14,8 +14,8 @@ export default function Trails({ idx }: { idx: SiteIndex | null }) {
   return (
     <section className="tr" aria-labelledby="tr-h">
       <header className="tr-hd">
-        <span className="eyebrow" id="tr-h">Guided trails</span>
-        <span className="tr-sub">Four doors into {verses ? `${fmt(verses)} verses` : "the canon"}: follow one, then wander.</span>
+        <span className="eyebrow" id="tr-h">Or follow a guided trail</span>
+        <span className="tr-sub">Short tours through {verses ? `${fmt(verses)} verses` : "the canon"}: follow one, then wander.</span>
       </header>
       <ol className="tr-list">
         {TRAILS.map((t, i) => (

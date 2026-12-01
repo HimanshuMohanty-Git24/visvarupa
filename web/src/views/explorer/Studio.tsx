@@ -8,7 +8,7 @@ import { EntityChip, Pill } from "../../components/Bits";
 import { GraphCanvas, type GEdge, type GNode, type GraphCanvasHandle } from "../../components/GraphCanvas";
 import { StudyInspector } from "../../components/StudyInspector";
 import { entityTable, loadChains, loadEgo, loadFullGraph, loadSearch, readRoute, type EntityTable } from "../../lib/data";
-import { fmt, fold, humanPred, kindGlyph, kindVar, layerLabel, layerVar, MECHANIC_P } from "../../lib/format";
+import { fmt, fold, humanPred, kindGlyph, kindNoun, kindVar, layerVar, MECHANIC_P, plainLayer } from "../../lib/format";
 import { href, navigate } from "../../lib/router";
 import { useUI, type DrawerState } from "../../lib/store";
 import type { FullGraph, PackIndexEntry, SearchIndex } from "../../lib/types";
@@ -33,7 +33,7 @@ export default function Studio({ pack, route }: { pack: PackIndexEntry; route: E
   if (!d.data) {
     return (
       <div className="studio ex-studio">
-        <div className="studio-canvas ex-studio-msg"><span className="eyebrow">Drawing {fmt(pack.counts.entities)} entities…</span></div>
+        <div className="studio-canvas ex-studio-msg"><span className="eyebrow">Drawing {fmt(pack.counts.entities)} people, places &amp; ideas…</span></div>
       </div>
     );
   }
@@ -120,11 +120,15 @@ function StudioBody({ pack, route, fg, table }: { pack: PackIndexEntry; route: E
     return [...hit].filter((i) => i < fg.nodes.length && !hidden?.has(i))
       .sort((a, b) => score(b) - score(a) || fg.nodes[b][4] - fg.nodes[a][4]);
   }, [query, folded, search, hidden, fg]);
+  // entities a Scholar answer sent here ("Show in the … map"): gold-ringed alongside search hits, in answer order
+  const { highlight: asked, setHighlight, setScholarOpen } = useUI();
+  const askedIdx = useMemo(() => asked.map((id) => table.byId.get(id)).filter((i): i is number => i !== undefined && i < fg.nodes.length),
+    [asked, table, fg]);
   // a fresh Set after every re-ink makes GraphCanvas redraw without refitting
   const highlight = useMemo(() => {
     void paint;
-    return new Set(matches);
-  }, [matches, paint]);
+    return new Set([...matches, ...askedIdx]);
+  }, [matches, askedIdx, paint]);
 
   const selId = route.sel ?? null;
   const selIdx = selId !== null ? table.byId.get(selId) ?? null : null;
@@ -185,21 +189,31 @@ function StudioBody({ pack, route, fg, table }: { pack: PackIndexEntry; route: E
     return () => el.removeEventListener("pointerdown", on, { capture: true });
   }, []);
 
-  // a shared link with ?sel= flies to the entity once
-  const initialSel = useRef(selIdx);
-  useEffect(() => {
-    const i = initialSel.current;
-    if (i === null) return;
-    // wait until GraphCanvas has measured itself (its ResizeObserver sets the canvas' CSS size)
+  /** fly once GraphCanvas has measured itself (its ResizeObserver sets the canvas' CSS size); returns a cancel */
+  const flyWhenReady = (i: number, zoom: number) => {
     let t = 0;
     const fly = (n: number) => {
       const cv = root.current?.querySelector("canvas");
-      if (cv && parseFloat(cv.style.width) > 0) t = window.setTimeout(() => flyTo(i, 3), 120);
+      if (cv && parseFloat(cv.style.width) > 0) t = window.setTimeout(() => flyTo(i, zoom), 120);
       else if (n < 50) t = window.setTimeout(() => fly(n + 1), 80);
     };
     fly(0);
     return () => clearTimeout(t);
+  };
+  // a shared link with ?sel= flies to the entity once
+  const initialSel = useRef(selIdx);
+  useEffect(() => {
+    const i = initialSel.current;
+    return i === null ? undefined : flyWhenReady(i, 3);
   }, []);
+  // a new Scholar highlight arriving while this map is already open flies to its first entity (on arrival ?sel= does)
+  const askedKey = askedIdx.join(",");
+  const firstAsk = useRef(true);
+  useEffect(() => {
+    const skip = firstAsk.current && initialSel.current !== null;
+    firstAsk.current = false;
+    return skip || !askedIdx.length ? undefined : flyWhenReady(askedIdx[0], 2.6);
+  }, [askedKey]); // eslint-disable-line react-hooks/exhaustive-deps
 
   // phones: the inspector bottom sheet only peeks while the studio is on screen
   useEffect(() => {
@@ -269,12 +283,12 @@ function StudioBody({ pack, route, fg, table }: { pack: PackIndexEntry; route: E
   const first = row?.[6] ?? null;
   const header = row ? (
     <div className="ex-insp-actions">
-      <a className="btn gilt" href={href({ view: "explore", slug, focus: row[0] })}>Open focus &amp; lineage</a>
-      {first ? <a className="btn" href={href(readRoute(slug, first))}>Read first appearance</a> : null}
+      <a className="btn gilt" href={href({ view: "explore", slug, focus: row[0] })}>See all links</a>
+      {first ? <a className="btn" href={href(readRoute(slug, first))}>Read where first named</a> : null}
       <button className="btn" onClick={() => navigate({ ...route, tab: "3d", sel: row[0] }, { replace: true })}>Show in 3D</button>
       {selPairs ? (
         <p className="ex-insp-pairs">
-          <b className="num">{fmt(selPairs.c)}</b> {selPairs.c === 1 ? "connection" : "connections"} drawn
+          <b className="num">{fmt(selPairs.c)}</b> {selPairs.c === 1 ? "line" : "lines"} drawn
           {selPairs.n ? <> · stand on <b className="num">{fmt(selPairs.n)}</b> cited {selPairs.n === 1 ? "edge" : "edges"}</> : null}
         </p>
       ) : null}
@@ -288,12 +302,12 @@ function StudioBody({ pack, route, fg, table }: { pack: PackIndexEntry; route: E
       <div className="studio-canvas">
         <GraphCanvas ref={ref} nodes={nodes} edges={edges} selected={selIdx} highlight={highlight} hidden={hidden}
           onSelect={(i) => select(i)} onHover={setHover} fitPadding={0.08}
-          ariaLabel={`${pack.title.en} graph: ${fmt(visN)} entities, ${fmt(vis.e)} connections. Drag to pan, scroll or +/- to zoom, 0 to fit, click a node to inspect.`} />
+          ariaLabel={`${pack.title.en} map: ${fmt(visN)} people, places and ideas, ${fmt(vis.e)} lines. Drag to move, scroll or +/- to zoom, 0 to see everything, click a dot to learn more.`} />
 
         <div className="hud ex-hud-search">
           <label className="ex-search">
             <span className="ex-search-ico" aria-hidden>⌕</span>
-            <input type="search" value={query} placeholder={`Search ${fmt(fg.nodes.length)} entities`} aria-label="Search entities in this pack"
+            <input type="search" value={query} placeholder={`Search ${fmt(fg.nodes.length)} people, places & ideas`} aria-label="Search this text"
               onFocus={() => { if (!search) loadSearch(slug).then(setSearch).catch(() => {}); }}
               onChange={(e) => setQuery(e.target.value)}
               onKeyDown={(e) => {
@@ -318,13 +332,13 @@ function StudioBody({ pack, route, fg, table }: { pack: PackIndexEntry; route: E
                 <svg className="ex-hud-ico" viewBox="0 0 16 16" width="15" height="15" aria-hidden><path d="M2 4h12M4.5 8h7M7 12h2" /></svg>
                 <span className="ex-filters-t">Filters</span>{offCount ? <span className="ex-filters-n">{offCount}</span> : null}
               </button>
-              <button className="btn icon ex-hud-fit" onClick={() => ref.current?.fit()} aria-label="Fit the whole graph" title="Fit (0)">
+              <button className="btn icon ex-hud-fit" onClick={() => ref.current?.fit()} aria-label="See the whole map" title="See everything (0)">
                 <svg className="ex-hud-ico" viewBox="0 0 16 16" width="14" height="14" aria-hidden><path d="M2 6V2h4M10 2h4v4M14 10v4h-4M6 14H2v-4" /></svg>
               </button>
             </>
           ) : null}
           <button className={`btn ex-hud-full${full ? " is-on" : " icon"}`} onClick={() => setFull(!full)} aria-pressed={full}
-            aria-label={full ? "Exit full screen" : "Expand the graph to full screen"} title={full ? "Exit full screen (Esc)" : "Full screen"}>
+            aria-label={full ? "Exit full screen" : "Show the map full screen"} title={full ? "Exit full screen (Esc)" : "Full screen"}>
             {full ? <><span aria-hidden>✕</span> Exit</> : (
               <svg className="ex-hud-ico" viewBox="0 0 16 16" width="14" height="14" aria-hidden><path d="M6 2H2v4M10 2h4v4M14 10v4h-4M2 10v4h4M2 2l4 4M14 2l-4 4M14 14l-4-4M2 14l4-4" /></svg>
             )}
@@ -333,14 +347,14 @@ function StudioBody({ pack, route, fg, table }: { pack: PackIndexEntry; route: E
 
         <div id="ex-hud-filters" className={`ex-hud-filters${filtersOpen ? " is-open" : ""}`}>
           <div className="ex-fsheet-hd">
-            <span className="ex-fsheet-n"><b className="num">{fmt(visN)}</b> entities · <b className="num">{fmt(vis.e)}</b> connections drawn</span>
+            <span className="ex-fsheet-n"><b className="num">{fmt(visN)}</b> shown · <b className="num">{fmt(vis.e)}</b> lines</span>
             <button className="btn ex-fsheet-done" onClick={() => setFiltersOpen(false)}>Done</button>
           </div>
-          <div className="hud ex-hud-kinds" role="group" aria-label="Filter entities by kind">
+          <div className="hud ex-hud-kinds" role="group" aria-label="Show or hide kinds">
             <div className="ex-hud-hd">
               <span className="eyebrow">Kinds</span>
               {kindOff.size ? <button className="ex-hud-link" onClick={() => setKindOff(EMPTY)}>Show all</button>
-                : <span className="ex-hud-hint">shift-click to solo</span>}
+                : <span className="ex-hud-hint">shift-click: only this one</span>}
             </div>
             {kindOrder.map((k) => {
               const kind = fg.kinds[k];
@@ -348,10 +362,10 @@ function StudioBody({ pack, route, fg, table }: { pack: PackIndexEntry; route: E
               const ic = iconFor(kind);
               return (
                 <button key={kind} className={`ex-kpill${on ? " on" : ""}`} aria-pressed={on}
-                  title={`${on ? "Hide" : "Show"} ${kind} · shift-click to show only ${kind}`}
+                  title={`${on ? "Hide" : "Show"} ${kindNoun(kind)} · shift-click to show only this kind`}
                   onClick={(e) => toggleKind(k, e.shiftKey || e.altKey)}>
                   <span className="ex-kpill-ico">{ic ? <Icon name={ic} size={18} /> : <span style={{ color: kindVar(kind) }}>{kindGlyph(kind)}</span>}</span>
-                  <span className="ex-kpill-k">{kind}</span>
+                  <span className="ex-kpill-k">{kindNoun(kind)}</span>
                   <span className="ex-kpill-dot" style={{ background: kindVar(kind) }} aria-hidden />
                   <span className="ex-kpill-n">{fmt(kindCounts[k])}</span>
                 </button>
@@ -360,20 +374,20 @@ function StudioBody({ pack, route, fg, table }: { pack: PackIndexEntry; route: E
           </div>
 
           <div className="hud ex-hud-layers">
-            <div className="ex-hud-row" role="group" aria-label="Edge layers">
+            <div className="ex-hud-row" role="group" aria-label="Kinds of link">
               {fg.layers.map((key, l) => {
                 const on = !layerOff.has(l);
                 return (
                   <button key={key} className={`ex-lpill${on ? " on" : ""}`} aria-pressed={on} onClick={() => toggleLayer(l)}
-                    title={`${on ? "Hide" : "Show"} ${layerLabel(key, pack.layers).toLowerCase()} connections`}>
+                    title={`${on ? "Hide" : "Show"} ${plainLayer(key, pack.layers).toLowerCase()} links`}>
                     <svg width="18" height="6" aria-hidden><line x1="0" y1="3" x2="18" y2="3" style={{ stroke: edgeVar(key) }} /></svg>
-                    {layerLabel(key, pack.layers)}
+                    {plainLayer(key, pack.layers)}
                     <span className="ex-lpill-n">{fmt(layerCounts[l])}</span>
                   </button>
                 );
               })}
               {reviewCount ? (
-                <span className="ex-lpill note" title="Connections resting on low-confidence or implied edges are drawn dashed">
+                <span className="ex-lpill note" title="Links that are implied or still being checked are drawn dashed">
                   <svg width="18" height="6" aria-hidden><line x1="0" y1="3" x2="18" y2="3" className="dash" /></svg>
                   review <span className="ex-lpill-n">{fmt(reviewCount)}</span>
                 </span>
@@ -381,9 +395,9 @@ function StudioBody({ pack, route, fg, table }: { pack: PackIndexEntry; route: E
             </div>
             <div className="ex-hud-row">
               <span className="eyebrow ex-hud-lab">Colour</span>
-              <div className="seg ex-hud-seg" role="group" aria-label="Colour nodes by">
+              <div className="seg ex-hud-seg" role="group" aria-label="Colour the dots by">
                 <button className={colorBy === "kind" ? "on" : ""} aria-pressed={colorBy === "kind"} onClick={() => setColorBy("kind")}>Kind</button>
-                <button className={colorBy === "community" ? "on" : ""} aria-pressed={colorBy === "community"} onClick={() => setColorBy("community")}>Community</button>
+                <button className={colorBy === "community" ? "on" : ""} aria-pressed={colorBy === "community"} onClick={() => setColorBy("community")} title="Groups found automatically: people and ideas more linked to each other than to the rest">Group</button>
               </div>
             </div>
           </div>
@@ -392,21 +406,37 @@ function StudioBody({ pack, route, fg, table }: { pack: PackIndexEntry; route: E
         <div className="hud ex-hud-zoom" role="group" aria-label="Zoom">
           <button className="btn icon" onClick={() => ref.current?.zoomBy(1.5)} aria-label="Zoom in" title="Zoom in (+)">+</button>
           <button className="btn icon" onClick={() => ref.current?.zoomBy(1 / 1.5)} aria-label="Zoom out" title="Zoom out (−)">−</button>
-          <button className="btn icon" onClick={() => ref.current?.fit()} aria-label="Fit the whole graph" title="Fit (0)">
+          <button className="btn icon" onClick={() => ref.current?.fit()} aria-label="See the whole map" title="See everything (0)">
             <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden><path d="M2 6V2h4M10 2h4v4M14 10v4h-4M6 14H2v-4" /></svg>
           </button>
         </div>
 
         <div className="ex-hud-count">
-          <span aria-live="polite"><b className="num">{fmt(visN)}</b> entities · <b className="num">{fmt(vis.e)}</b> connections drawn
-            {vis.cited ? <span className="ex-hud-cited"> · stand on <b className="num">{fmt(vis.cited)}</b> cited edges</span> : null}</span>
+          <span aria-live="polite"><b className="num">{fmt(visN)}</b> people, places &amp; ideas · <b className="num">{fmt(vis.e)}</b> lines
+            {vis.cited ? <span className="ex-hud-cited"> · resting on <b className="num">{fmt(vis.cited)}</b> verse-cited links</span> : null}</span>
           {hover !== null ? (
             <span className="ex-hud-hover"><span className="dot" style={{ background: kindVar(fg.kinds[fg.nodes[hover][3]]) }} />
               {fg.labels[hover]} <i>{fg.kinds[fg.nodes[hover][3]]}</i></span>
           ) : null}
         </div>
 
-        <div className={`ex-hint${touched || mode === "list" ? " is-gone" : ""}`} aria-hidden="true">Pinch to zoom · Tap a node</div>
+        {askedIdx.length && mode === "graph" ? (
+          <div className="ex-hud-asked" role="status">
+            <span className="ex-asked-hd"><span className="ex-asked-dot" aria-hidden />From your question · {askedIdx.length} in this text, ringed in gold</span>
+            <span className="ex-asked-list">
+              {askedIdx.slice(0, 6).map((i) => (
+                <button key={i} className={`ex-asked-ent${i === selIdx ? " on" : ""}`} onClick={() => select(i, true)}>{fg.labels[i]}</button>
+              ))}
+              {askedIdx.length > 6 ? <span className="ex-asked-more">+{askedIdx.length - 6}</span> : null}
+            </span>
+            <span className="ex-asked-acts">
+              <button className="btn" onClick={() => setScholarOpen(true)}>Back to the answer</button>
+              <button className="btn" onClick={() => setHighlight([])}>Clear</button>
+            </span>
+          </div>
+        ) : null}
+
+        <div className={`ex-hint${touched || mode === "list" ? " is-gone" : ""}`} aria-hidden="true">Pinch to zoom · Tap a dot</div>
 
         {mode === "list" ? (
           <EntityList fg={fg} table={table} slug={slug} matches={query.trim().length >= 2 ? matches : null} selected={selIdx}
@@ -445,42 +475,42 @@ function StudioLegend({ pack, fg, stats, kindCounts, layerCounts, reviewCount, c
       <div className="stack" style={{ gap: 8 }}>
         <div className="eyebrow">The whole Sacred Text, at once</div>
         <p className="ex-legend-lede">
-          All {fmt(fg.nodes.length)} entities of {/^the /i.test(pack.title.en ?? "") ? pack.title.en!.replace(/^The /, "the ") : `the ${pack.title.en}`},
-          placed once at compile time. Connections are drawn by
-          layer; the strongest are inked darker. Select any node to read its provenance here.
+          Every dot is one of the {fmt(fg.nodes.length)} people, places and ideas in {/^the /i.test(pack.title.en ?? "") ? pack.title.en!.replace(/^The /, "the ") : `the ${pack.title.en}`}.
+          Lines join those that verses link together; stronger links are drawn darker. Click any dot to see what it is and read its
+          verses here.
         </p>
       </div>
 
       <section>
-        <div className="eyebrow ex-legend-hd">Connections by layer</div>
+        <div className="eyebrow ex-legend-hd">Kinds of link</div>
         <ul className="ex-legend-list">
           {fg.layers.map((key, l) => (
             <li key={key}>
               <svg width="26" height="8" aria-hidden><line x1="0" y1="4" x2="26" y2="4" style={{ stroke: edgeVar(key) }} /></svg>
-              <span>{layerLabel(key, pack.layers)}</span><span className="mono muted">{fmt(layerCounts[l])}</span>
+              <span>{plainLayer(key, pack.layers)}</span><span className="mono muted">{fmt(layerCounts[l])}</span>
             </li>
           ))}
           {reviewCount ? (
             <li><svg width="26" height="8" aria-hidden><line x1="0" y1="4" x2="26" y2="4" className="dash" /></svg>
-              <span>Review-flagged (dashed)</span><span className="mono muted">{fmt(reviewCount)}</span></li>
+              <span>Under review (dashed)</span><span className="mono muted">{fmt(reviewCount)}</span></li>
           ) : null}
         </ul>
         <ConnectionsNote pack={pack} fg={fg} stats={stats} />
       </section>
 
       <section>
-        <div className="eyebrow ex-legend-hd">Kinds</div>
+        <div className="eyebrow ex-legend-hd">What the colours mean</div>
         <ul className="ex-legend-kinds">
           {kinds.map(([k, n]) => (
-            <li key={k}><span className="dot" style={{ background: kindVar(k) }} />{k}<span className="mono muted">{fmt(n)}</span></li>
+            <li key={k}><span className="dot" style={{ background: kindVar(k) }} />{kindNoun(k)}<span className="mono muted">{fmt(n)}</span></li>
           ))}
         </ul>
       </section>
 
       <section>
         <div className="ex-legend-hd row" style={{ justifyContent: "space-between" }}>
-          <span className="eyebrow">Largest communities</span>
-          {colorBy !== "community" ? <button className="ex-linkbtn" onClick={onColor}>Colour by community</button> : null}
+          <span className="eyebrow" title="Groups found automatically: people and ideas more linked to each other than to the rest">Biggest groups</span>
+          {colorBy !== "community" ? <button className="ex-linkbtn" onClick={onColor}>Colour by group</button> : null}
         </div>
         <ol className="ex-legend-comms">
           {comms.map(({ ci, ...c }) => (
@@ -504,15 +534,14 @@ function StudioLegend({ pack, fg, stats, kindCounts, layerCounts, reviewCount, c
       </section>
 
       <section>
-        <div className="eyebrow ex-legend-hd">How to study</div>
+        <div className="eyebrow ex-legend-hd">How to use the map</div>
         <ul className="ex-legend-how">
-          <li><b>Click</b> a node to open its provenance; <span className="kbd">Esc</span> clears.</li>
-          <li><b>Drag</b> to pan, <b>scroll</b> or <span className="kbd">+</span> <span className="kbd">−</span> to zoom, <span className="kbd">0</span> to fit.</li>
+          <li><b>Click</b> a dot to see what it is and read its verses; <span className="kbd">Esc</span> clears it.</li>
+          <li><b>Drag</b> to move, <b>scroll</b> or <span className="kbd">+</span> <span className="kbd">−</span> to zoom, <span className="kbd">0</span> to see everything.</li>
           <li><b>Search</b> rings every match in gold; <span className="kbd">↵</span> flies to the first.</li>
-          <li><b>Kinds</b> toggle on click; shift-click shows one kind alone.</li>
-          <li><b>Connections</b> are the entity pairs drawn here. <b>Cited edges</b> are the verse-cited records the
-            header counts: one connection can stand on several of them, and a co-cited connection stands on the verses
-            its two entities share.</li>
+          <li><b>Kinds</b> (people, ideas …) hide or show with a click; shift-click shows just that kind.</li>
+          <li>A <b>line</b> joins two dots that verses link. One line can rest on several verses, which is why the counts in the
+            header are larger than the number of lines.</li>
         </ul>
       </section>
     </div>
@@ -551,7 +580,7 @@ function EntityList({ fg, table, slug, matches, selected, onPick }: {
   const chips = LIST_GROUPS.filter((g) => counts.get(g.key));
 
   return (
-    <div className="ex-list" role="region" aria-label="Entities, most central first">
+    <div className="ex-list" role="region" aria-label="People, places and ideas, most connected first">
       <div className="ex-list-chips" role="group" aria-label="Filter the list by kind">
         <button className={`ex-list-chip${group === null ? " on" : ""}`} aria-pressed={group === null} onClick={() => setGroup(null)}>
           All <span className="n">{fmt(base.length)}</span>
@@ -580,7 +609,7 @@ function EntityList({ fg, table, slug, matches, selected, onPick }: {
                   </span>
                 </button>
                 {first ? (
-                  <a className="ex-list-v" href={href(readRoute(slug, first))} title={`Read ${fg.labels[i]}'s first cited verse`}>
+                  <a className="ex-list-v" href={href(readRoute(slug, first))} title={`Read where ${fg.labels[i]} is first named`}>
                     <span className="mono">{first}</span><span aria-hidden>›</span>
                   </a>
                 ) : null}
@@ -588,7 +617,7 @@ function EntityList({ fg, table, slug, matches, selected, onPick }: {
             );
           })}
         </ol>
-      ) : <p className="ex-hud-empty ex-list-none">No entity matches.</p>}
+      ) : <p className="ex-hud-empty ex-list-none">Nothing matches.</p>}
       {rows.length > limit ? (
         <button className="btn ex-list-more" onClick={() => setLimit((n) => n + PAGE * 2)}>
           Show more · {fmt(rows.length - limit)} left
@@ -655,7 +684,7 @@ export function MiniGraph({ slug, focus, height = 300, caption }: {
         {fg && table ? (
           <GraphCanvas ref={ref} nodes={nodes} edges={edges} labelDensity={0.75} edgeAlpha={0.3} fitPadding={0.08}
             onSelect={(i) => { if (i !== null && table.rows[i]) navigate({ view: "explore", slug, sel: table.rows[i][0] }); }}
-            ariaLabel="Where this book's most present entities sit in the whole pack graph. Click one to open it in the study graph." />
+            ariaLabel="Where the people and ideas most present in this book sit on the map of the whole text. Click one to open it." />
         ) : <div className="skeleton" style={{ position: "absolute", inset: 0 }} />}
       </div>
       {caption ? <figcaption>{caption}</figcaption> : null}
@@ -671,11 +700,10 @@ function ConnectionsNote({ pack, fg, stats }: { pack: PackIndexEntry; fg: FullGr
   const represented = stats.edges_represented ?? (withN ? fg.edges.reduce((s, e) => s + (pairN(e) ?? 0), 0) : null);
   return (
     <p className="ex-legend-note">
-      <b className="num">{fmt(drawn)}</b> {pairs > drawn ? <>strongest of <b className="num">{fmt(pairs)}</b> </> : null}connections drawn
-      {represented ? <> · they stand on <b className="num">{fmt(represented)}</b> cited edges between two entities</> : null}
-      {stats.mention_edges ? <>{represented ? "; " : " · "}<b className="num">{fmt(stats.mention_edges)}</b> more cited edges tie a
-        verse to a single entity{represented ? "" : " (co-cited connections join the entities those verses share)"}</> : null}.
-      {" "}The header&rsquo;s <i>cited edges</i> (<span className="num">{fmt(pack.counts.edges)}</span>) counts every record.
+      <b className="num">{fmt(drawn)}</b> lines drawn{pairs > drawn ? <> (the strongest of <b className="num">{fmt(pairs)}</b>)</> : null}
+      {represented ? <>, resting on <b className="num">{fmt(represented)}</b> verse-cited links between two dots</> : null}
+      {stats.mention_edges ? <>{represented ? "; " : ". "}<b className="num">{fmt(stats.mention_edges)}</b> more links tie a verse to
+        just one person or idea</> : null}. In all, this text has <span className="num">{fmt(pack.counts.edges)}</span> verse-cited links.
     </p>
   );
 }
@@ -718,14 +746,14 @@ function EpicStudy({ pack, id, label, table }: { pack: PackIndexEntry; id: strin
     <div className="ex-insp-epic">
       <section className="ex-insp-sec">
         <div className="ex-insp-sec-hd">
-          <span className="eyebrow">Causal chains through {label}</span>
+          <span className="eyebrow">Cause-and-effect chains through {label}</span>
           {through.length ? <span className="mono muted">{fmt(through.length)}</span> : null}
         </div>
         {through.length ? (
           <ol className="ex-insp-chains">
             {through.slice(0, SHOW).map(({ c }) => (
               <li key={c.id}>
-                <a href={href({ view: "explore", slug, tab: "chains", chain: c.id })} title={`Open ${c.id} in the Karma Chains tab`}>
+                <a href={href({ view: "explore", slug, tab: "chains", chain: c.id })} title={`Open this chain in the Karma Chains tab`}>
                   <span className="ex-insp-chain-t">{c.title}</span>
                   <span className="ex-insp-chain-m mono">{c.id} · {fmt(c.links.length)} {c.links.length === 1 ? "link" : "links"} · {Math.round(c.explicit_ratio * 100)}% explicit</span>
                 </a>
@@ -749,7 +777,7 @@ function EpicStudy({ pack, id, label, table }: { pack: PackIndexEntry; id: strin
                 const ic = r && MECH_KINDS.has(r[2]) ? iconFor(r[2]) : null;
                 return (
                   <li key={`${p}|${k}`} className={`ex-mech${x.rv ? " review" : ""}`}>
-                    <button className="ex-mech-p" title="Open the edge provenance" onClick={() => openDrawer({
+                    <button className="ex-mech-p" title="See the verse behind this link" onClick={() => openDrawer({
                       type: "edge", slug, s: x.dir === ">" ? id : tid, p, t: x.dir === ">" ? tid : id,
                     })}>{x.dir === ">" ? `${humanPred(p)} →` : `← ${humanPred(p)}`}</button>
                     <span className="ex-mech-t">
@@ -757,11 +785,11 @@ function EpicStudy({ pack, id, label, table }: { pack: PackIndexEntry; id: strin
                       {r ? <EntityChip slug={slug} id={r[0]} label={r[1]} kind={r[2]} /> : <span className="mono">{tid}</span>}
                     </span>
                     {x.locus ? <a className="locus" href={href(readRoute(slug, x.locus))} title="Read this verse">{x.locus}</a> : null}
-                    {x.rv ? <Pill kind="review">review</Pill> : null}
+                    {x.rv ? <Pill kind="review">under review</Pill> : null}
                   </li>
                 );
               }),
-              ...(total > items.length ? [<li key={`${p}|more`} className="ex-mech-more small muted">{humanPred(p)}: {items.length} of {fmt(total)} shown · open the focus page for all</li>] : []),
+              ...(total > items.length ? [<li key={`${p}|more`} className="ex-mech-more small muted">{humanPred(p)}: {items.length} of {fmt(total)} shown · “See all links” lists every one</li>] : []),
             ])}
           </ul>
         </section>

@@ -19,7 +19,7 @@ export const isMech = (k: string): k is Mech => (MECH as readonly string[]).incl
 export const kindOfId = (id: string) => id.split(":")[1]?.split("/")[0] ?? "other";
 export const pct = (r: number) => `${Math.round(r * 100)}%`;
 export const pad2 = (n: number) => String(n).padStart(2, "0");
-export const hops = (n: number) => `${n} ${n === 1 ? "hop" : "hops"}`;
+export const hops = (n: number) => `${n} ${n === 1 ? "step" : "steps"}`;
 
 export function mechsOf(c: Chain): Mech[] {
   const s = new Set<string>(c.steps.map((x) => x.kind));

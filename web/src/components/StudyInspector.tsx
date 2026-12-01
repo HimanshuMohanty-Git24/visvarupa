@@ -58,7 +58,7 @@ export function StudyInspector({ state, onClose, empty, header, footer, label }:
     <aside
       className={`inspector${collapsed ? " is-collapsed" : ""}${sheetOpen ? " sheet-open" : ""}${state ? " has-sel" : ""}`}
       style={{ "--insp-w": `${w}px` } as CSSProperties}
-      aria-label={label ?? "Study inspector"}
+      aria-label={label ?? "Details"}
     >
       <div className="inspector-grip" onPointerDown={onDown} onPointerMove={onMove} onPointerUp={onUp}
         role="separator" aria-orientation="vertical" aria-label="Resize inspector" />
@@ -67,10 +67,10 @@ export function StudyInspector({ state, onClose, empty, header, footer, label }:
         <span />
       </button>
       <div className="inspector-hd">
-        <span className="eyebrow">{state ? drawerTitle(state) : label ?? "Study inspector"}</span>
+        <span className="eyebrow">{state ? drawerTitle(state) : label ?? "Details"}</span>
         <span className="spacer" />
         <button className="btn icon inspector-collapse" onClick={() => setCollapsed((v) => !v)}
-          aria-label={collapsed ? "Expand inspector" : "Collapse inspector"} title={collapsed ? "Expand" : "Collapse"}>
+          aria-label={collapsed ? "Expand this panel" : "Collapse this panel"} title={collapsed ? "Expand" : "Collapse"}>
           {collapsed ? "‹" : "›"}
         </button>
         {state && onClose ? <button className="btn icon" onClick={onClose} aria-label="Clear selection">✕</button> : null}

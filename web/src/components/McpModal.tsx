@@ -18,40 +18,41 @@ const CURL = `curl -s ${MCP_URL} \\
        "params":{"name":"get_verse","arguments":{"locus":"bg:2.19"}}}'`;
 
 const CLIENTS: { id: string; label: string; blocks: Block[] }[] = [
+  // the no-code app first, its easiest route first
+  { id: "claude-desktop", label: "Claude app", blocks: [
+    { caption: "Easiest: in the Claude app open Settings → Connectors → Add custom connector, name it Viśvarūpa, and paste this address", code: MCP_URL },
+    { caption: "Or, for advanced users: claude_desktop_config.json (Settings → Developer → Edit Config), bridged through mcp-remote", code: json({ mcpServers: { visvarupa: { command: "npx", args: ["-y", "mcp-remote", MCP_URL] } } }) },
+  ] },
   { id: "claude-code", label: "Claude Code", blocks: [
-    { caption: "Run once in a terminal; every Claude Code session can then use it", code: `claude mcp add --transport http visvarupa ${MCP_URL}` },
-    { caption: "Check it inside Claude Code", code: "/mcp" },
+    { caption: "Run this once in a terminal; every Claude Code session can then use it", code: `claude mcp add --transport http visvarupa ${MCP_URL}` },
+    { caption: "Then type this inside Claude Code to check it is connected", code: "/mcp" },
   ] },
-  { id: "cursor", label: "Cursor", blocks: [
-    { caption: ".cursor/mcp.json in a project, or ~/.cursor/mcp.json for every project", code: json({ mcpServers: { visvarupa: { url: MCP_URL } } }) },
-    { caption: "Windsurf · ~/.codeium/windsurf/mcp_config.json", code: json({ mcpServers: { visvarupa: { serverUrl: MCP_URL } } }) },
-  ] },
-  { id: "claude-desktop", label: "Claude Desktop", blocks: [
-    { caption: "claude_desktop_config.json (Settings → Developer → Edit Config), bridged through mcp-remote", code: json({ mcpServers: { visvarupa: { command: "npx", args: ["-y", "mcp-remote", MCP_URL] } } }) },
-    { caption: "or Settings → Connectors → Add custom connector, and paste the URL", code: MCP_URL },
+  { id: "cursor", label: "Cursor · Windsurf", blocks: [
+    { caption: "Cursor: add this to .cursor/mcp.json in a project, or ~/.cursor/mcp.json for every project", code: json({ mcpServers: { visvarupa: { url: MCP_URL } } }) },
+    { caption: "Windsurf: add this to ~/.codeium/windsurf/mcp_config.json", code: json({ mcpServers: { visvarupa: { serverUrl: MCP_URL } } }) },
   ] },
   { id: "codex", label: "Codex · OpenCode", blocks: [
     { caption: "Codex · ~/.codex/config.toml", code: `[mcp_servers.visvarupa]\nurl = "${MCP_URL}"` },
     { caption: "OpenCode · opencode.json", code: json({ $schema: "https://opencode.ai/config.json", mcp: { visvarupa: { type: "remote", url: MCP_URL, enabled: true } } }) },
   ] },
-  { id: "http", label: "Raw HTTP", blocks: [
+  { id: "http", label: "For developers", blocks: [
     { caption: "Endpoint · stateless Streamable HTTP · JSON-RPC 2.0 · no key, read-only", code: MCP_URL },
     { caption: "Call a tool with curl", code: CURL },
   ] },
 ];
 
 const TOOLS: { name: string; sig: string; what: string; ask: string }[] = [
-  { name: "search_canon", sig: "query, text?, kind?, limit?", what: "Diacritic-free search across all nine texts: krishna finds Kṛṣṇa.",
+  { name: "search_canon", sig: "query, text?, kind?, limit?", what: "Search every text, even without accents: “krishna” finds Kṛṣṇa.",
     ask: "Find every figure named Janaka across the Sacred Texts with Viśvarūpa, and say which are the same person." },
-  { name: "get_verse", sig: "locus", what: "Sanskrit, public-domain English, speaker, parallels and the reader link for one verse.",
+  { name: "get_verse", sig: "locus", what: "Read one verse: the Sanskrit, public-domain English, who speaks it, where it repeats, and a link.",
     ask: "Read bg:2.19 with Viśvarūpa: the Sanskrit, Ganguli's English, who speaks, and its Mahābhārata parallel." },
-  { name: "get_entity_network", sig: "entity_id, limit?", what: "A figure's verse-cited ties, cross-text hub and homonym notes.",
+  { name: "get_entity_network", sig: "entity_id, limit?", what: "Who and what a figure is linked to, verse by verse, and whether same-named figures are the same.",
     ask: "Who is Bhīṣma tied to, verse by verse? And is the Vedic Sītā the Rāmāyaṇa's Sītā?" },
-  { name: "compare_concept", sig: "concept", what: "One concept across every text that attests it, with every verse cited.",
+  { name: "compare_concept", sig: "concept", what: "Follow one idea through every text that names it, with every verse cited.",
     ask: "Compare how Māyā is treated across the Upaniṣads, Gītā, Devī Māhātmya, and Kashmir Śaivism using Viśvarūpa—cite every verse." },
-  { name: "trace_karma_chain", sig: "query_or_id", what: "A curse, boon or vow traced hop by hop, each hop on its verse.",
+  { name: "trace_karma_chain", sig: "query_or_id", what: "Follow a curse, boon or vow from cause to consequence, each step with its verse.",
     ask: "Trace the curses on Karṇa hop by hop with Viśvarūpa, quoting the verse of each hop." },
-  { name: "find_sutra_path", sig: "from, to", what: "The shortest verse-cited thread between any two figures or concepts.",
+  { name: "find_sutra_path", sig: "from, to", what: "Find how any two people or ideas connect, through a chain of verses.",
     ask: "Find the verse-cited thread from Bhīṣma to Naciketas with Viśvarūpa, and explain every hop." },
 ];
 
@@ -162,8 +163,8 @@ function LiveTest() {
     <section className="mcp-live" aria-labelledby="mcp-live-h">
       <div className="mcp-live-hd">
         <div>
-          <span className="eyebrow" id="mcp-live-h">Test a live tool call</span>
-          <p className="small muted">Runs against this site’s own <span className="mono">/api/mcp</span>, exactly as your AI would.</p>
+          <span className="eyebrow" id="mcp-live-h">Try it here first</span>
+          <p className="small muted">Sends a real request to Viśvarūpa, exactly as your AI would, and shows what comes back.</p>
         </div>
         <div className="row mcp-live-btns">
           {TESTS.map((t) => (
@@ -181,8 +182,8 @@ function LiveTest() {
             <span className="spacer" />
             {res.body?.result ? (
               <span className="seg" role="group" aria-label="Response view">
-                <button type="button" className={view === "json" ? "on" : ""} aria-pressed={view === "json"} onClick={() => setView("json")}>Structured JSON</button>
-                <button type="button" className={view === "md" ? "on" : ""} aria-pressed={view === "md"} onClick={() => setView("md")}>Markdown answer</button>
+                <button type="button" className={view === "json" ? "on" : ""} aria-pressed={view === "json"} onClick={() => setView("json")}>Raw data</button>
+                <button type="button" className={view === "md" ? "on" : ""} aria-pressed={view === "md"} onClick={() => setView("md")}>Readable answer</button>
               </span>
             ) : null}
           </div>
@@ -239,22 +240,23 @@ function Dialog({ onClose }: { onClose: () => void }) {
         <header className="mcp-hd">
           <Emblem size={34} />
           <div className="mcp-hd-t">
-            <span className="eyebrow">Remote MCP server · no key · read-only</span>
-            <h2 className="display-2" id="mcp-title">Connect Viśvarūpa to your AI</h2>
+            <span className="eyebrow">Free · no key · it only reads, never changes anything</span>
+            <h2 className="display-2" id="mcp-title">Add Viśvarūpa to your AI</h2>
           </div>
           <button ref={closeBtn} type="button" className="btn icon mcp-close" onClick={onClose} aria-label="Close">✕</button>
         </header>
         <p className="mcp-lead">
-          Six grounded tools over nine Sacred Texts for Claude Code, Claude Desktop, Cursor, Codex, OpenCode and Windsurf. Every answer
-          returns structured JSON with the exact verse loci and canonical links, so your AI cites the verse instead of inventing it.
+          Give your AI assistant (Claude Desktop, Claude Code, Cursor, Codex, OpenCode or Windsurf) six tools for looking things up in
+          the Sacred Texts. It will then quote the exact verse, with a link, instead of guessing. Pick your app below and follow the
+          step shown; it uses MCP, the standard way to plug tools into AI apps.
         </p>
         <div className="mcp-endpoint">
-          <span className="eyebrow">Endpoint</span>
+          <span className="eyebrow">Server address</span>
           <code className="mono">{MCP_URL}</code>
           <CopyButton text={MCP_URL} label="Copy URL" />
         </div>
 
-        <div className="mcp-tabs" role="tablist" aria-label="Your AI client" onKeyDown={onTabKey}>
+        <div className="mcp-tabs" role="tablist" aria-label="Your AI app" onKeyDown={onTabKey}>
           {CLIENTS.map((c, i) => (
             <button key={c.id} ref={(el) => { tabs.current[i] = el; }} type="button" role="tab" id={`mcp-tab-${c.id}`}
               aria-selected={c.id === tab} aria-controls="mcp-tabpanel" tabIndex={c.id === tab ? 0 : -1}
@@ -266,7 +268,7 @@ function Dialog({ onClose }: { onClose: () => void }) {
         </div>
 
         <section className="mcp-tools" aria-labelledby="mcp-tools-h">
-          <span className="eyebrow" id="mcp-tools-h">Six grounded tools · ask your AI</span>
+          <span className="eyebrow" id="mcp-tools-h">What your AI can then do · try asking</span>
           <ol>
             {TOOLS.map((t) => (
               <li key={t.name}>

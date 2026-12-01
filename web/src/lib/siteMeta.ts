@@ -28,7 +28,7 @@ export const LINEAGE: LineageProject[] = [
   { name: "Trikakosh", url: "https://trikakosh.pages.dev/", host: "trikakosh.pages.dev",
     blurb: "Kashmir Śaivism: the 36 tattvas, Spanda and the Śiva Sūtras" },
   { name: "KumoKG", url: "https://himanshumohanty-git24.github.io/kumokg/", host: "himanshumohanty-git24.github.io/kumokg",
-    blurb: "Companion open-source extraction and provenance-verification workbench" },
+    blurb: "Companion open-source workbench for finding links in the texts and checking their sources" },
   { name: "Viśvarūpa", blurb: "This unified, open-source platform bringing the Sacred Texts together", current: true },
 ];
 

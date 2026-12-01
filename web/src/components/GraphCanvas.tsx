@@ -603,7 +603,7 @@ export const GraphCanvas = forwardRef<GraphCanvasHandle, GraphCanvasProps>(funct
       tabIndex={0}
       onKeyDown={onKey}
       role="application"
-      aria-label={ariaLabel ?? "Interactive graph. Drag to pan, scroll or +/- to zoom, 0 to fit, click a node to inspect."}
+      aria-label={ariaLabel ?? "Interactive map. Drag to move, scroll or +/- to zoom, 0 to see everything, click a dot to learn more."}
     >
       <canvas ref={canvasRef} style={{ display: "block", cursor: "grab", touchAction: "none" }} />
     </div>
