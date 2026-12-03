@@ -29,21 +29,21 @@
     {
       "batches": 305,
       "causal_batches": 76,
-      "causal_done": 0,
-      "causal_edges": 680,
+      "causal_done": 6,
+      "causal_edges": 1073,
       "claimed": 0,
-      "done": 19,
+      "done": 50,
       "n": 3,
       "name": "Āraṇyakaparvan",
       "needs_fix": 0,
-      "pct": 6.2,
-      "review_edges": 96
+      "pct": 16.4,
+      "review_edges": 190
     },
     {
       "batches": 67,
       "causal_batches": 10,
       "causal_done": 0,
-      "causal_edges": 83,
+      "causal_edges": 81,
       "claimed": 0,
       "done": 3,
       "n": 4,
@@ -69,7 +69,7 @@
       "batches": 119,
       "causal_batches": 25,
       "causal_done": 0,
-      "causal_edges": 429,
+      "causal_edges": 428,
       "claimed": 0,
       "done": 18,
       "n": 6,
@@ -134,7 +134,7 @@
       "batches": 27,
       "causal_batches": 9,
       "causal_done": 1,
-      "causal_edges": 41,
+      "causal_edges": 40,
       "claimed": 0,
       "done": 1,
       "n": 11,
@@ -212,7 +212,7 @@
       "batches": 3,
       "causal_batches": 0,
       "causal_done": 0,
-      "causal_edges": 71,
+      "causal_edges": 69,
       "claimed": 0,
       "done": 2,
       "n": 17,
@@ -239,17 +239,17 @@
   "prompt_version": "itihasa-v1",
   "totals": {
     "batches": 2032,
-    "causal_edges": 2651,
-    "done": 73,
+    "causal_edges": 3038,
+    "done": 104,
     "mechanics": {
-      "boon": 30,
-      "conflict": 24,
-      "curse": 17,
-      "prophecy": 11,
-      "vow": 38
+      "boon": 38,
+      "conflict": 27,
+      "curse": 23,
+      "prophecy": 15,
+      "vow": 48
     },
-    "pct": 3.59,
-    "review_edges": 297
+    "pct": 5.12,
+    "review_edges": 391
   },
-  "updated": "2026-11-24"
+  "updated": "2026-12-02"
 }
