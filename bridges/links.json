@@ -1110,7 +1110,7 @@
       "s": "ashta:concept/purushartha",
       "status": "auto",
       "t": "canon:concept/purushartha",
-      "why": "Puruṣārtha: named in 2 Sacred Texts"
+      "why": "Puruṣārtha: named in 3 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -3819,21 +3819,6 @@
       "p": "INSTANCE_OF",
       "prov": [
         {
-          "locus": "mbh:1.109.18"
-        }
-      ],
-      "s": "mbh:concept/anrishamsya",
-      "status": "auto",
-      "t": "canon:concept/anrishamsya",
-      "why": "Ānṛśaṃsya: named in 2 Sacred Texts"
-    },
-    {
-      "basis": "derived",
-      "kind": "hub",
-      "method": "label-key",
-      "p": "INSTANCE_OF",
-      "prov": [
-        {
           "locus": "mbh:7.164.99"
         }
       ],
@@ -4524,6 +4509,21 @@
       "p": "INSTANCE_OF",
       "prov": [
         {
+          "locus": "mbh:3.78.11"
+        }
+      ],
+      "s": "mbh:concept/purushartha",
+      "status": "auto",
+      "t": "canon:concept/purushartha",
+      "why": "Puruṣārtha: named in 3 Sacred Texts"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
           "locus": "mbh:6.37.18"
         }
       ],
@@ -4996,21 +4996,6 @@
       "status": "auto",
       "t": "canon:concept/adharma",
       "why": "Adharma: named in 3 Sacred Texts"
-    },
-    {
-      "basis": "derived",
-      "kind": "hub",
-      "method": "label-key",
-      "p": "INSTANCE_OF",
-      "prov": [
-        {
-          "locus": "vr:5.53.38"
-        }
-      ],
-      "s": "ram:concept/anrishamsya",
-      "status": "auto",
-      "t": "canon:concept/anrishamsya",
-      "why": "Ānṛśaṃsya: named in 2 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -8055,7 +8040,7 @@
       "s": "yoga:concept/purushartha",
       "status": "auto",
       "t": "canon:concept/purushartha",
-      "why": "Puruṣārtha: named in 2 Sacred Texts"
+      "why": "Puruṣārtha: named in 3 Sacred Texts"
     },
     {
       "basis": "derived",
@@ -8641,6 +8626,21 @@
       "status": "review",
       "t": "canon:person/kaitabha",
       "why": "Kaiṭabha: named in 2 Sacred Texts (same name; identity not yet verified)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "dm:7.5"
+        }
+      ],
+      "s": "devi:person/kali",
+      "status": "review",
+      "t": "canon:person/kali",
+      "why": "Kali: named in 2 Sacred Texts (same name; identity not yet verified)"
     },
     {
       "basis": "derived",
@@ -9459,7 +9459,7 @@
       "p": "SAME_AS",
       "prov": [
         {
-          "locus": "mbh:1.1.167"
+          "locus": "mbh:3.50.6"
         }
       ],
       "s": "mbh:person/damana",
@@ -9916,6 +9916,21 @@
       "status": "review",
       "t": "canon:person/kaitabha",
       "why": "Kaiṭabha: named in 2 Sacred Texts (same name; identity not yet verified)"
+    },
+    {
+      "basis": "derived",
+      "kind": "hub",
+      "method": "label-key",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "mbh:3.55.1"
+        }
+      ],
+      "s": "mbh:person/kali",
+      "status": "review",
+      "t": "canon:person/kali",
+      "why": "Kali: named in 2 Sacred Texts (same name; identity not yet verified)"
     },
     {
       "basis": "derived",
