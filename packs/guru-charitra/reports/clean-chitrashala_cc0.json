@@ -1,0 +1,19 @@
+{
+  "source": "data/raw/guru-charitra/chitrashala_cc0_djvu.txt",
+  "lines": 37550,
+  "counts": {
+    "blank": 17136,
+    "keep": 11932,
+    "no-devanagari": 4948,
+    "latin-noise": 1731,
+    "furniture": 1105,
+    "running-head": 514,
+    "page-number": 137,
+    "decorative-band": 47
+  },
+  "dev_chars_kept": 554776,
+  "dev_chars_total": 577957,
+  "dev_share_kept": 0.9599,
+  "kept": "data/raw/guru-charitra/chitrashala_cc0.clean.txt",
+  "dropped": "data/raw/guru-charitra/chitrashala_cc0.dropped.txt"
+}

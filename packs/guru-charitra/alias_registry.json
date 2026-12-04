@@ -1,0 +1,41 @@
+{
+  "contract": "visvarupa.aliases/1",
+  "entities": [
+    {
+      "id": "gurucar:person/nrisimha-sarasvati",
+      "label": "Nṛsiṃha Sarasvatī",
+      "kind": "person",
+      "aliases": []
+    },
+    {
+      "id": "gurucar:person/sripada-srivallabha",
+      "label": "Śrīpāda Śrīvallabha",
+      "kind": "person",
+      "aliases": []
+    },
+    {
+      "id": "gurucar:person/dattatreya",
+      "label": "Dattātreya",
+      "kind": "person",
+      "aliases": []
+    },
+    {
+      "id": "gurucar:person/siddha-muni",
+      "label": "Siddha Muni",
+      "kind": "person",
+      "aliases": []
+    },
+    {
+      "id": "gurucar:person/namadharaka",
+      "label": "Nāmadhāraka",
+      "kind": "person",
+      "aliases": []
+    },
+    {
+      "id": "gurucar:place/ganagapura",
+      "label": "Gaṇagāpura",
+      "kind": "place",
+      "aliases": []
+    }
+  ]
+}
