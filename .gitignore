@@ -52,3 +52,7 @@ desktop.ini
 *.log
 
 .vercel
+
+# a canon publishes its own bundles; the engine never stores one
+packs/*/exchange/out/
+exchange/out/
