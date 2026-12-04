@@ -1,0 +1,68 @@
+{
+  "contract": "visvarupa.pack/1",
+  "corpora": [
+    {
+      "edition": "Nāradabhaktisūtram, Sanskrit Wikisource (oldid 408477)",
+      "id": "nbs",
+      "levels": [
+        "grantha",
+        "sutra"
+      ],
+      "passages": "corpus/nbs",
+      "sources": [
+        "src:narada-bhakti-sutras-text"
+      ],
+      "structure": "corpus/nbs.structure.json",
+      "title": "Nārada Bhakti Sūtras"
+    }
+  ],
+  "coverage": {
+    "layers": [
+      "L1 spine",
+      "L2 hub-linked figures and ideas (new-text lexicon), verified in the queue",
+      "L3 extracted figures, ideas and teachings (queue nbs-001, EXTRACTION_SPEC text-v1)"
+    ],
+    "pending": "English: no public-domain Indian translation aligned yet (see TODO_REPAIR.json)"
+  },
+  "id": "naradab",
+  "licence": {
+    "graph": "CC-BY-4.0",
+    "text": "per source, see sources[] (CC BY-SA 4.0 Wikisource transcription of a public-domain text)"
+  },
+  "maintainers": [],
+  "ontology": "ontology.json",
+  "slug": "narada-bhakti-sutras",
+  "sources": [
+    {
+      "id": "src:narada-bhakti-sutras-text",
+      "lang": "sa",
+      "licence": "CC BY-SA 4.0 (Wikisource transcription); underlying text public domain",
+      "notes": "ingested by visvarupa new-text from wikisource-1-oldid408477.wiki; Devanāgarī/IAST by deterministic transliteration",
+      "redistribute": true,
+      "retrieved": "2026-12-04",
+      "role": "primary-text",
+      "sha256": "ca27bf036c9019ca696e7c92387f1f52763d401832b110c87b77afd87e80720c",
+      "title": "Nāradabhaktisūtram, Sanskrit Wikisource (oldid 408477)",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=408477"
+    }
+  ],
+  "thesis": "Eighty-four sūtras that define bhakti as supreme love for the Lord, set its marks, means and obstacles beside knowledge and works, and name its teachers, from Vyāsa and Śāṇḍilya to Hanumān and the gopīs, so that the path of love can be traced across the epics and Upaniṣads.",
+  "title": {
+    "en": "Nārada Bhakti Sūtras",
+    "iast": "nāradabhaktisūtram",
+    "sa": "नारदभक्तिसूत्रम्"
+  },
+  "tradition": "bhakti",
+  "ui": {
+    "accent": "#E0A3B8",
+    "accent_light": "#9C3F63",
+    "default_view": "focus",
+    "featured": [
+      "naradab:concept/bhakti",
+      "naradab:person/narada"
+    ],
+    "order": 10,
+    "short": "Nārada Bhakti Sūtras"
+  },
+  "version": "0.1.0"
+}

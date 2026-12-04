@@ -1,0 +1,6 @@
+{"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"hub-lexicon"},"prov":[{"by":"new-text","locus":"nbs:1.1","quote":"bhaktiṃ"}],"s":"nbs:1.1","status":"auto","t":"naradab:concept/bhakti"}
+{"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"hub-lexicon"},"prov":[{"by":"new-text","locus":"nbs:1.17","quote":"gargaḥ"}],"s":"nbs:1.17","status":"auto","t":"naradab:person/garga"}
+{"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"hub-lexicon"},"prov":[{"by":"new-text","locus":"nbs:1.46","quote":"māyāṃ"}],"s":"nbs:1.46","status":"auto","t":"naradab:concept/maya"}
+{"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"hub-lexicon"},"prov":[{"by":"new-text","locus":"nbs:1.46","quote":"saṅgaṃ"}],"s":"nbs:1.46","status":"auto","t":"naradab:concept/sanga"}
+{"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"hub-lexicon"},"prov":[{"by":"new-text","locus":"nbs:1.58","quote":"bhaktau"}],"s":"nbs:1.58","status":"auto","t":"naradab:concept/bhakti"}
+{"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"hub-lexicon"},"prov":[{"by":"new-text","locus":"nbs:1.68","quote":"pṛthivīṃ"}],"s":"nbs:1.68","status":"auto","t":"naradab:concept/prithivi"}

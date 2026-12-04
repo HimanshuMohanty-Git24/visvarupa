@@ -115,3 +115,24 @@ def test_new_text_parses_tsv_and_jsonl(sandbox):
     assert rows == [((2, 3), "yogaḥ")]
     # Devanāgarī digits in GRETIL-style markers; a siglum before the number is allowed
     assert parse_text("धर्मः ॥ १.१ ॥\nyogaḥ // YS_1.2 //\n", "text") == [((1, 1), "dharmaḥ"), ((1, 2), "yogaḥ")]
+
+
+def test_stray_fence_after_marker_does_not_merge_verses():
+    """'… ॥८३॥ ॥' (a stray daṇḍa after the marker, as in the Wikisource Nāradabhaktisūtram) closes sūtra 83; it must
+    not fall into the buffer and fuse with sūtra 84."""
+    from visvarupa.newtext import parse_source
+
+    rows = []  # three committed Gītā verses (Devanāgarī), never retyped
+    for f in sorted((REPO / "packs/bhagavad-gita/corpus/bg").glob("*.jsonl"))[:1]:
+        rows = [json.loads(x)["dev"] for x in f.read_text(encoding="utf-8").splitlines()[:3]]
+    assert len(rows) == 3
+    raw = f"{rows[0]} ॥८२॥\n{rows[1]} ॥८३॥ ॥\n{rows[2]} ॥८४॥\n"
+    p = parse_source(raw, "text")
+    assert [v.path for v in p.verses] == [(82,), (83,), (84,)]
+    assert p.stats["stray_fences"] == 1
+    assert len({v.text for v in p.verses}) == 3
+    # the same noise on a line of its own after the marker
+    q = parse_source(f"{rows[0]} ॥८२॥\n॥\n{rows[1]} ॥८३॥\n", "text")
+    assert [v.path for v in q.verses] == [(82,), (83,)]
+    assert q.stats["stray_fences"] == 1
+    assert q.verses[1].text == p.verses[1].text  # nothing leaked into the start of sūtra 83

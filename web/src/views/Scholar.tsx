@@ -99,7 +99,15 @@ const PACK_CUES: [string, RegExp][] = [
   ["mbh", /\bmahabharat|\bmbh\b/], ["ram", /\bramayan|\bvalmik/], ["gita", /\bgita\b|\bbhagavad/],
   ["upan", /\bupanisad/], ["veda", /\bveda|\brgved|\batharva|\byajur/], ["trika", /\btrika|\bkasmir|\bsaivism|\bsaiva\b/],
   ["ashta", /\bastavakr/], ["devi", /\bdevi ?mahatm|\bdurga ?saptasat|\bcandi\b|\bsaptasat/], ["yoga", /\byoga ?sutr|\bpatanjal/],
+  ["naradab", /\bnarada ?bhakti|\bbhakti ?sutr/],
 ];
+/** a pack named in the question by its title or short name (so a newly added text needs no cue of its own) */
+function titleCues(hay: string, index: PackIdx[]): string[] {
+  return index.filter(({ pack }) => [pack.title?.en, pack.short].some((t) => {
+    const n = t ? norm(t).replace(/^the /, "") : "";
+    return n.length > 3 && hay.includes(` ${n} `);
+  })).map(({ pack }) => pack.id);
+}
 
 interface PackIdx { pack: PackIndexEntry; table: EntityTable; keys: [string, number[]][] }
 let indexP: Promise<PackIdx[]> | null = null;
@@ -127,7 +135,7 @@ function matchEntities(q: string, index: PackIdx[]): Hit[] {
   const toks = f.split(" ").filter(Boolean);
   const hay = ` ${toks.join(" ")} `;
   const hay2 = ` ${toks.map((t) => (t.length > 4 && t.endsWith("s") ? t.slice(0, -1) : t)).join(" ")} `;
-  const boost = new Set(PACK_CUES.filter(([, re]) => re.test(f)).map(([id]) => id));
+  const boost = new Set([...PACK_CUES.filter(([, re]) => re.test(f)).map(([id]) => id), ...titleCues(hay, index)]);
   const best = new Map<string, Hit>();
   for (const P of index) {
     for (const [k, idxs] of P.keys) {

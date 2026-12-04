@@ -14,7 +14,7 @@ from visvarupa.util import read_jsonl
 
 REPO = Path(__file__).resolve().parents[1]
 RES = REPO / "bridges/textual/resonances.jsonl"
-NEW = {"ys", "ag", "dm"}  # the three texts that carry no verbatim epic parallels
+NEW = {"ys", "ag", "dm", "nbs"}  # the texts that carry no verbatim epic parallels
 
 
 def test_resonances_are_grounded_in_the_spines_and_the_sanskrit(monkeypatch):
@@ -22,7 +22,7 @@ def test_resonances_are_grounded_in_the_spines_and_the_sanskrit(monkeypatch):
 
     monkeypatch.chdir(REPO)
     recs = list(read_jsonl(RES))
-    assert 35 <= len(recs) <= 50
+    assert 35 <= len(recs) <= 70
     ids = [r["id"] for r in recs]
     assert ids == sorted(ids) and len(set(ids)) == len(ids)
     links, refused = _resonances(_packs())
@@ -38,7 +38,7 @@ def test_resonances_are_grounded_in_the_spines_and_the_sanskrit(monkeypatch):
         assert any(p.get("quote") for p in lk["prov"]), lk["props"]["id"]
         for c in NEW & {a, b}:
             joined[c].add(b if c == a else a)
-    # each of the three texts is joined to at least three other corpora
+    # each of these texts is joined to at least three other corpora
     assert all(len(v) >= 3 for v in joined.values()), joined
 
 

@@ -1,0 +1,34 @@
+{
+  "books": [
+    {
+      "batches": 1,
+      "causal_batches": 0,
+      "causal_done": 0,
+      "causal_edges": 153,
+      "claimed": 0,
+      "done": 1,
+      "n": 1,
+      "name": "1",
+      "needs_fix": 0,
+      "pct": 100.0,
+      "review_edges": 18
+    }
+  ],
+  "epic": "narada-bhakti-sutras",
+  "prompt_version": "text-v1",
+  "totals": {
+    "batches": 1,
+    "causal_edges": 153,
+    "done": 1,
+    "mechanics": {
+      "boon": 0,
+      "conflict": 0,
+      "curse": 0,
+      "prophecy": 0,
+      "vow": 0
+    },
+    "pct": 100.0,
+    "review_edges": 18
+  },
+  "updated": "2026-12-04"
+}

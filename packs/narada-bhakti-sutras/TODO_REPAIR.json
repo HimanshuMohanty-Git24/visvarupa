@@ -1,0 +1,20 @@
+{
+  "count": 3,
+  "items": [
+    {
+      "id": "naradab:gloss",
+      "kind": "gloss-gap",
+      "note": "No verse-aligned public-domain Indian English yet. Nandalal Sinha, The Bhakti Sūtras of Nārada (Sacred Books of the Hindus, Pāṇini Office, Allahabad, 1911/1917; DLI scans in.ernet.dli.2015.114952 / .62454) is the candidate, but its OCR has no Devanāgarī to align against (new-text --gloss aligns by reprinted Sanskrit) and only 68 of 84 sūtra numbers survive. Needs a clean transcription. E.T. Sturdy (1896) is a Western translation and is excluded (G10). A study rendering (visvarupa gloss build narada-bhakti-sutras) is the Phase 11 fallback."
+    },
+    {
+      "id": "naradab:structure",
+      "kind": "spine",
+      "note": "The Wikisource edition numbers the sūtras 1–84 with no adhyāya headings, so the spine is one unit (grantha 1, loci nbs:1.1–nbs:1.84). The traditional five adhyāyas are not imposed without a source that marks them."
+    },
+    {
+      "id": "naradab:ontology",
+      "kind": "proposals",
+      "note": "proposals.jsonl: EXEMPLIFIES (the gopīs of Vraja as bhakti's exemplar, 1.21, stored as MENTIONS), HOLDS_VIEW (other teachers' definitions, 1.16–1.19, 1.28–1.30, stored as TEACHES)"
+    }
+  ]
+}

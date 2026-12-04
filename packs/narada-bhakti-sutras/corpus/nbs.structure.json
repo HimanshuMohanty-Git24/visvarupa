@@ -1,0 +1,15 @@
+{
+  "books": {},
+  "corpus": "nbs",
+  "levels": [
+    "grantha",
+    "sutra"
+  ],
+  "sections": [],
+  "units": [
+    {
+      "n": 84,
+      "path": "1"
+    }
+  ]
+}
