@@ -1,0 +1,22 @@
+{
+  "from_text": [
+    "wikisource-1-oldid408477.wiki"
+  ],
+  "levels": [
+    "grantha",
+    "sutra"
+  ],
+  "lexicon_hubs": [
+    "canon:concept/bhakti",
+    "canon:concept/maya",
+    "canon:concept/prithivi",
+    "canon:concept/sanga",
+    "canon:person/garga"
+  ],
+  "licence": "CC BY-SA 4.0 (Wikisource transcription); underlying text public domain",
+  "note": "recorded by visvarupa new-text; `uv run visvarupa new-text <slug> --refresh` replays it. Local sources are read from data/raw/narada-bhakti-sutras/ (gitignored): fetch them again from source_url if missing.",
+  "redistribute": true,
+  "source_title": "Nāradabhaktisūtram, Sanskrit Wikisource (oldid 408477)",
+  "source_url": "https://sa.wikisource.org/w/index.php?oldid=408477",
+  "title": "Nārada Bhakti Sūtras"
+}

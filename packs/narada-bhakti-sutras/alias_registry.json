@@ -1,0 +1,70 @@
+{
+  "contract": "visvarupa.aliases/1",
+  "entities": [
+    {
+      "aliases": [
+        {
+          "a": "bhaktau",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "bhaktiṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "naradab:concept/bhakti",
+      "kind": "concept",
+      "label": "Bhakti"
+    },
+    {
+      "aliases": [
+        {
+          "a": "māyāṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "naradab:concept/maya",
+      "kind": "concept",
+      "label": "Māyā"
+    },
+    {
+      "aliases": [
+        {
+          "a": "pṛthivīṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "naradab:concept/prithivi",
+      "kind": "concept",
+      "label": "Pṛthivī"
+    },
+    {
+      "aliases": [
+        {
+          "a": "saṅgaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "naradab:concept/sanga",
+      "kind": "concept",
+      "label": "Saṅga"
+    },
+    {
+      "aliases": [
+        {
+          "a": "gargaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "naradab:person/garga",
+      "kind": "person",
+      "label": "Garga"
+    }
+  ]
+}

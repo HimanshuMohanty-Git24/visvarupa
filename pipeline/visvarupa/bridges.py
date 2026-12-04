@@ -24,7 +24,8 @@ from .util import read_json, read_jsonl, repo_root, write_json
 HUB_PREDICATES = {"INSTANCE_OF", "SAME_AS", "AUTHOR_OF"}
 TEXT_PREDICATES = {"PARALLEL", "QUOTES", "CITES", "CONTAINS_TEXT", "RETELLS", "COMMENTS_ON", "DERIVED_FROM",
                    "RELATED_TO", "RESONATES_WITH"}
-RESONANCE_PACKS = ("bhagavad-gita", "upanishads", "yoga-sutras", "ashtavakra-gita", "devi-mahatmya")
+RESONANCE_PACKS = ("bhagavad-gita", "upanishads", "yoga-sutras", "ashtavakra-gita", "devi-mahatmya",
+                   "narada-bhakti-sutras")
 BRIDGE_ONTOLOGY = {
     "contract": "visvarupa.ontology/1", "id": "bridges",
     "predicates": {
@@ -156,6 +157,8 @@ HUB_VERIFIED = {
     "canon:person/markandeya": "Mārkaṇḍeya, the long-lived sage: narrator of the Āraṇyakaparvan's Mārkaṇḍeya-samāsyā "
                                "and of the Purāṇa that holds the Devī Māhātmya",
     "canon:person/parvati": "Pārvatī, daughter of Himavat and Śiva's consort, in the epic and the Devī Māhātmya (5.84)",
+    "canon:person/vibhishana": "Vibhīṣaṇa, Rāvaṇa's brother who takes refuge with Rāma, in the Rāmāyaṇa and the "
+                               "Mahābhārata; the Nārada Bhakti Sūtras (83) name him with Hanumān among bhakti's ācāryas",
 }
 # SPLIT: a member of the same name that is a different figure is dropped from the hub (never silently merged).
 HUB_SPLIT = {
@@ -173,8 +176,17 @@ HUB_VERIFIED_PACKS = {
     "canon:person/ashtavakra": {"ashta", "mbh", "ram"},
     "canon:person/markandeya": {"devi", "mbh"},
     "canon:person/parvati": {"devi", "mbh"},
+    "canon:person/vibhishana": {"mbh", "naradab", "ram"},
 }
 ORIGINAL_CANON = {"gita", "mbh", "ram", "upan", "veda", "trika"}
+# MEMBER REVIEW: a node whose name matches a curated hub but whose text leaves the identity open joins that hub as
+# "review", never "approved" (rule 8: ambiguity is flagged, never silently merged). hub → {node: reason}
+HUB_MEMBER_REVIEW = {
+    "canon:person/vishnu": {
+        "naradab:person/vishnu": "the Nārada Bhakti Sūtras (83) list a Viṣṇu among the ācāryas of bhakti, between "
+                                 "Garga and Kauṇḍilya; whether this is the deity or a teacher of that name is not "
+                                 "settled by the text"},
+}
 # HOMONYMS: epic-only hubs whose members are different figures of one name → "review", never "auto".
 HUB_HOMONYMS = {
     "canon:person/sagara": "the Mahābhārata member is Sāgara, the Ocean; the Rāmāyaṇa's is King Sagara",
@@ -198,6 +210,12 @@ HUB_HOMONYMS = {
                             "Mahābhārata's Surathas",
     "canon:person/durmukha": "the Devī Māhātmya's asura general vs the Mahābhārata's Durmukhas (a Kaurava and others)",
     "canon:person/karala": "the Devī Māhātmya's asura Karāla vs the Mahābhārata's figures of that name",
+    "canon:person/garga": "several sages named Garga (the Vedic seer, the Mahābhārata's astronomer-sage, the Yādavas' "
+                          "priest); the Nārada Bhakti Sūtras' ācārya of bhakti is not identified in the text",
+    "canon:person/aruni": "Āruṇi names Uddālaka Āruṇi (Dhaumya's disciple) and others; the Nārada Bhakti Sūtras only "
+                          "list an Āruṇi among the ācāryas of bhakti",
+    "canon:person/shandilya": "the Upaniṣads' Śāṇḍilya (Śāṇḍilya-vidyā) vs the Nārada Bhakti Sūtras' Śāṇḍilya, cited as "
+                              "an ācārya of bhakti (tradition links him to the Śāṇḍilya Bhakti Sūtras)",
 }
 # EXTRA MEMBERS: a node whose label carries an epithet the label key cannot see ("Janaka of Videha") joins the
 # automatic hub of that name. It takes the hub's own status (a homonym stays "review") and the reason is recorded.
@@ -313,10 +331,13 @@ def build_bridges() -> dict:
             loc = _anchor_locus(n, packs[pid])
             if not loc:
                 continue
+            open_reason = HUB_MEMBER_REVIEW.get(hid, {}).get(nid)
             links.append({"s": nid, "p": "INSTANCE_OF" if kind == "concept" else "SAME_AS", "t": hid,
-                          "kind": "hub", "basis": "derived", "status": "approved", "prov": [{"locus": loc}],
-                          "why": f"{n.label} ({pid}) ↔ shared {kind} {label} (curated hub: maintainer-reviewed "
-                                 "identity)", "method": "label-key"})
+                          "kind": "hub", "basis": "derived", "status": "review" if open_reason else "approved",
+                          "prov": [{"locus": loc}],
+                          "why": f"{n.label} ({pid}) ↔ shared {kind} {label} (same name, identity open: {open_reason})"
+                          if open_reason else f"{n.label} ({pid}) ↔ shared {kind} {label} (curated hub: "
+                                              "maintainer-reviewed identity)", "method": "label-key"})
     # ---- automatic cross-text hubs: a concept / figure / place named in ≥ 2 Sacred Texts --------------------
     # Key = kind + spelling-neutral name (parenthetical gloss and "-tattva" stripped: "prāṇa (breath)" = "Prāṇa").
     # Curated hubs win; a name with two candidates inside one text is skipped (never silently merged). Concept

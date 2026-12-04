@@ -7,7 +7,7 @@
 **The cosmic form of Indian knowledge**
 
 A living, open-source knowledge graph of the Sacred Texts that grows with every text you add.<br />
-Nine so far, and every connection names the Sanskrit verse it stands on.
+Every connection names the Sanskrit verse it stands on.
 
 [![Live site](https://img.shields.io/badge/live-visvarupa.vercel.app-c9a45c?style=flat-square&logo=vercel&logoColor=white)](https://visvarupa.vercel.app)
 [![MCP server](https://img.shields.io/badge/MCP-remote%2C%20keyless%2C%20read--only-c9a45c?style=flat-square)](#connect-your-ai-mcp-server)
@@ -55,9 +55,9 @@ Nine so far, and every connection names the Sanskrit verse it stands on.
 
 ## At a glance
 
-Viśvarūpa brings nine Sacred Texts into one federated graph so far: the **Vedic Saṃhitās**, the **Principal
+Viśvarūpa brings these Sacred Texts into one federated graph so far: the **Vedic Saṃhitās**, the **Principal
 Upaniṣads**, the **Bhagavad Gītā**, the **Mahābhārata**, the **Vālmīki Rāmāyaṇa**, **Kashmir Śaivism (Trika)**, the
-**Aṣṭāvakra Gītā**, the **Devī Māhātmya** and **Patañjali's Yoga Sūtras**.
+**Aṣṭāvakra Gītā**, the **Devī Māhātmya**, **Patañjali's Yoga Sūtras** and the **Nārada Bhakti Sūtras**.
 
 The canon is not closed. It grows with every text contributors add: each new text arrives as its own pack, joins the
 shared hubs, and appears across the site (shelf, atlas, 3D Cosmos, counts) without a line of web code. See
@@ -97,7 +97,7 @@ Every Sacred Text is a galaxy around a golden core of the ideas, figures and pla
 entity to its hub, ribbons join texts that retell one another, and ivory arches mark curated doctrinal resonances.
 Orbit, zoom, fly to a single text, or tap any star to study it.
 
-<img src="docs/assets/readme/cosmos-3d.webp" width="100%" alt="The 3D Cosmos: nine coloured galaxies, one per Sacred Text, around a golden core of shared hubs" />
+<img src="docs/assets/readme/cosmos-3d.webp" width="100%" alt="The 3D Cosmos: coloured galaxies, one per Sacred Text, around a golden core of shared hubs" />
 
 ### Study graph: every entity of a text, every edge cited
 
@@ -128,7 +128,7 @@ is Mahābhārata 6.24.47, and Gītā chapter 2 shares verses with the Kaṭha Up
 <td width="50%" valign="top">
 <img src="docs/assets/readme/sutra-path.webp" alt="Sūtra Path from Abhinavagupta to Hanumān: eight hops across three Sacred Texts, each through a shared hub, a doctrinal reading or a causal edge with its verse" />
 <p><b>Sūtra Path</b> (<code>/paths</code>): the shortest verse-cited thread between any two figures, places or concepts
-across all nine texts, hop by hop: shared hub, verse parallel, doctrinal resonance, causal or structural edge. Fly the
+across all the texts, hop by hop: shared hub, verse parallel, doctrinal resonance, causal or structural edge. Fly the
 path through the 3D Cosmos, or save it as a share card.</p>
 </td>
 <td width="50%" valign="top">
@@ -232,7 +232,7 @@ Open any text from **Sacred Texts**; its workspace has tabs for the **2D graph**
 
 ### Following ideas across texts
 
-- **The atlas** (home page): hubs on concentric rings between the nine text plates. Hover or tap a hub to trace it. On phones it becomes a hub explorer: tap an idea to see every text it joins, each a tap from its verse.
+- **The atlas** (home page): hubs on concentric rings between the text plates. Hover or tap a hub to trace it. On phones it becomes a hub explorer: tap an idea to see every text it joins, each a tap from its verse.
 - **Concept Evolution** (`/concepts/<hub>`): one concept, column by column, in canonical order.
 - **Sūtra Path** (`/paths`): type two ends or start from a preset; every hop names its verse.
 - **Karma chains**: inside the Mahābhārata and Rāmāyaṇa workspaces (tab **Karma Chains**).
@@ -402,7 +402,7 @@ curl -s https://visvarupa.vercel.app/api/mcp \
 
 | Tool | Arguments | What it returns | Try asking |
 | --- | --- | --- | --- |
-| `search_canon` | `query`, `text?`, `kind?`, `limit?` | Diacritic-free search across all nine texts: entities, hubs, episodes, karma chains | *"Find every figure named Janaka across the Sacred Texts, and say which are the same person."* |
+| `search_canon` | `query`, `text?`, `kind?`, `limit?` | Diacritic-free search across all texts: entities, hubs, episodes, karma chains | *"Find every figure named Janaka across the Sacred Texts, and say which are the same person."* |
 | `get_verse` | `locus` | Sanskrit (where redistributable), public-domain English, speaker and frame, linked entities, parallels, reader link | *"Read bg:2.19: the Sanskrit, the English, who speaks, and its Mahābhārata parallel."* |
 | `get_entity_network` | `entity_id`, `limit?` | A figure's verse-cited ties, first verse, cross-text hub and homonym notes | *"Who is Bhīṣma tied to, verse by verse? Is the Vedic Sītā the Rāmāyaṇa's Sītā?"* |
 | `compare_concept` | `concept` | One concept across every text that attests it, every verse cited | *"Compare how Māyā is treated across the Upaniṣads, the Gītā, the Devī Māhātmya and Kashmir Śaivism."* |
@@ -734,9 +734,9 @@ builds the app. Old `#/…` links redirect to their clean paths before the first
 
 | Layer | Status |
 | --- | --- |
-| 1 · Canonical verse spine | ✅ Complete for all nine texts |
-| 2 · Entities, mentions and cross-text atlas | ✅ Complete: 361 multi-text hubs, 1,197 textual links |
-| 3 · Deep causal reading | 🟡 Every book covered (18 of 18 parvans, 7 of 7 kāṇḍas). 99 of 2,691 epic chapters deep-read so far, and the rest are open to contributors. The Aṣṭāvakra Gītā, Devī Māhātmya and Yoga Sūtras are read completely: every verse is cited. |
+| 1 · Canonical verse spine | ✅ Complete for every text |
+| 2 · Entities, mentions and cross-text atlas | ✅ Complete: multi-text hubs and textual links (live counts: `uv run visvarupa validate bridges`) |
+| 3 · Deep causal reading | 🟡 Every book covered (18 of 18 parvans, 7 of 7 kāṇḍas). 99 of 2,691 epic chapters deep-read so far, and the rest are open to contributors. The Aṣṭāvakra Gītā, Devī Māhātmya, Yoga Sūtras and Nārada Bhakti Sūtras are read completely: every verse is cited. |
 
 ## FAQ
 

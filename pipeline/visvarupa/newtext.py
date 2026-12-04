@@ -53,7 +53,8 @@ from .util import read_json, read_jsonl, repo_root, write_json, write_jsonl
 _DEV_DIGITS = str.maketrans("०१२३४५६७८९", "0123456789")
 _NUM = r"[0-9०-९]+(?:\s*[.,:\-]\s*[0-9०-९]+)*"
 _FENCE = r"(?:\|\||//|॥|।।)"
-_MARK = re.compile(rf"{_FENCE}\s*(?:[A-Za-z][A-Za-z_\-]*[ _]?)?({_NUM})\s*{_FENCE}\s*$")
+# a marker closes its line; stray daṇḍas after it ('॥८३॥ ॥') are typing noise, never the next verse's text
+_MARK = re.compile(rf"{_FENCE}\s*(?:[A-Za-z][A-Za-z_\-]*[ _]?)?({_NUM})\s*{_FENCE}(?P<stray>(?:\s*[।॥|/])+)?\s*$")
 _DEVA = re.compile(r"[ऀ-ॿ]")
 _TOKEN = re.compile(r"[a-zāīūṛṝḷḹṃṁḥṅñṭḍṇśṣ'’]+")
 DEFAULT_LEVELS = {1: ["verse"], 2: ["chapter", "verse"], 3: ["book", "chapter", "verse"],
@@ -269,6 +270,9 @@ def parse_source(raw: str, kind: str) -> Parsed:
                 continue
             if re.fullmatch(r"[0-9]+(\s*\([0-9]+\))?", t):  # alternate-edition chapter numbers ("81(78)")
                 continue
+            if re.fullmatch(r"[।॥|/\s]+", t):  # a line of bare daṇḍas: typing noise, never the next verse's text
+                st["stray_fences"] += 1
+                continue
             if not _MARK.search(t) and _is_heading(_to_iast(t)):
                 if buf:
                     st["dropped_lines"] += len(buf)
@@ -277,6 +281,8 @@ def parse_source(raw: str, kind: str) -> Parsed:
                 continue
             m = _MARK.search(t)
             if m:
+                if m.group("stray"):
+                    st["stray_fences"] += 1
                 buf.append(t[:m.start()])
                 text = " ".join(x.strip() for x in buf if x.strip())
                 if text:

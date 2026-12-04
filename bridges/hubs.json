@@ -52,6 +52,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "naradab",
         "upan"
       ]
     },
@@ -68,6 +69,19 @@
         "gita",
         "mbh",
         "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/acharya",
+      "keys": [
+        "Ācārya"
+      ],
+      "kind": "concept",
+      "label": "Ācārya",
+      "origin": "auto-cross-text",
+      "packs": [
+        "naradab",
+        "upan"
       ]
     },
     {
@@ -161,6 +175,7 @@
       "packs": [
         "gita",
         "mbh",
+        "naradab",
         "yoga"
       ]
     },
@@ -234,6 +249,19 @@
       ]
     },
     {
+      "id": "canon:concept/amrita",
+      "keys": [
+        "Amṛta"
+      ],
+      "kind": "concept",
+      "label": "Amṛta",
+      "origin": "auto-cross-text",
+      "packs": [
+        "naradab",
+        "veda"
+      ]
+    },
+    {
       "id": "canon:concept/ananda",
       "keys": [
         "Ānanda"
@@ -243,6 +271,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "naradab",
         "trika",
         "upan",
         "yoga"
@@ -439,6 +468,7 @@
         "devi",
         "gita",
         "mbh",
+        "naradab",
         "ram"
       ]
     },
@@ -748,6 +778,7 @@
       "packs": [
         "ashta",
         "devi",
+        "naradab",
         "yoga"
       ]
     },
@@ -761,6 +792,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "naradab",
         "yoga"
       ]
     },
@@ -774,6 +806,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "naradab",
         "yoga"
       ]
     },
@@ -802,6 +835,7 @@
         "ashta",
         "devi",
         "mbh",
+        "naradab",
         "upan",
         "yoga"
       ]
@@ -886,6 +920,7 @@
         "ashta",
         "devi",
         "gita",
+        "naradab",
         "trika",
         "upan",
         "yoga"
@@ -982,6 +1017,7 @@
         "devi",
         "gita",
         "mbh",
+        "naradab",
         "ram",
         "trika",
         "veda",
@@ -1026,6 +1062,7 @@
         "ashta",
         "devi",
         "mbh",
+        "naradab",
         "ram",
         "upan",
         "veda"
@@ -1045,9 +1082,23 @@
         "devi",
         "gita",
         "mbh",
+        "naradab",
         "ram",
         "upan",
         "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/karmaphalatyaga",
+      "keys": [
+        "Karmaphalatyāga"
+      ],
+      "kind": "concept",
+      "label": "Karmaphalatyāga",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "naradab"
       ]
     },
     {
@@ -1061,6 +1112,19 @@
       "packs": [
         "gita",
         "mbh"
+      ]
+    },
+    {
+      "id": "canon:concept/kirtana",
+      "keys": [
+        "Kīrtana"
+      ],
+      "kind": "concept",
+      "label": "Kīrtana",
+      "origin": "auto-cross-text",
+      "packs": [
+        "devi",
+        "naradab"
       ]
     },
     {
@@ -1113,6 +1177,7 @@
       "packs": [
         "devi",
         "mbh",
+        "naradab",
         "ram",
         "yoga"
       ]
@@ -1155,6 +1220,19 @@
       "packs": [
         "mbh",
         "veda"
+      ]
+    },
+    {
+      "id": "canon:concept/kshudha",
+      "keys": [
+        "Kṣudhā"
+      ],
+      "kind": "concept",
+      "label": "Kṣudhā",
+      "origin": "auto-cross-text",
+      "packs": [
+        "devi",
+        "naradab"
       ]
     },
     {
@@ -1243,6 +1321,7 @@
         "devi",
         "gita",
         "mbh",
+        "naradab",
         "ram",
         "trika",
         "upan",
@@ -1261,6 +1340,7 @@
         "ashta",
         "devi",
         "mbh",
+        "naradab",
         "ram",
         "yoga"
       ]
@@ -1281,6 +1361,19 @@
         "mbh",
         "ram",
         "upan"
+      ]
+    },
+    {
+      "id": "canon:concept/mumukshu",
+      "keys": [
+        "Mumukṣu"
+      ],
+      "kind": "concept",
+      "label": "Mumukṣu",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "naradab"
       ]
     },
     {
@@ -1334,6 +1427,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "naradab",
         "yoga"
       ]
     },
@@ -1420,6 +1514,32 @@
       ]
     },
     {
+      "id": "canon:concept/phala",
+      "keys": [
+        "Phala"
+      ],
+      "kind": "concept",
+      "label": "Phala",
+      "origin": "auto-cross-text",
+      "packs": [
+        "naradab",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/pitarah",
+      "keys": [
+        "Pitaraḥ"
+      ],
+      "kind": "concept",
+      "label": "Pitaraḥ",
+      "origin": "auto-cross-text",
+      "packs": [
+        "naradab",
+        "veda"
+      ]
+    },
+    {
       "id": "canon:concept/prakasha",
       "keys": [
         "Prakāśa"
@@ -1459,6 +1579,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "naradab",
         "yoga"
       ]
     },
@@ -1543,8 +1664,22 @@
       "origin": "auto-cross-text",
       "packs": [
         "devi",
+        "naradab",
         "trika",
         "veda"
+      ]
+    },
+    {
+      "id": "canon:concept/puja",
+      "keys": [
+        "Pūjā"
+      ],
+      "kind": "concept",
+      "label": "Pūjā",
+      "origin": "auto-cross-text",
+      "packs": [
+        "devi",
+        "naradab"
       ]
     },
     {
@@ -1685,6 +1820,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "naradab",
         "trika"
       ]
     },
@@ -1697,6 +1833,7 @@
       "label": "Sakhya",
       "origin": "auto-cross-text",
       "packs": [
+        "naradab",
         "ram",
         "veda"
       ]
@@ -1822,6 +1959,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "devi",
+        "naradab",
         "yoga"
       ]
     },
@@ -1867,6 +2005,7 @@
         "ashta",
         "gita",
         "mbh",
+        "naradab",
         "ram",
         "upan",
         "veda",
@@ -1911,6 +2050,7 @@
         "ashta",
         "devi",
         "mbh",
+        "naradab",
         "ram"
       ]
     },
@@ -1952,7 +2092,8 @@
       "packs": [
         "ashta",
         "devi",
-        "mbh"
+        "mbh",
+        "naradab"
       ]
     },
     {
@@ -1992,7 +2133,8 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
-        "devi"
+        "devi",
+        "naradab"
       ]
     },
     {
@@ -2006,6 +2148,7 @@
       "packs": [
         "ashta",
         "devi",
+        "naradab",
         "yoga"
       ]
     },
@@ -2020,6 +2163,7 @@
       "packs": [
         "ashta",
         "devi",
+        "naradab",
         "yoga"
       ]
     },
@@ -2033,7 +2177,8 @@
       "origin": "auto-cross-text",
       "packs": [
         "devi",
-        "gita"
+        "gita",
+        "naradab"
       ]
     },
     {
@@ -2322,6 +2467,19 @@
       ]
     },
     {
+      "id": "canon:concept/tripti",
+      "keys": [
+        "Tṛpti"
+      ],
+      "kind": "concept",
+      "label": "Tṛpti",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "naradab"
+      ]
+    },
+    {
       "id": "canon:concept/trishna",
       "keys": [
         "Tṛṣṇā"
@@ -2539,6 +2697,7 @@
       "packs": [
         "ashta",
         "devi",
+        "naradab",
         "yoga"
       ]
     },
@@ -2553,6 +2712,19 @@
       "packs": [
         "gita",
         "mbh"
+      ]
+    },
+    {
+      "id": "canon:concept/vismarana",
+      "keys": [
+        "Vismaraṇa"
+      ],
+      "kind": "concept",
+      "label": "Vismaraṇa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "naradab"
       ]
     },
     {
@@ -2585,6 +2757,32 @@
       ]
     },
     {
+      "id": "canon:concept/vyapara",
+      "keys": [
+        "Vyāpāra"
+      ],
+      "kind": "concept",
+      "label": "Vyāpāra",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "naradab"
+      ]
+    },
+    {
+      "id": "canon:concept/vyavahara",
+      "keys": [
+        "Vyavahāra"
+      ],
+      "kind": "concept",
+      "label": "Vyavahāra",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "naradab"
+      ]
+    },
+    {
       "id": "canon:concept/yajna",
       "keys": [
         "yajña"
@@ -2613,6 +2811,7 @@
         "ashta",
         "gita",
         "mbh",
+        "naradab",
         "ram",
         "upan",
         "yoga"
@@ -2739,6 +2938,19 @@
       "packs": [
         "devi",
         "mbh"
+      ]
+    },
+    {
+      "id": "canon:person/aruni",
+      "keys": [
+        "Āruṇi"
+      ],
+      "kind": "person",
+      "label": "Āruṇi",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "naradab"
       ]
     },
     {
@@ -3042,6 +3254,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "mbh",
+        "naradab",
         "veda"
       ]
     },
@@ -3125,6 +3338,7 @@
       "origin": "curated",
       "packs": [
         "mbh",
+        "naradab",
         "ram"
       ]
     },
@@ -3603,6 +3817,7 @@
       "origin": "curated",
       "packs": [
         "mbh",
+        "naradab",
         "ram",
         "upan"
       ]
@@ -3948,6 +4163,19 @@
       ]
     },
     {
+      "id": "canon:person/shandilya",
+      "keys": [
+        "Śāṇḍilya"
+      ],
+      "kind": "person",
+      "label": "Śāṇḍilya",
+      "origin": "auto-cross-text",
+      "packs": [
+        "naradab",
+        "upan"
+      ]
+    },
+    {
       "id": "canon:person/sharabha",
       "keys": [
         "Śarabha"
@@ -4005,6 +4233,19 @@
         "trika",
         "upan",
         "veda"
+      ]
+    },
+    {
+      "id": "canon:person/shuka",
+      "keys": [
+        "Śuka"
+      ],
+      "kind": "person",
+      "label": "Śuka",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "naradab"
       ]
     },
     {
@@ -4278,6 +4519,19 @@
       ]
     },
     {
+      "id": "canon:person/uddhava",
+      "keys": [
+        "Uddhava"
+      ],
+      "kind": "person",
+      "label": "Uddhava",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "naradab"
+      ]
+    },
+    {
       "id": "canon:person/valin",
       "keys": [
         "Vālin"
@@ -4339,9 +4593,10 @@
       ],
       "kind": "person",
       "label": "Vibhīṣaṇa",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
+        "naradab",
         "ram"
       ]
     },
@@ -4396,6 +4651,7 @@
         "ashta",
         "devi",
         "mbh",
+        "naradab",
         "ram",
         "veda"
       ]
@@ -4480,7 +4736,8 @@
       "origin": "curated",
       "packs": [
         "gita",
-        "mbh"
+        "mbh",
+        "naradab"
       ]
     },
     {
