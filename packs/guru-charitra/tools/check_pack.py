@@ -33,7 +33,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 ENTITY_RE = re.compile(r"^(?P<pack>[a-z][a-z0-9]*):(?P<kind>[a-z][a-z_]*)/(?P<slug>[a-z0-9][a-z0-9-]*)$")
-LOCUS_RE = re.compile(r"^[a-z][a-z0-9-]*:\d+(?:[.a-z0-9]*)*\d$")
+LOCUS_RE = re.compile(r"^[a-z][a-z0-9-]*:(?:[a-z][a-z0-9-]*\.)?\d+(?:\.\d+)*$")
 
 
 def nfc(s: str) -> str:
