@@ -24,6 +24,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "shivap",
         "trika",
         "yoga"
       ]
@@ -39,6 +40,7 @@
       "packs": [
         "ashta",
         "devi",
+        "shivap",
         "upan"
       ]
     },
@@ -52,6 +54,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "shivap",
         "upan"
       ]
     },
@@ -81,7 +84,8 @@
       "packs": [
         "ashta",
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -161,6 +165,7 @@
       "packs": [
         "gita",
         "mbh",
+        "shivap",
         "yoga"
       ]
     },
@@ -189,6 +194,7 @@
         "ashta",
         "gita",
         "mbh",
+        "shivap",
         "yoga"
       ]
     },
@@ -201,6 +207,7 @@
       "label": "Ākāśa",
       "origin": "auto-cross-text",
       "packs": [
+        "shivap",
         "trika",
         "yoga"
       ]
@@ -217,6 +224,7 @@
         "devi",
         "gita",
         "mbh",
+        "shivap",
         "upan"
       ]
     },
@@ -230,6 +238,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "shivap",
         "yoga"
       ]
     },
@@ -243,6 +252,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "shivap",
         "trika",
         "upan",
         "yoga"
@@ -271,6 +281,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "mbh",
+        "shivap",
         "upan"
       ]
     },
@@ -284,6 +295,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "gita",
+        "shivap",
         "trika"
       ]
     },
@@ -311,7 +323,8 @@
       "packs": [
         "ashta",
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -355,6 +368,7 @@
         "gita",
         "mbh",
         "ram",
+        "shivap",
         "upan",
         "veda",
         "yoga"
@@ -370,7 +384,8 @@
       "origin": "auto-cross-text",
       "packs": [
         "devi",
-        "gita"
+        "gita",
+        "shivap"
       ]
     },
     {
@@ -383,6 +398,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "shivap",
         "upan",
         "yoga"
       ]
@@ -424,6 +440,7 @@
       "packs": [
         "ashta",
         "devi",
+        "shivap",
         "yoga"
       ]
     },
@@ -439,7 +456,8 @@
         "devi",
         "gita",
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -452,6 +470,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "shivap",
         "trika"
       ]
     },
@@ -465,6 +484,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "shivap",
         "yoga"
       ]
     },
@@ -478,7 +498,8 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
-        "mbh"
+        "mbh",
+        "shivap"
       ]
     },
     {
@@ -491,6 +512,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "shivap",
         "yoga"
       ]
     },
@@ -517,6 +539,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "shivap",
         "yoga"
       ]
     },
@@ -530,6 +553,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "mbh",
+        "shivap",
         "yoga"
       ]
     },
@@ -543,7 +567,8 @@
       "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -559,6 +584,7 @@
         "ashta",
         "gita",
         "mbh",
+        "shivap",
         "upan",
         "veda"
       ]
@@ -576,6 +602,7 @@
         "devi",
         "gita",
         "mbh",
+        "shivap",
         "trika",
         "yoga"
       ]
@@ -590,6 +617,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "shivap",
         "trika"
       ]
     },
@@ -603,6 +631,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "devi",
+        "shivap",
         "trika",
         "yoga"
       ]
@@ -618,6 +647,7 @@
       "packs": [
         "ashta",
         "devi",
+        "shivap",
         "yoga"
       ]
     },
@@ -632,7 +662,8 @@
       "packs": [
         "ashta",
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -647,6 +678,7 @@
         "gita",
         "mbh",
         "ram",
+        "shivap",
         "veda"
       ]
     },
@@ -662,7 +694,8 @@
         "ashta",
         "devi",
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -679,6 +712,7 @@
         "gita",
         "mbh",
         "ram",
+        "shivap",
         "upan"
       ]
     },
@@ -692,7 +726,8 @@
       "origin": "auto-cross-text",
       "packs": [
         "devi",
-        "mbh"
+        "mbh",
+        "shivap"
       ]
     },
     {
@@ -707,6 +742,7 @@
         "ashta",
         "gita",
         "mbh",
+        "shivap",
         "upan",
         "yoga"
       ]
@@ -721,6 +757,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "mbh",
+        "shivap",
         "trika"
       ]
     },
@@ -734,6 +771,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "shivap",
         "yoga"
       ]
     },
@@ -748,6 +786,7 @@
       "packs": [
         "ashta",
         "devi",
+        "shivap",
         "yoga"
       ]
     },
@@ -761,6 +800,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "shivap",
         "yoga"
       ]
     },
@@ -774,6 +814,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "shivap",
         "yoga"
       ]
     },
@@ -802,6 +843,7 @@
         "ashta",
         "devi",
         "mbh",
+        "shivap",
         "upan",
         "yoga"
       ]
@@ -816,7 +858,8 @@
       "origin": "auto-cross-text",
       "packs": [
         "gita",
-        "mbh"
+        "mbh",
+        "shivap"
       ]
     },
     {
@@ -829,6 +872,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "shivap",
         "trika",
         "yoga"
       ]
@@ -843,6 +887,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "shivap",
         "yoga"
       ]
     },
@@ -856,6 +901,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "shivap",
         "trika"
       ]
     },
@@ -870,6 +916,7 @@
       "packs": [
         "ashta",
         "devi",
+        "shivap",
         "upan",
         "yoga"
       ]
@@ -886,6 +933,7 @@
         "ashta",
         "devi",
         "gita",
+        "shivap",
         "trika",
         "upan",
         "yoga"
@@ -914,6 +962,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "shivap",
         "veda"
       ]
     },
@@ -927,6 +976,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "devi",
+        "shivap",
         "yoga"
       ]
     },
@@ -940,6 +990,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "devi",
+        "shivap",
         "yoga"
       ]
     },
@@ -953,7 +1004,8 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
-        "mbh"
+        "mbh",
+        "shivap"
       ]
     },
     {
@@ -966,6 +1018,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "shivap",
         "trika"
       ]
     },
@@ -983,6 +1036,7 @@
         "gita",
         "mbh",
         "ram",
+        "shivap",
         "trika",
         "veda",
         "yoga"
@@ -998,6 +1052,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "shivap",
         "yoga"
       ]
     },
@@ -1011,7 +1066,8 @@
       "origin": "auto-cross-text",
       "packs": [
         "devi",
-        "mbh"
+        "mbh",
+        "shivap"
       ]
     },
     {
@@ -1027,6 +1083,7 @@
         "devi",
         "mbh",
         "ram",
+        "shivap",
         "upan",
         "veda"
       ]
@@ -1046,6 +1103,7 @@
         "gita",
         "mbh",
         "ram",
+        "shivap",
         "upan",
         "yoga"
       ]
@@ -1060,7 +1118,8 @@
       "origin": "auto-cross-text",
       "packs": [
         "gita",
-        "mbh"
+        "mbh",
+        "shivap"
       ]
     },
     {
@@ -1073,7 +1132,8 @@
       "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -1086,6 +1146,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "shivap",
         "yoga"
       ]
     },
@@ -1098,6 +1159,7 @@
       "label": "Krama",
       "origin": "auto-cross-text",
       "packs": [
+        "shivap",
         "trika",
         "yoga"
       ]
@@ -1114,6 +1176,7 @@
         "devi",
         "mbh",
         "ram",
+        "shivap",
         "yoga"
       ]
     },
@@ -1128,7 +1191,8 @@
       "packs": [
         "ashta",
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -1154,6 +1218,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "mbh",
+        "shivap",
         "veda"
       ]
     },
@@ -1167,7 +1232,8 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
-        "devi"
+        "devi",
+        "shivap"
       ]
     },
     {
@@ -1183,6 +1249,7 @@
         "devi",
         "mbh",
         "ram",
+        "shivap",
         "yoga"
       ]
     },
@@ -1196,6 +1263,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "devi",
+        "shivap",
         "yoga"
       ]
     },
@@ -1224,6 +1292,7 @@
         "ashta",
         "devi",
         "gita",
+        "shivap",
         "trika",
         "upan",
         "veda",
@@ -1244,6 +1313,7 @@
         "gita",
         "mbh",
         "ram",
+        "shivap",
         "trika",
         "upan",
         "veda"
@@ -1262,6 +1332,7 @@
         "devi",
         "mbh",
         "ram",
+        "shivap",
         "yoga"
       ]
     },
@@ -1280,6 +1351,7 @@
         "gita",
         "mbh",
         "ram",
+        "shivap",
         "upan"
       ]
     },
@@ -1308,7 +1380,8 @@
         "ashta",
         "devi",
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -1321,6 +1394,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "devi",
+        "shivap",
         "yoga"
       ]
     },
@@ -1334,6 +1408,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "shivap",
         "yoga"
       ]
     },
@@ -1347,6 +1422,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "shivap",
         "trika"
       ]
     },
@@ -1361,6 +1437,7 @@
       "packs": [
         "ashta",
         "mbh",
+        "shivap",
         "yoga"
       ]
     },
@@ -1376,7 +1453,8 @@
         "ashta",
         "devi",
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -1390,7 +1468,8 @@
       "packs": [
         "ashta",
         "gita",
-        "mbh"
+        "mbh",
+        "shivap"
       ]
     },
     {
@@ -1403,6 +1482,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "devi",
+        "shivap",
         "yoga"
       ]
     },
@@ -1415,6 +1495,7 @@
       "label": "Paśu",
       "origin": "auto-cross-text",
       "packs": [
+        "shivap",
         "trika",
         "veda"
       ]
@@ -1429,6 +1510,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "shivap",
         "trika"
       ]
     },
@@ -1445,6 +1527,7 @@
         "devi",
         "gita",
         "mbh",
+        "shivap",
         "trika",
         "yoga"
       ]
@@ -1459,6 +1542,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "shivap",
         "yoga"
       ]
     },
@@ -1475,6 +1559,7 @@
         "gita",
         "mbh",
         "ram",
+        "shivap",
         "upan",
         "veda",
         "yoga"
@@ -1490,6 +1575,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "mbh",
+        "shivap",
         "yoga"
       ]
     },
@@ -1503,6 +1589,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "devi",
+        "shivap",
         "upan",
         "yoga"
       ]
@@ -1516,6 +1603,7 @@
       "label": "Pratibhā",
       "origin": "auto-cross-text",
       "packs": [
+        "shivap",
         "trika",
         "yoga"
       ]
@@ -1530,7 +1618,8 @@
       "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -1543,6 +1632,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "devi",
+        "shivap",
         "trika",
         "veda"
       ]
@@ -1557,6 +1647,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "gita",
+        "shivap",
         "upan"
       ]
     },
@@ -1572,6 +1663,7 @@
         "ashta",
         "mbh",
         "ram",
+        "shivap",
         "yoga"
       ]
     },
@@ -1587,6 +1679,7 @@
         "ashta",
         "gita",
         "mbh",
+        "shivap",
         "trika",
         "upan",
         "veda",
@@ -1616,7 +1709,8 @@
       "origin": "auto-cross-text",
       "packs": [
         "gita",
-        "mbh"
+        "mbh",
+        "shivap"
       ]
     },
     {
@@ -1645,6 +1739,7 @@
         "gita",
         "mbh",
         "ram",
+        "shivap",
         "trika"
       ]
     },
@@ -1658,6 +1753,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "shivap",
         "veda"
       ]
     },
@@ -1685,6 +1781,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "shivap",
         "trika"
       ]
     },
@@ -1698,6 +1795,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ram",
+        "shivap",
         "veda"
       ]
     },
@@ -1712,6 +1810,7 @@
       "packs": [
         "ashta",
         "gita",
+        "shivap",
         "upan",
         "yoga"
       ]
@@ -1727,7 +1826,8 @@
       "packs": [
         "ashta",
         "gita",
-        "mbh"
+        "mbh",
+        "shivap"
       ]
     },
     {
@@ -1741,6 +1841,7 @@
       "packs": [
         "ashta",
         "devi",
+        "shivap",
         "trika"
       ]
     },
@@ -1754,7 +1855,8 @@
       "origin": "auto-cross-text",
       "packs": [
         "gita",
-        "mbh"
+        "mbh",
+        "shivap"
       ]
     },
     {
@@ -1783,7 +1885,8 @@
         "ashta",
         "devi",
         "gita",
-        "mbh"
+        "mbh",
+        "shivap"
       ]
     },
     {
@@ -1796,6 +1899,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "shivap",
         "yoga"
       ]
     },
@@ -1809,6 +1913,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "shivap",
         "yoga"
       ]
     },
@@ -1822,6 +1927,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "devi",
+        "shivap",
         "yoga"
       ]
     },
@@ -1835,6 +1941,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "shivap",
         "trika"
       ]
     },
@@ -1851,6 +1958,7 @@
         "gita",
         "mbh",
         "ram",
+        "shivap",
         "trika",
         "yoga"
       ]
@@ -1868,6 +1976,7 @@
         "gita",
         "mbh",
         "ram",
+        "shivap",
         "upan",
         "veda",
         "yoga"
@@ -1883,6 +1992,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "devi",
+        "shivap",
         "yoga"
       ]
     },
@@ -1896,6 +2006,7 @@
       "origin": "curated",
       "packs": [
         "devi",
+        "shivap",
         "trika"
       ]
     },
@@ -1911,7 +2022,8 @@
         "ashta",
         "devi",
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -1924,7 +2036,8 @@
       "origin": "auto-cross-text",
       "packs": [
         "devi",
-        "mbh"
+        "mbh",
+        "shivap"
       ]
     },
     {
@@ -1952,7 +2065,8 @@
       "packs": [
         "ashta",
         "devi",
-        "mbh"
+        "mbh",
+        "shivap"
       ]
     },
     {
@@ -1965,6 +2079,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "mbh",
+        "shivap",
         "veda"
       ]
     },
@@ -1979,6 +2094,7 @@
       "packs": [
         "mbh",
         "ram",
+        "shivap",
         "yoga"
       ]
     },
@@ -1992,7 +2108,8 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
-        "devi"
+        "devi",
+        "shivap"
       ]
     },
     {
@@ -2006,6 +2123,7 @@
       "packs": [
         "ashta",
         "devi",
+        "shivap",
         "yoga"
       ]
     },
@@ -2020,6 +2138,7 @@
       "packs": [
         "ashta",
         "devi",
+        "shivap",
         "yoga"
       ]
     },
@@ -2033,7 +2152,8 @@
       "origin": "auto-cross-text",
       "packs": [
         "devi",
-        "gita"
+        "gita",
+        "shivap"
       ]
     },
     {
@@ -2046,6 +2166,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "devi",
+        "shivap",
         "yoga"
       ]
     },
@@ -2059,7 +2180,8 @@
       "origin": "auto-cross-text",
       "packs": [
         "devi",
-        "mbh"
+        "mbh",
+        "shivap"
       ]
     },
     {
@@ -2085,6 +2207,7 @@
       "packs": [
         "ashta",
         "devi",
+        "shivap",
         "trika",
         "upan"
       ]
@@ -2113,6 +2236,7 @@
       "packs": [
         "ashta",
         "mbh",
+        "shivap",
         "yoga"
       ]
     },
@@ -2126,6 +2250,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "shivap",
         "yoga"
       ]
     },
@@ -2154,7 +2279,8 @@
         "ashta",
         "devi",
         "gita",
-        "mbh"
+        "mbh",
+        "shivap"
       ]
     },
     {
@@ -2167,6 +2293,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "shivap",
         "trika"
       ]
     },
@@ -2181,7 +2308,8 @@
       "packs": [
         "gita",
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -2194,6 +2322,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "mbh",
+        "shivap",
         "upan",
         "yoga"
       ]
@@ -2209,6 +2338,7 @@
       "packs": [
         "ashta",
         "devi",
+        "shivap",
         "trika",
         "yoga"
       ]
@@ -2239,6 +2369,7 @@
       "packs": [
         "ashta",
         "devi",
+        "shivap",
         "trika",
         "yoga"
       ]
@@ -2254,6 +2385,7 @@
       "packs": [
         "ashta",
         "mbh",
+        "shivap",
         "trika"
       ]
     },
@@ -2270,6 +2402,7 @@
         "gita",
         "mbh",
         "ram",
+        "shivap",
         "trika",
         "veda"
       ]
@@ -2287,6 +2420,7 @@
         "gita",
         "mbh",
         "ram",
+        "shivap",
         "upan",
         "veda",
         "yoga"
@@ -2305,6 +2439,7 @@
         "devi",
         "mbh",
         "ram",
+        "shivap",
         "trika"
       ]
     },
@@ -2318,7 +2453,8 @@
       "origin": "auto-cross-text",
       "packs": [
         "devi",
-        "gita"
+        "gita",
+        "shivap"
       ]
     },
     {
@@ -2332,6 +2468,7 @@
       "packs": [
         "ashta",
         "devi",
+        "shivap",
         "yoga"
       ]
     },
@@ -2345,6 +2482,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "shivap",
         "trika",
         "upan"
       ]
@@ -2361,6 +2499,7 @@
         "ashta",
         "gita",
         "mbh",
+        "shivap",
         "upan"
       ]
     },
@@ -2389,6 +2528,7 @@
         "ashta",
         "gita",
         "mbh",
+        "shivap",
         "upan",
         "yoga"
       ]
@@ -2403,7 +2543,8 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
-        "gita"
+        "gita",
+        "shivap"
       ]
     },
     {
@@ -2416,6 +2557,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "devi",
+        "shivap",
         "yoga"
       ]
     },
@@ -2443,7 +2585,8 @@
       "packs": [
         "devi",
         "gita",
-        "mbh"
+        "mbh",
+        "shivap"
       ]
     },
     {
@@ -2456,6 +2599,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "shivap",
         "yoga"
       ]
     },
@@ -2470,6 +2614,7 @@
       "packs": [
         "ashta",
         "devi",
+        "shivap",
         "trika",
         "upan"
       ]
@@ -2485,7 +2630,8 @@
       "packs": [
         "ashta",
         "devi",
-        "gita"
+        "gita",
+        "shivap"
       ]
     },
     {
@@ -2525,6 +2671,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "shivap",
         "trika"
       ]
     },
@@ -2539,6 +2686,7 @@
       "packs": [
         "ashta",
         "devi",
+        "shivap",
         "yoga"
       ]
     },
@@ -2552,7 +2700,8 @@
       "origin": "auto-cross-text",
       "packs": [
         "gita",
-        "mbh"
+        "mbh",
+        "shivap"
       ]
     },
     {
@@ -2566,6 +2715,7 @@
       "packs": [
         "ashta",
         "devi",
+        "shivap",
         "upan",
         "yoga"
       ]
@@ -2581,6 +2731,7 @@
       "packs": [
         "ashta",
         "devi",
+        "shivap",
         "yoga"
       ]
     },
@@ -2597,6 +2748,7 @@
         "gita",
         "mbh",
         "ram",
+        "shivap",
         "upan",
         "veda"
       ]
@@ -2614,6 +2766,7 @@
         "gita",
         "mbh",
         "ram",
+        "shivap",
         "upan",
         "yoga"
       ]
@@ -2657,6 +2810,7 @@
         "devi",
         "mbh",
         "ram",
+        "shivap",
         "veda"
       ]
     },
@@ -2667,10 +2821,11 @@
       ],
       "kind": "person",
       "label": "Ahalyā",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -2693,10 +2848,11 @@
       ],
       "kind": "person",
       "label": "Ambarīṣa",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -2722,7 +2878,8 @@
       "origin": "auto-cross-text",
       "packs": [
         "gita",
-        "mbh"
+        "mbh",
+        "shivap"
       ],
       "split": {
         "ram:person/arjuna": "the Rāmāyaṇa's Arjuna is Kārtavīrya Arjuna (Uttara), not the Pāṇḍava"
@@ -2788,10 +2945,11 @@
       ],
       "kind": "person",
       "label": "Bhagīratha",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -2804,7 +2962,8 @@
       "origin": "auto-cross-text",
       "packs": [
         "gita",
-        "mbh"
+        "mbh",
+        "shivap"
       ],
       "split": {
         "devi:person/bhima-devi": "Bhīmā is a foretold form of the Devī (Devī Māhātmya 11.48), not the Pāṇḍava Bhīma"
@@ -2820,7 +2979,8 @@
       "origin": "auto-cross-text",
       "packs": [
         "gita",
-        "mbh"
+        "mbh",
+        "shivap"
       ]
     },
     {
@@ -2847,6 +3007,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "mbh",
+        "shivap",
         "veda"
       ]
     },
@@ -2860,6 +3021,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "mbh",
+        "shivap",
         "veda"
       ]
     },
@@ -2870,10 +3032,11 @@
       ],
       "kind": "person",
       "label": "Daśaratha",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -2886,6 +3049,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "mbh",
+        "shivap",
         "veda"
       ]
     },
@@ -2899,7 +3063,8 @@
       "origin": "auto-cross-text",
       "packs": [
         "gita",
-        "mbh"
+        "mbh",
+        "shivap"
       ]
     },
     {
@@ -2922,10 +3087,11 @@
       ],
       "kind": "person",
       "label": "Diti",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -2938,7 +3104,8 @@
       "origin": "auto-cross-text",
       "packs": [
         "gita",
-        "mbh"
+        "mbh",
+        "shivap"
       ]
     },
     {
@@ -2977,7 +3144,8 @@
       "origin": "auto-cross-text",
       "packs": [
         "gita",
-        "mbh"
+        "mbh",
+        "shivap"
       ]
     },
     {
@@ -2987,10 +3155,11 @@
       ],
       "kind": "person",
       "label": "Dūṣaṇa",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -3016,6 +3185,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "mbh",
+        "shivap",
         "veda"
       ]
     },
@@ -3026,10 +3196,11 @@
       ],
       "kind": "person",
       "label": "Gaṃdharvī",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -3042,6 +3213,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "mbh",
+        "shivap",
         "veda"
       ]
     },
@@ -3056,6 +3228,7 @@
       "packs": [
         "mbh",
         "ram",
+        "shivap",
         "veda"
       ]
     },
@@ -3070,7 +3243,8 @@
       "packs": [
         "devi",
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -3083,6 +3257,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ram",
+        "shivap",
         "veda"
       ]
     },
@@ -3106,10 +3281,11 @@
       ],
       "kind": "person",
       "label": "Guha",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -3125,7 +3301,8 @@
       "origin": "curated",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -3138,6 +3315,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "mbh",
+        "shivap",
         "veda"
       ]
     },
@@ -3151,7 +3329,8 @@
       "origin": "auto-cross-text",
       "packs": [
         "gita",
-        "mbh"
+        "mbh",
+        "shivap"
       ]
     },
     {
@@ -3166,6 +3345,7 @@
         "devi",
         "mbh",
         "ram",
+        "shivap",
         "upan",
         "veda"
       ]
@@ -3209,6 +3389,7 @@
         "ashta",
         "mbh",
         "ram",
+        "shivap",
         "upan"
       ]
     },
@@ -3232,10 +3413,11 @@
       ],
       "kind": "person",
       "label": "Kaikeyī",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -3248,7 +3430,8 @@
       "origin": "auto-cross-text",
       "packs": [
         "devi",
-        "mbh"
+        "mbh",
+        "shivap"
       ]
     },
     {
@@ -3258,10 +3441,11 @@
       ],
       "kind": "person",
       "label": "Kapila",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -3274,7 +3458,8 @@
       "origin": "auto-cross-text",
       "packs": [
         "devi",
-        "mbh"
+        "mbh",
+        "shivap"
       ]
     },
     {
@@ -3284,10 +3469,11 @@
       ],
       "kind": "person",
       "label": "Kardama",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -3300,7 +3486,8 @@
       "origin": "auto-cross-text",
       "packs": [
         "gita",
-        "mbh"
+        "mbh",
+        "shivap"
       ]
     },
     {
@@ -3310,10 +3497,11 @@
       ],
       "kind": "person",
       "label": "Kausalyā",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -3336,10 +3524,11 @@
       ],
       "kind": "person",
       "label": "Khara",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -3355,7 +3544,8 @@
       "origin": "curated",
       "packs": [
         "gita",
-        "mbh"
+        "mbh",
+        "shivap"
       ]
     },
     {
@@ -3369,7 +3559,8 @@
       "packs": [
         "devi",
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -3379,10 +3570,11 @@
       ],
       "kind": "person",
       "label": "Kumbhakarṇa",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -3392,10 +3584,11 @@
       ],
       "kind": "person",
       "label": "Kumuda",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -3408,6 +3601,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "mbh",
+        "shivap",
         "veda"
       ]
     },
@@ -3418,10 +3612,11 @@
       ],
       "kind": "person",
       "label": "Lakṣmaṇa",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -3434,7 +3629,8 @@
       "origin": "auto-cross-text",
       "packs": [
         "devi",
-        "mbh"
+        "mbh",
+        "shivap"
       ]
     },
     {
@@ -3444,10 +3640,11 @@
       ],
       "kind": "person",
       "label": "Mahodara",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -3470,10 +3667,11 @@
       ],
       "kind": "person",
       "label": "Maṇibhadra",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -3496,10 +3694,11 @@
       ],
       "kind": "person",
       "label": "Mārīca",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -3509,10 +3708,11 @@
       ],
       "kind": "person",
       "label": "Marīci",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -3525,7 +3725,8 @@
       "origin": "auto-cross-text",
       "packs": [
         "devi",
-        "mbh"
+        "mbh",
+        "shivap"
       ]
     },
     {
@@ -3587,10 +3788,11 @@
       ],
       "kind": "person",
       "label": "Nalakūbara",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -3604,6 +3806,7 @@
       "packs": [
         "mbh",
         "ram",
+        "shivap",
         "upan"
       ]
     },
@@ -3614,10 +3817,11 @@
       ],
       "kind": "person",
       "label": "Nikuṃbha",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -3627,10 +3831,11 @@
       ],
       "kind": "person",
       "label": "Niṣāda",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -3656,6 +3861,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "mbh",
+        "shivap",
         "veda"
       ]
     },
@@ -3670,7 +3876,8 @@
       "origin": "curated",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -3696,7 +3903,8 @@
       "origin": "auto-cross-text",
       "packs": [
         "devi",
-        "mbh"
+        "mbh",
+        "shivap"
       ]
     },
     {
@@ -3748,6 +3956,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "mbh",
+        "shivap",
         "veda"
       ]
     },
@@ -3775,7 +3984,8 @@
       "origin": "curated",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -3785,10 +3995,11 @@
       ],
       "kind": "person",
       "label": "Rambhā",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -3798,10 +4009,11 @@
       ],
       "kind": "person",
       "label": "Rāvaṇa",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -3811,10 +4023,11 @@
       ],
       "kind": "person",
       "label": "Ṛcīka",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -3824,10 +4037,11 @@
       ],
       "kind": "person",
       "label": "Rohiṇī",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -3837,10 +4051,11 @@
       ],
       "kind": "person",
       "label": "Sāgara",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -3879,7 +4094,8 @@
       "origin": "auto-cross-text",
       "packs": [
         "devi",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -3892,6 +4108,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "mbh",
+        "shivap",
         "upan"
       ]
     },
@@ -3905,7 +4122,8 @@
       "origin": "auto-cross-text",
       "packs": [
         "gita",
-        "mbh"
+        "mbh",
+        "shivap"
       ]
     },
     {
@@ -3915,10 +4133,11 @@
       ],
       "kind": "person",
       "label": "Śacī",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -3941,10 +4160,11 @@
       ],
       "kind": "person",
       "label": "Śaṃbara",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -3954,10 +4174,11 @@
       ],
       "kind": "person",
       "label": "Śarabha",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -3967,10 +4188,11 @@
       ],
       "kind": "person",
       "label": "Śatrughna",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -3983,7 +4205,8 @@
       "origin": "auto-cross-text",
       "packs": [
         "devi",
-        "mbh"
+        "mbh",
+        "shivap"
       ]
     },
     {
@@ -4002,6 +4225,7 @@
         "devi",
         "mbh",
         "ram",
+        "shivap",
         "trika",
         "upan",
         "veda"
@@ -4017,6 +4241,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "mbh",
+        "shivap",
         "veda"
       ]
     },
@@ -4056,6 +4281,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "mbh",
+        "shivap",
         "upan"
       ]
     },
@@ -4066,10 +4292,11 @@
       ],
       "kind": "person",
       "label": "Sītā",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ],
       "split": {
         "veda:person/sita": "the Vedic Sītā is the Furrow, a goddess of the ploughed field"
@@ -4082,10 +4309,11 @@
       ],
       "kind": "person",
       "label": "Skaṃda",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -4099,6 +4327,7 @@
       "packs": [
         "devi",
         "mbh",
+        "shivap",
         "veda"
       ]
     },
@@ -4122,10 +4351,11 @@
       ],
       "kind": "person",
       "label": "Sugrīva",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ],
       "split": {
         "devi:person/sugriva-duta": "the Devī Māhātmya's Sugrīva is Śumbha's asura messenger (5.57), not the vānara king"
@@ -4151,10 +4381,11 @@
       ],
       "kind": "person",
       "label": "Sumitrā",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -4169,6 +4400,7 @@
         "devi",
         "mbh",
         "ram",
+        "shivap",
         "veda",
         "yoga"
       ]
@@ -4180,10 +4412,11 @@
       ],
       "kind": "person",
       "label": "Suṣeṇa",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -4193,10 +4426,11 @@
       ],
       "kind": "person",
       "label": "Tārā",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -4209,6 +4443,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "mbh",
+        "shivap",
         "veda"
       ]
     },
@@ -4248,6 +4483,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "mbh",
+        "shivap",
         "veda"
       ]
     },
@@ -4284,10 +4520,11 @@
       ],
       "kind": "person",
       "label": "Vālin",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -4314,6 +4551,7 @@
       "packs": [
         "mbh",
         "ram",
+        "shivap",
         "veda"
       ]
     },
@@ -4329,6 +4567,7 @@
         "devi",
         "mbh",
         "ram",
+        "shivap",
         "veda"
       ]
     },
@@ -4339,10 +4578,11 @@
       ],
       "kind": "person",
       "label": "Vibhīṣaṇa",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -4368,6 +4608,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "mbh",
+        "shivap",
         "upan"
       ]
     },
@@ -4381,6 +4622,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "mbh",
+        "shivap",
         "veda"
       ]
     },
@@ -4397,6 +4639,7 @@
         "devi",
         "mbh",
         "ram",
+        "shivap",
         "veda"
       ]
     },
@@ -4411,6 +4654,7 @@
       "packs": [
         "devi",
         "mbh",
+        "shivap",
         "veda"
       ]
     },
@@ -4425,6 +4669,7 @@
       "packs": [
         "mbh",
         "ram",
+        "shivap",
         "veda"
       ]
     },
@@ -4451,6 +4696,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "gita",
+        "shivap",
         "veda"
       ]
     },
@@ -4465,7 +4711,8 @@
       "packs": [
         "devi",
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -4480,7 +4727,8 @@
       "origin": "curated",
       "packs": [
         "gita",
-        "mbh"
+        "mbh",
+        "shivap"
       ]
     },
     {
@@ -4493,6 +4741,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "mbh",
+        "shivap",
         "upan",
         "veda"
       ]
@@ -4507,7 +4756,8 @@
       "origin": "auto-cross-text",
       "packs": [
         "gita",
-        "mbh"
+        "mbh",
+        "shivap"
       ]
     },
     {
@@ -4517,10 +4767,11 @@
       ],
       "kind": "place",
       "label": "Aṅga",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -4533,7 +4784,8 @@
       "origin": "curated",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -4543,10 +4795,11 @@
       ],
       "kind": "place",
       "label": "Cyavana",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -4560,7 +4813,8 @@
       "origin": "curated",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -4574,7 +4828,8 @@
       "packs": [
         "devi",
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -4584,10 +4839,11 @@
       ],
       "kind": "place",
       "label": "Godāvarī",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -4626,7 +4882,8 @@
       "origin": "auto-cross-text",
       "packs": [
         "devi",
-        "mbh"
+        "mbh",
+        "shivap"
       ]
     },
     {
@@ -4636,10 +4893,11 @@
       ],
       "kind": "place",
       "label": "Jaṃbūdvīpa",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -4665,7 +4923,8 @@
       "origin": "curated",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -4679,7 +4938,8 @@
       "origin": "curated",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -4718,7 +4978,8 @@
       "origin": "auto-cross-text",
       "packs": [
         "devi",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -4730,7 +4991,8 @@
       "label": "Kurukṣetra",
       "origin": "curated",
       "packs": [
-        "mbh"
+        "mbh",
+        "shivap"
       ]
     },
     {
@@ -4743,7 +5005,8 @@
       "origin": "curated",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -4766,10 +5029,11 @@
       ],
       "kind": "place",
       "label": "Mahendra",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -4779,10 +5043,11 @@
       ],
       "kind": "place",
       "label": "Malaya",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -4792,10 +5057,11 @@
       ],
       "kind": "place",
       "label": "Maṃdākinī",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -4805,10 +5071,11 @@
       ],
       "kind": "place",
       "label": "Maṃdara",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -4818,10 +5085,11 @@
       ],
       "kind": "place",
       "label": "Matsya",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -4834,7 +5102,8 @@
       "origin": "curated",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -4847,7 +5116,8 @@
       "origin": "auto-cross-text",
       "packs": [
         "devi",
-        "mbh"
+        "mbh",
+        "shivap"
       ]
     },
     {
@@ -4857,10 +5127,11 @@
       ],
       "kind": "place",
       "label": "Nandigrāma",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -4870,10 +5141,11 @@
       ],
       "kind": "place",
       "label": "Pampā",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -4886,7 +5158,8 @@
       "origin": "auto-cross-text",
       "packs": [
         "devi",
-        "mbh"
+        "mbh",
+        "shivap"
       ]
     },
     {
@@ -4896,10 +5169,11 @@
       ],
       "kind": "place",
       "label": "Prayāga",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -4936,10 +5210,11 @@
       ],
       "kind": "place",
       "label": "Tripura",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -4949,10 +5224,11 @@
       ],
       "kind": "place",
       "label": "Vānaprastha",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {
@@ -4978,7 +5254,8 @@
       "origin": "auto-cross-text",
       "packs": [
         "devi",
-        "mbh"
+        "mbh",
+        "shivap"
       ]
     },
     {
@@ -4988,10 +5265,11 @@
       ],
       "kind": "place",
       "label": "Yamunā",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "shivap"
       ]
     },
     {

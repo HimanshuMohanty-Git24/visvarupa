@@ -1,0 +1,12 @@
+{
+  "count": 1,
+  "items": [
+    {
+      "locus": "shivap:1.1.1.8",
+      "node": "shivap:concept/bhuta",
+      "run": "shivap-01-01-001",
+      "why": "Bhūtaṃ denotes the past here, paired with bhavyaṃ, the future."
+    }
+  ],
+  "note": "hub tags rejected by an extraction agent (explicit choice in a batch); new-text --refresh and promote honour this list"
+}
