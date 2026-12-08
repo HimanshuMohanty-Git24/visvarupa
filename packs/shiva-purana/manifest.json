@@ -58,6 +58,7 @@
   "ui": {
     "accent": "#c394db",
     "accent_light": "#724483",
+    "order": 11,
     "short": "Śiva Purāṇa"
   },
   "version": "0.1.0"

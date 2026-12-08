@@ -2848,12 +2848,14 @@
       ],
       "kind": "person",
       "label": "Ambarīṣa",
-      "origin": "auto-cross-text",
+      "origin": "auto-epics",
       "packs": [
         "mbh",
-        "ram",
-        "shivap"
-      ]
+        "ram"
+      ],
+      "split": {
+        "shivap:person/ambarisha": "the name occurs in a list of hells (shivap:5.1.8.36)"
+      }
     },
     {
       "id": "canon:person/angada",
@@ -3155,12 +3157,14 @@
       ],
       "kind": "person",
       "label": "Dūṣaṇa",
-      "origin": "auto-cross-text",
+      "origin": "auto-epics",
       "packs": [
         "mbh",
-        "ram",
-        "shivap"
-      ]
+        "ram"
+      ],
+      "split": {
+        "shivap:person/dushana": "a daitya confronts Vedapriya's sons, and other hits are common nouns (shivap:4.1.16.35)"
+      }
     },
     {
       "id": "canon:person/dvivida",
@@ -3584,12 +3588,14 @@
       ],
       "kind": "person",
       "label": "Kumuda",
-      "origin": "auto-cross-text",
+      "origin": "auto-epics",
       "packs": [
         "mbh",
-        "ram",
-        "shivap"
-      ]
+        "ram"
+      ],
+      "split": {
+        "shivap:person/kumuda": "a leader of Śiva's gaṇas (shivap:2.2.33.26), distinct from the epic vānara"
+      }
     },
     {
       "id": "canon:person/kushika",
@@ -3694,12 +3700,14 @@
       ],
       "kind": "person",
       "label": "Mārīca",
-      "origin": "auto-cross-text",
+      "origin": "auto-epics",
       "packs": [
         "mbh",
-        "ram",
-        "shivap"
-      ]
+        "ram"
+      ],
+      "split": {
+        "shivap:person/maricha": "Mārīca is a patronymic of Kaśyapa here (shivap:2.5.5.44)"
+      }
     },
     {
       "id": "canon:person/marichi",
@@ -3831,12 +3839,14 @@
       ],
       "kind": "person",
       "label": "Niṣāda",
-      "origin": "auto-cross-text",
+      "origin": "auto-epics",
       "packs": [
         "mbh",
-        "ram",
-        "shivap"
-      ]
+        "ram"
+      ],
+      "split": {
+        "shivap:person/nishada": "generic designation for the hunter in a different story (shivap:4.1.40.3)"
+      }
     },
     {
       "id": "canon:person/parameshthi",
@@ -4023,12 +4033,14 @@
       ],
       "kind": "person",
       "label": "Ṛcīka",
-      "origin": "auto-cross-text",
+      "origin": "auto-epics",
       "packs": [
         "mbh",
-        "ram",
-        "shivap"
-      ]
+        "ram"
+      ],
+      "split": {
+        "shivap:person/richika": "a son of Sāvarṇi and a listed figure in a sequence of Yogācāryas (shivap:5.1.34.44, shivap:7.2.9.8)"
+      }
     },
     {
       "id": "canon:person/rohini",
@@ -4426,12 +4438,14 @@
       ],
       "kind": "person",
       "label": "Tārā",
-      "origin": "auto-cross-text",
+      "origin": "auto-epics",
       "packs": [
         "mbh",
-        "ram",
-        "shivap"
-      ]
+        "ram"
+      ],
+      "split": {
+        "shivap:person/tara": "Bṛhaspati's wife and a goddess, distinct from Vālin's wife (shivap:4.1.14.26, shivap:5.1.50.28)"
+      }
     },
     {
       "id": "canon:person/tarkshya",
@@ -4578,12 +4592,14 @@
       ],
       "kind": "person",
       "label": "Vibhīṣaṇa",
-      "origin": "auto-cross-text",
+      "origin": "auto-epics",
       "packs": [
         "mbh",
-        "ram",
-        "shivap"
-      ]
+        "ram"
+      ],
+      "split": {
+        "shivap:person/vibhishana": "an adjective describing Śiva's frightening appearance (shivap:2.3.27.13)"
+      }
     },
     {
       "id": "canon:person/vinata",
@@ -4795,12 +4811,14 @@
       ],
       "kind": "place",
       "label": "Cyavana",
-      "origin": "auto-cross-text",
+      "origin": "auto-epics",
       "packs": [
         "mbh",
-        "ram",
-        "shivap"
-      ]
+        "ram"
+      ],
+      "split": {
+        "shivap:place/chyavana": "the sage Cyavana, husband of Sukanyā (shivap:5.1.36.24)"
+      }
     },
     {
       "id": "canon:place/dandakaranya",
@@ -5085,12 +5103,14 @@
       ],
       "kind": "place",
       "label": "Matsya",
-      "origin": "auto-cross-text",
+      "origin": "auto-epics",
       "packs": [
         "mbh",
-        "ram",
-        "shivap"
-      ]
+        "ram"
+      ],
+      "split": {
+        "shivap:place/matsya": "references to fish or the Matsya Purāṇa (shivap:2.2.33.8, shivap:5.1.44.134)"
+      }
     },
     {
       "id": "canon:place/mithila",
