@@ -4034,7 +4034,7 @@
         "1",
         "14"
       ],
-      "explicit_ratio": 1.0,
+      "explicit_ratio": 1,
       "id": "chain-031",
       "length": 4,
       "links": [
@@ -4134,7 +4134,7 @@
       "books": [
         "7"
       ],
-      "explicit_ratio": 1.0,
+      "explicit_ratio": 1,
       "id": "chain-032",
       "length": 4,
       "links": [
@@ -6578,7 +6578,7 @@
       "books": [
         "3"
       ],
-      "explicit_ratio": 0.0,
+      "explicit_ratio": 0,
       "id": "chain-056",
       "length": 4,
       "links": [
@@ -6694,7 +6694,7 @@
       "books": [
         "11"
       ],
-      "explicit_ratio": 1.0,
+      "explicit_ratio": 1,
       "id": "chain-057",
       "length": 3,
       "links": [
@@ -6794,7 +6794,7 @@
       "books": [
         "11"
       ],
-      "explicit_ratio": 1.0,
+      "explicit_ratio": 1,
       "id": "chain-058",
       "length": 3,
       "links": [
@@ -6894,7 +6894,7 @@
       "books": [
         "5"
       ],
-      "explicit_ratio": 1.0,
+      "explicit_ratio": 1,
       "id": "chain-059",
       "length": 3,
       "links": [
@@ -6973,7 +6973,7 @@
       "books": [
         "15"
       ],
-      "explicit_ratio": 1.0,
+      "explicit_ratio": 1,
       "id": "chain-060",
       "length": 3,
       "links": [
@@ -7047,7 +7047,7 @@
       "books": [
         "5"
       ],
-      "explicit_ratio": 1.0,
+      "explicit_ratio": 1,
       "id": "chain-061",
       "length": 3,
       "links": [
@@ -7126,7 +7126,7 @@
       "books": [
         "7"
       ],
-      "explicit_ratio": 1.0,
+      "explicit_ratio": 1,
       "id": "chain-062",
       "length": 3,
       "links": [
@@ -7226,7 +7226,7 @@
       "books": [
         "5"
       ],
-      "explicit_ratio": 1.0,
+      "explicit_ratio": 1,
       "id": "chain-063",
       "length": 3,
       "links": [
@@ -7321,7 +7321,7 @@
       "books": [
         "16"
       ],
-      "explicit_ratio": 1.0,
+      "explicit_ratio": 1,
       "id": "chain-064",
       "length": 3,
       "links": [
@@ -7415,7 +7415,7 @@
       "books": [
         "3"
       ],
-      "explicit_ratio": 1.0,
+      "explicit_ratio": 1,
       "id": "chain-065",
       "length": 3,
       "links": [
@@ -10935,7 +10935,7 @@
       "books": [
         "3"
       ],
-      "explicit_ratio": 0.0,
+      "explicit_ratio": 0,
       "id": "chain-107",
       "length": 3,
       "links": [
@@ -11009,7 +11009,7 @@
       "books": [
         "9"
       ],
-      "explicit_ratio": 0.0,
+      "explicit_ratio": 0,
       "id": "chain-108",
       "length": 3,
       "links": [
@@ -11088,7 +11088,7 @@
       "books": [
         "4"
       ],
-      "explicit_ratio": 0.0,
+      "explicit_ratio": 0,
       "id": "chain-109",
       "length": 3,
       "links": [
@@ -11162,7 +11162,7 @@
       "books": [
         "3"
       ],
-      "explicit_ratio": 0.0,
+      "explicit_ratio": 0,
       "id": "chain-110",
       "length": 3,
       "links": [
@@ -11236,7 +11236,7 @@
       "books": [
         "3"
       ],
-      "explicit_ratio": 0.0,
+      "explicit_ratio": 0,
       "id": "chain-111",
       "length": 3,
       "links": [
@@ -11316,7 +11316,7 @@
       "books": [
         "1"
       ],
-      "explicit_ratio": 1.0,
+      "explicit_ratio": 1,
       "id": "chain-112",
       "length": 2,
       "links": [
@@ -11379,7 +11379,7 @@
       "books": [
         "3"
       ],
-      "explicit_ratio": 1.0,
+      "explicit_ratio": 1,
       "id": "chain-113",
       "length": 2,
       "links": [
@@ -11442,7 +11442,7 @@
       "books": [
         "3"
       ],
-      "explicit_ratio": 1.0,
+      "explicit_ratio": 1,
       "id": "chain-114",
       "length": 2,
       "links": [
@@ -11505,7 +11505,7 @@
       "books": [
         "11"
       ],
-      "explicit_ratio": 1.0,
+      "explicit_ratio": 1,
       "id": "chain-115",
       "length": 2,
       "links": [
@@ -11573,7 +11573,7 @@
       "books": [
         "11"
       ],
-      "explicit_ratio": 1.0,
+      "explicit_ratio": 1,
       "id": "chain-116",
       "length": 2,
       "links": [
@@ -11641,7 +11641,7 @@
       "books": [
         "12"
       ],
-      "explicit_ratio": 1.0,
+      "explicit_ratio": 1,
       "id": "chain-117",
       "length": 2,
       "links": [
@@ -11704,7 +11704,7 @@
       "books": [
         "1"
       ],
-      "explicit_ratio": 1.0,
+      "explicit_ratio": 1,
       "id": "chain-118",
       "length": 2,
       "links": [
@@ -11767,7 +11767,7 @@
       "books": [
         "1"
       ],
-      "explicit_ratio": 1.0,
+      "explicit_ratio": 1,
       "id": "chain-119",
       "length": 2,
       "links": [
@@ -11835,7 +11835,7 @@
       "books": [
         "7"
       ],
-      "explicit_ratio": 1.0,
+      "explicit_ratio": 1,
       "id": "chain-120",
       "length": 2,
       "links": [
@@ -11919,7 +11919,7 @@
       "books": [
         "16"
       ],
-      "explicit_ratio": 1.0,
+      "explicit_ratio": 1,
       "id": "chain-121",
       "length": 2,
       "links": [
@@ -11998,7 +11998,7 @@
         "1",
         "13"
       ],
-      "explicit_ratio": 1.0,
+      "explicit_ratio": 1,
       "id": "chain-122",
       "length": 2,
       "links": [
@@ -12066,7 +12066,7 @@
       "books": [
         "1"
       ],
-      "explicit_ratio": 1.0,
+      "explicit_ratio": 1,
       "id": "chain-123",
       "length": 2,
       "links": [
@@ -12150,7 +12150,7 @@
       "books": [
         "3"
       ],
-      "explicit_ratio": 1.0,
+      "explicit_ratio": 1,
       "id": "chain-124",
       "length": 2,
       "links": [
@@ -12213,7 +12213,7 @@
       "books": [
         "3"
       ],
-      "explicit_ratio": 1.0,
+      "explicit_ratio": 1,
       "id": "chain-125",
       "length": 2,
       "links": [
@@ -13512,7 +13512,7 @@
       "books": [
         "1"
       ],
-      "explicit_ratio": 0.0,
+      "explicit_ratio": 0,
       "id": "chain-145",
       "length": 2,
       "links": [
@@ -13575,7 +13575,7 @@
       "books": [
         "2"
       ],
-      "explicit_ratio": 0.0,
+      "explicit_ratio": 0,
       "id": "chain-146",
       "length": 2,
       "links": [
@@ -13638,7 +13638,7 @@
       "books": [
         "8"
       ],
-      "explicit_ratio": 0.0,
+      "explicit_ratio": 0,
       "id": "chain-147",
       "length": 2,
       "links": [
@@ -13701,7 +13701,7 @@
       "books": [
         "1"
       ],
-      "explicit_ratio": 0.0,
+      "explicit_ratio": 0,
       "id": "chain-148",
       "length": 2,
       "links": [
@@ -13780,7 +13780,7 @@
       "books": [
         "1"
       ],
-      "explicit_ratio": 0.0,
+      "explicit_ratio": 0,
       "id": "chain-149",
       "length": 2,
       "links": [
@@ -13838,7 +13838,7 @@
       "books": [
         "5"
       ],
-      "explicit_ratio": 0.0,
+      "explicit_ratio": 0,
       "id": "chain-150",
       "length": 2,
       "links": [
@@ -13901,7 +13901,7 @@
       "books": [
         "1"
       ],
-      "explicit_ratio": 0.0,
+      "explicit_ratio": 0,
       "id": "chain-151",
       "length": 2,
       "links": [
@@ -13964,7 +13964,7 @@
       "books": [
         "10"
       ],
-      "explicit_ratio": 0.0,
+      "explicit_ratio": 0,
       "id": "chain-152",
       "length": 2,
       "links": [
@@ -14022,7 +14022,7 @@
       "books": [
         "10"
       ],
-      "explicit_ratio": 0.0,
+      "explicit_ratio": 0,
       "id": "chain-153",
       "length": 2,
       "links": [
@@ -14091,7 +14091,7 @@
         "2",
         "9"
       ],
-      "explicit_ratio": 0.0,
+      "explicit_ratio": 0,
       "id": "chain-154",
       "length": 2,
       "links": [
@@ -14165,7 +14165,7 @@
       "books": [
         "2"
       ],
-      "explicit_ratio": 1.0,
+      "explicit_ratio": 1,
       "id": "chain-155",
       "length": 1,
       "links": [
@@ -14228,7 +14228,7 @@
       "books": [
         "2"
       ],
-      "explicit_ratio": 1.0,
+      "explicit_ratio": 1,
       "id": "chain-156",
       "length": 1,
       "links": [
@@ -14291,7 +14291,7 @@
       "books": [
         "5"
       ],
-      "explicit_ratio": 1.0,
+      "explicit_ratio": 1,
       "id": "chain-157",
       "length": 1,
       "links": [
@@ -14333,7 +14333,7 @@
       "books": [
         "1"
       ],
-      "explicit_ratio": 1.0,
+      "explicit_ratio": 1,
       "id": "chain-158",
       "length": 1,
       "links": [
@@ -14375,7 +14375,7 @@
       "books": [
         "3"
       ],
-      "explicit_ratio": 1.0,
+      "explicit_ratio": 1,
       "id": "chain-159",
       "length": 1,
       "links": [
@@ -14422,7 +14422,7 @@
       "books": [
         "5"
       ],
-      "explicit_ratio": 1.0,
+      "explicit_ratio": 1,
       "id": "chain-160",
       "length": 1,
       "links": [
@@ -14474,7 +14474,7 @@
       "books": [
         "6"
       ],
-      "explicit_ratio": 1.0,
+      "explicit_ratio": 1,
       "id": "chain-161",
       "length": 1,
       "links": [
@@ -14521,7 +14521,7 @@
       "books": [
         "2"
       ],
-      "explicit_ratio": 1.0,
+      "explicit_ratio": 1,
       "id": "chain-162",
       "length": 1,
       "links": [
@@ -14563,7 +14563,7 @@
       "books": [
         "1"
       ],
-      "explicit_ratio": 1.0,
+      "explicit_ratio": 1,
       "id": "chain-163",
       "length": 1,
       "links": [
@@ -14610,7 +14610,7 @@
       "books": [
         "1"
       ],
-      "explicit_ratio": 1.0,
+      "explicit_ratio": 1,
       "id": "chain-164",
       "length": 1,
       "links": [
@@ -14662,7 +14662,7 @@
       "books": [
         "3"
       ],
-      "explicit_ratio": 1.0,
+      "explicit_ratio": 1,
       "id": "chain-165",
       "length": 1,
       "links": [
@@ -14704,7 +14704,7 @@
       "books": [
         "5"
       ],
-      "explicit_ratio": 1.0,
+      "explicit_ratio": 1,
       "id": "chain-166",
       "length": 1,
       "links": [
@@ -14751,7 +14751,7 @@
       "books": [
         "3"
       ],
-      "explicit_ratio": 1.0,
+      "explicit_ratio": 1,
       "id": "chain-167",
       "length": 1,
       "links": [
@@ -14803,7 +14803,7 @@
       "books": [
         "3"
       ],
-      "explicit_ratio": 1.0,
+      "explicit_ratio": 1,
       "id": "chain-168",
       "length": 1,
       "links": [
@@ -14860,7 +14860,7 @@
       "books": [
         "3"
       ],
-      "explicit_ratio": 1.0,
+      "explicit_ratio": 1,
       "id": "chain-169",
       "length": 1,
       "links": [
@@ -14918,7 +14918,7 @@
       "books": [
         "1"
       ],
-      "explicit_ratio": 1.0,
+      "explicit_ratio": 1,
       "id": "chain-170",
       "length": 1,
       "links": [
@@ -14960,7 +14960,7 @@
       "books": [
         "3"
       ],
-      "explicit_ratio": 0.0,
+      "explicit_ratio": 0,
       "id": "chain-171",
       "length": 1,
       "links": [
@@ -15002,7 +15002,7 @@
       "books": [
         "4"
       ],
-      "explicit_ratio": 0.0,
+      "explicit_ratio": 0,
       "id": "chain-172",
       "length": 1,
       "links": [
@@ -15049,7 +15049,7 @@
       "books": [
         "3"
       ],
-      "explicit_ratio": 0.0,
+      "explicit_ratio": 0,
       "id": "chain-173",
       "length": 1,
       "links": [
@@ -15091,7 +15091,7 @@
       "books": [
         "3"
       ],
-      "explicit_ratio": 0.0,
+      "explicit_ratio": 0,
       "id": "chain-174",
       "length": 1,
       "links": [
@@ -15138,7 +15138,7 @@
       "books": [
         "2"
       ],
-      "explicit_ratio": 0.0,
+      "explicit_ratio": 0,
       "id": "chain-175",
       "length": 1,
       "links": [
@@ -15185,7 +15185,7 @@
       "books": [
         "10"
       ],
-      "explicit_ratio": 0.0,
+      "explicit_ratio": 0,
       "id": "chain-176",
       "length": 1,
       "links": [
@@ -15232,7 +15232,7 @@
       "books": [
         "3"
       ],
-      "explicit_ratio": 0.0,
+      "explicit_ratio": 0,
       "id": "chain-177",
       "length": 1,
       "links": [
@@ -15274,7 +15274,7 @@
       "books": [
         "5"
       ],
-      "explicit_ratio": 0.0,
+      "explicit_ratio": 0,
       "id": "chain-178",
       "length": 1,
       "links": [
@@ -15316,7 +15316,7 @@
       "books": [
         "3"
       ],
-      "explicit_ratio": 0.0,
+      "explicit_ratio": 0,
       "id": "chain-179",
       "length": 1,
       "links": [
@@ -15358,7 +15358,7 @@
       "books": [
         "3"
       ],
-      "explicit_ratio": 0.0,
+      "explicit_ratio": 0,
       "id": "chain-180",
       "length": 1,
       "links": [
@@ -15405,7 +15405,7 @@
       "books": [
         "1"
       ],
-      "explicit_ratio": 0.0,
+      "explicit_ratio": 0,
       "id": "chain-181",
       "length": 1,
       "links": [
@@ -15447,7 +15447,7 @@
       "books": [
         "2"
       ],
-      "explicit_ratio": 0.0,
+      "explicit_ratio": 0,
       "id": "chain-182",
       "length": 1,
       "links": [
@@ -15504,7 +15504,7 @@
       "books": [
         "2"
       ],
-      "explicit_ratio": 0.0,
+      "explicit_ratio": 0,
       "id": "chain-183",
       "length": 1,
       "links": [
@@ -15541,7 +15541,316 @@
         }
       ],
       "title": "dyūta (the dice game) → Nakula's vow to rid the earth of the Dhārtarāṣṭras"
+    },
+    {
+      "books": [
+        "1"
+      ],
+      "explicit_ratio": 1,
+      "id": "chain-184",
+      "length": 2,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "mbh:event/animandavya-impalement",
+          "locus": "mbh:1.57.78",
+          "p": "MOTIVATES",
+          "quote": "sa dharmam āhūya purā maharṣir idam uktavān",
+          "status": "auto",
+          "to": "mbh:curse/animandavya-dharma-vidura"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:curse/animandavya-dharma-vidura",
+          "locus": "mbh:1.57.81",
+          "p": "FULFILLED_IN",
+          "quote": "tena śāpena dharmo ’pi śūdrayonāv ajāyata vidvān vidurarūpeṇa",
+          "status": "auto",
+          "to": "mbh:event/vidura-birth"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "mbh:event/animandavya-impalement",
+          "kind": "event",
+          "label": "Animāṇḍavya is impaled",
+          "locus": "mbh:1.57.77"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/animandavya",
+              "label": "Animāṇḍavya",
+              "role": "UTTERED_BY"
+            },
+            {
+              "id": "mbh:person/dharma-deva",
+              "label": "Dharma (deva)",
+              "role": "CURSE_ON"
+            }
+          ],
+          "id": "mbh:curse/animandavya-dharma-vidura",
+          "kind": "curse",
+          "label": "Animāṇḍavya's curse on Dharma",
+          "locus": "mbh:1.57.78"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/vidura-birth",
+          "kind": "event",
+          "label": "Dharma is born as Vidura",
+          "locus": "mbh:1.57.81"
+        }
+      ],
+      "title": "Animāṇḍavya is impaled → Animāṇḍavya's curse on Dharma → Dharma is born as Vidura"
+    },
+    {
+      "books": [
+        "1"
+      ],
+      "explicit_ratio": 0.5,
+      "id": "chain-185",
+      "length": 2,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "mbh:curse/pandu-mating-death",
+          "locus": "mbh:1.90.65",
+          "p": "TRIGGERED_BY",
+          "quote": "tasmāt tvam apy etām avasthām",
+          "status": "auto",
+          "to": "mbh:event/pandu-shoots-mating-rishi"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:curse/pandu-mating-death",
+          "locus": "mbh:1.90.74",
+          "p": "FULFILLED_IN",
+          "quote": "sa tāṃ spṛṣṭvaiva videhatvaṃ prāptaḥ",
+          "status": "review",
+          "to": "mbh:event/pandu-dies-touching-madri"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "mbh:event/pandu-shoots-mating-rishi",
+          "kind": "event",
+          "label": "Pāṇḍu strikes the mating sage",
+          "locus": "mbh:1.90.64"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/unnamed-rishi",
+              "label": "Ṛṣi",
+              "role": "UTTERED_BY"
+            },
+            {
+              "id": "mbh:person/pandu",
+              "label": "Pāṇḍu",
+              "role": "CURSE_ON"
+            }
+          ],
+          "id": "mbh:curse/pandu-mating-death",
+          "kind": "curse",
+          "label": "Pāṇḍu's death curse",
+          "locus": "mbh:1.90.65"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/pandu-dies-touching-madri",
+          "kind": "event",
+          "label": "Pāṇḍu dies after touching Mādrī",
+          "locus": "mbh:1.90.74"
+        }
+      ],
+      "title": "Pāṇḍu strikes the mating sage → Pāṇḍu's death curse → Pāṇḍu dies after touching Mādrī"
+    },
+    {
+      "books": [
+        "1"
+      ],
+      "explicit_ratio": 1,
+      "id": "chain-186",
+      "length": 1,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "mbh:curse/adrika-fish-form",
+          "locus": "mbh:1.57.52",
+          "p": "RELEASED_BY",
+          "quote": "mānuṣau janayitvā tvaṃ śāpamokṣam avāpsyasi",
+          "status": "auto",
+          "to": "mbh:event/adrika-bears-twins"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [
+            {
+              "id": "mbh:person/adrika",
+              "label": "Adrikā",
+              "role": "CURSE_ON"
+            }
+          ],
+          "id": "mbh:curse/adrika-fish-form",
+          "kind": "curse",
+          "label": "Curse that makes Adrikā a fish",
+          "locus": "mbh:1.57.47"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/adrika-bears-twins",
+          "kind": "event",
+          "label": "Adrikā gives birth to human twins",
+          "locus": "mbh:1.57.49"
+        }
+      ],
+      "title": "Curse that makes Adrikā a fish → Adrikā gives birth to human twins"
+    },
+    {
+      "books": [
+        "1"
+      ],
+      "explicit_ratio": 1,
+      "id": "chain-187",
+      "length": 1,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "mbh:boon/indra-vasu-vimana",
+          "locus": "mbh:1.57.31",
+          "p": "FULFILLED_IN",
+          "quote": "indraprāsāde ākāśe sphāṭike ca tam",
+          "status": "auto",
+          "to": "mbh:event/vasu-in-indras-crystal-palace"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [
+            {
+              "id": "mbh:person/indra",
+              "label": "Indra",
+              "role": "GRANTED_BY"
+            },
+            {
+              "id": "mbh:person/uparichara-vasu",
+              "label": "Uparicara Vasu",
+              "role": "GRANTED_TO"
+            }
+          ],
+          "id": "mbh:boon/indra-vasu-vimana",
+          "kind": "boon",
+          "label": "Indra's sky-going vehicle for Vasu",
+          "locus": "mbh:1.57.13"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/vasu-in-indras-crystal-palace",
+          "kind": "event",
+          "label": "Vasu in the crystal sky palace",
+          "locus": "mbh:1.57.31"
+        }
+      ],
+      "title": "Indra's sky-going vehicle for Vasu → Vasu in the crystal sky palace"
+    },
+    {
+      "books": [
+        "1"
+      ],
+      "explicit_ratio": 1,
+      "id": "chain-188",
+      "length": 1,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "mbh:boon/parashara-satyavati-fragrance",
+          "locus": "mbh:1.57.67",
+          "p": "FULFILLED_IN",
+          "quote": "tena gandhavatīty eva nāmāsyāḥ prathitaṃ bhuvi",
+          "status": "auto",
+          "to": "mbh:event/satyavati-becomes-fragrant"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [
+            {
+              "id": "mbh:person/parashara",
+              "label": "Parāśara",
+              "role": "GRANTED_BY"
+            },
+            {
+              "id": "mbh:person/satyavati",
+              "label": "Satyavatī",
+              "role": "GRANTED_TO"
+            }
+          ],
+          "id": "mbh:boon/parashara-satyavati-fragrance",
+          "kind": "boon",
+          "label": "Parāśara's fragrance boon to Satyavatī",
+          "locus": "mbh:1.57.65"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/satyavati-becomes-fragrant",
+          "kind": "event",
+          "label": "Satyavatī becomes fragrant",
+          "locus": "mbh:1.57.67"
+        }
+      ],
+      "title": "Parāśara's fragrance boon to Satyavatī → Satyavatī becomes fragrant"
+    },
+    {
+      "books": [
+        "1"
+      ],
+      "explicit_ratio": 1,
+      "id": "chain-189",
+      "length": 1,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "mbh:boon/vyasa-gandhari-hundred-sons",
+          "locus": "mbh:1.90.61",
+          "p": "FULFILLED_IN",
+          "quote": "putraśataṃ babhūva gāndhāryāṃ varadānād dvaipāyanasya",
+          "status": "auto",
+          "to": "mbh:event/gandhari-hundred-sons-born"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [
+            {
+              "id": "mbh:person/vyasa",
+              "label": "Vyāsa",
+              "role": "GRANTED_BY"
+            },
+            {
+              "id": "mbh:person/gandhari",
+              "label": "Gāndhārī",
+              "role": "GRANTED_TO"
+            }
+          ],
+          "id": "mbh:boon/vyasa-gandhari-hundred-sons",
+          "kind": "boon",
+          "label": "Vyāsa's boon of a hundred sons to Gāndhārī",
+          "locus": "mbh:1.90.61"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/gandhari-hundred-sons-born",
+          "kind": "event",
+          "label": "Gāndhārī bears Dhṛtarāṣṭra's hundred sons",
+          "locus": "mbh:1.90.61"
+        }
+      ],
+      "title": "Vyāsa's boon of a hundred sons to Gāndhārī → Gāndhārī bears Dhṛtarāṣṭra's hundred sons"
     }
   ],
-  "count": 183
+  "count": 189
 }
