@@ -11,6 +11,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmas",
         "trika"
       ]
     },
@@ -24,6 +25,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmas",
         "trika",
         "yoga"
       ]
@@ -201,6 +203,7 @@
       "label": "Ākāśa",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmas",
         "trika",
         "yoga"
       ]
@@ -214,6 +217,7 @@
       "label": "Akṣara",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmas",
         "devi",
         "gita",
         "mbh",
@@ -243,6 +247,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmas",
         "trika",
         "upan",
         "yoga"
@@ -336,6 +341,7 @@
       "label": "Asat",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmas",
         "mbh",
         "veda"
       ]
@@ -352,6 +358,7 @@
       "origin": "curated",
       "packs": [
         "ashta",
+        "brahmas",
         "gita",
         "mbh",
         "ram",
@@ -452,6 +459,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmas",
         "trika"
       ]
     },
@@ -491,6 +499,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmas",
         "yoga"
       ]
     },
@@ -517,6 +526,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmas",
         "yoga"
       ]
     },
@@ -557,6 +567,7 @@
       "origin": "curated",
       "packs": [
         "ashta",
+        "brahmas",
         "gita",
         "mbh",
         "upan",
@@ -602,6 +613,7 @@
       "label": "Citi",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmas",
         "devi",
         "trika",
         "yoga"
@@ -675,6 +687,7 @@
       "origin": "curated",
       "packs": [
         "ashta",
+        "brahmas",
         "devi",
         "gita",
         "mbh",
@@ -705,6 +718,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmas",
         "gita",
         "mbh",
         "upan",
@@ -989,6 +1003,19 @@
       ]
     },
     {
+      "id": "canon:concept/jyotis",
+      "keys": [
+        "Jyotis"
+      ],
+      "kind": "concept",
+      "label": "Jyotis",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmas",
+        "veda"
+      ]
+    },
+    {
       "id": "canon:concept/kaivalya",
       "keys": [
         "Kaivalya"
@@ -1098,6 +1125,7 @@
       "label": "Krama",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmas",
         "trika",
         "yoga"
       ]
@@ -1231,6 +1259,19 @@
       ]
     },
     {
+      "id": "canon:concept/mantra",
+      "keys": [
+        "Mantra"
+      ],
+      "kind": "concept",
+      "label": "Mantra",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmas",
+        "yoga"
+      ]
+    },
+    {
       "id": "canon:concept/maya",
       "keys": [
         "māyā"
@@ -1276,6 +1317,7 @@
       "origin": "curated",
       "packs": [
         "ashta",
+        "brahmas",
         "devi",
         "gita",
         "mbh",
@@ -1402,6 +1444,7 @@
       "label": "Pariṇāma",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmas",
         "devi",
         "yoga"
       ]
@@ -1471,6 +1514,7 @@
       "label": "Prāṇa",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmas",
         "devi",
         "gita",
         "mbh",
@@ -1882,6 +1926,7 @@
       "label": "Śabda",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmas",
         "devi",
         "yoga"
       ]
@@ -2019,6 +2064,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmas",
         "devi",
         "yoga"
       ]
@@ -2126,6 +2172,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmas",
         "yoga"
       ]
     },
@@ -2193,6 +2240,7 @@
       "label": "Svādhyāya",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmas",
         "mbh",
         "upan",
         "yoga"
@@ -2469,6 +2517,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmas",
         "devi",
         "trika",
         "upan"
@@ -2498,6 +2547,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmas",
         "trika",
         "yoga"
       ]
@@ -2611,6 +2661,7 @@
       "origin": "curated",
       "packs": [
         "ashta",
+        "brahmas",
         "gita",
         "mbh",
         "ram",
@@ -4479,6 +4530,7 @@
       "label": "Vyāsa",
       "origin": "curated",
       "packs": [
+        "brahmas",
         "gita",
         "mbh"
       ]
