@@ -1,0 +1,273 @@
+{
+  "contract": "visvarupa.aliases/1",
+  "entities": [
+    {
+      "aliases": [],
+      "id": "brahmas:concept/abhasa",
+      "kind": "concept",
+      "label": "Ābhāsa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "abhāvaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "brahmas:concept/abhava",
+      "kind": "concept",
+      "label": "Abhāva"
+    },
+    {
+      "aliases": [
+        {
+          "a": "ākāśe",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "brahmas:concept/akasha",
+      "kind": "concept",
+      "label": "Ākāśa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "asati",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "brahmas:concept/asat",
+      "kind": "concept",
+      "label": "Asat"
+    },
+    {
+      "aliases": [
+        {
+          "a": "ātmā",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "brahmas:concept/atman",
+      "kind": "concept",
+      "label": "Ātman"
+    },
+    {
+      "aliases": [
+        {
+          "a": "bhāvaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "bhāve",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "bhāvāt",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "brahmas:concept/bhava",
+      "kind": "concept",
+      "label": "Bhāva"
+    },
+    {
+      "aliases": [
+        {
+          "a": "bhogena",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "brahmas:concept/bhoga",
+      "kind": "concept",
+      "label": "Bhoga"
+    },
+    {
+      "aliases": [
+        {
+          "a": "bhūtaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "bhūteṣu",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "brahmas:concept/bhuta",
+      "kind": "concept",
+      "label": "Bhūta"
+    },
+    {
+      "aliases": [],
+      "id": "brahmas:concept/chiti",
+      "kind": "concept",
+      "label": "Citi"
+    },
+    {
+      "aliases": [
+        {
+          "a": "dharmaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "brahmas:concept/dharma",
+      "kind": "concept",
+      "label": "Dharma"
+    },
+    {
+      "aliases": [
+        {
+          "a": "krameṇa",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "brahmas:concept/krama",
+      "kind": "concept",
+      "label": "Krama"
+    },
+    {
+      "aliases": [
+        {
+          "a": "pariṇāmāt",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "brahmas:concept/parinama",
+      "kind": "concept",
+      "label": "Pariṇāma"
+    },
+    {
+      "aliases": [
+        {
+          "a": "prāṇaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "prāṇāḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "brahmas:concept/prana",
+      "kind": "concept",
+      "label": "Prāṇa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "śabdasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śabde",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śabdāt",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "brahmas:concept/shabda",
+      "kind": "concept",
+      "label": "Śabda"
+    },
+    {
+      "aliases": [
+        {
+          "a": "siddhiḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "brahmas:concept/siddhi",
+      "kind": "concept",
+      "label": "Siddhi"
+    },
+    {
+      "aliases": [
+        {
+          "a": "sūkṣmaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "brahmas:concept/sukshma",
+      "kind": "concept",
+      "label": "Sūkṣma"
+    },
+    {
+      "aliases": [
+        {
+          "a": "svādhyāyasya",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "brahmas:concept/svadhyaya",
+      "kind": "concept",
+      "label": "Svādhyāya"
+    },
+    {
+      "aliases": [
+        {
+          "a": "yogaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "brahmas:concept/yoga",
+      "kind": "concept",
+      "label": "Yoga"
+    },
+    {
+      "aliases": [
+        {
+          "a": "bādarāyaṇa",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "bādarāyaṇaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "bādarāyaṇo",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "brahmas:person/vyasa",
+      "kind": "person",
+      "label": "Vyāsa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "aṅgeṣu",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "brahmas:place/anga",
+      "kind": "place",
+      "label": "Aṅga"
+    }
+  ]
+}

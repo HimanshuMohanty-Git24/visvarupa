@@ -1,0 +1,13 @@
+{
+  "count": 2,
+  "items": [
+    {
+      "scope": "bs:4.4.15",
+      "issue": "The pinned revision begins the sūtra with a stray vowel mark. Collate the reading against an Indian printed edition before emending the text."
+    },
+    {
+      "scope": "corpus",
+      "issue": "Review variant readings against print witnesses and complete semantic review beyond pādas 1.1 and 3.3."
+    }
+  ]
+}

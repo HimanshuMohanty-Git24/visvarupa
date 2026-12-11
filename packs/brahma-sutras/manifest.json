@@ -1,0 +1,63 @@
+{
+  "contract": "visvarupa.pack/1",
+  "corpora": [
+    {
+      "edition": "Vedāntadarśanam (Sanskrit Wikisource root text)",
+      "id": "bs",
+      "levels": [
+        "adhyaya",
+        "pada",
+        "sutra"
+      ],
+      "passages": "corpus/bs",
+      "sources": [
+        "src:brahma-sutras-text"
+      ],
+      "structure": "corpus/bs.structure.json",
+      "title": "Brahma Sūtras"
+    }
+  ],
+  "coverage": {
+    "layers": [
+      "L1 spine",
+      "L2 hub-linked figures and ideas (new-text lexicon)"
+    ],
+    "pending": "the text's own figures, relations and teachings (visvarupa queue build brahma-sutras)"
+  },
+  "id": "brahmas",
+  "licence": {
+    "graph": "CC-BY-4.0",
+    "text": "CC BY-SA 4.0 (Sanskrit Wikisource transcription and adaptations)"
+  },
+  "maintainers": [],
+  "ontology": "ontology.json",
+  "slug": "brahma-sutras",
+  "sources": [
+    {
+      "author": "Sanskrit Wikisource contributors",
+      "id": "src:brahma-sutras-text",
+      "lang": "sa",
+      "licence": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+      "notes": "ingested by visvarupa new-text from wikisource-numbered.tsv; Devanāgarī/IAST by deterministic transliteration",
+      "redistribute": true,
+      "retrieved": "2026-12-11",
+      "role": "primary-text",
+      "sha256": "a344353a6630e5950ac80548205ac8a478cd48ff215da60f7484470efcf0f64c",
+      "title": "Vedāntadarśanam (Sanskrit Wikisource root text)",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=200275"
+    }
+  ],
+  "thesis": "Read Bādarāyaṇa's sūtras beside the Upaniṣadic passages they interpret and trace concepts such as Brahman, Ātman and Prāṇa across the canon.",
+  "title": {
+    "en": "Brahma Sūtras",
+    "sa": "ब्रह्मसूत्राणि"
+  },
+  "tradition": "vedanta",
+  "ui": {
+    "accent": "#efb071",
+    "accent_light": "#865323",
+    "order": 12,
+    "short": "Brahma Sūtras"
+  },
+  "version": "0.1.0"
+}

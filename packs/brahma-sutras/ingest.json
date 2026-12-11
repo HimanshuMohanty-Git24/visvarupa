@@ -1,0 +1,39 @@
+{
+  "author": "Sanskrit Wikisource contributors",
+  "from_text": [
+    "wikisource-numbered.tsv"
+  ],
+  "levels": [
+    "adhyaya",
+    "pada",
+    "sutra"
+  ],
+  "lexicon_hubs": [
+    "canon:concept/abhasa",
+    "canon:concept/abhava",
+    "canon:concept/akasha",
+    "canon:concept/asat",
+    "canon:concept/atman",
+    "canon:concept/bhava",
+    "canon:concept/bhoga",
+    "canon:concept/bhuta",
+    "canon:concept/chiti",
+    "canon:concept/dharma",
+    "canon:concept/krama",
+    "canon:concept/parinama",
+    "canon:concept/prana",
+    "canon:concept/shabda",
+    "canon:concept/siddhi",
+    "canon:concept/sukshma",
+    "canon:concept/svadhyaya",
+    "canon:concept/yoga",
+    "canon:person/vyasa",
+    "canon:place/anga"
+  ],
+  "licence": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+  "note": "recorded by visvarupa new-text; `uv run visvarupa new-text <slug> --refresh` replays it. Local sources are read from data/raw/brahma-sutras/ (gitignored): fetch them again from source_url if missing.",
+  "redistribute": true,
+  "source_title": "Vedāntadarśanam (Sanskrit Wikisource root text)",
+  "source_url": "https://sa.wikisource.org/w/index.php?oldid=200275",
+  "title": "Brahma Sūtras"
+}

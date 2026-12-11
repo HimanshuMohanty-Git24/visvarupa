@@ -1,0 +1,12 @@
+{
+  "count": 1,
+  "items": [
+    {
+      "locus": "bs:3.3.61",
+      "node": "brahmas:place/anga",
+      "run": "bs-03-003",
+      "why": "The locative plural denotes constituents of a rite, distinct from the geographic Aṅga."
+    }
+  ],
+  "note": "hub tags rejected by an extraction agent (explicit choice in a batch); new-text --refresh and promote honour this list"
+}

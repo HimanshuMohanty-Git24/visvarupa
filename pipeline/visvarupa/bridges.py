@@ -175,6 +175,12 @@ HUB_VERIFIED_PACKS = {
     "canon:person/parvati": {"devi", "mbh"},
 }
 ORIGINAL_CANON = {"gita", "mbh", "ram", "upan", "veda", "trika"}
+# MEMBER REVIEW: a curated hub can have an unsettled identity in one pack.
+HUB_MEMBER_REVIEW = {
+    "canon:person/vyasa": {
+        "brahmas:person/vyasa": "the sūtras name Bādarāyaṇa; the identification with Vyāsa is traditional",
+    },
+}
 # HOMONYMS: epic-only hubs whose members are different figures of one name → "review", never "auto".
 HUB_HOMONYMS = {
     "canon:person/sagara": "the Mahābhārata member is Sāgara, the Ocean; the Rāmāyaṇa's is King Sagara",
@@ -313,10 +319,13 @@ def build_bridges() -> dict:
             loc = _anchor_locus(n, packs[pid])
             if not loc:
                 continue
+            open_reason = HUB_MEMBER_REVIEW.get(hid, {}).get(nid)
             links.append({"s": nid, "p": "INSTANCE_OF" if kind == "concept" else "SAME_AS", "t": hid,
-                          "kind": "hub", "basis": "derived", "status": "approved", "prov": [{"locus": loc}],
-                          "why": f"{n.label} ({pid}) ↔ shared {kind} {label} (curated hub: maintainer-reviewed "
-                                 "identity)", "method": "label-key"})
+                          "kind": "hub", "basis": "derived", "status": "review" if open_reason else "approved",
+                          "prov": [{"locus": loc}],
+                          "why": f"{n.label} ({pid}) ↔ shared {kind} {label} (same name, identity open: {open_reason})"
+                          if open_reason else f"{n.label} ({pid}) ↔ shared {kind} {label} (curated hub: "
+                                              "maintainer-reviewed identity)", "method": "label-key"})
     # ---- automatic cross-text hubs: a concept / figure / place named in ≥ 2 Sacred Texts --------------------
     # Key = kind + spelling-neutral name (parenthetical gloss and "-tattva" stripped: "prāṇa (breath)" = "Prāṇa").
     # Curated hubs win; a name with two candidates inside one text is skipped (never silently merged). Concept
@@ -429,7 +438,12 @@ def build_bridges() -> dict:
                 s, t = t, s
             ok, why = _resolves(s, packs), _resolves(t, packs)
             if ok and why:
-                links.append({"s": s, "p": c["p"], "t": t, "kind": "textual", "basis": "text",
+                # The inherited Brahma Sūtra references connect a sūtra with an
+                # Upaniṣadic passage read alongside it by the commentary tradition.
+                brahma_candidate = c["t_ref"].startswith("bs:")
+                links.append({"s": s, "p": "RELATED_TO" if brahma_candidate else c["p"],
+                              "t": t, "kind": "textual", "basis": "editorial" if brahma_candidate else "text",
+                              **({"status": "review"} if brahma_candidate else {}),
                               "prov": [{"locus": x} for x in (s, t) if is_locus(x)],
                               "props": {k: c[k] for k in ("kind", "orig") if k in c}, "why": c.get("why"),
                               "method": "upasarathi-candidate"})
