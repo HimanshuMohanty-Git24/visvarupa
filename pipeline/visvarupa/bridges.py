@@ -205,6 +205,22 @@ HUB_EXTRA_MEMBERS = {
     "canon:person/janaka": {"upan:person/janaka": "the Bṛhadāraṇyaka's Janaka of Videha, Yājñavalkya's royal pupil: "
                                                   "the dynastic name the epics and the Aṣṭāvakra Gītā share"},
 }
+# Shared identities anchored in the contextual extraction.
+HARI_MEMBERS = (
+    ("canon:person/krishna", "hari:person/krishna", "hv:2.7.36", "approved",
+     "The account explains Kṛṣṇa’s Dāmodara epithet after the binding episode."),
+    ("canon:person/vishnu", "hari:person/vishnu", "hv:1.1.11", "approved",
+     "The opening invocation praises Viṣṇu."),
+    ("canon:person/vyasa", "hari:person/vyasa", "hv:1.1.20", "approved",
+     "Vaiśaṃpāyana is introduced as the disciple of Vyāsa."),
+    ("canon:person/shiva", "hari:person/shiva", "hv:1.1.43", "approved",
+     "The genealogy names Rudra and Sanatkumāra."),
+    ("canon:person/vasishtha", "hari:person/vasishtha", "hv:1.1.41", "approved",
+     "The account explicitly names Vasiṣṭha in the genealogy."),
+    ("canon:person/sanatkumara", "hari:person/sanatkumara", "hv:1.1.43", "approved",
+     "The genealogy names Sanatkumāra."),
+)
+
 TEXT_HUBS = [("text", "gitartha-sangraha", "Gītārthasaṅgraha",
               "Abhinavagupta's commentary on the Bhagavad Gītā (Kashmir recension) – the Trika reading of the Gītā")]
 TEXT_HUB_AUTHORS = {"canon:text/gitartha-sangraha": ["trika:person/abhinavagupta"]}
@@ -290,6 +306,8 @@ def build_bridges() -> dict:
     def members_for(keys: set[str], kinds: list[str], hub_kind: str, hid: str) -> list[tuple[str, str]]:
         res = []
         for pid, P in packs.items():
+            if pid == "hari":
+                continue
             for nid, n in P["nodes"].items():
                 if n.kind not in kinds:
                     continue
@@ -326,6 +344,8 @@ def build_bridges() -> dict:
         sorted(set(packs) - {"mbh", "ram", "veda", "gita", "upan", "trika"})
     by_key: dict[tuple, dict] = defaultdict(lambda: defaultdict(list))
     for pid in order:
+        if pid == "hari":
+            continue
         for nid, n in packs[pid]["nodes"].items():
             if n.kind not in AUTO_HUB_KINDS:
                 continue
@@ -386,6 +406,21 @@ def build_bridges() -> dict:
             taken.add(nid)
         stats["auto_hubs"] += 1
         stats[f"auto_hubs:{origin}:{kind}"] += 1
+
+    hari = packs.get("hari")
+    if hari:
+        for hid, nid, locus, status, why in HARI_MEMBERS:
+            node = hari["nodes"].get(nid)
+            if node is None or hid not in hubs or locus not in hari["texted"]:
+                continue
+            if not any(p.locus == locus for p in node.prov) and locus not in hari["edge_loci"].get(nid, ()):
+                continue
+            hub = hubs[hid]
+            hub["packs"] = sorted({*hub["packs"], "hari"})
+            links.append({"s": nid, "p": "INSTANCE_OF" if hub["kind"] == "concept" else "SAME_AS", "t": hid,
+                          "kind": "hub", "basis": "editorial", "status": status, "prov": [{"locus": locus}],
+                          "why": why, "method": "curated"})
+
 
     # ---- 1. Gītā ⊂ Bhīṣmaparvan ---------------------------------------------------------------------
     tsv = repo_root() / "bridges/align/gita~bhishma.tsv"

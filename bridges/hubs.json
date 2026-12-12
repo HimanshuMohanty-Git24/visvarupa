@@ -3355,6 +3355,7 @@
       "origin": "curated",
       "packs": [
         "gita",
+        "hari",
         "mbh"
       ]
     },
@@ -3891,6 +3892,7 @@
       "label": "Sanatkumāra",
       "origin": "auto-cross-text",
       "packs": [
+        "hari",
         "mbh",
         "upan"
       ]
@@ -4000,6 +4002,7 @@
       "packs": [
         "ashta",
         "devi",
+        "hari",
         "mbh",
         "ram",
         "trika",
@@ -4312,6 +4315,7 @@
       "label": "Vasiṣṭha",
       "origin": "curated",
       "packs": [
+        "hari",
         "mbh",
         "ram",
         "veda"
@@ -4395,6 +4399,7 @@
       "packs": [
         "ashta",
         "devi",
+        "hari",
         "mbh",
         "ram",
         "veda"
@@ -4480,6 +4485,7 @@
       "origin": "curated",
       "packs": [
         "gita",
+        "hari",
         "mbh"
       ]
     },
