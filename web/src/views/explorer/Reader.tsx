@@ -95,11 +95,13 @@ const SOURCES: Record<string, string> = {
 const EDITIONS: Record<string, string> = {
   mbh: "The Sanskrit of the BORI Critical Edition is not reproduced here",
   ram: "The Sanskrit of the Vālmīki Rāmāyaṇa (RSVP / IIT Kanpur) is not reproduced here",
+  sarala: "The Mohanty edition’s Odia text is cited by its printed page and couplet number",
 };
 /** the same, said to a reader on the chapter page: why there is no Sanskrit, and what the page shows instead */
 const EDITION_PLAIN: Record<string, string> = {
   mbh: "The Sanskrit of this chapter (the BORI Critical Edition) is under copyright, so it is not shown here.",
   ram: "The Sanskrit of this chapter (RSVP / IIT Kanpur) is not licensed for reuse, so it is not shown here.",
+  sarala: "This page lists printed couplet addresses from the Mohanty edition. The transcription does not state a redistribution licence.",
 };
 /** the verse-level English's attribution for a share card: a study rendering reads "Study rendering · Viśvarūpa";
  *  a translation, its translator ("… tr. Swami Vivekananda; …" or the source's author → "Swami Vivekananda (tr.)") */
@@ -269,6 +271,8 @@ function ReaderBody({ pack, books, table, manifest, index, read, locus }: {
   if (book) crumbs.push({ label: multi && corpus !== books.corpus ? `${book.name} · ${corpus}` : book.name, to: { view: "explore", slug, book: book.n } });
   if (!book || book.units.length > 1 || urow?.[2] !== book.name) crumbs.push({ label: urow?.[2] ?? title });
   const verseCount = urow?.[1] ?? (verses.length || null);
+  const printedNumbers = urow?.[3]?.flatMap(([first, last]) =>
+    Array.from({ length: last - first + 1 }, (_, i) => first + i));
   // the edition note names the spine edition; a secondary corpus (e.g. the Baroda CE Rāmāyaṇa) is named by its own title
   const edition = corpus === books.corpus || !multi ? EDITIONS[pack.id] : EDITIONS[pack.id] ? `The Sanskrit of the ${cTitle} is not reproduced here` : undefined;
   const glossList = gloss.data?.filter((g): g is GlossSection => !!g) ?? [];
@@ -390,7 +394,7 @@ function ReaderBody({ pack, books, table, manifest, index, read, locus }: {
           {target ? (
             <VerseFocus cardRef={cardRef} pack={pack} table={table} manifest={manifest} corpus={corpus} unit={unit} shown={shown}
               target={target} levels={levels} unitLvl={unitLvl} unitName={urow?.[2] ?? null} bookName={book?.name ?? null}
-              count={urow?.[1] ?? null} passage={text.data?.[target]} textLoading={text.loading}
+              count={urow?.[1] ?? null} printedNumbers={printedNumbers} passage={text.data?.[target]} textLoading={text.loading}
               frame={segs.find((s) => inSeg(target, s)) ?? null} gloss={glossList} glossLoading={gloss.loading}
               chains={chains.data?.chains ?? []} hl={hl} parallels={pars.byVerse.get(target)?.map((x) => x.other)}
               onClear={() => navigate(unitRoute(slug, books, corpus, unit), { replace: true })} />
@@ -474,7 +478,7 @@ function ReaderBody({ pack, books, table, manifest, index, read, locus }: {
                 </section>
               ) : null}
               {!text.loading && !gloss.loading && !verses.length && !glossList.length ? (
-                <VerseIndex slug={slug} corpus={corpus} unit={unit} count={urow?.[1] ?? 0} active={active} pulse={pulse}
+                <VerseIndex slug={slug} corpus={corpus} unit={unit} count={urow?.[1] ?? 0} printedNumbers={printedNumbers} active={active} pulse={pulse}
                   verseLvl={verseLevelName(levels, true)} />
               ) : null}
             </>
@@ -567,10 +571,10 @@ const LEDGER: [string, string][] = [
 const LEDGER_P = new Map(LEDGER);
 
 function VerseFocus({ cardRef, pack, table, manifest, corpus, unit, target, levels, unitLvl, unitName, bookName, count,
-  passage, textLoading, frame, gloss, glossLoading, chains, hl, onClear, parallels, shown }: {
+  printedNumbers, passage, textLoading, frame, gloss, glossLoading, chains, hl, onClear, parallels, shown }: {
   cardRef: RefObject<HTMLElement | null>; pack: PackIndexEntry; table: EntityTable; manifest: ManifestX; shown: Layers;
   corpus: string; unit: string; target: string; levels: string[]; unitLvl: string; unitName: string | null; bookName: string | null;
-  count: number | null; passage?: Passage; textLoading: boolean; frame: Seg | null; gloss: GlossSection[]; glossLoading: boolean;
+  count: number | null; printedNumbers?: number[]; passage?: Passage; textLoading: boolean; frame: Seg | null; gloss: GlossSection[]; glossLoading: boolean;
   chains: Chain[]; hl: Highlight; onClear: () => void;
   /** loci of this verse's parallels in other Sacred Texts (the card's bridge line) */
   parallels?: string[];
@@ -580,8 +584,11 @@ function VerseFocus({ cardRef, pack, table, manifest, corpus, unit, target, leve
   const n = /^\d+$/.test(last) ? Number(last) : null;
   const vLvl = verseLevelName(levels);
   const inUnit = target.startsWith(`${corpus}:`) && unitOf(target) === unit;
-  const prevL = inUnit && n !== null && n > 1 ? `${corpus}:${unit}.${n - 1}` : null;
-  const nextL = inUnit && n !== null && count && n < count ? `${corpus}:${unit}.${n + 1}` : null;
+  const position = n === null ? -1 : printedNumbers ? printedNumbers.indexOf(n) : n - 1;
+  const prev = position > 0 ? (printedNumbers?.[position - 1] ?? position) : null;
+  const next = position >= 0 && count && position + 1 < count ? (printedNumbers?.[position + 1] ?? position + 2) : null;
+  const prevL = inUnit && prev !== null ? `${corpus}:${unit}.${prev}` : null;
+  const nextL = inUnit && next !== null ? `${corpus}:${unit}.${next}` : null;
 
   // every entity the verse links to, grouped: the anukramaṇī / doctrinal ledger first, then by predicate
   const { ledger, groups } = useMemo(() => {
@@ -664,7 +671,7 @@ function VerseFocus({ cardRef, pack, table, manifest, corpus, unit, target, leve
       </header>
       <p className="ex-vfocus-pos">
         <span className="ex-vfocus-n">{vLvl} {n ?? last}</span>
-        {n !== null && count && n <= count ? <span className="muted"> of {fmt(count)}</span> : null}
+        {!printedNumbers && n !== null && count && n <= count ? <span className="muted"> of {fmt(count)}</span> : null}
         <span className="muted"> · {unitWords}</span>
       </p>
 
@@ -1041,8 +1048,9 @@ function Gloss({ g, id, sources, via }: { g: GlossSection; id: string; sources?:
   );
 }
 
-function VerseIndex({ slug, corpus, unit, count, active, pulse, verseLvl }: {
-  slug: string; corpus: string; unit: string; count: number; active: string | null; pulse: string | null; verseLvl: string;
+function VerseIndex({ slug, corpus, unit, count, printedNumbers, active, pulse, verseLvl }: {
+  slug: string; corpus: string; unit: string; count: number; printedNumbers?: number[];
+  active: string | null; pulse: string | null; verseLvl: string;
 }) {
   if (!count) return <p className="empty">Nothing is available for this chapter yet.</p>;
   return (
@@ -1050,8 +1058,8 @@ function VerseIndex({ slug, corpus, unit, count, active, pulse, verseLvl }: {
       <div className="eyebrow ex-linked-hd">{verseLvl} · {count}</div>
       <p className="small muted">This chapter has no text or translation here yet. Each reference below opens that {verseLvl.toLowerCase().replace(/s$/, "")}.</p>
       <div className="ex-vindex">
-        {Array.from({ length: count }, (_, i) => {
-          const l = `${corpus}:${unit}.${i + 1}`;
+        {(printedNumbers ?? Array.from({ length: count }, (_, i) => i + 1)).map((number) => {
+          const l = `${corpus}:${unit}.${number}`;
           return (
             <span key={l} id={`v-${l}`} className={`${active === l ? "on" : ""}${pulse === l ? " ex-pulse" : ""}`}>
               <LocusBadge locus={l} onClick={() => navigate(readRoute(slug, l), { replace: true })} />

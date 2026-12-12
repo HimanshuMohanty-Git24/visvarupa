@@ -1,0 +1,234 @@
+{
+  "files": [
+    {
+      "ambiguous_addresses_withheld": 22,
+      "couplets": 6686,
+      "file": "iso/MBO-01(1).txt",
+      "printed_pages": 578,
+      "sha256": "85ee3adf29dbb4ee22ba39290ac9164eb34744bd66fd7864ce85b36e600e20f6",
+      "slot": 1,
+      "unpaired_numbered_endings": 126,
+      "unpaired_opening_lines": 235
+    },
+    {
+      "ambiguous_addresses_withheld": 5,
+      "couplets": 6319,
+      "file": "iso/MBO-01(2).txt",
+      "printed_pages": 498,
+      "sha256": "563578498eea36833739cb18880c5b696f2e4265c53c13156df5502ace14e8ab",
+      "slot": 2,
+      "unpaired_numbered_endings": 71,
+      "unpaired_opening_lines": 131
+    },
+    {
+      "ambiguous_addresses_withheld": 10,
+      "couplets": 7724,
+      "file": "iso/MBO-02(1).txt",
+      "nonincreasing_page_markers": 2,
+      "printed_pages": 600,
+      "sha256": "8d60ca3ad4cd3990224f39a6e32519503e13a1b03af16354ff7ea1221ee3309e",
+      "slot": 3,
+      "unpaired_numbered_endings": 69,
+      "unpaired_opening_lines": 63
+    },
+    {
+      "ambiguous_addresses_withheld": 4,
+      "couplets": 6961,
+      "file": "iso/MBO-02(2).txt",
+      "nonincreasing_page_markers": 3,
+      "printed_pages": 529,
+      "sha256": "c092099ab3329c241604f57cb8d08e3e8d5c2e99eb811e564ef0743d1bae99b8",
+      "slot": 4,
+      "unpaired_numbered_endings": 84,
+      "unpaired_opening_lines": 101
+    },
+    {
+      "ambiguous_addresses_withheld": 4,
+      "couplets": 7268,
+      "file": "iso/MBO-03(1).txt",
+      "nonincreasing_page_markers": 2,
+      "printed_pages": 574,
+      "sha256": "67f2b5a8dadbd01c71d9cf386a57aa0bfc6c7f5c1e17ab6abf97fa0cf5bda215",
+      "slot": 5,
+      "unpaired_numbered_endings": 37,
+      "unpaired_opening_lines": 90
+    },
+    {
+      "ambiguous_addresses_withheld": 12,
+      "couplets": 6996,
+      "file": "iso/MBO-03(2).txt",
+      "nonincreasing_page_markers": 6,
+      "printed_pages": 642,
+      "sha256": "46547b7fe8f1d8b059ddfed5a090d1b98429451d34c113cf7b5106a32134fb86",
+      "slot": 6,
+      "unpaired_numbered_endings": 44,
+      "unpaired_opening_lines": 127
+    },
+    {
+      "ambiguous_addresses_withheld": 6,
+      "couplets": 6352,
+      "file": "iso/MBO-04(1).txt",
+      "nonincreasing_page_markers": 4,
+      "printed_pages": 587,
+      "sha256": "1c28e02b2d66a5cb782c712b54f8f7f7043d2896ef8f8e80d96f88f43e538e11",
+      "slot": 7,
+      "unpaired_numbered_endings": 18,
+      "unpaired_opening_lines": 27
+    },
+    {
+      "ambiguous_addresses_withheld": 3,
+      "couplets": 4834,
+      "file": "iso/MBO-04(2).txt",
+      "nonincreasing_page_markers": 3,
+      "printed_pages": 430,
+      "sha256": "bf7031234867ee5d682fa40c84d247771917f2f14f4d04bb672e0e72d3e0ddd4",
+      "slot": 8,
+      "unpaired_numbered_endings": 19,
+      "unpaired_opening_lines": 19
+    },
+    {
+      "ambiguous_addresses_withheld": 5,
+      "couplets": 6875,
+      "file": "iso/MBO-05.txt",
+      "nonincreasing_page_markers": 2,
+      "printed_pages": 610,
+      "sha256": "c82c1b88258b16502801defbf62f4611b6825a4d659f5af1ad00cda3f5fc0fdf",
+      "slot": 9,
+      "unpaired_numbered_endings": 31,
+      "unpaired_opening_lines": 52
+    },
+    {
+      "ambiguous_addresses_withheld": 2,
+      "couplets": 4657,
+      "file": "iso/MBO-06.txt",
+      "printed_pages": 396,
+      "sha256": "90873b91bbc1b058496d81ebf5c90286004676bb180d630618b6856547009f7b",
+      "slot": 10,
+      "unpaired_numbered_endings": 21,
+      "unpaired_opening_lines": 29
+    },
+    {
+      "ambiguous_addresses_withheld": 10,
+      "couplets": 4022,
+      "file": "iso/MBO-07.txt",
+      "printed_pages": 346,
+      "sha256": "3c62f1a1c389197f6f6e6b479c7ccc0c3a4e9f3fef6369f943fa2b2490f675ef",
+      "slot": 11,
+      "unpaired_numbered_endings": 79,
+      "unpaired_opening_lines": 281
+    },
+    {
+      "ambiguous_addresses_withheld": 1,
+      "couplets": 5154,
+      "file": "iso/MBO-08.txt",
+      "printed_pages": 442,
+      "sha256": "10dc7fc60edf7b7e81061e6860345b88b15b08511ff9c73fa5b6b922ce42c4e9",
+      "slot": 12,
+      "unpaired_numbered_endings": 17,
+      "unpaired_opening_lines": 52
+    },
+    {
+      "ambiguous_addresses_withheld": 10,
+      "couplets": 1785,
+      "file": "iso/MBO-09(1).txt",
+      "printed_pages": 157,
+      "sha256": "9185281d731d58dcf8fbda5cac05a3be47a71dd7e35dc69527b46cdda7e81f8f",
+      "slot": 13,
+      "unpaired_numbered_endings": 10,
+      "unpaired_opening_lines": 9
+    },
+    {
+      "ambiguous_addresses_withheld": 0,
+      "couplets": 322,
+      "file": "iso/MBO-09(2).txt",
+      "printed_pages": 28,
+      "sha256": "5579e1e49ed8fb8af35619892ce7912292aad7e58c770220e35717e182932e8e",
+      "slot": 14
+    },
+    {
+      "ambiguous_addresses_withheld": 0,
+      "couplets": 1265,
+      "file": "iso/MBO-09(3).txt",
+      "printed_pages": 107,
+      "sha256": "d88eae7cf2eb08b7cdd7c9475f2aef771301551ba98d3bac5195f8e67591d54e",
+      "slot": 15,
+      "unpaired_numbered_endings": 9,
+      "unpaired_opening_lines": 13
+    },
+    {
+      "ambiguous_addresses_withheld": 0,
+      "couplets": 1194,
+      "file": "iso/MBO-10(1).txt",
+      "nonincreasing_page_markers": 2,
+      "printed_pages": 101,
+      "sha256": "101296a07cf6f669515e1a174302cd1b33bae6e5e3ac82c7e409379dc8d82e61",
+      "slot": 16,
+      "unpaired_numbered_endings": 6,
+      "unpaired_opening_lines": 7
+    },
+    {
+      "ambiguous_addresses_withheld": 1,
+      "couplets": 254,
+      "file": "iso/MBO-10(2).txt",
+      "printed_pages": 24,
+      "sha256": "8ecc52e569eb91d21175978e3f19d9ec1fe917178eebcf986cb3fb04c22b429d",
+      "slot": 17,
+      "unpaired_numbered_endings": 2,
+      "unpaired_opening_lines": 2
+    },
+    {
+      "ambiguous_addresses_withheld": 0,
+      "couplets": 402,
+      "file": "iso/MBO-10(3).txt",
+      "printed_pages": 34,
+      "sha256": "2424dec91dc38232d418a4a8a03f74b67999bbfc62622558e73493891a169e89",
+      "slot": 18,
+      "unpaired_numbered_endings": 5,
+      "unpaired_opening_lines": 7
+    },
+    {
+      "ambiguous_addresses_withheld": 0,
+      "couplets": 0,
+      "file": "iso/MBO-10(4).txt",
+      "foreign_page_markers_withheld": 56,
+      "printed_pages": 0,
+      "sha256": "e7ce089275c904ffcf537cde0b082fa163c49b157ec7f16078d195367ba8e848",
+      "slot": 19,
+      "unpaired_numbered_endings": 659,
+      "unpaired_opening_lines": 5
+    },
+    {
+      "ambiguous_addresses_withheld": 0,
+      "couplets": 1342,
+      "file": "iso/MBO-11(1).txt",
+      "nonincreasing_page_markers": 2,
+      "printed_pages": 109,
+      "sha256": "a5005ba0a95295f11591cf554841169469d7b5acf0002d69031791570894f9c0",
+      "slot": 20,
+      "unpaired_numbered_endings": 4,
+      "unpaired_opening_lines": 8
+    },
+    {
+      "ambiguous_addresses_withheld": 0,
+      "couplets": 1392,
+      "file": "iso/MBO-11(2).txt",
+      "nonincreasing_page_markers": 1,
+      "printed_pages": 119,
+      "sha256": "3e83bf4bd92e7af6faa1e790c1447ce9980f7566222e35611df8acf62c8fc417",
+      "slot": 21,
+      "unpaired_numbered_endings": 1,
+      "unpaired_opening_lines": 2
+    },
+    {
+      "ambiguous_addresses_withheld": 3,
+      "couplets": 3006,
+      "file": "iso/MBO-11(3).txt",
+      "printed_pages": 236,
+      "sha256": "bdf7ff2f7494a5f27bf146723bb144e7ad3cc99f2823b93cbe31895d7a6f9155",
+      "slot": 22,
+      "unpaired_numbered_endings": 27,
+      "unpaired_opening_lines": 37
+    }
+  ],
+  "revision": "c7aaadedad75ef84e7d19c3e1e50ec579a3303d9"
+}

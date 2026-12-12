@@ -1,0 +1,18 @@
+{
+  "author": "Sāraḷā Dāsa; edited by Arttaballabha Mohanty",
+  "from_text": [
+    "mohanty-numbered.tsv"
+  ],
+  "language": "or",
+  "levels": [
+    "volume",
+    "page",
+    "couplet"
+  ],
+  "licence": "No redistribution licence stated by the transcription project",
+  "note": "recorded by visvarupa new-text; `uv run visvarupa new-text <slug> --refresh` replays it. Local sources are read from data/raw/sarala-mahabharata/ (gitignored): fetch them again from source_url if missing.",
+  "redistribute": false,
+  "source_title": "Sāraḷā Mahābhārata, Arttaballabha Mohanty edition (ERC DHARMA romanized transcription)",
+  "source_url": "https://github.com/erc-dharma/odia-mahabharata/tree/c7aaadedad75ef84e7d19c3e1e50ec579a3303d9/iso",
+  "title": "Sāraḷā Dāsa's Odia Mahābhārata"
+}

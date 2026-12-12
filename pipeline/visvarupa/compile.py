@@ -359,9 +359,22 @@ def _books_frames_gloss(pack: Pack, nodes: dict, all_edges: list, idx: dict) -> 
             top = [[idx[i], k] for i, k in presence[(cid, b)].most_common(16) if i in idx] if not (single and not csp.books) \
                 else [[idx[i], k] for i, k in sum((presence[(cid, u.path.split(".")[0])] for u in units), Counter()).most_common(16)
                       if i in idx]
+            unit_rows = []
+            for u in units:
+                verses = u.verse_set()
+                row = [u.path, len(verses), u.name]
+                if csp.levels[-2:-1] == ["page"] and u.verses is not None:
+                    spans: list[list[int]] = []
+                    for verse in sorted(map(int, verses)):
+                        if spans and verse == spans[-1][1] + 1:
+                            spans[-1][1] = verse
+                        else:
+                            spans.append([verse, verse])
+                    row.append(spans)
+                unit_rows.append(row)
             books.append({"n": n, "corpus": cid, "name": name, "chapters": len(units),
                           "verses": sum(len(u.verse_set()) for u in units), "top": top,
-                          "units": [[u.path, len(u.verse_set()), u.name] for u in units],
+                          "units": unit_rows,
                           "gloss": {u.path: gloss_by_unit[(cid, u.path)] for u in units
                                     if (cid, u.path) in gloss_by_unit}})
     frames: dict[str, list] = defaultdict(list)
@@ -638,7 +651,7 @@ def compile_pack(pack: Pack, out_dir: Path | None = None, with_topology: bool = 
         "text_shards": len(shards), "frame_books": sorted(frame_files), "gloss_sections": len(gloss_files),
         # source archives (the Reader's citation view links here when a text cannot be redistributed)
         "sources": [{"id": s.id, "title": s.title, "url": s.url, "licence": s.licence, "redistribute": s.redistribute,
-                     "role": s.role, "corpora": [c.id for c in m.corpora if s.id in c.sources],
+                     "role": s.role, "lang": s.lang, "corpora": [c.id for c in m.corpora if s.id in c.sources],
                      **({"author": s.author} if s.author and s.role == "gloss" else {})}  # who an English layer is by
                     for s in (m.sources if m else [])],
     }

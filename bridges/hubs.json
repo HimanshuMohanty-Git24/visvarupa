@@ -439,7 +439,8 @@
         "devi",
         "gita",
         "mbh",
-        "ram"
+        "ram",
+        "sarala"
       ]
     },
     {
@@ -1783,7 +1784,8 @@
         "ashta",
         "devi",
         "gita",
-        "mbh"
+        "mbh",
+        "sarala"
       ]
     },
     {
@@ -1924,7 +1926,8 @@
       "origin": "auto-cross-text",
       "packs": [
         "devi",
-        "mbh"
+        "mbh",
+        "sarala"
       ]
     },
     {
@@ -2722,7 +2725,8 @@
       "origin": "auto-cross-text",
       "packs": [
         "gita",
-        "mbh"
+        "mbh",
+        "sarala"
       ],
       "split": {
         "ram:person/arjuna": "the Rāmāyaṇa's Arjuna is Kārtavīrya Arjuna (Uttara), not the Pāṇḍava"
@@ -2804,7 +2808,8 @@
       "origin": "auto-cross-text",
       "packs": [
         "gita",
-        "mbh"
+        "mbh",
+        "sarala"
       ],
       "split": {
         "devi:person/bhima-devi": "Bhīmā is a foretold form of the Devī (Devī Māhātmya 11.48), not the Pāṇḍava Bhīma"
@@ -2899,7 +2904,8 @@
       "origin": "auto-cross-text",
       "packs": [
         "gita",
-        "mbh"
+        "mbh",
+        "sarala"
       ]
     },
     {
@@ -2977,7 +2983,8 @@
       "origin": "auto-cross-text",
       "packs": [
         "gita",
-        "mbh"
+        "mbh",
+        "sarala"
       ]
     },
     {
@@ -3166,6 +3173,7 @@
         "devi",
         "mbh",
         "ram",
+        "sarala",
         "upan",
         "veda"
       ]
@@ -3300,7 +3308,8 @@
       "origin": "auto-cross-text",
       "packs": [
         "gita",
-        "mbh"
+        "mbh",
+        "sarala"
       ]
     },
     {
@@ -3355,7 +3364,8 @@
       "origin": "curated",
       "packs": [
         "gita",
-        "mbh"
+        "mbh",
+        "sarala"
       ]
     },
     {
@@ -3696,7 +3706,8 @@
       "origin": "auto-cross-text",
       "packs": [
         "devi",
-        "mbh"
+        "mbh",
+        "sarala"
       ]
     },
     {
@@ -3853,7 +3864,8 @@
       "origin": "auto-epics",
       "packs": [
         "mbh",
-        "ram"
+        "ram",
+        "sarala"
       ]
     },
     {
@@ -3905,7 +3917,8 @@
       "origin": "auto-cross-text",
       "packs": [
         "gita",
-        "mbh"
+        "mbh",
+        "sarala"
       ]
     },
     {
@@ -4574,7 +4587,8 @@
       "packs": [
         "devi",
         "mbh",
-        "ram"
+        "ram",
+        "sarala"
       ]
     },
     {
@@ -4613,7 +4627,8 @@
       "label": "Hastināpura",
       "origin": "curated",
       "packs": [
-        "mbh"
+        "mbh",
+        "sarala"
       ]
     },
     {

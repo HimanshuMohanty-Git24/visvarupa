@@ -351,6 +351,15 @@ def complete(epic: str, bid: str) -> dict:
     corpus = st["corpus"]
     sa = {f"{corpus}:{k}": v for k, v in ((m.group(1), m.group(2)) for m in
                                           re.finditer(r"^\[([^\]]+)\] (?:\([^)]*\) )?(.*)$", md, re.MULTILINE))}
+    odia = "\n## Odia (source romanization) — " in md
+
+    def valid_quote(quote: str, source: str, minimum: int) -> bool:
+        if odia:
+            quote = quote.strip()
+            return len(quote) >= minimum and quote in source
+        key = _qkey(quote)
+        return len(key) >= minimum and key in sa_norm(source)
+
     handles = batch_handles(md)
     write_json(outp.with_suffix(".handles.json"), handles)  # snapshot: promote never depends on re-rendered batches
     from ..gates import core_ontology
@@ -372,7 +381,7 @@ def complete(epic: str, bid: str) -> dict:
         new_kind[h] = m[1]
         if e.get("locus") not in sa:
             problems.append(f"new_entity {i}: locus {e.get('locus')} not in batch")
-        elif len(_qkey(e.get("quote", ""))) < 3 or _qkey(e.get("quote", "")) not in sa_norm(sa[e["locus"]]):
+        elif not valid_quote(e.get("quote", ""), sa[e["locus"]], 3):
             problems.append(f"new_entity {i}: quote not verbatim in {e.get('locus')}")
 
     def kind_of(ref: str) -> str | None:
@@ -407,8 +416,8 @@ def complete(epic: str, bid: str) -> dict:
         if loc not in sa:
             problems.append(f"claim {i}: locus {loc} not in batch")
             continue
-        q = _qkey(c.get("quote", ""))
-        if len(q) < 6 or q not in sa_norm(sa[loc] + " " + sa.get(c.get("to") or "", "")):
+        source = sa[loc] if odia else sa[loc] + " " + sa.get(c.get("to") or "", "")
+        if not valid_quote(c.get("quote", ""), source, 6):
             problems.append(f"claim {i}: quote not verbatim in {loc}")
             continue
         ok_claims += 1

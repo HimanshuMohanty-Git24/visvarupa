@@ -1,0 +1,68 @@
+{
+  "contract": "visvarupa.pack/1",
+  "corpora": [
+    {
+      "edition": "Sāraḷā Mahābhārata, Arttaballabha Mohanty edition (ERC DHARMA romanized transcription)",
+      "id": "sm",
+      "levels": [
+        "volume",
+        "page",
+        "couplet"
+      ],
+      "sources": [
+        "src:sarala-mahabharata-text"
+      ],
+      "structure": "corpus/sm.structure.json",
+      "title": "Sāraḷā Dāsa's Odia Mahābhārata"
+    }
+  ],
+  "coverage": {
+    "layers": [
+      "Printed-page couplet index across 21 Mohanty edition files",
+      "Contextual graph for sm:1.1, sm:1.3, sm:1.259 and sm:22.109"
+    ],
+    "pending": "Unresolved page and couplet markings, documented source gaps and contextual extraction on the remaining pages."
+  },
+  "id": "sarala",
+  "licence": {
+    "graph": "CC-BY-4.0",
+    "text": "Redistribution licence unstated; passage text restricted"
+  },
+  "maintainers": [],
+  "ontology": "ontology.json",
+  "slug": "sarala-mahabharata",
+  "sources": [
+    {
+      "author": "Sāraḷā Dāsa; edited by Arttaballabha Mohanty",
+      "commit": "c7aaadedad75ef84e7d19c3e1e50ec579a3303d9",
+      "id": "src:sarala-mahabharata-text",
+      "lang": "or",
+      "licence": "No redistribution licence stated by the transcription project",
+      "notes": "ingested by visvarupa new-text from mohanty-numbered.tsv; romanized Odia, with deterministic Unicode normalization; source credits: transcription coordinated by Thomas Malten, with editorial and digitization work by Arlo Griffiths and Michaël Meyer.",
+      "redistribute": false,
+      "retrieved": "2026-12-11",
+      "role": "primary-text",
+      "sha256": "47e712d62eae28dc195aa95dc46176e254e13cd75cc7fec79fd6d9b96735ed66",
+      "title": "Sāraḷā Mahābhārata, Arttaballabha Mohanty edition (ERC DHARMA romanized transcription)",
+      "url": "https://github.com/erc-dharma/odia-mahabharata/tree/c7aaadedad75ef84e7d19c3e1e50ec579a3303d9/iso"
+    }
+  ],
+  "thesis": "Follow Sāraḷā Dāsa’s Odia reworking of the epic through its Gaṇeśa invocation and the Pāṇḍavas’ family stories.",
+  "title": {
+    "en": "Sāraḷā Dāsa's Odia Mahābhārata",
+    "or": "ସାରଳା ମହାଭାରତ"
+  },
+  "tradition": "itihasa",
+  "ui": {
+    "accent": "#B5A1D1",
+    "accent_light": "#6D518F",
+    "featured": [
+      "sarala:person/ganesha",
+      "sarala:person/kunti",
+      "sarala:person/karna"
+    ],
+    "order": 16,
+    "short": "Sāraḷā Mahābhārata"
+  },
+  "version": "0.1.0"
+}

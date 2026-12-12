@@ -417,7 +417,11 @@ export class Canon {
         books.books.filter((b) => (b.corpus ?? primary) === L.corpus).slice(0, 3).flatMap((b) => b.units.slice(0, 2).map((u) => `${L.corpus}:${u[0]}.1`)));
     }
     const vn = parseInt(L.verse, 10);
-    if (urow && urow[1] && vn > urow[1]) {
+    const spans = urow?.[3];
+    if (spans && !spans.some(([first, last]) => vn >= first && vn <= last)) {
+      throw new ToolError(`${L.locus} is outside the indexed couplets on this page.`, spans.map(([first]) => `${L.corpus}:${L.unit}.${first}`));
+    }
+    if (urow && !spans && urow[1] && vn > urow[1]) {
       throw new ToolError(`${this.corpusTitle.get(L.corpus) ?? p.title} ${L.unit} has ${fmt(urow[1])} verses; ${L.locus} does not exist.`,
         [`${L.corpus}:${L.unit}.${urow[1]}`]);
     }
@@ -431,6 +435,10 @@ export class Canon {
         licence: corpusSources[0]?.licence ?? null, transliteration: rec.quality?.dev === "translit" ? "Devanāgarī transliterated deterministically from the IAST source" : undefined };
     }
     const restricted = corpusSources.find((s) => s.redistribute === false);
+    const odia = corpusSources[0]?.lang === "or";
+    const restriction = restricted
+      ? `${restricted.title} is not redistributable (${restricted.licence ?? "licence restricted"}); the verse is cited by address and short quotation only.`
+      : null;
     const bno = book ? (book.n.includes(":") ? book.n.slice(book.n.indexOf(":") + 1) : book.n) : L.parts[0];
     const [speaker, section] = await Promise.all([
       this.frameAt(p, manifest, L, bno, rec),
@@ -464,9 +472,8 @@ export class Canon {
       text: { id: p.id, slug: p.slug, title: p.title }, corpus: { id: L.corpus, title: this.corpusTitle.get(L.corpus) },
       chapter: { path: L.unit, name: urow?.[2] ?? null, verses: urow?.[1] ?? null, book: book?.name ?? null }, verse: L.verse,
       sanskrit,
-      sanskrit_note: sanskrit ? null : restricted
-        ? `${restricted.title} is not redistributable (${restricted.licence ?? "licence restricted"}); the verse is cited by address and short quotation only.`
-        : "This verse's Sanskrit is not bundled with the pack; it is cited by address.",
+      ...(odia ? { source_note: restriction } : {}),
+      sanskrit_note: sanskrit || odia ? null : restriction ?? "This verse's Sanskrit is not bundled with the pack; it is cited by address.",
       english, english_section: englishSection, speaker, linked_entities: linked, parallels, karma_chains: chains, first_cited_here: firstHere,
       url: this.verseUrl(L.locus), og_image: this.ogUrl({ type: "verse", locus: L.locus }),
     };
