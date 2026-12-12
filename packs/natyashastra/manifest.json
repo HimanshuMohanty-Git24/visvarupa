@@ -1,0 +1,79 @@
+{
+  "contract": "visvarupa.pack/1",
+  "corpora": [
+    {
+      "edition": "Bharatamunipraṇīta Nāṭyaśāstra (Sanskrit Wikisource)",
+      "id": "ns",
+      "levels": [
+        "adhyaya",
+        "passage"
+      ],
+      "passages": "corpus/ns",
+      "sources": [
+        "src:natyashastra-text"
+      ],
+      "structure": "corpus/ns.structure.json",
+      "title": "Nāṭyaśāstra"
+    }
+  ],
+  "coverage": {
+    "layers": [
+      "Numbered Sanskrit reading groups across 34 transcribed chapters",
+      "Contextual extraction from the first windows of chapters 1 and 4 and chapter 6"
+    ],
+    "pending": "Chapters 31, 32 and 34, incomplete chapter readings, and additional contextual extraction."
+  },
+  "id": "natya",
+  "licence": {
+    "graph": "CC-BY-4.0",
+    "text": "CC-BY-SA-4.0"
+  },
+  "maintainers": [],
+  "ontology": "ontology.json",
+  "slug": "natyashastra",
+  "sources": [
+    {
+      "author": "Bharata Muni; Sanskrit Wikisource contributors",
+      "id": "src:natyashastra-text",
+      "lang": "sa",
+      "licence": "Creative Commons Attribution-ShareAlike 4.0 International",
+      "notes": "ingested by visvarupa new-text from wikisource-numbered.tsv; Devanāgarī/IAST by deterministic transliteration; original chapter revisions and raw SHA-256 digests are in source-witnesses.json. Source transcriptions contain lacunae.",
+      "redistribute": true,
+      "retrieved": "2026-12-12",
+      "role": "primary-text",
+      "sha256": "ffa4e9679af9ca3bf548706cc6330e1cb9d5a811a026e2649bf4f768b8ec18ab",
+      "title": "Bharatamunipraṇīta Nāṭyaśāstra (Sanskrit Wikisource)",
+      "url": "https://sa.wikisource.org/wiki/नाट्यशास्त्रम्?oldid=41512"
+    },
+    {
+      "author": "Bharata; digital input by Padmakar Dadegaonkar, Sowmya Krishnapur and Haresh Bakshi",
+      "id": "src:natyashastra-gretil",
+      "lang": "sa",
+      "licence": "Copyright and terms of usage as for source file",
+      "notes": "Numbering comparison only. It is a related transcription, with several of the same gaps and numbering anomalies.",
+      "redistribute": false,
+      "retrieved": "2026-12-12",
+      "role": "reference",
+      "sha256": "a5d4d15acee5d1d03137a4cb65324d88d2dc98db1e40e280cd9b341d5eb376a7",
+      "title": "Bharata, Nāṭyaśāstra (GRETIL Sanskrit Documents adaptation)",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/5_poetry/1_natya/bharnatu.htm"
+    }
+  ],
+  "thesis": "Follow Bharata’s account of the origin of theatre, the techniques of performance, and how rasa arises on stage.",
+  "title": {
+    "en": "Nāṭyaśāstra",
+    "sa": "नाट्यशास्त्रम्"
+  },
+  "tradition": "shastra",
+  "ui": {
+    "accent": "#C98278",
+    "accent_light": "#873E3C",
+    "featured": [
+      "natya:person/indra",
+      "natya:concept/rasa"
+    ],
+    "order": 18,
+    "short": "Nāṭyaśāstra"
+  },
+  "version": "0.1.0"
+}

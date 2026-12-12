@@ -1,0 +1,5 @@
+{"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"hub-lexicon"},"prov":[{"by":"new-text","locus":"ns:1.79","quote":"viśvakarmāṇaṃ"}],"s":"ns:1.79","status":"auto","t":"natya:person/vishvakarman"}
+{"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"hub-lexicon"},"prov":[{"by":"new-text","locus":"ns:4.6","quote":"śivaṃ"}],"s":"ns:4.6","status":"auto","t":"natya:person/shiva"}
+{"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"hub-lexicon"},"prov":[{"by":"new-text","locus":"ns:4.9","quote":"himavataḥ"}],"s":"ns:4.9","status":"auto","t":"natya:place/himavat"}
+{"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"hub-lexicon"},"prov":[{"by":"new-text","locus":"ns:4.12","quote":"puṇyaṃ"}],"s":"ns:4.12","status":"auto","t":"natya:concept/punya"}
+{"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"hub-lexicon"},"prov":[{"by":"new-text","locus":"ns:6.33","quote":"manasā"}],"s":"ns:6.33","status":"auto","t":"natya:concept/manas"}
