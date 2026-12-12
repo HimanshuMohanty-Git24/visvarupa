@@ -33,7 +33,7 @@ def test_resonances_are_grounded_in_the_spines_and_the_sanskrit(monkeypatch):
         assert lk["p"] == "RESONATES_WITH" and lk["props"]["relation"] == "doctrinal_resonance"
         assert lk["basis"] == "editorial" and lk["status"] == "review" and len(lk["why"]) > 40
         a, b = lk["s"].split(":")[0], lk["t"].split(":")[0]
-        assert a != b and {a, b} & NEW, lk["props"]["id"]
+        assert a != b and {a, b} & (NEW | {"bhag"}), lk["props"]["id"]
         # the verse's own words, cut from the committed passage (never retyped)
         assert any(p.get("quote") for p in lk["prov"]), lk["props"]["id"]
         for c in NEW & {a, b}:

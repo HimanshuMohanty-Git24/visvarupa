@@ -1,7 +1,7 @@
 // node --test "api/_tests/*.test.js"  (after `uv run visvarupa compile`; reads web/public/data, no network)
 // Drives the real /api/mcp handler with Web Requests: protocol, all six tools, diacritic-free queries, error handling.
 import assert from "node:assert/strict";
-import { existsSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { before, describe, test } from "node:test";
 
@@ -101,7 +101,19 @@ describe("/api/mcp", { skip: !HAVE_DATA && "run `uv run visvarupa compile` first
     assert.ok(d.sanskrit.devanagari && d.sanskrit.iast);
   });
 
-  test("get_verse: Devanāgarī + IAST + attributed English across the nine Sacred Texts", async () => {
+  test("get_verse Bhāgavata links devotion to Bhagavad Gītā as an editorial resonance", async () => {
+    const result = await call("get_verse", { locus: "bhag:1.2.6" });
+    assert.equal(result.isError, false);
+    const d = result.structuredContent;
+    assert.ok(d.sanskrit.devanagari && d.sanskrit.iast);
+    assert.equal(d.english, null);
+    const link = d.parallels.find((entry) => entry.other === "bg:12.2");
+    assert.equal(link?.predicate, "RESONATES_WITH");
+    assert.equal(link?.status, "review");
+    assert.equal(d.url, `${SITE}/explore/bhagavata/read/1.2?v=bhag:1.2.6`);
+  });
+
+  test("get_verse: Devanāgarī + IAST + attributed English across the Sacred Texts", async () => {
     const want = {
       "rv:1.1.1": "study", "yv:1.1": "study", "ks:ph.1": "study", "bg:2.19": "Swami Swarupananda",
       "up:katha.1.2.18": "study", "ag:1.3": "study", "dm:5.37": "study", "ys:1.2": "Swami Vivekananda",
@@ -272,7 +284,9 @@ describe("/api/mcp", { skip: !HAVE_DATA && "run `uv run visvarupa compile` first
     const d = await g.json();
     assert.equal(d.status, "ok");
     assert.equal(d.tools.length, 6);
-    assert.equal(d.canon.texts, 9);
+    // the compiled index is the source of truth for how many Sacred Texts there are (never a hand-typed count)
+    const index = JSON.parse(readFileSync(`${process.env.VISVARUPA_DATA_DIR}/index.json`, "utf8"));
+    assert.equal(d.canon.texts, index.packs.length);
     const sse = await handleMcp(new Request("http://localhost/api/mcp", { headers: { accept: "text/event-stream" } }), getCanon);
     assert.equal(sse.status, 405);
     const o = await handleMcp(new Request("http://localhost/api/mcp", { method: "OPTIONS" }), getCanon);
