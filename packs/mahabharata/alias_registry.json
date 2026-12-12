@@ -1577,6 +1577,25 @@
       "sa": "अलायुध"
     },
     {
+      "aliases": [
+        {
+          "a": "Alolupa",
+          "ambiguous": true,
+          "note": "common-word",
+          "t": "epithet"
+        },
+        {
+          "a": "Dhārtarāṣṭra",
+          "ambiguous": true,
+          "t": "epithet"
+        }
+      ],
+      "class": "human",
+      "id": "mbh:person/alolupa",
+      "kind": "person",
+      "label": "Alolupa"
+    },
+    {
       "aliases": [],
       "class": "human",
       "id": "mbh:person/amaravati",
@@ -2166,6 +2185,25 @@
       "label": "Bāhlīka"
     },
     {
+      "aliases": [
+        {
+          "a": "Bahvāśin",
+          "ambiguous": true,
+          "note": "common-word",
+          "t": "epithet"
+        },
+        {
+          "a": "Dhārtarāṣṭra",
+          "ambiguous": true,
+          "t": "epithet"
+        }
+      ],
+      "class": "human",
+      "id": "mbh:person/bahvashin",
+      "kind": "person",
+      "label": "Bahvāśin"
+    },
+    {
       "aliases": [],
       "class": "rakshasa",
       "id": "mbh:person/baka",
@@ -2370,6 +2408,25 @@
       "label": "Bhīma"
     },
     {
+      "aliases": [
+        {
+          "a": "Bhīmabala",
+          "ambiguous": true,
+          "note": "common-word",
+          "t": "epithet"
+        },
+        {
+          "a": "Dhārtarāṣṭra",
+          "ambiguous": true,
+          "t": "epithet"
+        }
+      ],
+      "class": "human",
+      "id": "mbh:person/bhimabala",
+      "kind": "person",
+      "label": "Bhīmabala"
+    },
+    {
       "aliases": [],
       "class": "human",
       "id": "mbh:person/bhimaratha",
@@ -2377,6 +2434,25 @@
       "label": "Bhīmaratha",
       "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
       "sa": "भीमरथ"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Bhīmavega",
+          "ambiguous": true,
+          "note": "common-word",
+          "t": "epithet"
+        },
+        {
+          "a": "Dhārtarāṣṭra",
+          "ambiguous": true,
+          "t": "epithet"
+        }
+      ],
+      "class": "human",
+      "id": "mbh:person/bhimavega",
+      "kind": "person",
+      "label": "Bhīmavega"
     },
     {
       "aliases": [
@@ -2658,6 +2734,19 @@
       "sa": "चंद्रसेन"
     },
     {
+      "aliases": [
+        {
+          "a": "Dhārtarāṣṭra",
+          "ambiguous": true,
+          "t": "epithet"
+        }
+      ],
+      "class": "human",
+      "id": "mbh:person/charuchitra",
+      "kind": "person",
+      "label": "Cārucitra"
+    },
+    {
       "aliases": [],
       "class": "rakshasa",
       "id": "mbh:person/charvaka",
@@ -2674,6 +2763,25 @@
       "label": "Cekitāna",
       "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
       "sa": "चेकितान"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Citrāṅga",
+          "ambiguous": true,
+          "note": "common-word",
+          "t": "epithet"
+        },
+        {
+          "a": "Dhārtarāṣṭra",
+          "ambiguous": true,
+          "t": "epithet"
+        }
+      ],
+      "class": "human",
+      "id": "mbh:person/chitranga",
+      "kind": "person",
+      "label": "Citrāṅga"
     },
     {
       "aliases": [],
@@ -2699,6 +2807,19 @@
       "label": "Citravāhana",
       "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
       "sa": "चित्रवाहन"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Dhārtarāṣṭra",
+          "ambiguous": true,
+          "t": "epithet"
+        }
+      ],
+      "class": "human",
+      "id": "mbh:person/chitravarman",
+      "kind": "person",
+      "label": "Citravarman"
     },
     {
       "aliases": [],
@@ -3052,6 +3173,25 @@
     {
       "aliases": [
         {
+          "a": "Dīrghalocana",
+          "ambiguous": true,
+          "note": "common-word",
+          "t": "epithet"
+        },
+        {
+          "a": "Dhārtarāṣṭra",
+          "ambiguous": true,
+          "t": "epithet"
+        }
+      ],
+      "class": "human",
+      "id": "mbh:person/dirghalochana",
+      "kind": "person",
+      "label": "Dīrghalocana"
+    },
+    {
+      "aliases": [
+        {
           "a": "Dirghatamas",
           "lang": "en",
           "t": "gloss-name"
@@ -3130,6 +3270,44 @@
     {
       "aliases": [
         {
+          "a": "Dṛḍhahasta",
+          "ambiguous": true,
+          "note": "common-word",
+          "t": "epithet"
+        },
+        {
+          "a": "Dhārtarāṣṭra",
+          "ambiguous": true,
+          "t": "epithet"
+        }
+      ],
+      "class": "human",
+      "id": "mbh:person/dridhahasta",
+      "kind": "person",
+      "label": "Dṛḍhahasta"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Dṛḍharatha",
+          "ambiguous": true,
+          "note": "common-word",
+          "t": "epithet"
+        },
+        {
+          "a": "Dhārtarāṣṭra",
+          "ambiguous": true,
+          "t": "epithet"
+        }
+      ],
+      "class": "human",
+      "id": "mbh:person/dridharatha",
+      "kind": "person",
+      "label": "Dṛḍharatha"
+    },
+    {
+      "aliases": [
+        {
           "a": "Droṇācārya",
           "t": "epithet"
         },
@@ -3194,6 +3372,25 @@
       "label": "Drupada"
     },
     {
+      "aliases": [
+        {
+          "a": "Duḥsaha",
+          "ambiguous": true,
+          "note": "common-word",
+          "t": "epithet"
+        },
+        {
+          "a": "Dhārtarāṣṭra",
+          "ambiguous": true,
+          "t": "epithet"
+        }
+      ],
+      "class": "human",
+      "id": "mbh:person/duhsaha",
+      "kind": "person",
+      "label": "Duḥsaha"
+    },
+    {
       "aliases": [],
       "class": "human",
       "id": "mbh:person/duhshala",
@@ -3251,22 +3448,49 @@
       "sa": "डुंडुभ"
     },
     {
-      "aliases": [],
+      "aliases": [
+        {
+          "a": "Durmada",
+          "ambiguous": true,
+          "note": "common-word",
+          "t": "epithet"
+        },
+        {
+          "a": "Dhārtarāṣṭra",
+          "ambiguous": true,
+          "t": "epithet"
+        }
+      ],
+      "class": "human",
+      "id": "mbh:person/durmada",
+      "kind": "person",
+      "label": "Durmada"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Dhārtarāṣṭra",
+          "ambiguous": true,
+          "t": "epithet"
+        }
+      ],
       "class": "human",
       "id": "mbh:person/durmarshana",
       "kind": "person",
-      "label": "Durmarṣaṇa",
-      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
-      "sa": "दुर्मर्षण"
+      "label": "Durmarṣaṇa"
     },
     {
-      "aliases": [],
+      "aliases": [
+        {
+          "a": "Dhārtarāṣṭra",
+          "ambiguous": true,
+          "t": "epithet"
+        }
+      ],
       "class": "human",
       "id": "mbh:person/durmukha",
       "kind": "person",
-      "label": "Durmukha",
-      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
-      "sa": "दुर्मुख"
+      "label": "Durmukha"
     },
     {
       "aliases": [
@@ -3280,6 +3504,25 @@
       "id": "mbh:person/durvasas",
       "kind": "person",
       "label": "Durvāsas"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Durvimocana",
+          "ambiguous": true,
+          "note": "common-word",
+          "t": "epithet"
+        },
+        {
+          "a": "Dhārtarāṣṭra",
+          "ambiguous": true,
+          "t": "epithet"
+        }
+      ],
+      "class": "human",
+      "id": "mbh:person/durvimochana",
+      "kind": "person",
+      "label": "Durvimocana"
     },
     {
       "aliases": [],
@@ -3334,13 +3577,36 @@
       "label": "Duryodhana"
     },
     {
-      "aliases": [],
+      "aliases": [
+        {
+          "a": "Dhārtarāṣṭra",
+          "ambiguous": true,
+          "t": "epithet"
+        }
+      ],
       "class": "human",
       "id": "mbh:person/dushkarna",
       "kind": "person",
-      "label": "Duṣkarṇa",
-      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
-      "sa": "दुष्कर्ण"
+      "label": "Duṣkarṇa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Duṣpradharṣaṇa",
+          "ambiguous": true,
+          "note": "common-word",
+          "t": "epithet"
+        },
+        {
+          "a": "Dhārtarāṣṭra",
+          "ambiguous": true,
+          "t": "epithet"
+        }
+      ],
+      "class": "human",
+      "id": "mbh:person/dushpradharshana",
+      "kind": "person",
+      "label": "Duṣpradharṣaṇa"
     },
     {
       "aliases": [],
@@ -3950,17 +4216,15 @@
     {
       "aliases": [
         {
-          "a": "Jalasandha",
-          "lang": "en",
-          "t": "gloss-name"
+          "a": "Dhārtarāṣṭra",
+          "ambiguous": true,
+          "t": "epithet"
         }
       ],
       "class": "human",
       "id": "mbh:person/jalasamdha",
       "kind": "person",
-      "label": "Jalasaṃdha",
-      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
-      "sa": "जलसंध"
+      "label": "Jalasaṃdha"
     },
     {
       "aliases": [
@@ -4266,6 +4530,25 @@
       "id": "mbh:person/kamsa",
       "kind": "person",
       "label": "Kaṃsa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Kanakadhvaja",
+          "ambiguous": true,
+          "note": "common-word",
+          "t": "epithet"
+        },
+        {
+          "a": "Dhārtarāṣṭra",
+          "ambiguous": true,
+          "t": "epithet"
+        }
+      ],
+      "class": "human",
+      "id": "mbh:person/kanakadhvaja",
+      "kind": "person",
+      "label": "Kanakadhvaja"
     },
     {
       "aliases": [],
@@ -4843,6 +5126,38 @@
       "label": "Kuṃḍadhāra",
       "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
       "sa": "कुंडधार"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Dhārtarāṣṭra",
+          "ambiguous": true,
+          "t": "epithet"
+        }
+      ],
+      "class": "human",
+      "id": "mbh:person/kundabhedin",
+      "kind": "person",
+      "label": "Kuṇḍabhedin"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Kuṇḍāśin",
+          "ambiguous": true,
+          "note": "common-word",
+          "t": "epithet"
+        },
+        {
+          "a": "Dhārtarāṣṭra",
+          "ambiguous": true,
+          "t": "epithet"
+        }
+      ],
+      "class": "human",
+      "id": "mbh:person/kundashin",
+      "kind": "person",
+      "label": "Kuṇḍāśin"
     },
     {
       "aliases": [
@@ -5478,6 +5793,25 @@
       "sa": "निषाद"
     },
     {
+      "aliases": [
+        {
+          "a": "Niṣaṅgin",
+          "ambiguous": true,
+          "note": "common-word",
+          "t": "epithet"
+        },
+        {
+          "a": "Dhārtarāṣṭra",
+          "ambiguous": true,
+          "t": "epithet"
+        }
+      ],
+      "class": "human",
+      "id": "mbh:person/nishangin",
+      "kind": "person",
+      "label": "Niṣaṅgin"
+    },
+    {
       "aliases": [],
       "class": "human",
       "id": "mbh:person/oghavati",
@@ -5670,6 +6004,25 @@
       "label": "Pārvatī",
       "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
       "sa": "पार्वती"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Pāśin",
+          "ambiguous": true,
+          "note": "common-word",
+          "t": "epithet"
+        },
+        {
+          "a": "Dhārtarāṣṭra",
+          "ambiguous": true,
+          "t": "epithet"
+        }
+      ],
+      "class": "human",
+      "id": "mbh:person/pashin",
+      "kind": "person",
+      "label": "Pāśin"
     },
     {
       "aliases": [],
@@ -6104,6 +6457,25 @@
       "label": "Rathaṃtara",
       "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
       "sa": "रथंतर"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Raudrakarman",
+          "ambiguous": true,
+          "note": "common-word",
+          "t": "epithet"
+        },
+        {
+          "a": "Dhārtarāṣṭra",
+          "ambiguous": true,
+          "t": "epithet"
+        }
+      ],
+      "class": "human",
+      "id": "mbh:person/raudrakarman",
+      "kind": "person",
+      "label": "Raudrakarman"
     },
     {
       "aliases": [
@@ -7437,6 +7809,25 @@
     {
       "aliases": [
         {
+          "a": "Sulocana",
+          "ambiguous": true,
+          "note": "common-word",
+          "t": "epithet"
+        },
+        {
+          "a": "Dhārtarāṣṭra",
+          "ambiguous": true,
+          "t": "epithet"
+        }
+      ],
+      "class": "human",
+      "id": "mbh:person/sulochana",
+      "kind": "person",
+      "label": "Sulocana"
+    },
+    {
+      "aliases": [
+        {
           "a": "Sumandala",
           "lang": "en",
           "t": "gloss-name"
@@ -8444,6 +8835,25 @@
     {
       "aliases": [
         {
+          "a": "Vīrabāhu",
+          "ambiguous": true,
+          "note": "common-word",
+          "t": "epithet"
+        },
+        {
+          "a": "Dhārtarāṣṭra",
+          "ambiguous": true,
+          "t": "epithet"
+        }
+      ],
+      "class": "human",
+      "id": "mbh:person/virabahu",
+      "kind": "person",
+      "label": "Vīrabāhu"
+    },
+    {
+      "aliases": [
+        {
           "a": "Viradhanwan",
           "lang": "en",
           "t": "gloss-name"
@@ -8499,6 +8909,25 @@
       "id": "mbh:person/virata",
       "kind": "person",
       "label": "Virāṭa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Viśālākṣa",
+          "ambiguous": true,
+          "note": "common-word",
+          "t": "epithet"
+        },
+        {
+          "a": "Dhārtarāṣṭra",
+          "ambiguous": true,
+          "t": "epithet"
+        }
+      ],
+      "class": "human",
+      "id": "mbh:person/vishalaksha",
+      "kind": "person",
+      "label": "Viśālākṣa"
     },
     {
       "aliases": [
@@ -8615,17 +9044,28 @@
     {
       "aliases": [
         {
-          "a": "Vivinsati",
-          "lang": "en",
-          "t": "gloss-name"
+          "a": "Dhārtarāṣṭra",
+          "ambiguous": true,
+          "t": "epithet"
         }
       ],
       "class": "human",
       "id": "mbh:person/vivimshati",
       "kind": "person",
-      "label": "Viviṃśati",
-      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
-      "sa": "विविंशति"
+      "label": "Viviṃśati"
+    },
+    {
+      "aliases": [
+        {
+          "a": "Dhārtarāṣṭra",
+          "ambiguous": true,
+          "t": "epithet"
+        }
+      ],
+      "class": "human",
+      "id": "mbh:person/vivitsu",
+      "kind": "person",
+      "label": "Vivitsu"
     },
     {
       "aliases": [],
