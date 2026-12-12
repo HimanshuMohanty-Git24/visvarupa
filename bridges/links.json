@@ -5598,6 +5598,51 @@
       "why": "yoga (ram) ↔ shared concept Yoga (curated hub: maintainer-reviewed identity)"
     },
     {
+      "basis": "editorial",
+      "kind": "hub",
+      "method": "curated",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "sm:1.3.17"
+        }
+      ],
+      "s": "sarala:concept/bhakti",
+      "status": "review",
+      "t": "canon:concept/bhakti",
+      "why": "The Odia invocation describes devotion to Gaṇapati."
+    },
+    {
+      "basis": "editorial",
+      "kind": "hub",
+      "method": "curated",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "sm:1.3.22"
+        }
+      ],
+      "s": "sarala:concept/samsara",
+      "status": "review",
+      "t": "canon:concept/samsara",
+      "why": "The invocation names saṃsāra in the Odia devotional frame."
+    },
+    {
+      "basis": "editorial",
+      "kind": "hub",
+      "method": "curated",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "sm:1.3.10"
+        }
+      ],
+      "s": "sarala:concept/sharana",
+      "status": "review",
+      "t": "canon:concept/sharana",
+      "why": "The speaker seeks refuge in the opening invocation."
+    },
+    {
       "basis": "derived",
       "kind": "hub",
       "method": "label-key",
@@ -13576,6 +13621,186 @@
       "status": "auto",
       "t": "canon:place/yamuna",
       "why": "Yamunā: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "editorial",
+      "kind": "hub",
+      "method": "curated",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "sm:22.109.118"
+        }
+      ],
+      "s": "sarala:person/arjuna",
+      "status": "approved",
+      "t": "canon:person/arjuna",
+      "why": "Arjuna is named in the recollection of the Pāṇḍava births."
+    },
+    {
+      "basis": "editorial",
+      "kind": "hub",
+      "method": "curated",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "sm:22.109.115"
+        }
+      ],
+      "s": "sarala:person/bhima",
+      "status": "approved",
+      "t": "canon:person/bhima",
+      "why": "Bhīma is named in the recollection of the Pāṇḍava births."
+    },
+    {
+      "basis": "editorial",
+      "kind": "hub",
+      "method": "curated",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "sm:1.259.2"
+        }
+      ],
+      "s": "sarala:person/dhritarashtra",
+      "status": "approved",
+      "t": "canon:person/dhritarashtra",
+      "why": "The narrative addresses Dhṛtarāṣṭra in Sañjaya's account."
+    },
+    {
+      "basis": "editorial",
+      "kind": "hub",
+      "method": "curated",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "sm:22.109.109"
+        }
+      ],
+      "s": "sarala:person/duryodhana",
+      "status": "approved",
+      "t": "canon:person/duryodhana",
+      "why": "Karṇa and Duryodhana are identified together in the recollection."
+    },
+    {
+      "basis": "editorial",
+      "kind": "hub",
+      "method": "curated",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "sm:22.109.118"
+        }
+      ],
+      "s": "sarala:person/indra",
+      "status": "approved",
+      "t": "canon:person/indra",
+      "why": "Indra is invoked in the account of Arjuna's birth."
+    },
+    {
+      "basis": "editorial",
+      "kind": "hub",
+      "method": "curated",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "sm:22.109.109"
+        }
+      ],
+      "s": "sarala:person/karna",
+      "status": "approved",
+      "t": "canon:person/karna",
+      "why": "The recollection identifies Karṇa as aiding Duryodhana."
+    },
+    {
+      "basis": "editorial",
+      "kind": "hub",
+      "method": "curated",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "sm:22.109.121"
+        }
+      ],
+      "s": "sarala:person/krishna",
+      "status": "approved",
+      "t": "canon:person/krishna",
+      "why": "Mādrī invokes Kṛṣṇa in the Pāṇḍava birth recollection."
+    },
+    {
+      "basis": "editorial",
+      "kind": "hub",
+      "method": "curated",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "sm:1.1.2"
+        }
+      ],
+      "s": "sarala:person/parvati",
+      "status": "approved",
+      "t": "canon:person/parvati",
+      "why": "The invocation addresses Gaṇeśa as the son of Pārbatī."
+    },
+    {
+      "basis": "editorial",
+      "kind": "hub",
+      "method": "curated",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "sm:1.259.64"
+        }
+      ],
+      "s": "sarala:person/sahadeva",
+      "status": "approved",
+      "t": "canon:person/sahadeva",
+      "why": "Sahadeva is named in the account of the Aśvinī Kumāra's gift."
+    },
+    {
+      "basis": "editorial",
+      "kind": "hub",
+      "method": "curated",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "sm:1.259.2"
+        }
+      ],
+      "s": "sarala:person/sanjaya",
+      "status": "approved",
+      "t": "canon:person/sanjaya",
+      "why": "Sañjaya addresses Dhṛtarāṣṭra in the narrative frame."
+    },
+    {
+      "basis": "editorial",
+      "kind": "hub",
+      "method": "curated",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "sm:1.259.6"
+        }
+      ],
+      "s": "sarala:place/ganga",
+      "status": "approved",
+      "t": "canon:place/ganga",
+      "why": "Gaṅgā is named in the narrative of Kuntī and her son."
+    },
+    {
+      "basis": "editorial",
+      "kind": "hub",
+      "method": "curated",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "sm:1.259.1"
+        }
+      ],
+      "s": "sarala:place/hastinapura",
+      "status": "approved",
+      "t": "canon:place/hastinapura",
+      "why": "The frame names Hastināpura while introducing Kuntī's story."
     },
     {
       "basis": "derived",

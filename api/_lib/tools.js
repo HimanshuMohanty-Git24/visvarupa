@@ -179,7 +179,7 @@ function mdVerse(d) {
     if (d.sanskrit.devanagari) out.push(`> ${d.sanskrit.devanagari.replace(/\n/g, "\n> ")}`);
     if (d.sanskrit.iast) out.push(`> *${d.sanskrit.iast.replace(/\n/g, "*\n> *")}*`);
     if (d.sanskrit.source) out.push(`<sub>Sanskrit: ${d.sanskrit.source}${d.sanskrit.licence ? ` (${d.sanskrit.licence})` : ""}</sub>`);
-  } else if (d.sanskrit_note) out.push(`*${d.sanskrit_note}*`);
+  } else if (d.source_note || d.sanskrit_note) out.push(`*${d.source_note ?? d.sanskrit_note}*`);
   const section = (e) => `**English** (${e.translator}, public domain; ${e.note}${e.via ? ` Reached through the parallel ${e.via.label}.` : ""})`
     + `\n${e.section ? `*${e.section}* — ` : ""}${e.excerpt} ${link("read the section", e.url)}`;
   if (d.english) {

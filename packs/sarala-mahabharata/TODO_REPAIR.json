@@ -1,0 +1,17 @@
+{
+  "count": 3,
+  "items": [
+    {
+      "reason": "All 56 page tags in the part 4 file identify part 3. Confirm the page addresses against the edition before indexing this file.",
+      "scope": "MBO-10(4)"
+    },
+    {
+      "reason": "Repeated couplet addresses are withheld. Incomplete pairs, prose, annotations and unnumbered material stay outside the indexed inventory.",
+      "scope": "All indexed files"
+    },
+    {
+      "reason": "The transcription project reports missing or unreliable material in volumes 1, 2, 3, 5, 6, 7 and 11. See the pinned source README.",
+      "scope": "Source witness"
+    }
+  ]
+}

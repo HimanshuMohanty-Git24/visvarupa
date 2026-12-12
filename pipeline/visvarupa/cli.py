@@ -151,6 +151,7 @@ def new_text_cmd(
     corpus: Annotated[str | None, typer.Option(help="corpus id (default = pack id)")] = None,
     levels: Annotated[str, typer.Option(help="comma-separated spine levels (default: from the verse numbering)")] = "",
     tradition: str = "",
+    language: Annotated[str | None, typer.Option(help="source language (sa or romanized Odia TSV as or)")] = None,
     licence: Annotated[str, typer.Option(help="the source's licence, as its publisher states it")] = "",
     redistribute: Annotated[bool, typer.Option(help="commit the passages (only if the licence allows)")] = False,
     author: Annotated[str | None, typer.Option(help="editor / transcriber of the source")] = None,
@@ -176,7 +177,7 @@ def new_text_cmd(
 
     emit(new_text(slug, title, id, corpus, [x.strip() for x in levels.split(",") if x.strip()] or None, tradition,
                   from_text, licence, redistribute, author, source_title, source_url, renumber_top, gloss,
-                  gloss_author, gloss_title, gloss_licence, gloss_url, refresh, retag))
+                  gloss_author, gloss_title, gloss_licence, gloss_url, refresh, retag, language))
 
 
 @app.command()

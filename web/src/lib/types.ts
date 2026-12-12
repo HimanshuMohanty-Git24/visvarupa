@@ -162,7 +162,7 @@ export interface BookInfo {
   chapters: number;
   verses: number;
   top: [number, number][]; // [entityIdx, count]
-  units: [string, number, string | null][]; // [unitPath, verseCount, name]
+  units: [string, number, string | null, [number, number][]?][]; // [path, count, name, optional verse spans]
   gloss: Record<string, string[]>; // unitPath → gloss section names
 }
 export interface SpineSection {

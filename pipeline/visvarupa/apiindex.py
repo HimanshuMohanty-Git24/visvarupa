@@ -191,7 +191,7 @@ def build_api_index(index_rows: list[dict], api_packs: dict[str, dict], hubs_out
             "hash": r["hash"], "has_passages": r["has_passages"], "ego_buckets": r["ego_buckets"],
             "accent": r.get("accent"), "order": r.get("order"), "counts": r["counts"], "offset": offset,
             "n": len(ap["ents"]),
-            "sources": [{k: s.get(k) for k in ("id", "title", "url", "licence", "redistribute", "role", "corpora", "author")}
+            "sources": [{k: s.get(k) for k in ("id", "title", "url", "licence", "redistribute", "role", "corpora", "author", "lang")}
                         for s in ap["sources"]],
         })
         offset += len(ap["ents"])

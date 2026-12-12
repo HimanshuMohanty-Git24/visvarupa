@@ -205,6 +205,41 @@ HUB_EXTRA_MEMBERS = {
     "canon:person/janaka": {"upan:person/janaka": "the Bṛhadāraṇyaka's Janaka of Videha, Yājñavalkya's royal pupil: "
                                                   "the dynastic name the epics and the Aṣṭāvakra Gītā share"},
 }
+
+# An Odia name or epithet is a candidate for comparison. Only add members
+# whose identities or concepts have been checked in the cited couplet.
+SARALA_HUB_MEMBERS = (
+    ("canon:person/arjuna", "sarala:person/arjuna", "sm:22.109.118", "approved",
+     "Arjuna is named in the recollection of the Pāṇḍava births."),
+    ("canon:person/bhima", "sarala:person/bhima", "sm:22.109.115", "approved",
+     "Bhīma is named in the recollection of the Pāṇḍava births."),
+    ("canon:person/dhritarashtra", "sarala:person/dhritarashtra", "sm:1.259.2", "approved",
+     "The narrative addresses Dhṛtarāṣṭra in Sañjaya's account."),
+    ("canon:person/duryodhana", "sarala:person/duryodhana", "sm:22.109.109", "approved",
+     "Karṇa and Duryodhana are identified together in the recollection."),
+    ("canon:person/indra", "sarala:person/indra", "sm:22.109.118", "approved",
+     "Indra is invoked in the account of Arjuna's birth."),
+    ("canon:person/karna", "sarala:person/karna", "sm:22.109.109", "approved",
+     "The recollection identifies Karṇa as aiding Duryodhana."),
+    ("canon:person/krishna", "sarala:person/krishna", "sm:22.109.121", "approved",
+     "Mādrī invokes Kṛṣṇa in the Pāṇḍava birth recollection."),
+    ("canon:person/sahadeva", "sarala:person/sahadeva", "sm:1.259.64", "approved",
+     "Sahadeva is named in the account of the Aśvinī Kumāra's gift."),
+    ("canon:person/sanjaya", "sarala:person/sanjaya", "sm:1.259.2", "approved",
+     "Sañjaya addresses Dhṛtarāṣṭra in the narrative frame."),
+    ("canon:place/ganga", "sarala:place/ganga", "sm:1.259.6", "approved",
+     "Gaṅgā is named in the narrative of Kuntī and her son."),
+    ("canon:place/hastinapura", "sarala:place/hastinapura", "sm:1.259.1", "approved",
+     "The frame names Hastināpura while introducing Kuntī's story."),
+    ("canon:person/parvati", "sarala:person/parvati", "sm:1.1.2", "approved",
+     "The invocation addresses Gaṇeśa as the son of Pārbatī."),
+    ("canon:concept/bhakti", "sarala:concept/bhakti", "sm:1.3.17", "review",
+     "The Odia invocation describes devotion to Gaṇapati."),
+    ("canon:concept/samsara", "sarala:concept/samsara", "sm:1.3.22", "review",
+     "The invocation names saṃsāra in the Odia devotional frame."),
+    ("canon:concept/sharana", "sarala:concept/sharana", "sm:1.3.10", "review",
+     "The speaker seeks refuge in the opening invocation."),
+)
 TEXT_HUBS = [("text", "gitartha-sangraha", "Gītārthasaṅgraha",
               "Abhinavagupta's commentary on the Bhagavad Gītā (Kashmir recension) – the Trika reading of the Gītā")]
 TEXT_HUB_AUTHORS = {"canon:text/gitartha-sangraha": ["trika:person/abhinavagupta"]}
@@ -290,6 +325,8 @@ def build_bridges() -> dict:
     def members_for(keys: set[str], kinds: list[str], hub_kind: str, hid: str) -> list[tuple[str, str]]:
         res = []
         for pid, P in packs.items():
+            if pid == "sarala":
+                continue
             for nid, n in P["nodes"].items():
                 if n.kind not in kinds:
                     continue
@@ -326,6 +363,8 @@ def build_bridges() -> dict:
         sorted(set(packs) - {"mbh", "ram", "veda", "gita", "upan", "trika"})
     by_key: dict[tuple, dict] = defaultdict(lambda: defaultdict(list))
     for pid in order:
+        if pid == "sarala":
+            continue
         for nid, n in packs[pid]["nodes"].items():
             if n.kind not in AUTO_HUB_KINDS:
                 continue
@@ -386,6 +425,20 @@ def build_bridges() -> dict:
             taken.add(nid)
         stats["auto_hubs"] += 1
         stats[f"auto_hubs:{origin}:{kind}"] += 1
+
+    sarala = packs.get("sarala")
+    if sarala:
+        for hid, nid, locus, status, why in SARALA_HUB_MEMBERS:
+            node = sarala["nodes"].get(nid)
+            if node is None or hid not in hubs or not sarala["spine"].has(locus):
+                continue
+            if not any(p.locus == locus for p in node.prov):
+                continue
+            hub = hubs[hid]
+            hub["packs"] = sorted({*hub["packs"], "sarala"})
+            links.append({"s": nid, "p": "INSTANCE_OF" if hub["kind"] == "concept" else "SAME_AS", "t": hid,
+                          "kind": "hub", "basis": "editorial", "status": status, "prov": [{"locus": locus}],
+                          "why": why, "method": "curated"})
 
     # ---- 1. Gītā ⊂ Bhīṣmaparvan ---------------------------------------------------------------------
     tsv = repo_root() / "bridges/align/gita~bhishma.tsv"
