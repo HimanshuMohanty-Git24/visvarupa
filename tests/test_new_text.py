@@ -42,6 +42,26 @@ def sandbox(tmp_path, monkeypatch):
     return tmp_path
 
 
+def test_new_text_preserves_native_tamil_on_refresh(sandbox):
+    from visvarupa.contract import load_pack
+    from visvarupa.newtext import new_text
+
+    # A vocabulary fixture, not a scripture quotation.
+    original = "தமிழ் அறம் பற்று கப்பல்"
+    source = sandbox / "tamil.tsv"
+    source.write_text(f"1.1\t{original}\n", encoding="utf-8")
+    result = new_text("tamil-example", "Tamil example", "taex", from_text=str(source),
+                      licence="Public domain (test fixture)", redistribute=True, language="ta")
+    assert result["passages"] == 1 and result["hub_nodes"] == 0
+    new_text("tamil-example", "", refresh=True)
+    pack = load_pack(sandbox / "packs/tamil-example")
+    assert not pack.errors
+    passage = pack.passages["taex:1.1"]
+    assert passage.dev == original
+    assert passage.sa == "tamiḻ aṟam paṟṟu kappal"
+    assert pack.manifest.sources[0].lang == "ta"
+
+
 def test_new_text_validates_bridges_and_compiles(sandbox):
     from visvarupa.bridges import build_bridges, validate_bridges
     from visvarupa.contract import load_pack

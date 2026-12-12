@@ -36,6 +36,23 @@ def iast_to_dev(s: str) -> str:
     return nfc(sanscript.transliterate(nfc(s), sanscript.IAST, sanscript.DEVANAGARI))
 
 
+_TAMIL_INITIAL = dict(zip("அஆஇஈஉஊஎஏஐஒஓஔஃ", ("a", "ā", "i", "ī", "u", "ū", "e", "ē", "ai", "o", "ō", "au", "ḵ"), strict=True))
+_TAMIL_CONSONANT = dict(zip("கஙசஞடணதநபமயரலவழளறனஜஶஷஸஹ",
+                           ["k", "ṅ", "c", "ñ", "ṭ", "ṇ", "t", "n", "p", "m", "y", "r", "l", "v", "ḻ", "ḷ", "ṟ", "ṉ", "j", "ś", "ṣ", "s", "h"], strict=True))
+_TAMIL_SIGN = dict(zip("ாிீுூெேைொோௌ்", ("ā", "i", "ī", "u", "ū", "e", "ē", "ai", "o", "ō", "au", ""), strict=True))
+_TAMIL_SYLLABLE = re.compile(f"([{''.join(_TAMIL_CONSONANT)}])([{''.join(_TAMIL_SIGN)}])?|([{''.join(_TAMIL_INITIAL)}])")
+
+
+def tamil_to_iso(s: str) -> str:
+    def transliterate(match: re.Match[str]) -> str:
+        consonant, sign, initial = match.groups()
+        if initial:
+            return _TAMIL_INITIAL[initial]
+        return _TAMIL_CONSONANT[consonant] + (_TAMIL_SIGN[sign] if sign else "a")
+
+    return _TAMIL_SYLLABLE.sub(transliterate, nfc(s))
+
+
 # --- ASCII folds -----------------------------------------------------------------------------------
 # "readable" fold for slugs / English matching: ṣ,ś→sh  ṛ→ri  c→ch
 _READABLE = [

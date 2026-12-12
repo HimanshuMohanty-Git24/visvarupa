@@ -3708,6 +3708,51 @@
       "why": "yoga (gita) ↔ shared concept Yoga (curated hub: maintainer-reviewed identity)"
     },
     {
+      "basis": "editorial",
+      "kind": "hub",
+      "method": "curated",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "tk:1.4.5"
+        }
+      ],
+      "s": "kural:concept/aram",
+      "status": "review",
+      "t": "canon:concept/dharma",
+      "why": "Aṟam excludes envy, desire, anger and hurtful speech; the Dharma hub offers an ethical comparison."
+    },
+    {
+      "basis": "editorial",
+      "kind": "hub",
+      "method": "curated",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "tk:1.33.1"
+        }
+      ],
+      "s": "kural:concept/kollamai",
+      "status": "review",
+      "t": "canon:concept/ahimsa",
+      "why": "Kollāmai concerns refraining from killing; the Ahiṃsā hub offers a comparison about non-harm."
+    },
+    {
+      "basis": "editorial",
+      "kind": "hub",
+      "method": "curated",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "tk:1.30.1"
+        }
+      ],
+      "s": "kural:concept/vaymai",
+      "status": "review",
+      "t": "canon:concept/satya",
+      "why": "Vāymai is defined as speech free from harm; the Satya hub offers a comparison about truthfulness."
+    },
+    {
       "basis": "derived",
       "kind": "hub",
       "method": "label-key",
@@ -9196,6 +9241,21 @@
       "status": "approved",
       "t": "canon:person/yudhishthira",
       "why": "Yudhiṣṭhira: identity verified across 2 Sacred Texts (the Gītā is spoken inside the Mahābhārata; BG 1 names the same warrior)"
+    },
+    {
+      "basis": "editorial",
+      "kind": "hub",
+      "method": "curated",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "tk:1.3.5"
+        }
+      ],
+      "s": "kural:person/indran",
+      "status": "approved",
+      "t": "canon:person/indra",
+      "why": "Intiraṉ, lord of the heavens, is named as witness to the strength of restraining the five senses."
     },
     {
       "basis": "derived",

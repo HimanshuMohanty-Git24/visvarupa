@@ -38,7 +38,7 @@ export async function routeMeta(canon, pathname, params) {
       const v = params.get("v");
       if (v && parseLocus(v)) {
         const d = await canon.getVerse(v);
-        const words = d.sanskrit?.iast ?? d.english?.text ?? d.linked_entities.slice(0, 6).map((e) => e.label).join(" · ");
+        const words = d.original?.text ?? d.sanskrit?.iast ?? d.english?.text ?? d.linked_entities.slice(0, 6).map((e) => e.label).join(" · ");
         const who = d.speaker?.speaker ? `${d.speaker.speaker}${d.speaker.addressee ? ` → ${d.speaker.addressee}` : ""}: ` : "";
         return { title: `${d.label} · Viśvarūpa`, description: clip(`${who}${words}${d.parallels.length ? ` · ↔ ${d.parallels.slice(0, 2).map((x) => x.other).join(", ")}` : ""}`, 200),
           image: canon.ogUrl({ type: "verse", locus: d.locus }), url };

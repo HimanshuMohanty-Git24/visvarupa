@@ -205,6 +205,19 @@ HUB_EXTRA_MEMBERS = {
     "canon:person/janaka": {"upan:person/janaka": "the Bṛhadāraṇyaka's Janaka of Videha, Yājñavalkya's royal pupil: "
                                                   "the dynastic name the epics and the Aṣṭāvakra Gītā share"},
 }
+
+# Link readings across languages explicitly. Concept comparisons retain their
+# Tamil labels and stay in review because the traditions use them differently.
+TIRUKKURAL_HUB_MEMBERS = (
+    ("canon:concept/dharma", "kural:concept/aram", "tk:1.4.5", "review",
+     "Aṟam excludes envy, desire, anger and hurtful speech; the Dharma hub offers an ethical comparison."),
+    ("canon:concept/satya", "kural:concept/vaymai", "tk:1.30.1", "review",
+     "Vāymai is defined as speech free from harm; the Satya hub offers a comparison about truthfulness."),
+    ("canon:concept/ahimsa", "kural:concept/kollamai", "tk:1.33.1", "review",
+     "Kollāmai concerns refraining from killing; the Ahiṃsā hub offers a comparison about non-harm."),
+    ("canon:person/indra", "kural:person/indran", "tk:1.3.5", "approved",
+     "Intiraṉ, lord of the heavens, is named as witness to the strength of restraining the five senses."),
+)
 TEXT_HUBS = [("text", "gitartha-sangraha", "Gītārthasaṅgraha",
               "Abhinavagupta's commentary on the Bhagavad Gītā (Kashmir recension) – the Trika reading of the Gītā")]
 TEXT_HUB_AUTHORS = {"canon:text/gitartha-sangraha": ["trika:person/abhinavagupta"]}
@@ -386,6 +399,20 @@ def build_bridges() -> dict:
             taken.add(nid)
         stats["auto_hubs"] += 1
         stats[f"auto_hubs:{origin}:{kind}"] += 1
+
+    kural = packs.get("kural")
+    if kural:
+        for hid, nid, locus, status, why in TIRUKKURAL_HUB_MEMBERS:
+            node = kural["nodes"].get(nid)
+            if node is None or hid not in hubs:
+                continue
+            if locus not in kural["texted"] or not any(p.locus == locus for p in node.prov):
+                continue
+            hub = hubs[hid]
+            hub["packs"] = sorted({*hub["packs"], "kural"})
+            links.append({"s": nid, "p": "INSTANCE_OF" if hub["kind"] == "concept" else "SAME_AS", "t": hid,
+                          "kind": "hub", "basis": "editorial", "status": status, "prov": [{"locus": locus}],
+                          "why": why, "method": "curated"})
 
     # ---- 1. Gītā ⊂ Bhīṣmaparvan ---------------------------------------------------------------------
     tsv = repo_root() / "bridges/align/gita~bhishma.tsv"
