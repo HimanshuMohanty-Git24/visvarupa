@@ -51,10 +51,10 @@ export async function cardFor(canon, q) {
     const ch = d.chapter.name && d.chapter.name !== d.chapter.book ? d.chapter.name : null;
     return {
       type: "verse", eyebrow: [d.corpus.title ?? d.text.title, ch, who].filter(Boolean).join(" · "), title: d.label,
-      dev: d.sanskrit?.devanagari ?? undefined, iast: d.sanskrit?.iast ?? undefined,
+      dev: d.sanskrit?.devanagari ?? undefined, iast: d.sanskrit?.iast ?? d.original?.romanized ?? undefined,
       en: d.english?.alignment === "verse" ? d.english.text : undefined,
       enBy: d.english?.alignment === "verse" ? d.english.translator : undefined,
-      subtitle: d.sanskrit ? undefined
+      subtitle: d.sanskrit || d.original ? undefined
         : [d.linked_entities.length ? `Linked: ${[...new Set(d.linked_entities.map((e) => e.label))].slice(0, 6).join(" · ")}` : null,
           d.english ? `English: ${d.english.translator}, ${d.english.section || "public domain"}` : null].filter(Boolean).join("  —  ") || undefined,
       // verse ↔ verse bridges only (a containing range such as Bhīṣmaparvan 6.23–40 ⊃ the Gītā is not a parallel)

@@ -1,0 +1,18 @@
+{
+  "author": "Tiruvaḷḷuvar; Tamil Wikisource contributors; scan from Tamil Virtual Academy",
+  "from_text": [
+    "wikisource-numbered.tsv"
+  ],
+  "language": "ta",
+  "levels": [
+    "book",
+    "chapter",
+    "couplet"
+  ],
+  "licence": "Creative Commons Attribution-ShareAlike 4.0 International",
+  "note": "recorded by visvarupa new-text; `uv run visvarupa new-text <slug> --refresh` replays it. Local sources are read from data/raw/tirukkural/ (gitignored): fetch them again from source_url if missing.",
+  "redistribute": true,
+  "source_title": "Tirukkuṟaḷ (Tamil Wikisource, mūlam edition)",
+  "source_url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்",
+  "title": "Tirukkuṟaḷ"
+}

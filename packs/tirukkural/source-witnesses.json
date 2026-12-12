@@ -1,0 +1,1047 @@
+{
+  "chapters": [
+    {
+      "first": 1,
+      "html_sha256": "4c6ef5aca42d70cfdffee26549db09232d7297c0360a03852eddd96ed95f312a",
+      "last": 10,
+      "oldid": 1531581,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/கடவுள்_வாழ்த்து"
+    },
+    {
+      "first": 11,
+      "html_sha256": "187e3a0464302cbf940b0b68e40c24a185ad4861cab906a6b5540d634bf155b3",
+      "last": 20,
+      "oldid": 1531582,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/வான்_சிறப்பு"
+    },
+    {
+      "first": 21,
+      "html_sha256": "a0ac5255e91134d1bcc139aaec35a71aff824f9422cc305ff8af63e7b04eeb31",
+      "last": 30,
+      "oldid": 1531583,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/நீத்தார்_பெருமை"
+    },
+    {
+      "first": 31,
+      "html_sha256": "c148324a4953cf8260af5c29065ce5f228413bdfb6c1d07a0ea8b2c057edd945",
+      "last": 40,
+      "oldid": 1531584,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/அறன்_வலியுறுத்தல்"
+    },
+    {
+      "first": 41,
+      "html_sha256": "8511fb67a3cd5cd76926b415040165feb57a94ac8b8809d345ce35449b14e49e",
+      "last": 50,
+      "oldid": 1531585,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/இல்_வாழ்க்கை"
+    },
+    {
+      "first": 51,
+      "html_sha256": "27849337ee1cf143a500f80815c15091dc7a0434c2263331a7f662048cb1fd9f",
+      "last": 60,
+      "oldid": 1531586,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/வாழ்க்கைத்_துணைநலம்"
+    },
+    {
+      "first": 61,
+      "html_sha256": "30ec123a8c1e35465806f3cd07693f1f5b1d4f86b31a64326c1aa2774743be2c",
+      "last": 70,
+      "oldid": 1531587,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/மக்கள்_பேறு"
+    },
+    {
+      "first": 71,
+      "html_sha256": "e06111c0dec83e642360f5e337d294822abfc221cc40a1db6421179ea6222a34",
+      "last": 80,
+      "oldid": 1531589,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/அன்பு_உடைமை"
+    },
+    {
+      "first": 81,
+      "html_sha256": "45eea9bc576c6e291db2b263eb2d43711d5b532ebf6a95ceb52c8268066dbe01",
+      "last": 90,
+      "oldid": 1531591,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/விருந்து_ஓம்பல்"
+    },
+    {
+      "first": 91,
+      "html_sha256": "25497ed75c959da7701e23e88f59f4e5a46fd2b69ef4fed4575dab015bff6fd5",
+      "last": 100,
+      "oldid": 1531593,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/இனியவை_கூறல்"
+    },
+    {
+      "first": 101,
+      "html_sha256": "3c39292e8c45124eaace9d4ecfed0ad3725ccac288dc2234cb948b38e0ecae7e",
+      "last": 110,
+      "oldid": 1531594,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/செய்ந்நன்றி_அறிதல்"
+    },
+    {
+      "first": 111,
+      "html_sha256": "13d9178f12aee0b8c0afe9cb68ecb8cc864e19d8ec0270a92088f77b85f18215",
+      "last": 120,
+      "oldid": 1531595,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/நடுவு_நிலைமை"
+    },
+    {
+      "first": 121,
+      "html_sha256": "26c8f9ab428bf09e932d93cabdbf9f5c5acf0aa4a99eb39f17d5ed9f1fe240dd",
+      "last": 130,
+      "oldid": 1531599,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/அடக்கம்_உடைமை"
+    },
+    {
+      "first": 131,
+      "html_sha256": "b7a3faded6f58ec07e491c0b2961ca617beb421b9b77f30737884cc7f80dfbb9",
+      "last": 140,
+      "oldid": 1531600,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/ஒழுக்கம்_உடைமை"
+    },
+    {
+      "first": 141,
+      "html_sha256": "595a395bc5155e08ad2ca866172fcbf09b737c2ced7e25416bd819014db68407",
+      "last": 150,
+      "oldid": 1531601,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/பிறன்_இல்_விழையாமை"
+    },
+    {
+      "first": 151,
+      "html_sha256": "b534a241f7784b21cce377906fbe7e4e5eb3895ca0109f55f110e62513213580",
+      "last": 160,
+      "oldid": 1531602,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/பொறை_உடைமை"
+    },
+    {
+      "first": 161,
+      "html_sha256": "8f720976bed905cc6a3f8de68911604147ed1d74d00777c4ca26d146bc97e34b",
+      "last": 170,
+      "oldid": 1531603,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/அழுக்காறாமை"
+    },
+    {
+      "first": 171,
+      "html_sha256": "a6cc8b5572eb70071f6ff32633128575e8e95be98eb65a6d3e8d6506b4b338bc",
+      "last": 180,
+      "oldid": 1531604,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/வெஃகாமை"
+    },
+    {
+      "first": 181,
+      "html_sha256": "61636ece58c8f4e8c071fe8ee0623baece542996c29e3ab95f3e97a722d3156e",
+      "last": 190,
+      "oldid": 1531605,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/புறம்_கூறாமை"
+    },
+    {
+      "first": 191,
+      "html_sha256": "b7ee7e00bd1310574e26a7a71baf1eb13695b922d2806dd0254436200bc0d986",
+      "last": 200,
+      "oldid": 1531608,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/பயன்_இல_சொல்லாமை"
+    },
+    {
+      "first": 201,
+      "html_sha256": "0b849625ff51e6831dc2f66aa75813ca45d3bcd687202dd35c9a618cda45172e",
+      "last": 210,
+      "oldid": 1531617,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/தீவினை_அச்சம்"
+    },
+    {
+      "first": 211,
+      "html_sha256": "20b02e28492d7b4b8d035c96e5d75a12abb86d2669bc856654dbcd4b6f04f484",
+      "last": 220,
+      "oldid": 1531618,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/ஒப்புரவு_அறிதல்"
+    },
+    {
+      "first": 221,
+      "html_sha256": "8c277bbe36c65b6b1a6266266f32519384906c9e23029e438bf0eaec0e56b5bb",
+      "last": 230,
+      "oldid": 1531619,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/ஈகை"
+    },
+    {
+      "first": 231,
+      "html_sha256": "13563bf839bbebe2942103a9323124f6e7cd9151cb59942466d1db0f8ac9722d",
+      "last": 240,
+      "oldid": 1531620,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/புகழ்"
+    },
+    {
+      "first": 241,
+      "html_sha256": "cfc6cb7b1c2e9c7b380db26f05d13b3964601dfaecfcb940028987cb2c16d15d",
+      "last": 250,
+      "oldid": 1531621,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/அருள்_உடைமை"
+    },
+    {
+      "first": 251,
+      "html_sha256": "d1c534400eb208b6a0be93ccc350453945eab462800c87572b0c5474a1bb39c2",
+      "last": 260,
+      "oldid": 1531622,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/புலால்_மறுத்தல்"
+    },
+    {
+      "first": 261,
+      "html_sha256": "88a49742ea5fc8dbe492c544e4c587bd81a55228206348548d081cd94c859ce8",
+      "last": 270,
+      "oldid": 1531623,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/தவம்"
+    },
+    {
+      "first": 271,
+      "html_sha256": "37d42f71eeec6ba9642191f6558077072d118bab5bdfe0382b0d0d56fd3781fc",
+      "last": 280,
+      "oldid": 1531624,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/கூடா_ஒழுக்கம்"
+    },
+    {
+      "first": 281,
+      "html_sha256": "ecc2c8abf33436dcf6c4836fa6ef7249cf107ca2fa44c15f9985da21e31b1270",
+      "last": 290,
+      "oldid": 1531625,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/கள்ளாமை"
+    },
+    {
+      "first": 291,
+      "html_sha256": "d3fe67f74420d26fda04a3a48dccc5ba9a5d985a0b123a6b2af680a9c121ed73",
+      "last": 300,
+      "oldid": 1531626,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/வாய்மை"
+    },
+    {
+      "first": 301,
+      "html_sha256": "3cc37d24704e5820c606047e8fa43c902969338d0ad92c9e21a92f077cd6d3a3",
+      "last": 310,
+      "oldid": 1531627,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/வெகுளாமை"
+    },
+    {
+      "first": 311,
+      "html_sha256": "17ca4ae4b3bf4cb1da0c5e52ed3c262cde39e2f308f755e84a6a6ce874507941",
+      "last": 320,
+      "oldid": 1531628,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/இன்னா_செய்யாமை"
+    },
+    {
+      "first": 321,
+      "html_sha256": "ae2c06fa3811f0da5de494e775d89e7f99f182c0608c409453bb88b1dca50ddc",
+      "last": 330,
+      "oldid": 1531629,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/கொல்லாமை"
+    },
+    {
+      "first": 331,
+      "html_sha256": "f0140b6817f613c0ef250290c027cdb0ef692120731783917ae14c0c6117db23",
+      "last": 340,
+      "oldid": 1531630,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/நிலையாமை"
+    },
+    {
+      "first": 341,
+      "html_sha256": "7be9f44ed31d09eb57380b3afe277849e8973256fdd34fdbfc010be7694fc773",
+      "last": 350,
+      "oldid": 1531631,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/துறவு"
+    },
+    {
+      "first": 351,
+      "html_sha256": "f20842ad18f296805be367f828b0b634cf373acae0fa6e4bc27eecf6f0a0f1c1",
+      "last": 360,
+      "oldid": 1531632,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/மெய்_உணர்தல்"
+    },
+    {
+      "first": 361,
+      "html_sha256": "84b5bc4babbaad8e28ac7d20bf6e8b0515fa0cab9df22aa41611bb0776884c42",
+      "last": 370,
+      "oldid": 1531633,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/அவா_அறுத்தல்"
+    },
+    {
+      "first": 371,
+      "html_sha256": "9fffcfe20cac1ab2fe2defcf97d0f7f7dea33991703c7f1ad5968feef27c236f",
+      "last": 380,
+      "oldid": 1531634,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/ஊழ்"
+    },
+    {
+      "first": 381,
+      "html_sha256": "1e826ea52819d9489b372cf4b008205eb7fc53e76eb71dd510b0b9fc11c1b638",
+      "last": 390,
+      "oldid": 1531635,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/இறை_மாட்சி"
+    },
+    {
+      "first": 391,
+      "html_sha256": "6918b82933e78b63a17af7f0d0aa439c28b808ca6342a5da41126d0bce370510",
+      "last": 400,
+      "oldid": 1531636,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/கல்வி"
+    },
+    {
+      "first": 401,
+      "html_sha256": "6aea5039fec8f3b4da9c6c7863b69d096b20d4ca3f616a93ec3903ebbb1d3b10",
+      "last": 410,
+      "oldid": 1531637,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/கல்லாமை"
+    },
+    {
+      "first": 411,
+      "html_sha256": "2e5bfb3657d2b01a96c86cfff86bceeb33817d1fa6a032dd02df8fa723cdb756",
+      "last": 420,
+      "oldid": 1531638,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/கேள்வி"
+    },
+    {
+      "first": 421,
+      "html_sha256": "745db86e078dad72d30e9425e97eb04863e678cdca24ba7064dc68da6ff19b56",
+      "last": 430,
+      "oldid": 1531639,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/அறிவு_உடைமை"
+    },
+    {
+      "first": 431,
+      "html_sha256": "5c1228ffd9f8f9625b7c388dd880d0cd632b20b04d02c0b564753e4c155f1f5f",
+      "last": 440,
+      "oldid": 1531640,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/குற்றம்_கடிதல்"
+    },
+    {
+      "first": 441,
+      "html_sha256": "16891da5edb6c07ed8e2f34547c345832bb2dee6b0be7d885bc5e3a453d8be2d",
+      "last": 450,
+      "oldid": 1531641,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/பெரியோரைத்_துணைக்கோடல்"
+    },
+    {
+      "first": 451,
+      "html_sha256": "a7577ed7c11f89496fc2d93e9b978e68373a9066288406977d9351355771759a",
+      "last": 460,
+      "oldid": 1531642,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/சிற்றினம்_சேராமை"
+    },
+    {
+      "first": 461,
+      "html_sha256": "f41135a24ba33937cc116f652e01188d5cc36c51177bb10a3ed623b4388e6f9f",
+      "last": 470,
+      "oldid": 1531643,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/தெரிந்து_செயல்_வகை"
+    },
+    {
+      "first": 471,
+      "html_sha256": "89863195270663aea16032e8d3f41b4301f0f257248b7249371bf88bb0cc5bc2",
+      "last": 480,
+      "oldid": 1531644,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/வலி_அறிதல்"
+    },
+    {
+      "first": 481,
+      "html_sha256": "621ccc1648761cb59c8118a824c620200798e0ce5f102e12a616887e4e8c4eea",
+      "last": 490,
+      "oldid": 1531645,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/காலம்_அறிதல்"
+    },
+    {
+      "first": 491,
+      "html_sha256": "9505c565119418fe82a068ec86549c79b84c96ac664821375a01ef39958414ab",
+      "last": 500,
+      "oldid": 1531648,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/இடன்_அறிதல்"
+    },
+    {
+      "first": 501,
+      "html_sha256": "946ca6968f9f3e670366a32e8dd261a2d76ee4711625974ea6117a9d8f42f6c0",
+      "last": 510,
+      "oldid": 1531650,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/தெரிந்து_தெளிதல்"
+    },
+    {
+      "first": 511,
+      "html_sha256": "52db4a1bcfe826a93f66bbdeff59a179512aae8aea19798f69658df87da3b040",
+      "last": 520,
+      "oldid": 1531651,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/தெரிந்து_வினையாடல்"
+    },
+    {
+      "first": 521,
+      "html_sha256": "1069e5998016655093b200cc142bab038bb9fd522db00ff2c3c7fa5f3c16e590",
+      "last": 530,
+      "oldid": 1531652,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/சுற்றம்_தழால்"
+    },
+    {
+      "first": 531,
+      "html_sha256": "b743ff454451adb45c3dd29418ed2af496d9ec3df708ac83db45d0fa17b66273",
+      "last": 540,
+      "oldid": 1531653,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/பொச்சாவாமை"
+    },
+    {
+      "first": 541,
+      "html_sha256": "baace2b6499c99344cc33f1be4cd4adfe6c80c3d50be4eaf566ee86c6794ac97",
+      "last": 550,
+      "oldid": 1531654,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/செங்கோன்மை"
+    },
+    {
+      "first": 551,
+      "html_sha256": "9d63b2ee9321b7534a61773b18ab53d31baf0aa630b7466d3cc9ef7320c4a22d",
+      "last": 560,
+      "oldid": 1531655,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/கொடுங்கோன்மை"
+    },
+    {
+      "first": 561,
+      "html_sha256": "450419824bf47ddb48b71b9c3c7e951a2809cb0fee870262cef16c4ee82e8035",
+      "last": 570,
+      "oldid": 1531656,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/வெருவந்த_செய்யாமை"
+    },
+    {
+      "first": 571,
+      "html_sha256": "d124c4fb7930921360b14871e348fcf35d3ab14e00591bfcaaf2916fae2112fd",
+      "last": 580,
+      "oldid": 1531657,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/கண்ணோட்டம்"
+    },
+    {
+      "first": 581,
+      "html_sha256": "e49cf5e35fc023f6b2a1374c568c7c007e7951afbb835e6f24b14c145373a176",
+      "last": 590,
+      "oldid": 1531658,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/ஒற்றாடல்"
+    },
+    {
+      "first": 591,
+      "html_sha256": "86923886ef1f7f0c5dd99a83648c7a32e4f7aa70aef3b8ba1ed1c93f2902dde1",
+      "last": 600,
+      "oldid": 1531659,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/ஊக்கம்_உடைமை"
+    },
+    {
+      "first": 601,
+      "html_sha256": "ec305a5f3286c264b65baa6fcc8435a944feebb2c39970e8fb682a28f959eb54",
+      "last": 610,
+      "oldid": 1531660,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/மடி_இன்மை"
+    },
+    {
+      "first": 611,
+      "html_sha256": "bb7cae9cd01c66b4bf7480660f47e08311be758dc3a7df11d6f797ca622a68ce",
+      "last": 620,
+      "oldid": 1531661,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/ஆள்வினை_உடைமை"
+    },
+    {
+      "first": 621,
+      "html_sha256": "7a63cd492b73f898084294ba359e20347b767d91d8ebf28fcd1c78ff4ae498fb",
+      "last": 630,
+      "oldid": 1531673,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/இடுக்கண்_அழியாமை"
+    },
+    {
+      "first": 631,
+      "html_sha256": "4ebd929d89855247121636f5f7d1ffd5a450f101e18ccb55f660f324d7962268",
+      "last": 640,
+      "oldid": 1531674,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/அமைச்சு"
+    },
+    {
+      "first": 641,
+      "html_sha256": "2dece29bd285d769d2b98406056056bf32f9ae2fb531f92c4ddd85642fccb56b",
+      "last": 650,
+      "oldid": 1531675,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/சொல்வன்மை"
+    },
+    {
+      "first": 651,
+      "html_sha256": "81b9f1a4a1e304bd1263182a02f0501bf9a75388a1e4424eecfbb49809630f12",
+      "last": 660,
+      "oldid": 1531676,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/வினைத்_தூய்மை"
+    },
+    {
+      "first": 661,
+      "html_sha256": "6f3f6409d0ee2aa6025980fd8995be088da24b98b1b43d4f61042ab00914baa6",
+      "last": 670,
+      "oldid": 1531677,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/வினைத்_திட்பம்"
+    },
+    {
+      "first": 671,
+      "html_sha256": "9207a689f0fc0c8bc7b222b1ef94e394d43858ba8cb6ea0c620869f1acdb4e5a",
+      "last": 680,
+      "oldid": 1531679,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/வினை_செயல்_வகை"
+    },
+    {
+      "first": 681,
+      "html_sha256": "cc1d9125d865a795af31b46aec68cd022fadf54ed0afcaa85de77a6b4d52f2c9",
+      "last": 690,
+      "oldid": 1531680,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/தூது"
+    },
+    {
+      "first": 691,
+      "html_sha256": "1c31f4666661aefdb304b0f900fc5ea74c394de4d222bd57f40bf303aee3efe4",
+      "last": 700,
+      "oldid": 1531681,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/மன்னரைச்_சேர்ந்து_ஒழுகல்"
+    },
+    {
+      "first": 701,
+      "html_sha256": "b80f51ff2b8c7d4fe12049965fb00dc23a4fa128913bc5809ab6425d1a617dee",
+      "last": 710,
+      "oldid": 1531682,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/குறிப்பு_அறிதல்"
+    },
+    {
+      "first": 711,
+      "html_sha256": "6054b5955121fcc5bc8e6cf8731556abca6310a6c01b15e0fa7de79c589083ff",
+      "last": 720,
+      "oldid": 1531683,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/அவை_அறிதல்"
+    },
+    {
+      "first": 721,
+      "html_sha256": "6cb982b43762b16624c6b2d154740ff284c53cd73bd766bbc8c279c89e89d6ab",
+      "last": 730,
+      "oldid": 1531684,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/அவை_அஞ்சாமை"
+    },
+    {
+      "first": 731,
+      "html_sha256": "b39d2a1d9cdc2ab2fc3193c40408141b6abd2a5b18ac769ca7f3f6f21a12763f",
+      "last": 740,
+      "oldid": 1531685,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/நாடு"
+    },
+    {
+      "first": 741,
+      "html_sha256": "e4ea772b4b5462176f90eac1acb767da30edba081830caa166352901166bc605",
+      "last": 750,
+      "oldid": 1531700,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/அரண்"
+    },
+    {
+      "first": 751,
+      "html_sha256": "9f26b9a4bf8c86621fd4e09b3350fbc82d4ee15a0bce74beca585f8dbfc39f8e",
+      "last": 760,
+      "oldid": 1531702,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/பொருள்_செயல்_வகை"
+    },
+    {
+      "first": 761,
+      "html_sha256": "0c2aeef7c9a3adeced4dbd843577623d11ac18859ba6bb15b3743a746459e953",
+      "last": 770,
+      "oldid": 1531703,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/படை_மாட்சி"
+    },
+    {
+      "first": 771,
+      "html_sha256": "9a021c9e67034ca423084a31b17ae1587eb790b6dd9bc79c3a3c5e407eb9a33c",
+      "last": 780,
+      "oldid": 1531704,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/படைச்_செருக்கு"
+    },
+    {
+      "first": 781,
+      "html_sha256": "04de8b878e68af7b01877111cb755a66fccb674d52bc18275f37e496372d1366",
+      "last": 790,
+      "oldid": 1531705,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/நட்பு"
+    },
+    {
+      "first": 791,
+      "html_sha256": "48eb9b3b31bc7f2e9847dd539e62129886cc86e7e355853cf9b97f67ee514f2b",
+      "last": 800,
+      "oldid": 1531706,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/நட்பு_ஆராய்தல்"
+    },
+    {
+      "first": 801,
+      "html_sha256": "d76f40729b09dcd6e8a2dc51b93f66296dba3ac886d726701a4bb0974d70bc3c",
+      "last": 810,
+      "oldid": 1531707,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/பழைமை"
+    },
+    {
+      "first": 811,
+      "html_sha256": "5e9d39608ec4ca1b4597b58d0af19ed8e0bbb1dbff667fb5db3cf1e09fee8d93",
+      "last": 820,
+      "oldid": 1531708,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/தீ_நட்பு"
+    },
+    {
+      "first": 821,
+      "html_sha256": "9a15dc76f7a575ba40d4e98b404d27f43d8f0297e95df2709cc2aeb78f54f30e",
+      "last": 830,
+      "oldid": 1531709,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/கூடா_நட்பு"
+    },
+    {
+      "first": 831,
+      "html_sha256": "121a963a7266fe8b2753ff834ab995bf467842198e2676eb5202d9c26d512bc6",
+      "last": 840,
+      "oldid": 1531710,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/பேதைமை"
+    },
+    {
+      "first": 841,
+      "html_sha256": "127f63fc25d6d54a57a35c63894a78441394ed6f5ec573698957534aadb897fb",
+      "last": 850,
+      "oldid": 1531711,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/புல்லறிவாண்மை"
+    },
+    {
+      "first": 851,
+      "html_sha256": "b1cf830198768da520eca40666bf36713511f212dd7fa36956b73333a9fae043",
+      "last": 860,
+      "oldid": 1531712,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/இகல்"
+    },
+    {
+      "first": 861,
+      "html_sha256": "cad9d5a708f2e599e99df36503663ff3428a10e6f839ee0f88d166bca077691c",
+      "last": 870,
+      "oldid": 1531713,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/பகை_மாட்சி"
+    },
+    {
+      "first": 871,
+      "html_sha256": "70b392491e89d4526686661feccf000be62ce080663592e7f36944e124ed548c",
+      "last": 880,
+      "oldid": 1531714,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/பகைத்_திறம்_தெளிதல்"
+    },
+    {
+      "first": 881,
+      "html_sha256": "a5bfc597006feff43140c83df81bda468c312f4439f718259fc923ede1c2dd8c",
+      "last": 890,
+      "oldid": 1531715,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/உட்பகை"
+    },
+    {
+      "first": 891,
+      "html_sha256": "2d3118e147422a4e06267012469dedd69a8e9388d81c01bcf00acc2082b87cc0",
+      "last": 900,
+      "oldid": 1531716,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/பெரியோரைப்_பிழையாமை"
+    },
+    {
+      "first": 901,
+      "html_sha256": "668754d650d9ae2440c3ff49d7b286199d951d4f43692ca7c71f1611f4fe797e",
+      "last": 910,
+      "oldid": 1531717,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/பெண்வழிச்_சேறல்"
+    },
+    {
+      "first": 911,
+      "html_sha256": "fdc99e2edb3d537eeed23c0cd0786e1737ade7b12f4390e25c9994d730d92930",
+      "last": 920,
+      "oldid": 1531718,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/வரைவின்_மகளிர்"
+    },
+    {
+      "first": 921,
+      "html_sha256": "eeb03faf3c14d0592873b7ce025c2c7dc136c5d80a047c13ea14af2cd9b788d3",
+      "last": 930,
+      "oldid": 1531719,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/கள்_உண்ணாமை"
+    },
+    {
+      "first": 931,
+      "html_sha256": "b1221ebdf5c126cb80bbbebe8d86de966f450657616c795ed9834cb2914dfdaf",
+      "last": 940,
+      "oldid": 1531720,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/சூது"
+    },
+    {
+      "first": 941,
+      "html_sha256": "88a6bc8bea4530c4381175c6f0ad056fbd39b706a7facebad46d10ebaf9a60df",
+      "last": 950,
+      "oldid": 1531721,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/மருந்து"
+    },
+    {
+      "first": 951,
+      "html_sha256": "c3d4b7f9bd99c0944dcfe5c1f7f290f9ea21391e441241ec90c11d6553628ed2",
+      "last": 960,
+      "oldid": 1531722,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/குடிமை"
+    },
+    {
+      "first": 961,
+      "html_sha256": "b4a5e5c3bad399e910a869964e3b1c8813c960b4cf38d7848584932596c1a716",
+      "last": 970,
+      "oldid": 1531723,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/மானம்"
+    },
+    {
+      "first": 971,
+      "html_sha256": "55ce0d24194f31c08e3a3a4b947dcd2e05acbda8e0b88ea0800e03ad0a2f0d56",
+      "last": 980,
+      "oldid": 1531724,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/பெருமை"
+    },
+    {
+      "first": 981,
+      "html_sha256": "8597594e5ea1b69732c5fdae49a5037a9b81619430a9b5270171d67ac12fea24",
+      "last": 990,
+      "oldid": 1531726,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/சான்றாண்மை"
+    },
+    {
+      "first": 991,
+      "html_sha256": "cf18061049f586a5b4fd2ebac0852653a433a356a6bf5ad82bfa1659fdd29693",
+      "last": 1000,
+      "oldid": 1531727,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/பண்பு_உடைமை"
+    },
+    {
+      "first": 1001,
+      "html_sha256": "a8700d3322ae17466342dd6be758155254a2c55a5f4f29aa7ccf50e74da433a9",
+      "last": 1010,
+      "oldid": 1531728,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/நன்றி_இல்_செல்வம்"
+    },
+    {
+      "first": 1011,
+      "html_sha256": "df1cc69185bcf445b46435df91081bf344263dbbfbde16e3f1a4c026ee95e312",
+      "last": 1020,
+      "oldid": 1531729,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/நாண்_உடைமை"
+    },
+    {
+      "first": 1021,
+      "html_sha256": "e819a8d5b030f0d76e6eb1edf9710754e709ba927159a4fe15d69fd4249b1698",
+      "last": 1030,
+      "oldid": 1531730,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/குடி_செயல்_வகை"
+    },
+    {
+      "first": 1031,
+      "html_sha256": "ed3427a38df68c324ba389142269123ca657464b09153ca24e4d11c1de80845b",
+      "last": 1040,
+      "oldid": 1531731,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/உழவு"
+    },
+    {
+      "first": 1041,
+      "html_sha256": "7c2c89ac3c845d3f6118959aa2ff3811b1a6e735db3b25b2ffb691f4db7c1314",
+      "last": 1050,
+      "oldid": 1531732,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/நல்குரவு"
+    },
+    {
+      "first": 1051,
+      "html_sha256": "ddc69a0352b2946db6efed89c80d019bde1ec2a02d84a572a90bfffbcecfa447",
+      "last": 1060,
+      "oldid": 1531733,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/இரவு"
+    },
+    {
+      "first": 1061,
+      "html_sha256": "0de8bce19524f7505830410b5f5d0021ac619e99095fb8e9be830e92c51439cf",
+      "last": 1070,
+      "oldid": 1531734,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/இரவு_அச்சம்"
+    },
+    {
+      "first": 1071,
+      "html_sha256": "f95be9e4a4ee40b259f31f4d45a8cfb7e661bcb83d20126d9e254ac4d9f8a0f4",
+      "last": 1080,
+      "oldid": 1531735,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/கயமை"
+    },
+    {
+      "first": 1081,
+      "html_sha256": "71ee65da61ad442a92d92af809e4b2e219680b2efbfcc2ddbd054c8181bd0be7",
+      "last": 1090,
+      "oldid": 1531737,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/தகையணங்கு_உறுத்தல்"
+    },
+    {
+      "first": 1091,
+      "html_sha256": "6007fa1b4ce69ef85c6748b07893f112fca23872673cecded1ee300c8f031ebd",
+      "last": 1100,
+      "oldid": 1531738,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/குறிப்பு_அறிதல்."
+    },
+    {
+      "first": 1101,
+      "html_sha256": "54baf058cc9ed003dc6ec076b185c982fc090e6f6ded23aa370a79b4d6f31382",
+      "last": 1110,
+      "oldid": 1531739,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/புணர்ச்சி_மகிழ்தல்"
+    },
+    {
+      "first": 1111,
+      "html_sha256": "ffa5ebad58dda5a2a68de3ffe3706a53c7da61f6a93bc4bc36f5ebfbb5f452bb",
+      "last": 1120,
+      "oldid": 1531740,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/நலம்_புனைந்து_உரைத்தல்"
+    },
+    {
+      "first": 1121,
+      "html_sha256": "88c7c140aaa3b5caa140ee42d712e3a1956ebc15ae6c370deea75de5b1bb598c",
+      "last": 1130,
+      "oldid": 1531754,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/காதல்_சிறப்பு_உரைத்தல்"
+    },
+    {
+      "first": 1131,
+      "html_sha256": "9f9b761ec4721b299f1662f7314802bbf088f8646cde3313da1ce866cc205434",
+      "last": 1140,
+      "oldid": 1531755,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/நானுத்_துறவு_உரைத்தல்"
+    },
+    {
+      "first": 1141,
+      "html_sha256": "f49d15e1ffdc5e1ed64acdbfc416559225976c4f555aa5c809a3c579ef4f9cd9",
+      "last": 1150,
+      "oldid": 1531756,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/அலர்_அறிவுறுத்தல்"
+    },
+    {
+      "first": 1151,
+      "html_sha256": "96cb599204dc6c6e5f5609d910b037a652a8929b33ba80b41c5889a88cdb2d5c",
+      "last": 1160,
+      "oldid": 1531757,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/பிரிவு_ஆற்றாமை"
+    },
+    {
+      "first": 1161,
+      "html_sha256": "2081ce727e38f38b02d87fb6ba2c9fe1ad7397b4474b15ab551ce7fa98bf2dd1",
+      "last": 1170,
+      "oldid": 1531759,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/படர்_மெலிந்து_இரங்கல்"
+    },
+    {
+      "first": 1171,
+      "html_sha256": "ca46b5b50063218df2bcd2a8c6b8741a47933a0f56304f1d9d211d268fcb8014",
+      "last": 1180,
+      "oldid": 1531760,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/கண்_விதுப்பு_அழிதல்"
+    },
+    {
+      "first": 1181,
+      "html_sha256": "ae1da572dc33a55861e0abd6a88203c74d92b192981d59987014bc7e74417b30",
+      "last": 1190,
+      "oldid": 1531761,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/பசப்புறு_பருவரல்"
+    },
+    {
+      "first": 1191,
+      "html_sha256": "db393d2069bdd3a48187b67d8356e5105df9ba393e23225c4774b0deb878c700",
+      "last": 1200,
+      "oldid": 1531762,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/தனிப்படர்_மிகுதி"
+    },
+    {
+      "first": 1201,
+      "html_sha256": "2e994c3067f2cd4cc3206f90d6c52ef5378caa1e0727c8e2bcb2469dce1dea22",
+      "last": 1210,
+      "oldid": 1531763,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/நினைந்தவர்_புலம்பல்"
+    },
+    {
+      "first": 1211,
+      "html_sha256": "a3de8dde12f0a91fb7dc564851dfd8b07dca20ab190c6ef3a967eed649ce8c1d",
+      "last": 1220,
+      "oldid": 1531764,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/கனவு_நிலை_உரைத்தல்"
+    },
+    {
+      "first": 1221,
+      "html_sha256": "7a5620d0c7cab8a6d6195c28dd0185cef4f153773e1f3da809fe7e13cbe6a45e",
+      "last": 1230,
+      "oldid": 1531765,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/பொழுது_கண்டு_இரங்கல்"
+    },
+    {
+      "first": 1231,
+      "html_sha256": "b0ed7b55b1141206d34e9f3fc2790decfb500622b97b0d4ca7e685e9d5f971f5",
+      "last": 1240,
+      "oldid": 1531766,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/உறுப்பு_நலன்_அழிதல்"
+    },
+    {
+      "first": 1241,
+      "html_sha256": "6c216347fbc9880268e26bd0381cc0de208ca10a6c9e996e878bf5aa145a6260",
+      "last": 1250,
+      "oldid": 1531767,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/நெஞ்சொடு_கிளத்தல்"
+    },
+    {
+      "first": 1251,
+      "html_sha256": "85c95ac5431871ba02fc89f3082b47966deeaba0c615579402e6a36ae3d60f40",
+      "last": 1260,
+      "oldid": 1531768,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/நிறை_அழிதல்"
+    },
+    {
+      "first": 1261,
+      "html_sha256": "ab2ccb6f3d2023101cfe583ab378d63ddb562bbfc9d4d2f095ebc6967454fbc7",
+      "last": 1270,
+      "oldid": 1531769,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/அவர்_வயின்_விதும்பல்"
+    },
+    {
+      "first": 1271,
+      "html_sha256": "1f161faa3c8bc83f5f864bf59d274bc82ad0ca3a996f7f9eba7b214f0f9ca6b4",
+      "last": 1280,
+      "oldid": 1531770,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/குறிப்பு_அறிவுறுத்தல்"
+    },
+    {
+      "first": 1281,
+      "html_sha256": "d0dbe6f6caffc4e84ddc12e313770f1a43a89823973ec90e913cea4b7a09634b",
+      "last": 1290,
+      "oldid": 1531773,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/புணர்ச்சி_விதும்பல்"
+    },
+    {
+      "first": 1291,
+      "html_sha256": "e5f86351403f1e5ddb2987ad4cbe2e242fbc418d6ff5231ea77843810e184b84",
+      "last": 1300,
+      "oldid": 1531774,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/நெஞ்சொடு_புலத்தல்"
+    },
+    {
+      "first": 1301,
+      "html_sha256": "676ca6a5d736cc25f7ae3c4a06a34a8ccde13297a5d88bb2767690d6ac573dc8",
+      "last": 1310,
+      "oldid": 1531775,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/புலவி"
+    },
+    {
+      "first": 1311,
+      "html_sha256": "f9bd5ed5a649c28cbf67cf50185292fd05a84c2170058b05465fb8f2366c6a0a",
+      "last": 1320,
+      "oldid": 1531776,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/புலவி_நுணுக்கம்"
+    },
+    {
+      "first": 1321,
+      "html_sha256": "59647c199d54d114cfb1f00476180ebaf372be08e176336b9b332f59a0c746dd",
+      "last": 1330,
+      "oldid": 1892622,
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/ஊடல்_உவகை"
+    }
+  ],
+  "index_revision": 1892628,
+  "madurai_tamil_letter_variants": [
+    50,
+    51,
+    61,
+    74,
+    79,
+    82,
+    90,
+    91,
+    98,
+    126,
+    143,
+    151,
+    153,
+    154,
+    165,
+    183,
+    196,
+    204,
+    208,
+    214,
+    221,
+    241,
+    242,
+    250,
+    253,
+    254,
+    269,
+    276,
+    277,
+    287,
+    288,
+    290,
+    298,
+    318,
+    357,
+    360,
+    383,
+    421,
+    441,
+    450,
+    451,
+    479,
+    481,
+    491,
+    593,
+    594,
+    599,
+    611,
+    631,
+    641,
+    650,
+    651,
+    653,
+    661,
+    666,
+    673,
+    691,
+    711,
+    719,
+    721,
+    741,
+    751,
+    761,
+    771,
+    775,
+    781,
+    791,
+    795,
+    801,
+    811,
+    812,
+    821,
+    831,
+    841,
+    851,
+    855,
+    881,
+    891,
+    895,
+    901,
+    911,
+    921,
+    931,
+    941,
+    951,
+    961,
+    971,
+    991,
+    994,
+    1001,
+    1011,
+    1020,
+    1021,
+    1031,
+    1041,
+    1051,
+    1061,
+    1071,
+    1081,
+    1121,
+    1202,
+    1206,
+    1311,
+    1322,
+    1323,
+    1325,
+    1327,
+    1328,
+    1329
+  ]
+}

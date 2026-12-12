@@ -114,13 +114,15 @@ def stats(paths: Annotated[list[Path], typer.Argument()]) -> None:
     for d in _pack_dirs(paths):
         p = load_pack(d, with_passages=True)
         ps = list(p.passages.values())
+        tamil = p.manifest and any(s.role == "primary-text" and s.lang == "ta" for s in p.manifest.sources)
         kind = Counter((x.gloss or {}).get("kind") or "translation" for x in ps if x.en)
         emit({"pack": d.name, "nodes": len(p.nodes), "edges": len(p.edges), "passages": len(p.passages),
               "segments": len(p.segments), "kinds": dict(Counter(n.kind for *_, n in p.nodes)),
               "predicates": dict(Counter(e.p for *_, e in p.edges)),
               "spine_verses": sum(len(u.verse_set()) for s in p.spines.values() for u in s.units),
               # the reading layers each verse carries (verse-level English: a PD translator's, or a study rendering)
-              "layers": {"devanagari": sum(1 for x in ps if x.dev), "iast": sum(1 for x in ps if x.sa),
+              "layers": {("tamil" if tamil else "devanagari"): sum(1 for x in ps if x.dev),
+                         ("iso15919" if tamil else "iast"): sum(1 for x in ps if x.sa),
                          "english": sum(1 for x in ps if x.en), "english_translation": kind.get("translation", 0),
                          "english_study": kind.get("study", 0)}})
 
@@ -151,6 +153,7 @@ def new_text_cmd(
     corpus: Annotated[str | None, typer.Option(help="corpus id (default = pack id)")] = None,
     levels: Annotated[str, typer.Option(help="comma-separated spine levels (default: from the verse numbering)")] = "",
     tradition: str = "",
+    language: Annotated[str | None, typer.Option(help="source language (sa for Sanskrit; ta for numbered Tamil TSV)")] = None,
     licence: Annotated[str, typer.Option(help="the source's licence, as its publisher states it")] = "",
     redistribute: Annotated[bool, typer.Option(help="commit the passages (only if the licence allows)")] = False,
     author: Annotated[str | None, typer.Option(help="editor / transcriber of the source")] = None,
@@ -176,7 +179,7 @@ def new_text_cmd(
 
     emit(new_text(slug, title, id, corpus, [x.strip() for x in levels.split(",") if x.strip()] or None, tradition,
                   from_text, licence, redistribute, author, source_title, source_url, renumber_top, gloss,
-                  gloss_author, gloss_title, gloss_licence, gloss_url, refresh, retag))
+                  gloss_author, gloss_title, gloss_licence, gloss_url, refresh, retag, language))
 
 
 @app.command()

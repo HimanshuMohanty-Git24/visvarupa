@@ -1,0 +1,81 @@
+{
+  "contract": "visvarupa.pack/1",
+  "corpora": [
+    {
+      "edition": "Tirukkuṟaḷ (Tamil Wikisource, mūlam edition)",
+      "id": "tk",
+      "levels": [
+        "book",
+        "chapter",
+        "couplet"
+      ],
+      "passages": "corpus/tk",
+      "sources": [
+        "src:tirukkural-text"
+      ],
+      "structure": "corpus/tk.structure.json",
+      "title": "Tirukkuṟaḷ"
+    }
+  ],
+  "coverage": {
+    "layers": [
+      "L1 Tamil original and ISO 15919 for all numbered couplets",
+      "Contextual graph for chapters 3, 4, 30 and 33"
+    ],
+    "pending": "Contextual extraction in the remaining chapters."
+  },
+  "id": "kural",
+  "licence": {
+    "graph": "CC-BY-4.0",
+    "text": "CC-BY-SA-4.0"
+  },
+  "maintainers": [],
+  "ontology": "ontology.json",
+  "slug": "tirukkural",
+  "sources": [
+    {
+      "author": "Tiruvaḷḷuvar; Tamil Wikisource contributors; scan from Tamil Virtual Academy",
+      "id": "src:tirukkural-text",
+      "lang": "ta",
+      "licence": "Creative Commons Attribution-ShareAlike 4.0 International",
+      "notes": "ingested by visvarupa new-text from wikisource-numbered.tsv; Tamil with deterministic ISO 15919 transliteration; chapter revisions and rendered document digests are recorded in source-witnesses.json.",
+      "redistribute": true,
+      "retrieved": "2026-12-11",
+      "role": "primary-text",
+      "sha256": "5e6e7a3a94434e1a99b57bf532ca37a2e81f48fd00cdc624d01b0b3ecefe4b60",
+      "title": "Tirukkuṟaḷ (Tamil Wikisource, mūlam edition)",
+      "url": "https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்?oldid=1892628"
+    },
+    {
+      "author": "K. Kalyanasundaram; Project Madurai",
+      "id": "src:tirukkural-pm0001",
+      "lang": "ta",
+      "licence": "Free distribution of the file provided its header page is kept intact",
+      "notes": "Comparison edition only. Its character readings were compared after removing spacing and punctuation.",
+      "redistribute": false,
+      "retrieved": "2026-12-11",
+      "role": "reference",
+      "sha256": "9de270a32ade1caa86e9524bc25ee75558ae13b626b7cd8f1a4fdbe57e2ede32",
+      "title": "Project Madurai PM0001 Unicode edition",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0001.html"
+    }
+  ],
+  "thesis": "Follow the Tirukkuṟaḷ’s account of virtue through its teachings on restraint, truthful speech and refraining from harm.",
+  "title": {
+    "en": "Tirukkuṟaḷ",
+    "ta": "திருக்குறள்"
+  },
+  "tradition": "tamil",
+  "ui": {
+    "accent": "#86AD9B",
+    "accent_light": "#3C6856",
+    "featured": [
+      "kural:concept/aram",
+      "kural:concept/vaymai",
+      "kural:concept/kollamai"
+    ],
+    "order": 15,
+    "short": "Tirukkuṟaḷ"
+  },
+  "version": "0.1.0"
+}

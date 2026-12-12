@@ -30,7 +30,7 @@ export const TOOLS = [
     name: "get_verse",
     title: "Get a verse",
     description: "One verse by its address (corpus:path), e.g. bg:2.19, ys:1.2, mbh:6.24.47, vr:2.64.53, up:katha.1.2.19, rv:1.164.20, "
-      + "dm:1.1, ag:1.1, ks:ss.1.1. Returns the exact Sanskrit (Devanāgarī + IAST) where the source may be redistributed, the "
+      + "dm:1.1, ag:1.1, ks:ss.1.1, tk:1.30.1. Returns the original text with transliteration where redistribution is allowed, the "
       + "Indian public-domain English where one exists (Ganguli, Dutt, Vivekananda; verse- or section-aligned, as labelled), the "
       + "speaker and narrative frame, every entity linked to the verse, cross-text parallels, karma-chain hops standing on it, "
       + "and the canonical reader link. Unknown or out-of-range addresses return a clear error.",
@@ -175,7 +175,11 @@ function mdVerse(d) {
     out.push(`**Speaker:** ${d.speaker.speaker}${d.speaker.addressee ? ` → ${d.speaker.addressee}` : ""}`
       + `${d.speaker.narrated_within ? ` (within ${d.speaker.narrated_within}'s narration)` : ""}`);
   }
-  if (d.sanskrit) {
+  if (d.original?.language === "ta") {
+    if (d.original.text) out.push(`> ${d.original.text.replace(/\n/g, "\n> ")}`);
+    if (d.original.romanized) out.push(`> *${d.original.romanized.replace(/\n/g, "\n> ")}*`);
+    out.push(`<sub>Tamil: ${d.original.source} (${d.original.licence})</sub>`);
+  } else if (d.sanskrit) {
     if (d.sanskrit.devanagari) out.push(`> ${d.sanskrit.devanagari.replace(/\n/g, "\n> ")}`);
     if (d.sanskrit.iast) out.push(`> *${d.sanskrit.iast.replace(/\n/g, "*\n> *")}*`);
     if (d.sanskrit.source) out.push(`<sub>Sanskrit: ${d.sanskrit.source}${d.sanskrit.licence ? ` (${d.sanskrit.licence})` : ""}</sub>`);

@@ -47,7 +47,7 @@ from difflib import SequenceMatcher
 from pathlib import Path
 
 from .newpack import ID_RE, SLUG_RE, new_pack
-from .translit import dev_to_iast, iast_to_dev, iso_to_iast, sa_norm, slugify
+from .translit import dev_to_iast, iast_to_dev, iso_to_iast, sa_norm, slugify, tamil_to_iso
 from .util import read_json, read_jsonl, repo_root, write_json, write_jsonl
 
 _DEV_DIGITS = str.maketrans("०१२३४५६७८९", "0123456789")
@@ -656,7 +656,7 @@ def new_text(slug: str, title: str, pack_id: str | None = None, corpus: str | No
              source_title: str | None = None, source_url: str | None = None, renumber: bool = False,
              gloss: str | list[str] | None = None, gloss_author: str | None = None, gloss_title: str | None = None,
              gloss_licence: str = "", gloss_url: str | None = None, refresh: bool = False,
-             retag: bool = False) -> dict:
+             retag: bool = False, language: str | None = None) -> dict:
     if not SLUG_RE.match(slug):
         raise ValueError(f"slug must match {SLUG_RE.pattern}: {slug!r}")
     root = repo_root()
@@ -684,8 +684,14 @@ def new_text(slug: str, title: str, pack_id: str | None = None, corpus: str | No
         source_url, gloss_author = source_url or rec.get("source_url"), gloss_author or rec.get("gloss_author")
         gloss_title, gloss_url = gloss_title or rec.get("gloss_title"), gloss_url or rec.get("gloss_url")
         gloss_licence = gloss_licence or rec.get("gloss_licence", "")
+        language = language or rec.get("language")
         title = title if title and title != slug else rec.get("title", title)
     srcs = _as_list(from_text)
+    language = language or "sa"
+    if language not in {"sa", "ta"}:
+        raise ValueError(f"Unsupported source language: {language}")
+    if language == "ta" and (any(_kind(s) != "tsv" for s in srcs) or gloss):
+        raise ValueError("Tamil ingest requires numbered TSV and does not support aligned glosses")
     parsed = Parsed([])
     shas, wheres, blobs = [], [], []
     for s in srcs:
@@ -729,6 +735,9 @@ def new_text(slug: str, title: str, pack_id: str | None = None, corpus: str | No
             if len(v.path) == 1:
                 v.path = (1, *v.path)
     spine, loci = build_spine(corpus, levels, [(v.path, v.text) for v in parsed.verses], parsed.names)
+    native = dict(loci) if language == "ta" else {}
+    if native:
+        loci = [(loc, tamil_to_iso(text)) for loc, text in loci]
     write_json(pack / "corpus" / f"{corpus}.structure.json", spine)
     man = read_json(pack / "manifest.json")
     sid = f"src:{slugify(slug)}-text"
@@ -737,13 +746,17 @@ def new_text(slug: str, title: str, pack_id: str | None = None, corpus: str | No
     prev_src = {s["id"]: s for s in man.get("sources", [])}
     keep = [s for s in man.get("sources", []) if GEN_NOTE not in (s.get("notes") or "")]
     prim = {k: v for k, v in {
-        "id": sid, "role": "primary-text", "lang": "sa", "title": source_title or f"{title} (Sanskrit)",
+        "id": sid, "role": "primary-text", "lang": language,
+        "title": source_title or f"{title} ({'Tamil' if language == 'ta' else 'Sanskrit'})",
         "url": source_url or (wheres[0] if wheres[0].startswith("http") else None),
         "licence": licence or "unknown – confirm before redistributing (kept local until then)",
         "redistribute": bool(redistribute and licence), "sha256": sha, "author": author,
         "retrieved": dt.date.today().isoformat(),
         "notes": f"{GEN_NOTE} from {where_note}" + (" (sha256 of the pages concatenated in order)" if len(shas) > 1
-                                                     else "") + "; Devanāgarī/IAST by deterministic transliteration",
+                                                     else "") + (
+            "; Tamil with deterministic ISO 15919 transliteration" if language == "ta"
+            else "; Devanāgarī/IAST by deterministic transliteration"
+        ),
     }.items() if v is not None}
     same = prev_src.get(sid, {})
     if same.get("sha256") == sha and same.get("retrieved"):  # unchanged bytes: keep the date (byte-stable refresh)
@@ -803,7 +816,9 @@ def new_text(slug: str, title: str, pack_id: str | None = None, corpus: str | No
         by_book: dict[str, list] = defaultdict(list)
         sraw = {loc: v.speaker_raw for v, (loc, _) in zip(parsed.verses, loci)}
         for loc, t in loci:
-            rec = {"locus": loc, "sa": t, "dev": iast_to_dev(t), "quality": {"dev": "translit"}}
+            rec = {"locus": loc, "sa": t, "dev": native[loc], "quality": {"sa": "translit"}} if native else {
+                "locus": loc, "sa": t, "dev": iast_to_dev(t), "quality": {"dev": "translit"},
+            }
             if who_at.get(loc):
                 rec["speaker"] = who_at[loc]
             if sraw.get(loc):
@@ -828,7 +843,7 @@ def new_text(slug: str, title: str, pack_id: str | None = None, corpus: str | No
     write_jsonl(root / "data/raw" / slug / "verses.parsed.jsonl",
                 [{"locus": loc, "sa": t, **({"speaker": who_at[loc]} if who_at.get(loc) else {})} for loc, t in loci])
     # ---- hub tagging -------------------------------------------------------------------------------------------
-    nodes, m_edges, reg = tag_hubs(pid, loci, lex)
+    nodes, m_edges, reg = tag_hubs(pid, loci, lex) if language == "sa" else ([], [], [])
     lexicon_hubs = sorted(frozen or {n["props"]["hub"] for n in nodes + spk_nodes if n["props"].get("hub")})
     # entities and SPOKE edges another layer already owns (agents' extracted-*, curated-*): a re-ingest tags into
     # them instead of defining them twice
@@ -902,7 +917,7 @@ def new_text(slug: str, title: str, pack_id: str | None = None, corpus: str | No
         "title": title, "from_text": rel(srcs), "levels": levels, "renumber": renumber or None, "licence": licence,
         "redistribute": redistribute, "author": author, "source_title": source_title, "source_url": source_url,
         "gloss": rel(gsrcs) or None, "gloss_author": gloss_author, "gloss_title": gloss_title,
-        "gloss_licence": gloss_licence or None, "gloss_url": gloss_url,
+        "gloss_licence": gloss_licence or None, "gloss_url": gloss_url, "language": language if language != "sa" else None,
         "lexicon_hubs": lexicon_hubs}.items() if v not in (None, "", [])})
     st = dict(parsed.stats)
     out.update({"verses": len(loci), "units": len(spine["units"]), "hub_nodes": len(nodes), "mentions": len(m_edges),

@@ -384,7 +384,7 @@ function ReaderBody({ pack, books, table, manifest, index, read, locus }: {
 
         <div className="ex-text">
           {hasLayers ? (
-            <LayerToggle avail={avail} shown={shown} onToggle={(k) => setChosen(toggled(chosen, avail, k))}
+            <LayerToggle tamil={pack.tradition === "tamil"} avail={avail} shown={shown} onToggle={(k) => setChosen(toggled(chosen, avail, k))}
               links={linksOn} onLinks={() => setLinksOn(!linksOn)} hasLinks={full && verses.some(([, v]) => !!v.links?.length)} />
           ) : null}
           {target ? (
@@ -416,7 +416,7 @@ function ReaderBody({ pack, books, table, manifest, index, read, locus }: {
                     <div className="ex-verse-body">
                       {showSpeaker ? <div className="ex-verse-speaker">{v.speaker!.includes("/") ? table.label(v.speaker!) : v.speaker} said</div> : null}
                       {typeof v.props?.name === "string" ? <div className="ex-verse-speaker">{v.props.name as string}</div> : null}
-                      <SacredText p={v} shown={shown} by={v.en ? englishBy(v.gloss, manifest.sources) : null}
+                      <SacredText tamil={pack.tradition === "tamil"} p={v} shown={shown} by={v.en ? englishBy(v.gloss, manifest.sources) : null}
                         anuk={v.en ? null : anukramani(v.links, table)} span={spanIn(l, v, verseSet)} />
                       {typeof v.props?.takeaway === "string" ? (
                         <p className="ex-takeaway">{v.props.takeaway as string}
@@ -681,7 +681,7 @@ function VerseFocus({ cardRef, pack, table, manifest, corpus, unit, target, leve
 
       {hasText || anuk ? (
         <div className={`ex-vfocus-text${hasText ? "" : " bare"}`}>
-          {passage ? <SacredText p={passage} shown={shown} by={by} anuk={anuk} span={spanFocus(passage)} /> : null}
+          {passage ? <SacredText tamil={pack.tradition === "tamil"} p={passage} shown={shown} by={by} anuk={anuk} span={spanFocus(passage)} /> : null}
         </div>
       ) : null}
 
@@ -736,7 +736,7 @@ function VerseFocus({ cardRef, pack, table, manifest, corpus, unit, target, leve
               <a key={k} className={`ex-vfocus-chain${l.status === "review" || l.causal === "implied" ? " review" : ""}`}
                 href={href({ view: "explore", slug, tab: "chains", chain: c.id })} title={`Open ${c.id} in the Karma Chains tab`}>
                 <span className="ex-vfocus-chain-t">{lab(l.from)} <i>{humanPred(l.p)}</i> {lab(l.to)}</span>
-                {l.quote ? <span className="iast ex-vfocus-quote" lang="sa-Latn">“{l.quote}”</span> : null}
+                {l.quote ? <span className="iast ex-vfocus-quote" lang={pack.tradition === "tamil" ? "ta-Latn" : "sa-Latn"}>“{l.quote}”</span> : null}
                 <span className="small muted">{l.causal === "explicit" ? "stated in the text" : l.causal === "implied" ? "implied" : "not marked"}
                   {l.status === "review" ? " · under review" : ""} · {c.title}
                   {cs.length > 1 ? ` · and ${cs.length - 1} more ${cs.length === 2 ? "chain" : "chains"}` : ""} →</span>
@@ -917,7 +917,8 @@ function toggled(chosen: Layers, avail: Layers, k: LayerKey): Layers {
   return { dev: avail.dev ? n.dev : chosen.dev, sa: avail.sa ? n.sa : chosen.sa, en: avail.en ? n.en : chosen.en };
 }
 
-function LayerToggle({ avail, shown, onToggle, links, onLinks, hasLinks }: {
+function LayerToggle({ tamil, avail, shown, onToggle, links, onLinks, hasLinks }: {
+  tamil: boolean;
   avail: Layers; shown: Layers; onToggle: (k: LayerKey) => void; links: boolean; onLinks: () => void; hasLinks: boolean;
 }) {
   const on = LAYERS.filter((k) => avail[k] && shown[k]);
@@ -925,7 +926,11 @@ function LayerToggle({ avail, shown, onToggle, links, onLinks, hasLinks }: {
     <div className="ex-layers">
       <span className="eyebrow">Show</span>
       <div className="ex-layers-seg" role="group" aria-label="What to show for each verse">
-        {LAYER_LABEL.map(([k, label, what]) => {
+        {LAYER_LABEL.map(([k, defaultLabel, defaultHint]) => {
+          const label = tamil && k === "dev" ? "Tamil" : defaultLabel;
+          const what = tamil && k !== "en"
+            ? (k === "dev" ? "Original Tamil script" : "Tamil in Roman letters (ISO 15919)")
+            : defaultHint;
           const pressed = avail[k] && shown[k];
           const last = pressed && on.length === 1;
           return (
@@ -962,7 +967,7 @@ function spanFocus(v: Passage): SpanShow | null {
   return sp ? { mode: "focus", label: sp.label, last: sp.last } : null;
 }
 
-function SacredText({ p, shown, by, anuk, span }: { p: Passage; shown: Layers; by: EnglishBy | null; anuk: AnukPart[] | null; span?: SpanShow | null }) {
+function SacredText({ tamil, p, shown, by, anuk, span }: { tamil: boolean; p: Passage; shown: Layers; by: EnglishBy | null; anuk: AnukPart[] | null; span?: SpanShow | null }) {
   // a verse that carries none of the chosen layers shows what it has: a row is never left empty
   const s = (shown.dev && p.dev) || (shown.sa && p.sa) || (shown.en && p.en) ? shown : ALL_LAYERS;
   const dev = s.dev ? p.dev : undefined;
@@ -972,8 +977,8 @@ function SacredText({ p, shown, by, anuk, span }: { p: Passage; shown: Layers; b
   const later = !!en && span?.mode === "later";
   return (
     <div className="ex-sacred">
-      {dev ? <p className="deva ex-dev" lang="sa">{verseLines(dev)}</p> : null}
-      {sa ? <p className="iast ex-iast" lang="sa-Latn">{verseLines(sa)}</p> : null}
+      {dev ? <p className="deva ex-dev" lang={tamil ? "ta" : "sa"}>{verseLines(dev)}</p> : null}
+      {sa ? <p className="iast ex-iast" lang={tamil ? "ta-Latn" : "sa-Latn"}>{verseLines(sa)}</p> : null}
       {anuk && !p.en ? <AnukLine parts={anuk} /> : null}
       {later ? (
         <div className="ex-en-block ex-en-span">
