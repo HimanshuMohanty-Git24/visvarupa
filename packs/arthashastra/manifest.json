@@ -1,0 +1,68 @@
+{
+  "contract": "visvarupa.pack/1",
+  "corpora": [
+    {
+      "edition": "Kauṭalīya Arthaśāstra (SARIT TEI, Kangle edition)",
+      "id": "ka",
+      "levels": [
+        "adhikarana",
+        "adhyaya",
+        "passage"
+      ],
+      "passages": "corpus/ka",
+      "sources": [
+        "src:arthashastra-text"
+      ],
+      "structure": "corpus/ka.structure.json",
+      "title": "Kauṭilya's Arthaśāstra"
+    }
+  ],
+  "coverage": {
+    "layers": [
+      "L1 Sanskrit spine and reading text for 15 books and 150 chapters",
+      "L2 corpus-wide lexical links with selected contextual corrections",
+      "L3 gated contextual extraction for 1.2 (12 sūtras)"
+    ],
+    "pending": "Contextual extraction for the other 149 chapters and the source anomalies in TODO_REPAIR.json."
+  },
+  "id": "artha",
+  "licence": {
+    "graph": "CC-BY-4.0",
+    "text": "CC-BY-SA-3.0"
+  },
+  "maintainers": [],
+  "ontology": "ontology.json",
+  "slug": "arthashastra",
+  "sources": [
+    {
+      "author": "SARIT; Muneo Tokunaga and collaborators; edition by R. P. Kangle",
+      "id": "src:arthashastra-text",
+      "lang": "sa",
+      "licence": "Creative Commons Attribution-ShareAlike 3.0 Unported License",
+      "notes": "R. P. Kangle, University of Bombay, Sanskrit text, second edition (1969). Digital text by Muneo Tokunaga and collaborators, TEI by SARIT. The pinned source declares CC BY-SA 3.0. SHA-256 is for the normalized importer TSV; see README for the original XML digest.",
+      "redistribute": true,
+      "retrieved": "2026-12-11",
+      "role": "primary-text",
+      "sha256": "33e2426d733542822450464d5c7f14a396ed9da4d175fb13c0c4070fddd0edf2",
+      "title": "Kauṭalīya Arthaśāstra (SARIT TEI, Kangle edition)",
+      "url": "https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/kautalyarthasastra.xml"
+    }
+  ],
+  "thesis": "Follow how Kauṭilya connects the disciplines of learning to government, economic life and the conduct of rulers.",
+  "title": {
+    "en": "Kauṭilya's Arthaśāstra",
+    "sa": "कौटिलीय अर्थशास्त्र"
+  },
+  "tradition": "shastra",
+  "ui": {
+    "accent": "#C9A562",
+    "accent_light": "#805B20",
+    "featured": [
+      "artha:concept/dharma",
+      "artha:concept/dandaniti"
+    ],
+    "order": 14,
+    "short": "Arthaśāstra"
+  },
+  "version": "0.1.0"
+}
