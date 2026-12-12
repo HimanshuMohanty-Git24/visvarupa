@@ -1,0 +1,64 @@
+{
+  "contract": "visvarupa.pack/1",
+  "corpora": [
+    {
+      "edition": "Śrīmadbhāgavatapurāṇam (Sanskrit Wikisource)",
+      "id": "bhag",
+      "levels": [
+        "skandha",
+        "adhyaya",
+        "shloka"
+      ],
+      "passages": "corpus/bhag",
+      "sources": [
+        "src:bhagavata-text"
+      ],
+      "structure": "corpus/bhag.structure.json",
+      "title": "Bhāgavata Purāṇa"
+    }
+  ],
+  "coverage": {
+    "layers": [
+      "L1 spine",
+      "L2 hub-linked figures and ideas (new-text lexicon)",
+      "L2 speaker turns (deterministic)"
+    ],
+    "pending": "Source collation and contextual review beyond the opening two chapters"
+  },
+  "id": "bhag",
+  "licence": {
+    "graph": "CC-BY-4.0",
+    "text": "CC BY-SA 4.0 (Sanskrit Wikisource transcription and adaptations)"
+  },
+  "maintainers": [],
+  "ontology": "ontology.json",
+  "slug": "bhagavata",
+  "sources": [
+    {
+      "author": "Sanskrit Wikisource contributors",
+      "id": "src:bhagavata-text",
+      "lang": "sa",
+      "licence": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+      "notes": "ingested by visvarupa new-text from wikisource-numbered.txt; Devanāgarī/IAST by deterministic transliteration",
+      "redistribute": true,
+      "retrieved": "2026-12-11",
+      "role": "primary-text",
+      "sha256": "46379dfe8cbd4004b0ff2d582eddf979c7a9787ae6949d2f094a303e89698ddd",
+      "title": "Śrīmadbhāgavatapurāṇam (Sanskrit Wikisource)",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=372616"
+    }
+  ],
+  "thesis": "Follow bhakti through the Bhāgavata's dialogue and narratives, and trace its people and teachings back to their Sanskrit passages.",
+  "title": {
+    "en": "Bhāgavata Purāṇa",
+    "sa": "श्रीमद्भागवतपुराणम्"
+  },
+  "tradition": "purana",
+  "ui": {
+    "accent": "#70c4b3",
+    "accent_light": "#2b7466",
+    "order": 13,
+    "short": "Bhāgavata"
+  },
+  "version": "0.1.0"
+}

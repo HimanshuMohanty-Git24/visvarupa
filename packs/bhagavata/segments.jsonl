@@ -1,0 +1,623 @@
+{"corpus":"bhag","from":"bhag:1.1.6","id":"seg:bhag:1.1.6","speaker":"bhag:group/naimisha-sages","speaker_raw":"ṛṣaya ūcuḥ","to":"bhag:1.1.23"}
+{"corpus":"bhag","from":"bhag:1.10.1","id":"seg:bhag:1.10.1","speaker_raw":"śaunaka uvāca","to":"bhag:1.10.1"}
+{"corpus":"bhag","from":"bhag:1.10.2","id":"seg:bhag:1.10.2","speaker_raw":"sūta uvāca","to":"bhag:1.10.36"}
+{"corpus":"bhag","from":"bhag:1.11.1","id":"seg:bhag:1.11.1","speaker_raw":"sūta uvāca","to":"bhag:1.11.9"}
+{"corpus":"bhag","from":"bhag:1.12.1","id":"seg:bhag:1.12.1","speaker_raw":"śaunaka uvāca","to":"bhag:1.12.3"}
+{"corpus":"bhag","from":"bhag:1.12.18","id":"seg:bhag:1.12.18","speaker":"bhag:person/yudhishthira","speaker_raw":"yudhiṣṭhira uvāca","to":"bhag:1.12.18"}
+{"corpus":"bhag","from":"bhag:1.12.19","id":"seg:bhag:1.12.19","speaker_raw":"brāhmaṇā ūcuḥ","to":"bhag:1.12.36"}
+{"corpus":"bhag","from":"bhag:1.12.4","id":"seg:bhag:1.12.4","speaker_raw":"sūta uvāca","to":"bhag:1.12.17"}
+{"corpus":"bhag","from":"bhag:1.13.1","id":"seg:bhag:1.13.1","speaker_raw":"sūta uvāca","to":"bhag:1.13.7"}
+{"corpus":"bhag","from":"bhag:1.13.37","id":"seg:bhag:1.13.37","speaker":"bhag:person/sanjaya","speaker_raw":"sañjaya uvāca","to":"bhag:1.13.38"}
+{"corpus":"bhag","from":"bhag:1.13.39","id":"seg:bhag:1.13.39","speaker":"bhag:person/yudhishthira","speaker_raw":"yudhiṣṭhira uvāca","to":"bhag:1.13.40"}
+{"corpus":"bhag","from":"bhag:1.13.8","id":"seg:bhag:1.13.8","speaker":"bhag:person/yudhishthira","speaker_raw":"yudhiṣṭhira uvāca","to":"bhag:1.13.21"}
+{"corpus":"bhag","from":"bhag:1.14.1","id":"seg:bhag:1.14.1","speaker_raw":"sūta uvāca","to":"bhag:1.14.5"}
+{"corpus":"bhag","from":"bhag:1.14.6","id":"seg:bhag:1.14.6","speaker":"bhag:person/yudhishthira","speaker_raw":"yudhiṣṭhira uvāca","to":"bhag:1.14.44"}
+{"corpus":"bhag","from":"bhag:1.15.1","id":"seg:bhag:1.15.1","speaker_raw":"sūta uvāca","to":"bhag:1.15.4"}
+{"corpus":"bhag","from":"bhag:1.15.28","id":"seg:bhag:1.15.28","speaker_raw":"sūta uvāca","to":"bhag:1.15.51"}
+{"corpus":"bhag","from":"bhag:1.15.5","id":"seg:bhag:1.15.5","speaker":"bhag:person/arjuna","speaker_raw":"arjuna uvāca","to":"bhag:1.15.27"}
+{"corpus":"bhag","from":"bhag:1.16.1","id":"seg:bhag:1.16.1","speaker_raw":"sūta uvāca","to":"bhag:1.16.4"}
+{"corpus":"bhag","from":"bhag:1.16.10","id":"seg:bhag:1.16.10","speaker_raw":"sūta uvāca","to":"bhag:1.16.20"}
+{"corpus":"bhag","from":"bhag:1.16.21","id":"seg:bhag:1.16.21","speaker_raw":"dharma uvāca","to":"bhag:1.16.26"}
+{"corpus":"bhag","from":"bhag:1.16.27","id":"seg:bhag:1.16.27","speaker_raw":"dharaṇyuvāca","to":"bhag:1.16.38"}
+{"corpus":"bhag","from":"bhag:1.16.5","id":"seg:bhag:1.16.5","speaker_raw":"śaunaka uvāca","to":"bhag:1.16.9"}
+{"corpus":"bhag","from":"bhag:1.17.1","id":"seg:bhag:1.17.1","speaker_raw":"sūta uvāca","to":"bhag:1.17.16"}
+{"corpus":"bhag","from":"bhag:1.17.17","id":"seg:bhag:1.17.17","speaker_raw":"dharma uvāca","to":"bhag:1.17.20"}
+{"corpus":"bhag","from":"bhag:1.17.21","id":"seg:bhag:1.17.21","speaker_raw":"sūta uvāca","to":"bhag:1.17.21"}
+{"corpus":"bhag","from":"bhag:1.17.22","id":"seg:bhag:1.17.22","speaker_raw":"rājovāca","to":"bhag:1.17.34"}
+{"corpus":"bhag","from":"bhag:1.17.35","id":"seg:bhag:1.17.35","speaker_raw":"sūta uvāca","to":"bhag:1.17.35"}
+{"corpus":"bhag","from":"bhag:1.17.36","id":"seg:bhag:1.17.36","speaker_raw":"kaliruvāca","to":"bhag:1.17.37"}
+{"corpus":"bhag","from":"bhag:1.17.38","id":"seg:bhag:1.17.38","speaker_raw":"sūta uvāca","to":"bhag:1.17.45"}
+{"corpus":"bhag","from":"bhag:1.18.1","id":"seg:bhag:1.18.1","speaker_raw":"sūta uvāca","to":"bhag:1.18.10"}
+{"corpus":"bhag","from":"bhag:1.18.11","id":"seg:bhag:1.18.11","speaker_raw":"ṛṣaya ūcuḥ","to":"bhag:1.18.17"}
+{"corpus":"bhag","from":"bhag:1.18.18","id":"seg:bhag:1.18.18","speaker_raw":"sūta uvāca","to":"bhag:1.18.50"}
+{"corpus":"bhag","from":"bhag:1.19.1","id":"seg:bhag:1.19.1","speaker_raw":"sūta uvāca","to":"bhag:1.19.12"}
+{"corpus":"bhag","from":"bhag:1.19.13","id":"seg:bhag:1.19.13","speaker_raw":"rājovāca","to":"bhag:1.19.31"}
+{"corpus":"bhag","from":"bhag:1.19.32","id":"seg:bhag:1.19.32","speaker_raw":"parīkṣiduvāca","to":"bhag:1.19.39"}
+{"corpus":"bhag","from":"bhag:1.19.40","id":"seg:bhag:1.19.40","speaker_raw":"sūta uvāca","to":"bhag:1.19.40"}
+{"corpus":"bhag","from":"bhag:1.2.1","id":"seg:bhag:1.2.1","speaker":"bhag:person/vyasa","speaker_raw":"vyāsa uvāca","to":"bhag:1.2.1"}
+{"corpus":"bhag","from":"bhag:1.2.2","id":"seg:bhag:1.2.2","speaker":"bhag:person/raumaharshani","speaker_raw":"sūta uvāca","to":"bhag:1.2.34"}
+{"corpus":"bhag","from":"bhag:1.3.1","id":"seg:bhag:1.3.1","speaker_raw":"sūta uvāca","to":"bhag:1.3.45"}
+{"corpus":"bhag","from":"bhag:1.4.1","id":"seg:bhag:1.4.1","speaker":"bhag:person/vyasa","speaker_raw":"vyāsa uvāca","to":"bhag:1.4.1"}
+{"corpus":"bhag","from":"bhag:1.4.14","id":"seg:bhag:1.4.14","speaker_raw":"sūta uvāca","to":"bhag:1.4.33"}
+{"corpus":"bhag","from":"bhag:1.4.2","id":"seg:bhag:1.4.2","speaker_raw":"śaunaka uvāca","to":"bhag:1.4.13"}
+{"corpus":"bhag","from":"bhag:1.5.1","id":"seg:bhag:1.5.1","speaker_raw":"sūta uvāca","to":"bhag:1.5.1"}
+{"corpus":"bhag","from":"bhag:1.5.2","id":"seg:bhag:1.5.2","speaker":"bhag:person/narada","speaker_raw":"nārada uvāca","to":"bhag:1.5.4"}
+{"corpus":"bhag","from":"bhag:1.5.5","id":"seg:bhag:1.5.5","speaker":"bhag:person/vyasa","speaker_raw":"vyāsa uvāca","to":"bhag:1.5.7"}
+{"corpus":"bhag","from":"bhag:1.5.8","id":"seg:bhag:1.5.8","speaker":"bhag:person/narada","speaker_raw":"śrīnārada uvāca","to":"bhag:1.5.40"}
+{"corpus":"bhag","from":"bhag:1.6.1","id":"seg:bhag:1.6.1","speaker_raw":"sūta uvāca","to":"bhag:1.6.1"}
+{"corpus":"bhag","from":"bhag:1.6.2","id":"seg:bhag:1.6.2","speaker":"bhag:person/vyasa","speaker_raw":"vyāsa uvāca","to":"bhag:1.6.4"}
+{"corpus":"bhag","from":"bhag:1.6.38","id":"seg:bhag:1.6.38","speaker_raw":"sūta uvāca","to":"bhag:1.6.39"}
+{"corpus":"bhag","from":"bhag:1.6.5","id":"seg:bhag:1.6.5","speaker":"bhag:person/narada","speaker_raw":"nārada uvāca","to":"bhag:1.6.37"}
+{"corpus":"bhag","from":"bhag:1.7.10","id":"seg:bhag:1.7.10","speaker_raw":"sūta uvāca","to":"bhag:1.7.21"}
+{"corpus":"bhag","from":"bhag:1.7.2","id":"seg:bhag:1.7.2","speaker_raw":"sūta uvāca","to":"bhag:1.7.8"}
+{"corpus":"bhag","from":"bhag:1.7.22","id":"seg:bhag:1.7.22","speaker":"bhag:person/arjuna","speaker_raw":"arjuna uvāca","to":"bhag:1.7.26"}
+{"corpus":"bhag","from":"bhag:1.7.27","id":"seg:bhag:1.7.27","speaker_raw":"śrībhagavānuvāca","to":"bhag:1.7.28"}
+{"corpus":"bhag","from":"bhag:1.7.29","id":"seg:bhag:1.7.29","speaker_raw":"sūta uvāca","to":"bhag:1.7.52"}
+{"corpus":"bhag","from":"bhag:1.7.53","id":"seg:bhag:1.7.53","speaker_raw":"śrībhagavānuvāca","to":"bhag:1.7.54"}
+{"corpus":"bhag","from":"bhag:1.7.55","id":"seg:bhag:1.7.55","speaker_raw":"sūta uvāca","to":"bhag:1.7.58"}
+{"corpus":"bhag","from":"bhag:1.7.9","id":"seg:bhag:1.7.9","speaker_raw":"śaunaka uvāca","to":"bhag:1.7.9"}
+{"corpus":"bhag","from":"bhag:1.8.1","id":"seg:bhag:1.8.1","speaker_raw":"sūta uvāca","to":"bhag:1.8.8"}
+{"corpus":"bhag","from":"bhag:1.8.11","id":"seg:bhag:1.8.11","speaker_raw":"sūta uvāca","to":"bhag:1.8.17"}
+{"corpus":"bhag","from":"bhag:1.8.18","id":"seg:bhag:1.8.18","speaker_raw":"kuntyuvāca","to":"bhag:1.8.43"}
+{"corpus":"bhag","from":"bhag:1.8.44","id":"seg:bhag:1.8.44","speaker_raw":"sūta uvāca","to":"bhag:1.8.52"}
+{"corpus":"bhag","from":"bhag:1.8.9","id":"seg:bhag:1.8.9","speaker_raw":"uttarovāca","to":"bhag:1.8.10"}
+{"corpus":"bhag","from":"bhag:1.9.1","id":"seg:bhag:1.9.1","speaker_raw":"sūta uvāca","to":"bhag:1.9.31"}
+{"corpus":"bhag","from":"bhag:1.9.32","id":"seg:bhag:1.9.32","speaker":"bhag:person/bhishma","speaker_raw":"śrībhīṣma uvāca","to":"bhag:1.9.42"}
+{"corpus":"bhag","from":"bhag:1.9.43","id":"seg:bhag:1.9.43","speaker_raw":"sūta uvāca","to":"bhag:1.9.49"}
+{"corpus":"bhag","from":"bhag:10.1.1","id":"seg:bhag:10.1.1","speaker_raw":"śrīrājovāca","to":"bhag:10.1.13"}
+{"corpus":"bhag","from":"bhag:10.1.14","id":"seg:bhag:10.1.14","speaker_raw":"sūta uvāca","to":"bhag:10.1.14"}
+{"corpus":"bhag","from":"bhag:10.1.15","id":"seg:bhag:10.1.15","speaker_raw":"śrīśuka uvāca","to":"bhag:10.1.36"}
+{"corpus":"bhag","from":"bhag:10.1.37","id":"seg:bhag:10.1.37","speaker_raw":"śrīvasudeva uvāca","to":"bhag:10.1.45"}
+{"corpus":"bhag","from":"bhag:10.1.46","id":"seg:bhag:10.1.46","speaker_raw":"śrīśuka uvāca","to":"bhag:10.1.53"}
+{"corpus":"bhag","from":"bhag:10.1.54","id":"seg:bhag:10.1.54","speaker_raw":"śrīvasudeva uvāca","to":"bhag:10.1.54"}
+{"corpus":"bhag","from":"bhag:10.1.55","id":"seg:bhag:10.1.55","speaker_raw":"śrīśuka uvāca","to":"bhag:10.1.69"}
+{"corpus":"bhag","from":"bhag:10.10.1","id":"seg:bhag:10.10.1","speaker_raw":"śrīrājovāca","to":"bhag:10.10.1"}
+{"corpus":"bhag","from":"bhag:10.10.2","id":"seg:bhag:10.10.2","speaker_raw":"śrīśuka uvāca","to":"bhag:10.10.7"}
+{"corpus":"bhag","from":"bhag:10.10.23","id":"seg:bhag:10.10.23","speaker_raw":"śrīśuka uvāca","to":"bhag:10.10.39"}
+{"corpus":"bhag","from":"bhag:10.10.40","id":"seg:bhag:10.10.40","speaker_raw":"śrībhagavānuvāca","to":"bhag:10.10.42"}
+{"corpus":"bhag","from":"bhag:10.10.43","id":"seg:bhag:10.10.43","speaker_raw":"śrīśuka uvāca","to":"bhag:10.10.43"}
+{"corpus":"bhag","from":"bhag:10.10.8","id":"seg:bhag:10.10.8","speaker":"bhag:person/narada","speaker_raw":"śrīnārada uvāca","to":"bhag:10.10.22"}
+{"corpus":"bhag","from":"bhag:10.11.1","id":"seg:bhag:10.11.1","speaker_raw":"śrīśuka uvāca","to":"bhag:10.11.59"}
+{"corpus":"bhag","from":"bhag:10.12.1","id":"seg:bhag:10.12.1","speaker_raw":"śrīśuka uvāca","to":"bhag:10.12.39"}
+{"corpus":"bhag","from":"bhag:10.12.40","id":"seg:bhag:10.12.40","speaker_raw":"śrīsūta uvāca","to":"bhag:10.12.40"}
+{"corpus":"bhag","from":"bhag:10.12.41","id":"seg:bhag:10.12.41","speaker_raw":"śrīrājovāca","to":"bhag:10.12.43"}
+{"corpus":"bhag","from":"bhag:10.12.44","id":"seg:bhag:10.12.44","speaker_raw":"śrīsūta uvāca","to":"bhag:10.12.44"}
+{"corpus":"bhag","from":"bhag:10.13.1","id":"seg:bhag:10.13.1","speaker_raw":"śrīśuka uvāca","to":"bhag:10.13.64"}
+{"corpus":"bhag","from":"bhag:10.14.1","id":"seg:bhag:10.14.1","speaker_raw":"śrībrahmovāca","to":"bhag:10.14.40"}
+{"corpus":"bhag","from":"bhag:10.14.41","id":"seg:bhag:10.14.41","speaker_raw":"śrīśuka uvāca","to":"bhag:10.14.48"}
+{"corpus":"bhag","from":"bhag:10.14.49","id":"seg:bhag:10.14.49","speaker_raw":"śrīrājovāca","to":"bhag:10.14.49"}
+{"corpus":"bhag","from":"bhag:10.14.50","id":"seg:bhag:10.14.50","speaker_raw":"śrīśuka uvāca","to":"bhag:10.14.61"}
+{"corpus":"bhag","from":"bhag:10.15.1","id":"seg:bhag:10.15.1","speaker_raw":"śrīśuka uvāca","to":"bhag:10.15.4"}
+{"corpus":"bhag","from":"bhag:10.15.5","id":"seg:bhag:10.15.5","speaker_raw":"śrībhagavānuvāca","to":"bhag:10.15.8"}
+{"corpus":"bhag","from":"bhag:10.15.9","id":"seg:bhag:10.15.9","speaker_raw":"śrīśuka uvāca","to":"bhag:10.15.52"}
+{"corpus":"bhag","from":"bhag:10.16.1","id":"seg:bhag:10.16.1","speaker_raw":"śrīśuka uvāca","to":"bhag:10.16.1"}
+{"corpus":"bhag","from":"bhag:10.16.2","id":"seg:bhag:10.16.2","speaker_raw":"śrīrājovāca","to":"bhag:10.16.3"}
+{"corpus":"bhag","from":"bhag:10.16.4","id":"seg:bhag:10.16.4","speaker_raw":"śrīśuka uvāca","to":"bhag:10.16.55"}
+{"corpus":"bhag","from":"bhag:10.16.56","id":"seg:bhag:10.16.56","speaker_raw":"kāliya uvāca","to":"bhag:10.16.59"}
+{"corpus":"bhag","from":"bhag:10.16.60","id":"seg:bhag:10.16.60","speaker_raw":"śrīśuka uvāca","to":"bhag:10.16.63"}
+{"corpus":"bhag","from":"bhag:10.16.64","id":"seg:bhag:10.16.64","speaker_raw":"śrīṛṣiruvāca","to":"bhag:10.16.67"}
+{"corpus":"bhag","from":"bhag:10.17.1","id":"seg:bhag:10.17.1","speaker_raw":"śrīrājovāca","to":"bhag:10.17.1"}
+{"corpus":"bhag","from":"bhag:10.17.2","id":"seg:bhag:10.17.2","speaker_raw":"śrīśuka uvāca","to":"bhag:10.17.25"}
+{"corpus":"bhag","from":"bhag:10.18.1","id":"seg:bhag:10.18.1","speaker_raw":"śrīśuka uvāca","to":"bhag:10.18.32"}
+{"corpus":"bhag","from":"bhag:10.19.1","id":"seg:bhag:10.19.1","speaker_raw":"śrīśuka uvāca","to":"bhag:10.19.16"}
+{"corpus":"bhag","from":"bhag:10.2.1","id":"seg:bhag:10.2.1","speaker_raw":"śrīśuka uvāca","to":"bhag:10.2.42"}
+{"corpus":"bhag","from":"bhag:10.20.1","id":"seg:bhag:10.20.1","speaker_raw":"śrīśuka uvāca","to":"bhag:10.20.49"}
+{"corpus":"bhag","from":"bhag:10.21.1","id":"seg:bhag:10.21.1","speaker_raw":"śrīśuka uvāca","to":"bhag:10.21.6"}
+{"corpus":"bhag","from":"bhag:10.21.7","id":"seg:bhag:10.21.7","speaker_raw":"śrīgopya ūcuḥ","to":"bhag:10.22.15"}
+{"corpus":"bhag","from":"bhag:10.22.17","id":"seg:bhag:10.22.17","speaker_raw":"śrībhagavānuvāca","to":"bhag:10.22.27"}
+{"corpus":"bhag","from":"bhag:10.22.28","id":"seg:bhag:10.22.28","speaker_raw":"śrīśuka uvāca","to":"bhag:10.29.30"}
+{"corpus":"bhag","from":"bhag:10.29.31","id":"seg:bhag:10.29.31","speaker_raw":"śrīgopya ūcuḥ","to":"bhag:10.29.48"}
+{"corpus":"bhag","from":"bhag:10.3.1","id":"seg:bhag:10.3.1","speaker_raw":"śrīśuka uvāca","to":"bhag:10.3.12"}
+{"corpus":"bhag","from":"bhag:10.3.13","id":"seg:bhag:10.3.13","speaker_raw":"śrīvasudeva uvāca","to":"bhag:10.3.22"}
+{"corpus":"bhag","from":"bhag:10.3.23","id":"seg:bhag:10.3.23","speaker_raw":"śrīśuka uvāca","to":"bhag:10.3.23"}
+{"corpus":"bhag","from":"bhag:10.3.24","id":"seg:bhag:10.3.24","speaker_raw":"śrīdevakyuvāca","to":"bhag:10.3.31"}
+{"corpus":"bhag","from":"bhag:10.3.32","id":"seg:bhag:10.3.32","speaker_raw":"śrībhagavānuvāca","to":"bhag:10.3.45"}
+{"corpus":"bhag","from":"bhag:10.3.46","id":"seg:bhag:10.3.46","speaker_raw":"śrīśuka uvāca","to":"bhag:10.3.53"}
+{"corpus":"bhag","from":"bhag:10.30.1","id":"seg:bhag:10.30.1","speaker_raw":"śrīśuka uvāca","to":"bhag:10.33.2"}
+{"corpus":"bhag","from":"bhag:10.34.1","id":"seg:bhag:10.34.1","speaker_raw":"śrīśuka uvāca","to":"bhag:10.34.11"}
+{"corpus":"bhag","from":"bhag:10.34.12","id":"seg:bhag:10.34.12","speaker_raw":"sarpa uvāca","to":"bhag:10.41.16"}
+{"corpus":"bhag","from":"bhag:10.4.1","id":"seg:bhag:10.4.1","speaker_raw":"śrīśuka uvāca","to":"bhag:10.4.46"}
+{"corpus":"bhag","from":"bhag:10.41.17","id":"seg:bhag:10.41.17","speaker_raw":"śrībhagavanuvāca","to":"bhag:10.44.51"}
+{"corpus":"bhag","from":"bhag:10.45.1","id":"seg:bhag:10.45.1","speaker_raw":"śrīśuka uvāca","to":"bhag:10.45.39"}
+{"corpus":"bhag","from":"bhag:10.45.40","id":"seg:bhag:10.45.40","speaker":"bhag:person/samudra","speaker_raw":"śrīsamudra uvāca","to":"bhag:10.45.44"}
+{"corpus":"bhag","from":"bhag:10.45.45","id":"seg:bhag:10.45.45","speaker_raw":"śrībhagavānuvāca","to":"bhag:10.45.46"}
+{"corpus":"bhag","from":"bhag:10.45.47","id":"seg:bhag:10.45.47","speaker_raw":"śrīgururuvāca","to":"bhag:10.45.50"}
+{"corpus":"bhag","from":"bhag:10.46.1","id":"seg:bhag:10.46.1","speaker_raw":"śrīśuka uvāca","to":"bhag:10.46.29"}
+{"corpus":"bhag","from":"bhag:10.46.30","id":"seg:bhag:10.46.30","speaker_raw":"śrīuddhava uvāca","to":"bhag:10.46.49"}
+{"corpus":"bhag","from":"bhag:10.47.1","id":"seg:bhag:10.47.1","speaker_raw":"śrīśuka uvāca","to":"bhag:10.47.11"}
+{"corpus":"bhag","from":"bhag:10.47.12","id":"seg:bhag:10.47.12","speaker_raw":"gopyuvāca","to":"bhag:10.47.21"}
+{"corpus":"bhag","from":"bhag:10.47.22","id":"seg:bhag:10.47.22","speaker_raw":"śrīśuka uvāca","to":"bhag:10.47.22"}
+{"corpus":"bhag","from":"bhag:10.47.23","id":"seg:bhag:10.47.23","speaker_raw":"śrīuddhava uvāca","to":"bhag:10.47.28"}
+{"corpus":"bhag","from":"bhag:10.47.29","id":"seg:bhag:10.47.29","speaker_raw":"śrībhagavānuvāca","to":"bhag:10.47.37"}
+{"corpus":"bhag","from":"bhag:10.47.38","id":"seg:bhag:10.47.38","speaker_raw":"śrīśuka uvāca","to":"bhag:10.47.38"}
+{"corpus":"bhag","from":"bhag:10.47.39","id":"seg:bhag:10.47.39","speaker_raw":"gopya ūcuḥ","to":"bhag:10.47.52"}
+{"corpus":"bhag","from":"bhag:10.47.53","id":"seg:bhag:10.47.53","speaker_raw":"śrīśuka uvāca","to":"bhag:10.48.28"}
+{"corpus":"bhag","from":"bhag:10.48.29","id":"seg:bhag:10.48.29","speaker_raw":"śrībhagavānuvāca","to":"bhag:10.49.31"}
+{"corpus":"bhag","from":"bhag:10.5.1","id":"seg:bhag:10.5.1","speaker_raw":"śrīśuka uvāca","to":"bhag:10.5.28"}
+{"corpus":"bhag","from":"bhag:10.5.29","id":"seg:bhag:10.5.29","speaker_raw":"śrīnaṃda uvāca","to":"bhag:10.5.30"}
+{"corpus":"bhag","from":"bhag:10.5.31","id":"seg:bhag:10.5.31","speaker_raw":"śrīvasudeva uvāca","to":"bhag:10.5.31"}
+{"corpus":"bhag","from":"bhag:10.5.32","id":"seg:bhag:10.5.32","speaker_raw":"śrīśuka uvāca","to":"bhag:10.5.32"}
+{"corpus":"bhag","from":"bhag:10.50.1","id":"seg:bhag:10.50.1","speaker_raw":"śrīśuka uvāca","to":"bhag:10.50.18"}
+{"corpus":"bhag","from":"bhag:10.50.19","id":"seg:bhag:10.50.19","speaker_raw":"śrībhagavānuvāca","to":"bhag:10.50.19"}
+{"corpus":"bhag","from":"bhag:10.50.20","id":"seg:bhag:10.50.20","speaker_raw":"śrīśuka uvāca","to":"bhag:10.50.57"}
+{"corpus":"bhag","from":"bhag:10.51.1","id":"seg:bhag:10.51.1","speaker_raw":"śrīśuka uvāca","to":"bhag:10.51.12"}
+{"corpus":"bhag","from":"bhag:10.51.13","id":"seg:bhag:10.51.13","speaker_raw":"śrīrājovāca","to":"bhag:10.51.13"}
+{"corpus":"bhag","from":"bhag:10.51.14","id":"seg:bhag:10.51.14","speaker_raw":"śrīśuka uvāca","to":"bhag:10.51.26"}
+{"corpus":"bhag","from":"bhag:10.51.27","id":"seg:bhag:10.51.27","speaker_raw":"śrīmucukunda uvāca","to":"bhag:10.51.35"}
+{"corpus":"bhag","from":"bhag:10.51.36","id":"seg:bhag:10.51.36","speaker_raw":"śrībhagavānuvāca","to":"bhag:10.51.43"}
+{"corpus":"bhag","from":"bhag:10.51.44","id":"seg:bhag:10.51.44","speaker_raw":"śrīśuka uvāca","to":"bhag:10.51.44"}
+{"corpus":"bhag","from":"bhag:10.51.45","id":"seg:bhag:10.51.45","speaker_raw":"śrīmucukunda uvāca","to":"bhag:10.51.57"}
+{"corpus":"bhag","from":"bhag:10.51.58","id":"seg:bhag:10.51.58","speaker_raw":"śrībhagavānuvāca","to":"bhag:10.51.63"}
+{"corpus":"bhag","from":"bhag:10.52.1","id":"seg:bhag:10.52.1","speaker_raw":"śrīśuka uvāca","to":"bhag:10.52.17"}
+{"corpus":"bhag","from":"bhag:10.52.18","id":"seg:bhag:10.52.18","speaker_raw":"śrīrājovāca","to":"bhag:10.52.20"}
+{"corpus":"bhag","from":"bhag:10.52.21","id":"seg:bhag:10.52.21","speaker_raw":"śrībādarāyaṇiruvāca","to":"bhag:10.52.36"}
+{"corpus":"bhag","from":"bhag:10.52.37","id":"seg:bhag:10.52.37","speaker_raw":"śrīrukmiṇyuvāca","to":"bhag:10.52.43"}
+{"corpus":"bhag","from":"bhag:10.52.44","id":"seg:bhag:10.52.44","speaker_raw":"brāhmaṇa uvāca","to":"bhag:10.52.44"}
+{"corpus":"bhag","from":"bhag:10.53.1","id":"seg:bhag:10.53.1","speaker_raw":"śrīśuka uvāca","to":"bhag:10.53.1"}
+{"corpus":"bhag","from":"bhag:10.53.2","id":"seg:bhag:10.53.2","speaker_raw":"śrībhagavānuvāca","to":"bhag:10.53.3"}
+{"corpus":"bhag","from":"bhag:10.53.4","id":"seg:bhag:10.53.4","speaker_raw":"śrīśuka uvāca","to":"bhag:10.53.57"}
+{"corpus":"bhag","from":"bhag:10.54.1","id":"seg:bhag:10.54.1","speaker_raw":"śrīśuka uvāca","to":"bhag:10.54.32"}
+{"corpus":"bhag","from":"bhag:10.54.33","id":"seg:bhag:10.54.33","speaker_raw":"śrīrukmiṇyuvāca","to":"bhag:10.54.33"}
+{"corpus":"bhag","from":"bhag:10.54.34","id":"seg:bhag:10.54.34","speaker_raw":"śrīśuka uvāca","to":"bhag:10.55.40"}
+{"corpus":"bhag","from":"bhag:10.56.1","id":"seg:bhag:10.56.1","speaker_raw":"śrīśuka uvāca","to":"bhag:10.56.1"}
+{"corpus":"bhag","from":"bhag:10.56.2","id":"seg:bhag:10.56.2","speaker_raw":"śrīrājovāca","to":"bhag:10.56.2"}
+{"corpus":"bhag","from":"bhag:10.56.3","id":"seg:bhag:10.56.3","speaker_raw":"śrīśuka uvāca","to":"bhag:10.56.45"}
+{"corpus":"bhag","from":"bhag:10.57.1","id":"seg:bhag:10.57.1","speaker_raw":"śrībādarāyaṇiruvāca","to":"bhag:10.57.2"}
+{"corpus":"bhag","from":"bhag:10.57.4","id":"seg:bhag:10.57.4","speaker_raw":"labdhvaitadantaraṃ rājanśatadhanvānamūcatuḥ","to":"bhag:10.57.42"}
+{"corpus":"bhag","from":"bhag:10.58.1","id":"seg:bhag:10.58.1","speaker_raw":"śrīśuka uvāca","to":"bhag:10.58.10"}
+{"corpus":"bhag","from":"bhag:10.58.11","id":"seg:bhag:10.58.11","speaker":"bhag:person/yudhishthira","speaker_raw":"yudhiṣṭhira uvāca","to":"bhag:10.58.19"}
+{"corpus":"bhag","from":"bhag:10.58.20","id":"seg:bhag:10.58.20","speaker_raw":"śrīkālindyuvāca","to":"bhag:10.58.38"}
+{"corpus":"bhag","from":"bhag:10.58.39","id":"seg:bhag:10.58.39","speaker_raw":"śrīśuka uvāca","to":"bhag:10.58.39"}
+{"corpus":"bhag","from":"bhag:10.58.40","id":"seg:bhag:10.58.40","speaker_raw":"śrībhagavānuvāca","to":"bhag:10.58.40"}
+{"corpus":"bhag","from":"bhag:10.58.41","id":"seg:bhag:10.58.41","speaker_raw":"śrīrājovāca","to":"bhag:10.59.24"}
+{"corpus":"bhag","from":"bhag:10.59.25","id":"seg:bhag:10.59.25","speaker_raw":"bhūmiruvāca","to":"bhag:10.59.45"}
+{"corpus":"bhag","from":"bhag:10.6.1","id":"seg:bhag:10.6.1","speaker_raw":"śrīśuka uvāca","to":"bhag:10.6.44"}
+{"corpus":"bhag","from":"bhag:10.60.1","id":"seg:bhag:10.60.1","speaker_raw":"śrībādarāyaṇiruvāca","to":"bhag:10.60.9"}
+{"corpus":"bhag","from":"bhag:10.60.10","id":"seg:bhag:10.60.10","speaker_raw":"śrībhagavānuvāca","to":"bhag:10.60.20"}
+{"corpus":"bhag","from":"bhag:10.60.21","id":"seg:bhag:10.60.21","speaker_raw":"śrīśuka uvāca","to":"bhag:10.60.28"}
+{"corpus":"bhag","from":"bhag:10.60.29","id":"seg:bhag:10.60.29","speaker_raw":"śrībhagavānuvāca","to":"bhag:10.60.31"}
+{"corpus":"bhag","from":"bhag:10.60.32","id":"seg:bhag:10.60.32","speaker_raw":"śrīśuka uvāca","to":"bhag:10.60.33"}
+{"corpus":"bhag","from":"bhag:10.60.34","id":"seg:bhag:10.60.34","speaker_raw":"śrīrukmiṇyuvāca","to":"bhag:10.60.48"}
+{"corpus":"bhag","from":"bhag:10.60.49","id":"seg:bhag:10.60.49","speaker_raw":"śrībhagavānuvāca","to":"bhag:10.60.57"}
+{"corpus":"bhag","from":"bhag:10.60.58","id":"seg:bhag:10.60.58","speaker_raw":"śrīśuka uvāca","to":"bhag:10.60.59"}
+{"corpus":"bhag","from":"bhag:10.61.1","id":"seg:bhag:10.61.1","speaker_raw":"śrīśuka uvāca","to":"bhag:10.61.19"}
+{"corpus":"bhag","from":"bhag:10.61.20","id":"seg:bhag:10.61.20","speaker_raw":"śrīrājovāca","to":"bhag:10.61.21"}
+{"corpus":"bhag","from":"bhag:10.61.22","id":"seg:bhag:10.61.22","speaker_raw":"śrīśuka uvāca","to":"bhag:10.63.53"}
+{"corpus":"bhag","from":"bhag:10.64.1","id":"seg:bhag:10.64.1","speaker_raw":"śrībādarāyaṇiruvāca","to":"bhag:10.64.8"}
+{"corpus":"bhag","from":"bhag:10.64.10","id":"seg:bhag:10.64.10","speaker_raw":"nṛga uvāca","to":"bhag:10.64.44"}
+{"corpus":"bhag","from":"bhag:10.64.9","id":"seg:bhag:10.64.9","speaker_raw":"śrīśuka uvāca","to":"bhag:10.64.9"}
+{"corpus":"bhag","from":"bhag:10.65.1","id":"seg:bhag:10.65.1","speaker_raw":"śrīśuka uvāca","to":"bhag:10.65.34"}
+{"corpus":"bhag","from":"bhag:10.66.1","id":"seg:bhag:10.66.1","speaker_raw":"śrīśuka uvāca","to":"bhag:10.77.37"}
+{"corpus":"bhag","from":"bhag:10.7.1","id":"seg:bhag:10.7.1","speaker_raw":"śrīrājovāca","to":"bhag:10.7.3"}
+{"corpus":"bhag","from":"bhag:10.7.4","id":"seg:bhag:10.7.4","speaker_raw":"śrīśuka uvāca","to":"bhag:10.7.37"}
+{"corpus":"bhag","from":"bhag:10.78.1","id":"seg:bhag:10.78.1","speaker_raw":"śrīśuka uvāca","to":"bhag:10.78.32"}
+{"corpus":"bhag","from":"bhag:10.78.33","id":"seg:bhag:10.78.33","speaker_raw":"śrībhagavānuvāca","to":"bhag:10.78.34"}
+{"corpus":"bhag","from":"bhag:10.78.35","id":"seg:bhag:10.78.35","speaker_raw":"ṛṣaya ūcuḥ","to":"bhag:10.78.35"}
+{"corpus":"bhag","from":"bhag:10.78.36","id":"seg:bhag:10.78.36","speaker_raw":"śrībhagavānuvāca","to":"bhag:10.78.37"}
+{"corpus":"bhag","from":"bhag:10.78.38","id":"seg:bhag:10.78.38","speaker_raw":"ṛṣaya ūcuḥ","to":"bhag:10.78.40"}
+{"corpus":"bhag","from":"bhag:10.79.1","id":"seg:bhag:10.79.1","speaker_raw":"śrīśuka uvāca","to":"bhag:10.82.5"}
+{"corpus":"bhag","from":"bhag:10.8.1","id":"seg:bhag:10.8.1","speaker_raw":"śrīśuka uvāca","to":"bhag:10.8.6"}
+{"corpus":"bhag","from":"bhag:10.8.10","id":"seg:bhag:10.8.10","speaker_raw":"śrīnanda uvāca","to":"bhag:10.8.10"}
+{"corpus":"bhag","from":"bhag:10.8.11","id":"seg:bhag:10.8.11","speaker_raw":"śrīśuka uvāca","to":"bhag:10.8.11"}
+{"corpus":"bhag","from":"bhag:10.8.12","id":"seg:bhag:10.8.12","speaker":"bhag:person/garga","speaker_raw":"śrīgarga uvāca","to":"bhag:10.8.19"}
+{"corpus":"bhag","from":"bhag:10.8.20","id":"seg:bhag:10.8.20","speaker_raw":"śrīśuka uvāca","to":"bhag:10.8.45"}
+{"corpus":"bhag","from":"bhag:10.8.46","id":"seg:bhag:10.8.46","speaker_raw":"śrīrājovāca","to":"bhag:10.8.47"}
+{"corpus":"bhag","from":"bhag:10.8.48","id":"seg:bhag:10.8.48","speaker_raw":"śrīśuka uvāca","to":"bhag:10.8.52"}
+{"corpus":"bhag","from":"bhag:10.8.7","id":"seg:bhag:10.8.7","speaker":"bhag:person/garga","speaker_raw":"śrīgarga uvāca","to":"bhag:10.8.9"}
+{"corpus":"bhag","from":"bhag:10.83.1","id":"seg:bhag:10.83.1","speaker_raw":"śrīśuka uvāca","to":"bhag:10.83.4"}
+{"corpus":"bhag","from":"bhag:10.83.10","id":"seg:bhag:10.83.10","speaker_raw":"śrījāmbavatyuvāca","to":"bhag:10.83.10"}
+{"corpus":"bhag","from":"bhag:10.83.11","id":"seg:bhag:10.83.11","speaker_raw":"śrīkālindyuvāca","to":"bhag:10.83.11"}
+{"corpus":"bhag","from":"bhag:10.83.12","id":"seg:bhag:10.83.12","speaker_raw":"śrīmitravindovāca","to":"bhag:10.83.12"}
+{"corpus":"bhag","from":"bhag:10.83.13","id":"seg:bhag:10.83.13","speaker_raw":"śrīsatyovāca","to":"bhag:10.83.14"}
+{"corpus":"bhag","from":"bhag:10.83.15","id":"seg:bhag:10.83.15","speaker_raw":"śrībhadrovāca","to":"bhag:10.83.16"}
+{"corpus":"bhag","from":"bhag:10.83.17","id":"seg:bhag:10.83.17","speaker":"bhag:person/lakshmana","speaker_raw":"śrīlakṣmaṇovāca","to":"bhag:10.83.39"}
+{"corpus":"bhag","from":"bhag:10.83.40","id":"seg:bhag:10.83.40","speaker_raw":"mahiṣya ūcuḥ","to":"bhag:10.84.71"}
+{"corpus":"bhag","from":"bhag:10.83.5","id":"seg:bhag:10.83.5","speaker_raw":"śrīṛṣiruvāca","to":"bhag:10.83.5"}
+{"corpus":"bhag","from":"bhag:10.83.6","id":"seg:bhag:10.83.6","speaker_raw":"śrīdraupadyuvāca","to":"bhag:10.83.7"}
+{"corpus":"bhag","from":"bhag:10.83.8","id":"seg:bhag:10.83.8","speaker_raw":"śrīrukmiṇyuvāca","to":"bhag:10.83.8"}
+{"corpus":"bhag","from":"bhag:10.83.9","id":"seg:bhag:10.83.9","speaker_raw":"śrīsatyabhāmovāca","to":"bhag:10.83.9"}
+{"corpus":"bhag","from":"bhag:10.85.1","id":"seg:bhag:10.85.1","speaker_raw":"śrībādarāyaṇiruvāca","to":"bhag:10.85.20"}
+{"corpus":"bhag","from":"bhag:10.85.21","id":"seg:bhag:10.85.21","speaker_raw":"śrīśuka uvāca","to":"bhag:10.85.21"}
+{"corpus":"bhag","from":"bhag:10.85.22","id":"seg:bhag:10.85.22","speaker_raw":"śrībhagavānuvāca","to":"bhag:10.85.25"}
+{"corpus":"bhag","from":"bhag:10.85.26","id":"seg:bhag:10.85.26","speaker_raw":"śrīśuka uvāca","to":"bhag:10.85.28"}
+{"corpus":"bhag","from":"bhag:10.85.29","id":"seg:bhag:10.85.29","speaker_raw":"śrīdevakyuvāca","to":"bhag:10.85.33"}
+{"corpus":"bhag","from":"bhag:10.85.34","id":"seg:bhag:10.85.34","speaker_raw":"ṛṣiruvāca","to":"bhag:10.85.38"}
+{"corpus":"bhag","from":"bhag:10.85.39","id":"seg:bhag:10.85.39","speaker_raw":"baliruvāca","to":"bhag:10.85.46"}
+{"corpus":"bhag","from":"bhag:10.85.47","id":"seg:bhag:10.85.47","speaker_raw":"śrībhagavānuvāca","to":"bhag:10.85.58"}
+{"corpus":"bhag","from":"bhag:10.85.59","id":"seg:bhag:10.85.59","speaker_raw":"śrīsūta uvāca","to":"bhag:10.87.50"}
+{"corpus":"bhag","from":"bhag:10.88.1","id":"seg:bhag:10.88.1","speaker_raw":"śrīrājovāca","to":"bhag:10.88.2"}
+{"corpus":"bhag","from":"bhag:10.88.12","id":"seg:bhag:10.88.12","speaker_raw":"śrīśuka uvāca","to":"bhag:10.88.28"}
+{"corpus":"bhag","from":"bhag:10.88.29","id":"seg:bhag:10.88.29","speaker_raw":"śrībhagavānuvāca","to":"bhag:10.88.30"}
+{"corpus":"bhag","from":"bhag:10.88.3","id":"seg:bhag:10.88.3","speaker_raw":"śrīśuka uvāca","to":"bhag:10.88.7"}
+{"corpus":"bhag","from":"bhag:10.88.31","id":"seg:bhag:10.88.31","speaker_raw":"śrīśuka uvāca","to":"bhag:10.88.31"}
+{"corpus":"bhag","from":"bhag:10.88.32","id":"seg:bhag:10.88.32","speaker_raw":"śrībhagavānuvāca","to":"bhag:10.88.40"}
+{"corpus":"bhag","from":"bhag:10.88.8","id":"seg:bhag:10.88.8","speaker_raw":"śrībhagavānuvāca","to":"bhag:10.88.11"}
+{"corpus":"bhag","from":"bhag:10.89.1","id":"seg:bhag:10.89.1","speaker_raw":"śrīśuka uvāca","to":"bhag:10.89.19"}
+{"corpus":"bhag","from":"bhag:10.89.20","id":"seg:bhag:10.89.20","speaker_raw":"śrīsūta uvāca","to":"bhag:10.89.20"}
+{"corpus":"bhag","from":"bhag:10.89.21","id":"seg:bhag:10.89.21","speaker_raw":"śrīśuka uvāca","to":"bhag:10.89.29"}
+{"corpus":"bhag","from":"bhag:10.89.30","id":"seg:bhag:10.89.30","speaker_raw":"śrībrāhmaṇa uvāca","to":"bhag:10.89.31"}
+{"corpus":"bhag","from":"bhag:10.89.32","id":"seg:bhag:10.89.32","speaker":"bhag:person/arjuna","speaker_raw":"śrīarjuna uvāca","to":"bhag:10.89.65"}
+{"corpus":"bhag","from":"bhag:10.9.1","id":"seg:bhag:10.9.1","speaker_raw":"śrīśuka uvāca","to":"bhag:10.9.23"}
+{"corpus":"bhag","from":"bhag:10.90.1","id":"seg:bhag:10.90.1","speaker_raw":"śrīśuka uvāca","to":"bhag:10.90.50"}
+{"corpus":"bhag","from":"bhag:11.1.1","id":"seg:bhag:11.1.1","speaker_raw":"śrīśuka uvāca","to":"bhag:11.1.7"}
+{"corpus":"bhag","from":"bhag:11.1.10","id":"seg:bhag:11.1.10","speaker_raw":"śrībādarāyaṇiruvāca","to":"bhag:11.2.3"}
+{"corpus":"bhag","from":"bhag:11.1.8","id":"seg:bhag:11.1.8","speaker_raw":"śrīrājovāca","to":"bhag:11.1.9"}
+{"corpus":"bhag","from":"bhag:11.10.35","id":"seg:bhag:11.10.35","speaker_raw":"śrīuddhava uvāca","to":"bhag:11.10.37"}
+{"corpus":"bhag","from":"bhag:11.11.1","id":"seg:bhag:11.11.1","speaker_raw":"śrībhagavānuvāca","to":"bhag:11.11.25"}
+{"corpus":"bhag","from":"bhag:11.11.26","id":"seg:bhag:11.11.26","speaker_raw":"śrīuddhava uvāca","to":"bhag:11.11.28"}
+{"corpus":"bhag","from":"bhag:11.11.29","id":"seg:bhag:11.11.29","speaker_raw":"śrībhagavānuvāca","to":"bhag:11.11.49"}
+{"corpus":"bhag","from":"bhag:11.12.1","id":"seg:bhag:11.12.1","speaker_raw":"śrībhagavānuvāca","to":"bhag:11.12.15"}
+{"corpus":"bhag","from":"bhag:11.12.16","id":"seg:bhag:11.12.16","speaker_raw":"śrīuddhava uvāca","to":"bhag:11.12.16"}
+{"corpus":"bhag","from":"bhag:11.12.17","id":"seg:bhag:11.12.17","speaker_raw":"śrībhagavānuvāca","to":"bhag:11.14.46"}
+{"corpus":"bhag","from":"bhag:11.15.1","id":"seg:bhag:11.15.1","speaker_raw":"śrībhagavānuvāca","to":"bhag:11.15.1"}
+{"corpus":"bhag","from":"bhag:11.15.2","id":"seg:bhag:11.15.2","speaker_raw":"śrīuddhava uvāca","to":"bhag:11.15.2"}
+{"corpus":"bhag","from":"bhag:11.15.3","id":"seg:bhag:11.15.3","speaker_raw":"śrībhagavānuvāca","to":"bhag:11.15.36"}
+{"corpus":"bhag","from":"bhag:11.16.1","id":"seg:bhag:11.16.1","speaker_raw":"śrīuddhava uvāca","to":"bhag:11.16.5"}
+{"corpus":"bhag","from":"bhag:11.16.6","id":"seg:bhag:11.16.6","speaker_raw":"śrībhagavānuvāca","to":"bhag:11.18.48"}
+{"corpus":"bhag","from":"bhag:11.19.1","id":"seg:bhag:11.19.1","speaker_raw":"śrībhagavānuvāca","to":"bhag:11.19.7"}
+{"corpus":"bhag","from":"bhag:11.19.11","id":"seg:bhag:11.19.11","speaker_raw":"śrībhagavānuvāca","to":"bhag:11.20.37"}
+{"corpus":"bhag","from":"bhag:11.19.8","id":"seg:bhag:11.19.8","speaker_raw":"śrīuddhava uvāca","to":"bhag:11.19.10"}
+{"corpus":"bhag","from":"bhag:11.2.4","id":"seg:bhag:11.2.4","speaker_raw":"śrīvasudeva uvāca","to":"bhag:11.4.8"}
+{"corpus":"bhag","from":"bhag:11.21.1","id":"seg:bhag:11.21.1","speaker_raw":"śrībhagavānuvāca","to":"bhag:11.21.43"}
+{"corpus":"bhag","from":"bhag:11.22.1","id":"seg:bhag:11.22.1","speaker_raw":"śrīuddhava uvāca","to":"bhag:11.22.3"}
+{"corpus":"bhag","from":"bhag:11.22.26","id":"seg:bhag:11.22.26","speaker_raw":"śrīuddhava uvāca","to":"bhag:11.22.28"}
+{"corpus":"bhag","from":"bhag:11.22.29","id":"seg:bhag:11.22.29","speaker_raw":"śrībhagavānuvāca","to":"bhag:11.22.34"}
+{"corpus":"bhag","from":"bhag:11.22.35","id":"seg:bhag:11.22.35","speaker_raw":"śrīuddhava uvāca","to":"bhag:11.22.36"}
+{"corpus":"bhag","from":"bhag:11.22.37","id":"seg:bhag:11.22.37","speaker_raw":"śrībhagavānuvāca","to":"bhag:11.22.59"}
+{"corpus":"bhag","from":"bhag:11.22.4","id":"seg:bhag:11.22.4","speaker_raw":"śrībhagavānuvāca","to":"bhag:11.22.25"}
+{"corpus":"bhag","from":"bhag:11.22.61","id":"seg:bhag:11.22.61","speaker_raw":"śrīuddhava uvāca","to":"bhag:11.22.61"}
+{"corpus":"bhag","from":"bhag:11.23.1","id":"seg:bhag:11.23.1","speaker_raw":"śrībādarāyaṇiruvāca","to":"bhag:11.23.1"}
+{"corpus":"bhag","from":"bhag:11.23.2","id":"seg:bhag:11.23.2","speaker_raw":"śrībhagavānuvāca","to":"bhag:11.23.41"}
+{"corpus":"bhag","from":"bhag:11.23.42","id":"seg:bhag:11.23.42","speaker_raw":"dvija uvāca","to":"bhag:11.23.57"}
+{"corpus":"bhag","from":"bhag:11.23.58","id":"seg:bhag:11.23.58","speaker_raw":"śrībhagavānuvāca","to":"bhag:11.24.29"}
+{"corpus":"bhag","from":"bhag:11.25.1","id":"seg:bhag:11.25.1","speaker_raw":"śrībhagavānuvāca","to":"bhag:11.29.49"}
+{"corpus":"bhag","from":"bhag:11.30.1","id":"seg:bhag:11.30.1","speaker_raw":"śrīrājovāca","to":"bhag:11.30.3"}
+{"corpus":"bhag","from":"bhag:11.30.4","id":"seg:bhag:11.30.4","speaker_raw":"śrī ṛṣiruvāca","to":"bhag:11.30.4"}
+{"corpus":"bhag","from":"bhag:11.30.5","id":"seg:bhag:11.30.5","speaker_raw":"śrībhagavānuvāca","to":"bhag:11.31.28"}
+{"corpus":"bhag","from":"bhag:11.4.9","id":"seg:bhag:11.4.9","speaker_raw":"savrīḍanamraśirasaḥ saghṛṇaṃ tamūcuḥ","to":"bhag:11.5.52"}
+{"corpus":"bhag","from":"bhag:11.6.1","id":"seg:bhag:11.6.1","speaker_raw":"śrīśuka uvāca","to":"bhag:11.6.6"}
+{"corpus":"bhag","from":"bhag:11.6.20","id":"seg:bhag:11.6.20","speaker_raw":"śrībādarāyaṇiruvāca","to":"bhag:11.6.20"}
+{"corpus":"bhag","from":"bhag:11.6.21","id":"seg:bhag:11.6.21","speaker_raw":"śrībrahmovāca","to":"bhag:11.6.27"}
+{"corpus":"bhag","from":"bhag:11.6.28","id":"seg:bhag:11.6.28","speaker_raw":"śrībhagavānuvāca","to":"bhag:11.6.31"}
+{"corpus":"bhag","from":"bhag:11.6.32","id":"seg:bhag:11.6.32","speaker_raw":"śrīśuka uvāca","to":"bhag:11.6.33"}
+{"corpus":"bhag","from":"bhag:11.6.34","id":"seg:bhag:11.6.34","speaker_raw":"śrībhagavānuvāca","to":"bhag:11.6.38"}
+{"corpus":"bhag","from":"bhag:11.6.39","id":"seg:bhag:11.6.39","speaker_raw":"śrīśuka uvāca","to":"bhag:11.6.41"}
+{"corpus":"bhag","from":"bhag:11.6.42","id":"seg:bhag:11.6.42","speaker_raw":"śrīuddhava uvāca","to":"bhag:11.6.49"}
+{"corpus":"bhag","from":"bhag:11.6.50","id":"seg:bhag:11.6.50","speaker_raw":"śrīśuka uvāca","to":"bhag:11.6.50"}
+{"corpus":"bhag","from":"bhag:11.6.7","id":"seg:bhag:11.6.7","speaker_raw":"śrīdevā ūcuḥ","to":"bhag:11.6.19"}
+{"corpus":"bhag","from":"bhag:11.7.1","id":"seg:bhag:11.7.1","speaker_raw":"śrībhagavānuvāca","to":"bhag:11.7.12"}
+{"corpus":"bhag","from":"bhag:11.7.13","id":"seg:bhag:11.7.13","speaker_raw":"śrīśuka uvāca","to":"bhag:11.7.13"}
+{"corpus":"bhag","from":"bhag:11.7.14","id":"seg:bhag:11.7.14","speaker_raw":"śrīuddhava uvāca","to":"bhag:11.7.18"}
+{"corpus":"bhag","from":"bhag:11.7.19","id":"seg:bhag:11.7.19","speaker_raw":"śrībhagavānuvāca","to":"bhag:11.7.25"}
+{"corpus":"bhag","from":"bhag:11.7.26","id":"seg:bhag:11.7.26","speaker_raw":"śrīyaduruvāca","to":"bhag:11.7.30"}
+{"corpus":"bhag","from":"bhag:11.7.31","id":"seg:bhag:11.7.31","speaker_raw":"śrībhagavānuvāca","to":"bhag:11.7.31"}
+{"corpus":"bhag","from":"bhag:11.7.32","id":"seg:bhag:11.7.32","speaker_raw":"śrībrāhmaṇa uvāca","to":"bhag:11.10.34"}
+{"corpus":"bhag","from":"bhag:12.1.1","id":"seg:bhag:12.1.1","speaker_raw":"śrīśuka uvāca","to":"bhag:12.5.13"}
+{"corpus":"bhag","from":"bhag:12.11.27","id":"seg:bhag:12.11.27","speaker_raw":"śrīśaunaka uvāca","to":"bhag:12.11.28"}
+{"corpus":"bhag","from":"bhag:12.11.29","id":"seg:bhag:12.11.29","speaker_raw":"sūta uvāca","to":"bhag:12.13.23"}
+{"corpus":"bhag","from":"bhag:12.11.4","id":"seg:bhag:12.11.4","speaker_raw":"sūta uvāca","to":"bhag:12.11.26"}
+{"corpus":"bhag","from":"bhag:12.6.1","id":"seg:bhag:12.6.1","speaker_raw":"sūta uvāca","to":"bhag:12.6.1"}
+{"corpus":"bhag","from":"bhag:12.6.2","id":"seg:bhag:12.6.2","speaker_raw":"rājovāca","to":"bhag:12.6.7"}
+{"corpus":"bhag","from":"bhag:12.6.36","id":"seg:bhag:12.6.36","speaker_raw":"śrīśaunaka uvāca","to":"bhag:12.6.36"}
+{"corpus":"bhag","from":"bhag:12.6.37","id":"seg:bhag:12.6.37","speaker_raw":"sūta uvāca","to":"bhag:12.6.66"}
+{"corpus":"bhag","from":"bhag:12.6.67","id":"seg:bhag:12.6.67","speaker":"bhag:person/yajnavalkya","speaker_raw":"śrīyājñavalkya uvāca","to":"bhag:12.6.72"}
+{"corpus":"bhag","from":"bhag:12.6.73","id":"seg:bhag:12.6.73","speaker_raw":"sūta uvāca","to":"bhag:12.11.3"}
+{"corpus":"bhag","from":"bhag:12.6.8","id":"seg:bhag:12.6.8","speaker_raw":"sūta uvāca","to":"bhag:12.6.35"}
+{"corpus":"bhag","from":"bhag:2.1.1","id":"seg:bhag:2.1.1","speaker_raw":"śrīśuka uvāca","to":"bhag:2.1.21"}
+{"corpus":"bhag","from":"bhag:2.1.22","id":"seg:bhag:2.1.22","speaker_raw":"rājovāca","to":"bhag:2.1.22"}
+{"corpus":"bhag","from":"bhag:2.1.23","id":"seg:bhag:2.1.23","speaker_raw":"śrīśuka uvāca","to":"bhag:2.1.39"}
+{"corpus":"bhag","from":"bhag:2.10.1","id":"seg:bhag:2.10.1","speaker_raw":"śrīśuka uvāca","to":"bhag:2.10.47"}
+{"corpus":"bhag","from":"bhag:2.10.48","id":"seg:bhag:2.10.48","speaker_raw":"śaunaka uvāca","to":"bhag:2.10.50"}
+{"corpus":"bhag","from":"bhag:2.10.51","id":"seg:bhag:2.10.51","speaker_raw":"sūta uvāca","to":"bhag:2.10.51"}
+{"corpus":"bhag","from":"bhag:2.2.1","id":"seg:bhag:2.2.1","speaker_raw":"śrīśuka uvāca","to":"bhag:2.2.37"}
+{"corpus":"bhag","from":"bhag:2.3.1","id":"seg:bhag:2.3.1","speaker_raw":"śrīśuka uvāca","to":"bhag:2.3.12"}
+{"corpus":"bhag","from":"bhag:2.3.13","id":"seg:bhag:2.3.13","speaker_raw":"śaunaka uvāca","to":"bhag:2.3.25"}
+{"corpus":"bhag","from":"bhag:2.4.1","id":"seg:bhag:2.4.1","speaker_raw":"sūta uvāca","to":"bhag:2.4.4"}
+{"corpus":"bhag","from":"bhag:2.4.11","id":"seg:bhag:2.4.11","speaker_raw":"sūta uvāca","to":"bhag:2.4.11"}
+{"corpus":"bhag","from":"bhag:2.4.12","id":"seg:bhag:2.4.12","speaker_raw":"śrīśuka uvāca","to":"bhag:2.4.25"}
+{"corpus":"bhag","from":"bhag:2.4.5","id":"seg:bhag:2.4.5","speaker_raw":"rājovāca","to":"bhag:2.4.10"}
+{"corpus":"bhag","from":"bhag:2.5.1","id":"seg:bhag:2.5.1","speaker":"bhag:person/narada","speaker_raw":"nārada uvāca","to":"bhag:2.5.8"}
+{"corpus":"bhag","from":"bhag:2.5.9","id":"seg:bhag:2.5.9","speaker_raw":"brahmovāca","to":"bhag:2.5.42"}
+{"corpus":"bhag","from":"bhag:2.6.1","id":"seg:bhag:2.6.1","speaker_raw":"brahmovāca","to":"bhag:2.6.45"}
+{"corpus":"bhag","from":"bhag:2.7.1","id":"seg:bhag:2.7.1","speaker_raw":"brahmovāca","to":"bhag:2.7.51"}
+{"corpus":"bhag","from":"bhag:2.7.52","id":"seg:bhag:2.7.52","speaker_raw":"rājovāca","to":"bhag:2.7.53"}
+{"corpus":"bhag","from":"bhag:2.8.1","id":"seg:bhag:2.8.1","speaker_raw":"rājovāca","to":"bhag:2.8.25"}
+{"corpus":"bhag","from":"bhag:2.8.27","id":"seg:bhag:2.8.27","speaker_raw":"śrīsūta uvāca","to":"bhag:2.8.29"}
+{"corpus":"bhag","from":"bhag:2.9.1","id":"seg:bhag:2.9.1","speaker_raw":"śrīśuka uvāca","to":"bhag:2.9.18"}
+{"corpus":"bhag","from":"bhag:2.9.19","id":"seg:bhag:2.9.19","speaker_raw":"śrībhagavānuvāca","to":"bhag:2.9.23"}
+{"corpus":"bhag","from":"bhag:2.9.24","id":"seg:bhag:2.9.24","speaker_raw":"brahmovāca","to":"bhag:2.9.29"}
+{"corpus":"bhag","from":"bhag:2.9.30","id":"seg:bhag:2.9.30","speaker_raw":"śrībhagavānuvāca","to":"bhag:2.9.36"}
+{"corpus":"bhag","from":"bhag:2.9.37","id":"seg:bhag:2.9.37","speaker_raw":"śrīśuka uvāca","to":"bhag:2.9.45"}
+{"corpus":"bhag","from":"bhag:3.1.1","id":"seg:bhag:3.1.1","speaker_raw":"śrīśuka uvāca","to":"bhag:3.1.2"}
+{"corpus":"bhag","from":"bhag:3.1.3","id":"seg:bhag:3.1.3","speaker_raw":"rājovāca","to":"bhag:3.1.4"}
+{"corpus":"bhag","from":"bhag:3.1.5","id":"seg:bhag:3.1.5","speaker_raw":"sūta uvāca","to":"bhag:3.1.5"}
+{"corpus":"bhag","from":"bhag:3.1.6","id":"seg:bhag:3.1.6","speaker_raw":"śrīśuka uvāca","to":"bhag:3.1.45"}
+{"corpus":"bhag","from":"bhag:3.11.1","id":"seg:bhag:3.11.1","speaker_raw":"maitreya uvāca","to":"bhag:3.11.15"}
+{"corpus":"bhag","from":"bhag:3.11.16","id":"seg:bhag:3.11.16","speaker_raw":"vidura uvāca","to":"bhag:3.11.17"}
+{"corpus":"bhag","from":"bhag:3.11.18","id":"seg:bhag:3.11.18","speaker_raw":"maitreya uvāca","to":"bhag:3.11.41"}
+{"corpus":"bhag","from":"bhag:3.12.1","id":"seg:bhag:3.12.1","speaker_raw":"maitreya uvāca","to":"bhag:3.12.35"}
+{"corpus":"bhag","from":"bhag:3.12.36","id":"seg:bhag:3.12.36","speaker_raw":"vidura uvāca","to":"bhag:3.12.36"}
+{"corpus":"bhag","from":"bhag:3.12.37","id":"seg:bhag:3.12.37","speaker_raw":"maitreya uvāca","to":"bhag:3.12.56"}
+{"corpus":"bhag","from":"bhag:3.13.1","id":"seg:bhag:3.13.1","speaker_raw":"śrīśuka uvāca","to":"bhag:3.13.1"}
+{"corpus":"bhag","from":"bhag:3.13.14","id":"seg:bhag:3.13.14","speaker_raw":"manuruvāca","to":"bhag:3.13.15"}
+{"corpus":"bhag","from":"bhag:3.13.16","id":"seg:bhag:3.13.16","speaker_raw":"maitreya uvāca","to":"bhag:3.13.30"}
+{"corpus":"bhag","from":"bhag:3.13.2","id":"seg:bhag:3.13.2","speaker_raw":"vidura uvāca","to":"bhag:3.13.4"}
+{"corpus":"bhag","from":"bhag:3.13.5","id":"seg:bhag:3.13.5","speaker_raw":"śrīśuka uvāca","to":"bhag:3.13.5"}
+{"corpus":"bhag","from":"bhag:3.13.6","id":"seg:bhag:3.13.6","speaker_raw":"maitreya uvāca","to":"bhag:3.13.8"}
+{"corpus":"bhag","from":"bhag:3.13.9","id":"seg:bhag:3.13.9","speaker_raw":"brahmovāca","to":"bhag:3.13.13"}
+{"corpus":"bhag","from":"bhag:3.14.1","id":"seg:bhag:3.14.1","speaker_raw":"śrīśuka uvāca","to":"bhag:3.14.1"}
+{"corpus":"bhag","from":"bhag:3.14.2","id":"seg:bhag:3.14.2","speaker_raw":"vidura uvāca","to":"bhag:3.14.3"}
+{"corpus":"bhag","from":"bhag:3.15.1","id":"seg:bhag:3.15.1","speaker_raw":"maitreya uvāca","to":"bhag:3.15.2"}
+{"corpus":"bhag","from":"bhag:3.15.11","id":"seg:bhag:3.15.11","speaker_raw":"maitreya uvāca","to":"bhag:3.15.11"}
+{"corpus":"bhag","from":"bhag:3.15.12","id":"seg:bhag:3.15.12","speaker_raw":"brahmovāca","to":"bhag:3.15.31"}
+{"corpus":"bhag","from":"bhag:3.15.3","id":"seg:bhag:3.15.3","speaker_raw":"devā ūcuḥ","to":"bhag:3.15.10"}
+{"corpus":"bhag","from":"bhag:3.15.32","id":"seg:bhag:3.15.32","speaker_raw":"munaya ūcuḥ","to":"bhag:3.17.31"}
+{"corpus":"bhag","from":"bhag:3.18.1","id":"seg:bhag:3.18.1","speaker_raw":"maitreya uvāca","to":"bhag:3.20.53"}
+{"corpus":"bhag","from":"bhag:3.2.1","id":"seg:bhag:3.2.1","speaker_raw":"śrīśuka uvāca","to":"bhag:3.2.6"}
+{"corpus":"bhag","from":"bhag:3.2.7","id":"seg:bhag:3.2.7","speaker_raw":"uddhava uvāca","to":"bhag:3.2.34"}
+{"corpus":"bhag","from":"bhag:3.21.1","id":"seg:bhag:3.21.1","speaker_raw":"vidura uvāca","to":"bhag:3.21.21"}
+{"corpus":"bhag","from":"bhag:3.21.22","id":"seg:bhag:3.21.22","speaker_raw":"ṛṣiruvāca","to":"bhag:3.22.14"}
+{"corpus":"bhag","from":"bhag:3.22.15","id":"seg:bhag:3.22.15","speaker_raw":"ṛṣiruvāca","to":"bhag:3.22.39"}
+{"corpus":"bhag","from":"bhag:3.23.1","id":"seg:bhag:3.23.1","speaker_raw":"maitreya uvāca","to":"bhag:3.24.47"}
+{"corpus":"bhag","from":"bhag:3.25.1","id":"seg:bhag:3.25.1","speaker_raw":"śaunaka uvāca","to":"bhag:3.25.6"}
+{"corpus":"bhag","from":"bhag:3.25.31","id":"seg:bhag:3.25.31","speaker_raw":"maitreya uvāca","to":"bhag:3.25.32"}
+{"corpus":"bhag","from":"bhag:3.25.7","id":"seg:bhag:3.25.7","speaker_raw":"devahūtiruvāca","to":"bhag:3.25.30"}
+{"corpus":"bhag","from":"bhag:3.26.1","id":"seg:bhag:3.26.1","speaker_raw":"śrībhagavānuvāca","to":"bhag:3.29.5"}
+{"corpus":"bhag","from":"bhag:3.29.6","id":"seg:bhag:3.29.6","speaker_raw":"maitreya uvāca","to":"bhag:4.31.31"}
+{"corpus":"bhag","from":"bhag:3.3.1","id":"seg:bhag:3.3.1","speaker_raw":"uddhava uvāca","to":"bhag:3.4.25"}
+{"corpus":"bhag","from":"bhag:3.4.26","id":"seg:bhag:3.4.26","speaker_raw":"uddhava uvāca","to":"bhag:3.7.1"}
+{"corpus":"bhag","from":"bhag:3.7.2","id":"seg:bhag:3.7.2","speaker_raw":"vidura uvāca","to":"bhag:3.10.29"}
+{"corpus":"bhag","from":"bhag:5.1.1","id":"seg:bhag:5.1.1","speaker_raw":"rājovāca","to":"bhag:5.1.4"}
+{"corpus":"bhag","from":"bhag:5.1.11","id":"seg:bhag:5.1.11","speaker_raw":"śrībhagavānuvāca","to":"bhag:5.1.19"}
+{"corpus":"bhag","from":"bhag:5.1.20","id":"seg:bhag:5.1.20","speaker_raw":"śrīśuka uvāca","to":"bhag:5.1.40"}
+{"corpus":"bhag","from":"bhag:5.1.5","id":"seg:bhag:5.1.5","speaker_raw":"śrīśuka uvāca","to":"bhag:5.1.10"}
+{"corpus":"bhag","from":"bhag:5.10.1","id":"seg:bhag:5.10.1","speaker_raw":"śrīśuka uvāca","to":"bhag:5.10.8"}
+{"corpus":"bhag","from":"bhag:5.10.14","id":"seg:bhag:5.10.14","speaker_raw":"śrīśuka uvāca","to":"bhag:5.10.25"}
+{"corpus":"bhag","from":"bhag:5.10.9","id":"seg:bhag:5.10.9","speaker_raw":"brāhmaṇa uvāca","to":"bhag:5.10.13"}
+{"corpus":"bhag","from":"bhag:5.11.1","id":"seg:bhag:5.11.1","speaker_raw":"brāhmaṇa uvāca","to":"bhag:5.11.17"}
+{"corpus":"bhag","from":"bhag:5.12.1","id":"seg:bhag:5.12.1","speaker_raw":"rahūgaṇa uvāca","to":"bhag:5.12.4"}
+{"corpus":"bhag","from":"bhag:5.12.5","id":"seg:bhag:5.12.5","speaker_raw":"brāhmaṇa uvāca","to":"bhag:5.12.16"}
+{"corpus":"bhag","from":"bhag:5.13.1","id":"seg:bhag:5.13.1","speaker_raw":"brāhmaṇa uvāca","to":"bhag:5.13.20"}
+{"corpus":"bhag","from":"bhag:5.13.21","id":"seg:bhag:5.13.21","speaker_raw":"rājovāca","to":"bhag:5.13.23"}
+{"corpus":"bhag","from":"bhag:5.13.24","id":"seg:bhag:5.13.24","speaker_raw":"śrīśuka uvāca","to":"bhag:5.13.25"}
+{"corpus":"bhag","from":"bhag:5.13.26","id":"seg:bhag:5.13.26","speaker_raw":"rājovāca","to":"bhag:5.13.26"}
+{"corpus":"bhag","from":"bhag:5.14.1","id":"seg:bhag:5.14.1","speaker_raw":"sa hovāca","to":"bhag:5.14.46"}
+{"corpus":"bhag","from":"bhag:5.15.1","id":"seg:bhag:5.15.1","speaker_raw":"śrīśuka uvāca","to":"bhag:5.15.15"}
+{"corpus":"bhag","from":"bhag:5.16.1","id":"seg:bhag:5.16.1","speaker_raw":"rājovāca","to":"bhag:5.16.3"}
+{"corpus":"bhag","from":"bhag:5.16.4","id":"seg:bhag:5.16.4","speaker_raw":"ṛṣiruvāca","to":"bhag:5.16.29"}
+{"corpus":"bhag","from":"bhag:5.17.1","id":"seg:bhag:5.17.1","speaker_raw":"śrīśuka uvāca","to":"bhag:5.17.16"}
+{"corpus":"bhag","from":"bhag:5.17.18","id":"seg:bhag:5.17.18","speaker_raw":"śrībhagavānuvāca","to":"bhag:5.17.23"}
+{"corpus":"bhag","from":"bhag:5.18.1","id":"seg:bhag:5.18.1","speaker_raw":"śrīśuka uvāca","to":"bhag:5.18.1"}
+{"corpus":"bhag","from":"bhag:5.18.2","id":"seg:bhag:5.18.2","speaker_raw":"bhadraśravasa ūcuḥ","to":"bhag:5.18.39"}
+{"corpus":"bhag","from":"bhag:5.19.1","id":"seg:bhag:5.19.1","speaker_raw":"śrīśuka uvāca","to":"bhag:5.19.31"}
+{"corpus":"bhag","from":"bhag:5.2.1","id":"seg:bhag:5.2.1","speaker_raw":"śrīśuka uvāca","to":"bhag:5.2.23"}
+{"corpus":"bhag","from":"bhag:5.20.1","id":"seg:bhag:5.20.1","speaker_raw":"śrīśuka uvāca","to":"bhag:5.20.46"}
+{"corpus":"bhag","from":"bhag:5.21.1","id":"seg:bhag:5.21.1","speaker_raw":"śrīśuka uvāca","to":"bhag:5.22.1"}
+{"corpus":"bhag","from":"bhag:5.22.2","id":"seg:bhag:5.22.2","speaker_raw":"sa hovāca","to":"bhag:5.22.17"}
+{"corpus":"bhag","from":"bhag:5.23.1","id":"seg:bhag:5.23.1","speaker_raw":"śrīśuka uvāca","to":"bhag:5.23.9"}
+{"corpus":"bhag","from":"bhag:5.24.1","id":"seg:bhag:5.24.1","speaker_raw":"śrīśuka uvāca","to":"bhag:6.2.49"}
+{"corpus":"bhag","from":"bhag:5.3.1","id":"seg:bhag:5.3.1","speaker_raw":"śrīśuka uvāca","to":"bhag:5.3.3"}
+{"corpus":"bhag","from":"bhag:5.3.15","id":"seg:bhag:5.3.15","speaker_raw":"śrīśuka uvāca","to":"bhag:5.3.15"}
+{"corpus":"bhag","from":"bhag:5.3.16","id":"seg:bhag:5.3.16","speaker_raw":"śrībhagavānuvāca","to":"bhag:5.3.17"}
+{"corpus":"bhag","from":"bhag:5.3.18","id":"seg:bhag:5.3.18","speaker_raw":"śrīśuka uvāca","to":"bhag:5.3.18"}
+{"corpus":"bhag","from":"bhag:5.3.4","id":"seg:bhag:5.3.4","speaker_raw":"ṛtvija ūcuḥ","to":"bhag:5.3.14"}
+{"corpus":"bhag","from":"bhag:5.4.1","id":"seg:bhag:5.4.1","speaker_raw":"śrīśuka uvāca","to":"bhag:5.4.19"}
+{"corpus":"bhag","from":"bhag:5.5.1","id":"seg:bhag:5.5.1","speaker_raw":"ṛṣabha uvāca","to":"bhag:5.5.27"}
+{"corpus":"bhag","from":"bhag:5.5.28","id":"seg:bhag:5.5.28","speaker_raw":"śrīśuka uvāca","to":"bhag:5.5.35"}
+{"corpus":"bhag","from":"bhag:5.6.1","id":"seg:bhag:5.6.1","speaker_raw":"rājovāca","to":"bhag:5.6.1"}
+{"corpus":"bhag","from":"bhag:5.6.2","id":"seg:bhag:5.6.2","speaker_raw":"ṛṣiruvāca","to":"bhag:5.6.19"}
+{"corpus":"bhag","from":"bhag:5.7.1","id":"seg:bhag:5.7.1","speaker_raw":"śrīśuka uvāca","to":"bhag:5.7.14"}
+{"corpus":"bhag","from":"bhag:5.8.1","id":"seg:bhag:5.8.1","speaker_raw":"śrīśuka uvāca","to":"bhag:5.8.31"}
+{"corpus":"bhag","from":"bhag:5.9.10","id":"seg:bhag:5.9.10","speaker_raw":"śrīśuka uvāca","to":"bhag:5.9.20"}
+{"corpus":"bhag","from":"bhag:6.11.14","id":"seg:bhag:6.11.14","speaker":"bhag:person/vritra","speaker_raw":"śrīvṛtra uvāca","to":"bhag:6.12.35"}
+{"corpus":"bhag","from":"bhag:6.13.1","id":"seg:bhag:6.13.1","speaker_raw":"śrīśuka uvāca","to":"bhag:6.13.2"}
+{"corpus":"bhag","from":"bhag:6.13.3","id":"seg:bhag:6.13.3","speaker_raw":"śrīrājovāca","to":"bhag:6.13.3"}
+{"corpus":"bhag","from":"bhag:6.13.4","id":"seg:bhag:6.13.4","speaker_raw":"śrīśuka uvāca","to":"bhag:6.13.4"}
+{"corpus":"bhag","from":"bhag:6.13.5","id":"seg:bhag:6.13.5","speaker":"bhag:person/indra","speaker_raw":"indra uvāca","to":"bhag:6.13.5"}
+{"corpus":"bhag","from":"bhag:6.13.6","id":"seg:bhag:6.13.6","speaker_raw":"śrīśuka uvāca","to":"bhag:6.17.41"}
+{"corpus":"bhag","from":"bhag:6.18.1","id":"seg:bhag:6.18.1","speaker_raw":"śrīśuka uvāca","to":"bhag:6.18.19"}
+{"corpus":"bhag","from":"bhag:6.18.20","id":"seg:bhag:6.18.20","speaker_raw":"śrīrājovāca","to":"bhag:6.18.21"}
+{"corpus":"bhag","from":"bhag:6.18.22","id":"seg:bhag:6.18.22","speaker_raw":"śrīsūta uvāca","to":"bhag:6.18.22"}
+{"corpus":"bhag","from":"bhag:6.18.23","id":"seg:bhag:6.18.23","speaker_raw":"śrīśuka uvāca","to":"bhag:6.18.31"}
+{"corpus":"bhag","from":"bhag:6.18.32","id":"seg:bhag:6.18.32","speaker_raw":"śrīkaśyapa uvāca","to":"bhag:6.18.36"}
+{"corpus":"bhag","from":"bhag:6.18.37","id":"seg:bhag:6.18.37","speaker":"bhag:person/diti","speaker_raw":"ditiruvāca","to":"bhag:6.18.44"}
+{"corpus":"bhag","from":"bhag:6.18.45","id":"seg:bhag:6.18.45","speaker_raw":"śrīkaśyapa uvāca","to":"bhag:6.18.45"}
+{"corpus":"bhag","from":"bhag:6.18.46","id":"seg:bhag:6.18.46","speaker":"bhag:person/diti","speaker_raw":"ditiruvāca","to":"bhag:6.18.46"}
+{"corpus":"bhag","from":"bhag:6.18.47","id":"seg:bhag:6.18.47","speaker_raw":"śrīkaśyapa uvāca","to":"bhag:6.18.70"}
+{"corpus":"bhag","from":"bhag:6.18.71","id":"seg:bhag:6.18.71","speaker":"bhag:person/indra","speaker_raw":"indra uvāca","to":"bhag:6.18.76"}
+{"corpus":"bhag","from":"bhag:6.18.77","id":"seg:bhag:6.18.77","speaker_raw":"śrīśuka uvāca","to":"bhag:6.19.28"}
+{"corpus":"bhag","from":"bhag:6.3.1","id":"seg:bhag:6.3.1","speaker_raw":"śrīrājovāca","to":"bhag:6.3.2"}
+{"corpus":"bhag","from":"bhag:6.3.11","id":"seg:bhag:6.3.11","speaker_raw":"śrībādarāyaṇiruvāca","to":"bhag:6.3.11"}
+{"corpus":"bhag","from":"bhag:6.3.12","id":"seg:bhag:6.3.12","speaker_raw":"yama uvāca","to":"bhag:6.3.35"}
+{"corpus":"bhag","from":"bhag:6.3.3","id":"seg:bhag:6.3.3","speaker_raw":"śrīśuka uvāca","to":"bhag:6.3.3"}
+{"corpus":"bhag","from":"bhag:6.3.4","id":"seg:bhag:6.3.4","speaker_raw":"yamadūtā ūcuḥ","to":"bhag:6.3.10"}
+{"corpus":"bhag","from":"bhag:6.4.1","id":"seg:bhag:6.4.1","speaker_raw":"śrīrājovāca","to":"bhag:6.4.2"}
+{"corpus":"bhag","from":"bhag:6.4.23","id":"seg:bhag:6.4.23","speaker_raw":"śrīprajāpatiruvāca","to":"bhag:6.4.34"}
+{"corpus":"bhag","from":"bhag:6.4.3","id":"seg:bhag:6.4.3","speaker_raw":"śrīsūta uvāca","to":"bhag:6.4.3"}
+{"corpus":"bhag","from":"bhag:6.4.35","id":"seg:bhag:6.4.35","speaker_raw":"śrīśuka uvāca","to":"bhag:6.4.42"}
+{"corpus":"bhag","from":"bhag:6.4.4","id":"seg:bhag:6.4.4","speaker_raw":"śrīśuka uvāca","to":"bhag:6.4.22"}
+{"corpus":"bhag","from":"bhag:6.4.43","id":"seg:bhag:6.4.43","speaker_raw":"śrībhagavānuvāca","to":"bhag:6.4.53"}
+{"corpus":"bhag","from":"bhag:6.4.54","id":"seg:bhag:6.4.54","speaker_raw":"śrīśuka uvāca","to":"bhag:6.4.54"}
+{"corpus":"bhag","from":"bhag:6.5.1","id":"seg:bhag:6.5.1","speaker_raw":"śrīśuka uvāca","to":"bhag:6.5.35"}
+{"corpus":"bhag","from":"bhag:6.5.36","id":"seg:bhag:6.5.36","speaker":"bhag:person/daksha","speaker_raw":"śrīdakṣa uvāca","to":"bhag:6.5.43"}
+{"corpus":"bhag","from":"bhag:6.5.44","id":"seg:bhag:6.5.44","speaker_raw":"śrīśuka uvāca","to":"bhag:6.5.44"}
+{"corpus":"bhag","from":"bhag:6.6.22","id":"seg:bhag:6.6.22","speaker_raw":"śrīśuka uvāca","to":"bhag:6.6.45"}
+{"corpus":"bhag","from":"bhag:6.7.1","id":"seg:bhag:6.7.1","speaker_raw":"śrīrājovāca","to":"bhag:6.7.1"}
+{"corpus":"bhag","from":"bhag:6.7.2","id":"seg:bhag:6.7.2","speaker_raw":"śrībādarāyaṇiruvāca","to":"bhag:6.7.20"}
+{"corpus":"bhag","from":"bhag:6.7.21","id":"seg:bhag:6.7.21","speaker_raw":"śrībrahmovāca","to":"bhag:6.7.25"}
+{"corpus":"bhag","from":"bhag:6.7.26","id":"seg:bhag:6.7.26","speaker_raw":"śrīśuka uvāca","to":"bhag:6.7.26"}
+{"corpus":"bhag","from":"bhag:6.7.27","id":"seg:bhag:6.7.27","speaker_raw":"śrīdevā ūcuḥ","to":"bhag:6.7.33"}
+{"corpus":"bhag","from":"bhag:6.7.34","id":"seg:bhag:6.7.34","speaker_raw":"śrīṛṣiruvāca","to":"bhag:6.7.34"}
+{"corpus":"bhag","from":"bhag:6.7.35","id":"seg:bhag:6.7.35","speaker_raw":"śrīviśvarūpa uvāca","to":"bhag:6.7.37"}
+{"corpus":"bhag","from":"bhag:6.7.38","id":"seg:bhag:6.7.38","speaker_raw":"śrībādarāyaṇiruvāca","to":"bhag:6.7.40"}
+{"corpus":"bhag","from":"bhag:6.8.1","id":"seg:bhag:6.8.1","speaker_raw":"śrīrājovāca","to":"bhag:6.8.2"}
+{"corpus":"bhag","from":"bhag:6.8.3","id":"seg:bhag:6.8.3","speaker_raw":"śrībādarāyaṇiruvāca","to":"bhag:6.8.3"}
+{"corpus":"bhag","from":"bhag:6.8.4","id":"seg:bhag:6.8.4","speaker_raw":"śrīviśvarūpa uvāca","to":"bhag:6.8.40"}
+{"corpus":"bhag","from":"bhag:6.8.41","id":"seg:bhag:6.8.41","speaker_raw":"śrīśuka uvāca","to":"bhag:6.8.42"}
+{"corpus":"bhag","from":"bhag:6.9.1","id":"seg:bhag:6.9.1","speaker_raw":"śrīśuka uvāca","to":"bhag:6.9.20"}
+{"corpus":"bhag","from":"bhag:6.9.21","id":"seg:bhag:6.9.21","speaker_raw":"śrīdevā ūcuḥ","to":"bhag:6.9.27"}
+{"corpus":"bhag","from":"bhag:6.9.28","id":"seg:bhag:6.9.28","speaker_raw":"śrīśuka uvāca","to":"bhag:6.9.30"}
+{"corpus":"bhag","from":"bhag:6.9.31","id":"seg:bhag:6.9.31","speaker_raw":"śrīdevā ūcuḥ","to":"bhag:6.9.45"}
+{"corpus":"bhag","from":"bhag:6.9.46","id":"seg:bhag:6.9.46","speaker_raw":"śrīśuka uvāca","to":"bhag:6.9.46"}
+{"corpus":"bhag","from":"bhag:6.9.47","id":"seg:bhag:6.9.47","speaker_raw":"śrībhagavānuvāca","to":"bhag:6.11.13"}
+{"corpus":"bhag","from":"bhag:7.1.1","id":"seg:bhag:7.1.1","speaker_raw":"śrīrājovāca","to":"bhag:7.1.3"}
+{"corpus":"bhag","from":"bhag:7.1.15","id":"seg:bhag:7.1.15","speaker":"bhag:person/yudhishthira","speaker_raw":"śrīyudhiṣṭhira uvāca","to":"bhag:7.1.20"}
+{"corpus":"bhag","from":"bhag:7.1.21","id":"seg:bhag:7.1.21","speaker_raw":"śrībādarāyaṇiruvāca","to":"bhag:7.1.21"}
+{"corpus":"bhag","from":"bhag:7.1.22","id":"seg:bhag:7.1.22","speaker":"bhag:person/narada","speaker_raw":"śrīnārada uvāca","to":"bhag:7.1.32"}
+{"corpus":"bhag","from":"bhag:7.1.33","id":"seg:bhag:7.1.33","speaker":"bhag:person/yudhishthira","speaker_raw":"śrīyudhiṣṭhira uvāca","to":"bhag:7.1.34"}
+{"corpus":"bhag","from":"bhag:7.1.35","id":"seg:bhag:7.1.35","speaker":"bhag:person/narada","speaker_raw":"śrīnārada uvāca","to":"bhag:7.1.46"}
+{"corpus":"bhag","from":"bhag:7.1.4","id":"seg:bhag:7.1.4","speaker_raw":"śrīṛṣiruvāca","to":"bhag:7.1.14"}
+{"corpus":"bhag","from":"bhag:7.1.47","id":"seg:bhag:7.1.47","speaker":"bhag:person/yudhishthira","speaker_raw":"śrīyudhiṣṭhira uvāca","to":"bhag:7.1.47"}
+{"corpus":"bhag","from":"bhag:7.10.1","id":"seg:bhag:7.10.1","speaker":"bhag:person/narada","speaker_raw":"śrīnārada uvāca","to":"bhag:7.10.1"}
+{"corpus":"bhag","from":"bhag:7.10.11","id":"seg:bhag:7.10.11","speaker_raw":"śrībhagavānuvāca","to":"bhag:7.10.14"}
+{"corpus":"bhag","from":"bhag:7.10.15","id":"seg:bhag:7.10.15","speaker_raw":"śrīprahrāda uvāca","to":"bhag:7.10.17"}
+{"corpus":"bhag","from":"bhag:7.10.18","id":"seg:bhag:7.10.18","speaker_raw":"śrībhagavānuvāca","to":"bhag:7.10.23"}
+{"corpus":"bhag","from":"bhag:7.10.2","id":"seg:bhag:7.10.2","speaker_raw":"śrīprahrāda uvāca","to":"bhag:7.10.10"}
+{"corpus":"bhag","from":"bhag:7.10.24","id":"seg:bhag:7.10.24","speaker":"bhag:person/narada","speaker_raw":"śrīnārada uvāca","to":"bhag:7.10.25"}
+{"corpus":"bhag","from":"bhag:7.10.26","id":"seg:bhag:7.10.26","speaker_raw":"śrībrahmovāca","to":"bhag:7.10.29"}
+{"corpus":"bhag","from":"bhag:7.10.30","id":"seg:bhag:7.10.30","speaker_raw":"śrībhagavānuvāca","to":"bhag:7.10.30"}
+{"corpus":"bhag","from":"bhag:7.10.31","id":"seg:bhag:7.10.31","speaker":"bhag:person/narada","speaker_raw":"śrīnārada uvāca","to":"bhag:7.10.51"}
+{"corpus":"bhag","from":"bhag:7.10.52","id":"seg:bhag:7.10.52","speaker_raw":"rājovāca","to":"bhag:7.10.52"}
+{"corpus":"bhag","from":"bhag:7.10.53","id":"seg:bhag:7.10.53","speaker":"bhag:person/narada","speaker_raw":"śrīnārada uvāca","to":"bhag:7.12.31"}
+{"corpus":"bhag","from":"bhag:7.13.1","id":"seg:bhag:7.13.1","speaker":"bhag:person/narada","speaker_raw":"śrīnārada uvāca","to":"bhag:7.13.19"}
+{"corpus":"bhag","from":"bhag:7.13.20","id":"seg:bhag:7.13.20","speaker_raw":"śrībrāhmaṇa uvāca","to":"bhag:7.13.45"}
+{"corpus":"bhag","from":"bhag:7.13.46","id":"seg:bhag:7.13.46","speaker":"bhag:person/narada","speaker_raw":"śrīnārada uvāca","to":"bhag:7.14.42"}
+{"corpus":"bhag","from":"bhag:7.15.1","id":"seg:bhag:7.15.1","speaker":"bhag:person/narada","speaker_raw":"śrīnārada uvāca","to":"bhag:7.15.77"}
+{"corpus":"bhag","from":"bhag:7.15.78","id":"seg:bhag:7.15.78","speaker_raw":"śrīśuka uvāca","to":"bhag:7.15.80"}
+{"corpus":"bhag","from":"bhag:7.2.1","id":"seg:bhag:7.2.1","speaker":"bhag:person/narada","speaker_raw":"nārada uvāca","to":"bhag:7.2.19"}
+{"corpus":"bhag","from":"bhag:7.2.20","id":"seg:bhag:7.2.20","speaker_raw":"hiraṇyakaśipuruvāca","to":"bhag:7.2.36"}
+{"corpus":"bhag","from":"bhag:7.2.37","id":"seg:bhag:7.2.37","speaker_raw":"yama uvāca","to":"bhag:7.2.57"}
+{"corpus":"bhag","from":"bhag:7.2.58","id":"seg:bhag:7.2.58","speaker_raw":"hiraṇyakaśipuruvāca","to":"bhag:7.2.60"}
+{"corpus":"bhag","from":"bhag:7.2.61","id":"seg:bhag:7.2.61","speaker":"bhag:person/narada","speaker_raw":"nārada uvāca","to":"bhag:7.2.61"}
+{"corpus":"bhag","from":"bhag:7.3.1","id":"seg:bhag:7.3.1","speaker":"bhag:person/narada","speaker_raw":"śrīnārada uvāca","to":"bhag:7.3.16"}
+{"corpus":"bhag","from":"bhag:7.3.17","id":"seg:bhag:7.3.17","speaker_raw":"śrībrahmovāca","to":"bhag:7.3.21"}
+{"corpus":"bhag","from":"bhag:7.3.22","id":"seg:bhag:7.3.22","speaker":"bhag:person/narada","speaker_raw":"śrīnārada uvāca","to":"bhag:7.3.25"}
+{"corpus":"bhag","from":"bhag:7.3.26","id":"seg:bhag:7.3.26","speaker_raw":"śrīhiraṇyakaśipuruvāca","to":"bhag:7.4.46"}
+{"corpus":"bhag","from":"bhag:7.5.1","id":"seg:bhag:7.5.1","speaker":"bhag:person/narada","speaker_raw":"śrīnārada uvāca","to":"bhag:7.5.4"}
+{"corpus":"bhag","from":"bhag:7.5.11","id":"seg:bhag:7.5.11","speaker_raw":"śrīprahrāda uvāca","to":"bhag:7.5.14"}
+{"corpus":"bhag","from":"bhag:7.5.15","id":"seg:bhag:7.5.15","speaker":"bhag:person/narada","speaker_raw":"śrīnārada uvāca","to":"bhag:7.5.21"}
+{"corpus":"bhag","from":"bhag:7.5.22","id":"seg:bhag:7.5.22","speaker_raw":"hiraṇyakaśipuruvāca","to":"bhag:7.5.22"}
+{"corpus":"bhag","from":"bhag:7.5.23","id":"seg:bhag:7.5.23","speaker_raw":"śrīprahrāda uvāca","to":"bhag:7.5.27"}
+{"corpus":"bhag","from":"bhag:7.5.28","id":"seg:bhag:7.5.28","speaker_raw":"śrīguruputra uvāca","to":"bhag:7.5.28"}
+{"corpus":"bhag","from":"bhag:7.5.29","id":"seg:bhag:7.5.29","speaker":"bhag:person/narada","speaker_raw":"śrīnārada uvāca","to":"bhag:7.5.29"}
+{"corpus":"bhag","from":"bhag:7.5.30","id":"seg:bhag:7.5.30","speaker_raw":"śrīprahrāda uvāca","to":"bhag:7.6.30"}
+{"corpus":"bhag","from":"bhag:7.5.5","id":"seg:bhag:7.5.5","speaker_raw":"śrīprahlāda uvāca","to":"bhag:7.5.5"}
+{"corpus":"bhag","from":"bhag:7.5.6","id":"seg:bhag:7.5.6","speaker":"bhag:person/narada","speaker_raw":"śrīnārada uvāca","to":"bhag:7.5.10"}
+{"corpus":"bhag","from":"bhag:7.7.1","id":"seg:bhag:7.7.1","speaker":"bhag:person/narada","speaker_raw":"śrīnārada uvāca","to":"bhag:7.7.1"}
+{"corpus":"bhag","from":"bhag:7.7.10","id":"seg:bhag:7.7.10","speaker":"bhag:person/narada","speaker_raw":"śrīnārada uvāca","to":"bhag:7.7.55"}
+{"corpus":"bhag","from":"bhag:7.7.2","id":"seg:bhag:7.7.2","speaker_raw":"śrīprahrāda uvāca","to":"bhag:7.7.8"}
+{"corpus":"bhag","from":"bhag:7.7.9","id":"seg:bhag:7.7.9","speaker":"bhag:person/indra","speaker_raw":"śrīindra uvāca","to":"bhag:7.7.9"}
+{"corpus":"bhag","from":"bhag:7.8.1","id":"seg:bhag:7.8.1","speaker":"bhag:person/narada","speaker_raw":"śrīnārada uvāca","to":"bhag:7.8.5"}
+{"corpus":"bhag","from":"bhag:7.8.12","id":"seg:bhag:7.8.12","speaker_raw":"śrīhiraṇyakaśipuruvāca","to":"bhag:7.8.39"}
+{"corpus":"bhag","from":"bhag:7.8.40","id":"seg:bhag:7.8.40","speaker_raw":"śrībrahmovāca","to":"bhag:7.8.40"}
+{"corpus":"bhag","from":"bhag:7.8.41","id":"seg:bhag:7.8.41","speaker":"bhag:person/shiva","speaker_raw":"śrīrudra uvāca","to":"bhag:7.8.41"}
+{"corpus":"bhag","from":"bhag:7.8.42","id":"seg:bhag:7.8.42","speaker":"bhag:person/indra","speaker_raw":"śrīindra uvāca","to":"bhag:7.8.42"}
+{"corpus":"bhag","from":"bhag:7.8.43","id":"seg:bhag:7.8.43","speaker_raw":"śrīṛṣaya ūcuḥ","to":"bhag:7.8.43"}
+{"corpus":"bhag","from":"bhag:7.8.44","id":"seg:bhag:7.8.44","speaker_raw":"śrīpitara ūcuḥ","to":"bhag:7.8.44"}
+{"corpus":"bhag","from":"bhag:7.8.45","id":"seg:bhag:7.8.45","speaker_raw":"śrīsiddhā ūcuḥ","to":"bhag:7.8.45"}
+{"corpus":"bhag","from":"bhag:7.8.46","id":"seg:bhag:7.8.46","speaker_raw":"śrīvidyādharā ūcuḥ","to":"bhag:7.8.46"}
+{"corpus":"bhag","from":"bhag:7.8.47","id":"seg:bhag:7.8.47","speaker_raw":"śrīnāgā ūcuḥ","to":"bhag:7.8.47"}
+{"corpus":"bhag","from":"bhag:7.8.48","id":"seg:bhag:7.8.48","speaker_raw":"śrīmanava ūcuḥ","to":"bhag:7.8.48"}
+{"corpus":"bhag","from":"bhag:7.8.49","id":"seg:bhag:7.8.49","speaker_raw":"śrīprajāpataya ūcuḥ","to":"bhag:7.8.49"}
+{"corpus":"bhag","from":"bhag:7.8.50","id":"seg:bhag:7.8.50","speaker_raw":"śrīgandharvā ūcuḥ","to":"bhag:7.8.50"}
+{"corpus":"bhag","from":"bhag:7.8.51","id":"seg:bhag:7.8.51","speaker_raw":"śrīcāraṇā ūcuḥ","to":"bhag:7.8.51"}
+{"corpus":"bhag","from":"bhag:7.8.52","id":"seg:bhag:7.8.52","speaker_raw":"śrīyakṣā ūcuḥ","to":"bhag:7.8.52"}
+{"corpus":"bhag","from":"bhag:7.8.53","id":"seg:bhag:7.8.53","speaker_raw":"śrīkimpuruṣā ūcuḥ","to":"bhag:7.8.53"}
+{"corpus":"bhag","from":"bhag:7.8.54","id":"seg:bhag:7.8.54","speaker_raw":"śrīvaitālikā ūcuḥ","to":"bhag:7.8.54"}
+{"corpus":"bhag","from":"bhag:7.8.55","id":"seg:bhag:7.8.55","speaker_raw":"śrīkinnarā ūcuḥ","to":"bhag:7.8.55"}
+{"corpus":"bhag","from":"bhag:7.8.56","id":"seg:bhag:7.8.56","speaker_raw":"śrīviṣṇupārṣadā ūcuḥ","to":"bhag:7.8.56"}
+{"corpus":"bhag","from":"bhag:7.8.6","id":"seg:bhag:7.8.6","speaker_raw":"śrīhiraṇyakaśipuruvāca","to":"bhag:7.8.7"}
+{"corpus":"bhag","from":"bhag:7.8.8","id":"seg:bhag:7.8.8","speaker_raw":"śrīprahrāda uvāca","to":"bhag:7.8.11"}
+{"corpus":"bhag","from":"bhag:7.9.1","id":"seg:bhag:7.9.1","speaker":"bhag:person/narada","speaker_raw":"śrīnārada uvāca","to":"bhag:7.9.7"}
+{"corpus":"bhag","from":"bhag:7.9.51","id":"seg:bhag:7.9.51","speaker":"bhag:person/narada","speaker_raw":"śrīnārada uvāca","to":"bhag:7.9.51"}
+{"corpus":"bhag","from":"bhag:7.9.52","id":"seg:bhag:7.9.52","speaker_raw":"śrībhagavānuvāca","to":"bhag:7.9.54"}
+{"corpus":"bhag","from":"bhag:7.9.55","id":"seg:bhag:7.9.55","speaker":"bhag:person/narada","speaker_raw":"śrīnārada uvāca","to":"bhag:7.9.55"}
+{"corpus":"bhag","from":"bhag:7.9.8","id":"seg:bhag:7.9.8","speaker_raw":"śrīprahrāda uvāca","to":"bhag:7.9.50"}
+{"corpus":"bhag","from":"bhag:8.1.1","id":"seg:bhag:8.1.1","speaker_raw":"śrīrājovāca","to":"bhag:8.1.3"}
+{"corpus":"bhag","from":"bhag:8.1.17","id":"seg:bhag:8.1.17","speaker_raw":"śrīśuka uvāca","to":"bhag:8.1.30"}
+{"corpus":"bhag","from":"bhag:8.1.31","id":"seg:bhag:8.1.31","speaker_raw":"śrīrājovāca","to":"bhag:8.1.32"}
+{"corpus":"bhag","from":"bhag:8.1.33","id":"seg:bhag:8.1.33","speaker_raw":"śrīsūta uvāca","to":"bhag:8.2.33"}
+{"corpus":"bhag","from":"bhag:8.1.4","id":"seg:bhag:8.1.4","speaker_raw":"śrīṛṣiruvāca","to":"bhag:8.1.8"}
+{"corpus":"bhag","from":"bhag:8.1.9","id":"seg:bhag:8.1.9","speaker_raw":"śrīmanuruvāca","to":"bhag:8.1.16"}
+{"corpus":"bhag","from":"bhag:8.10.1","id":"seg:bhag:8.10.1","speaker_raw":"śrīśuka uvāca","to":"bhag:8.10.57"}
+{"corpus":"bhag","from":"bhag:8.11.1","id":"seg:bhag:8.11.1","speaker_raw":"śrīśuka uvāca","to":"bhag:8.11.6"}
+{"corpus":"bhag","from":"bhag:8.11.10","id":"seg:bhag:8.11.10","speaker_raw":"śrīśuka uvāca","to":"bhag:8.11.43"}
+{"corpus":"bhag","from":"bhag:8.11.44","id":"seg:bhag:8.11.44","speaker":"bhag:person/narada","speaker_raw":"śrīnārada uvāca","to":"bhag:8.11.44"}
+{"corpus":"bhag","from":"bhag:8.11.45","id":"seg:bhag:8.11.45","speaker_raw":"śrīśuka uvāca","to":"bhag:8.12.47"}
+{"corpus":"bhag","from":"bhag:8.11.7","id":"seg:bhag:8.11.7","speaker_raw":"śrībaliruvāca","to":"bhag:8.11.9"}
+{"corpus":"bhag","from":"bhag:8.13.1","id":"seg:bhag:8.13.1","speaker_raw":"śrīśuka uvāca","to":"bhag:8.14.11"}
+{"corpus":"bhag","from":"bhag:8.15.1","id":"seg:bhag:8.15.1","speaker_raw":"śrīrājovāca","to":"bhag:8.15.2"}
+{"corpus":"bhag","from":"bhag:8.15.28","id":"seg:bhag:8.15.28","speaker_raw":"śrīgururuvāca","to":"bhag:8.17.28"}
+{"corpus":"bhag","from":"bhag:8.15.3","id":"seg:bhag:8.15.3","speaker_raw":"śrīśuka uvāca","to":"bhag:8.15.27"}
+{"corpus":"bhag","from":"bhag:8.18.1","id":"seg:bhag:8.18.1","speaker_raw":"śrīśuka uvāca","to":"bhag:8.18.28"}
+{"corpus":"bhag","from":"bhag:8.18.29","id":"seg:bhag:8.18.29","speaker_raw":"śrībaliruvāca","to":"bhag:8.20.34"}
+{"corpus":"bhag","from":"bhag:8.21.1","id":"seg:bhag:8.21.1","speaker_raw":"śrīśuka uvāca","to":"bhag:8.24.61"}
+{"corpus":"bhag","from":"bhag:8.3.1","id":"seg:bhag:8.3.1","speaker_raw":"śrībādarāyaṇiruvāca","to":"bhag:8.3.1"}
+{"corpus":"bhag","from":"bhag:8.3.2","id":"seg:bhag:8.3.2","speaker_raw":"śrīgajendra uvāca","to":"bhag:8.3.29"}
+{"corpus":"bhag","from":"bhag:8.3.30","id":"seg:bhag:8.3.30","speaker_raw":"śrīśuka uvāca","to":"bhag:8.3.33"}
+{"corpus":"bhag","from":"bhag:8.4.1","id":"seg:bhag:8.4.1","speaker_raw":"śrīśuka uvāca","to":"bhag:8.4.16"}
+{"corpus":"bhag","from":"bhag:8.4.17","id":"seg:bhag:8.4.17","speaker_raw":"śrībhagavānuvāca","to":"bhag:8.4.25"}
+{"corpus":"bhag","from":"bhag:8.4.26","id":"seg:bhag:8.4.26","speaker_raw":"śrīśuka uvāca","to":"bhag:8.6.39"}
+{"corpus":"bhag","from":"bhag:8.7.1","id":"seg:bhag:8.7.1","speaker_raw":"śrīśuka uvāca","to":"bhag:8.7.21"}
+{"corpus":"bhag","from":"bhag:8.7.22","id":"seg:bhag:8.7.22","speaker_raw":"śrīprajāpataya ūcuḥ","to":"bhag:8.7.36"}
+{"corpus":"bhag","from":"bhag:8.7.37","id":"seg:bhag:8.7.37","speaker_raw":"śrīśuka uvāca","to":"bhag:8.7.37"}
+{"corpus":"bhag","from":"bhag:8.7.38","id":"seg:bhag:8.7.38","speaker":"bhag:person/shiva","speaker_raw":"śrīśiva uvāca","to":"bhag:8.7.41"}
+{"corpus":"bhag","from":"bhag:8.7.42","id":"seg:bhag:8.7.42","speaker_raw":"śrīśuka uvāca","to":"bhag:8.7.47"}
+{"corpus":"bhag","from":"bhag:8.8.1","id":"seg:bhag:8.8.1","speaker_raw":"śrīśuka uvāca","to":"bhag:8.9.29"}
+{"corpus":"bhag","from":"bhag:9.1.1","id":"seg:bhag:9.1.1","speaker_raw":"śrīrājovāca","to":"bhag:9.1.5"}
+{"corpus":"bhag","from":"bhag:9.1.28","id":"seg:bhag:9.1.28","speaker_raw":"śrīrājovāca","to":"bhag:9.1.28"}
+{"corpus":"bhag","from":"bhag:9.1.29","id":"seg:bhag:9.1.29","speaker_raw":"śrīśuka uvāca","to":"bhag:9.1.42"}
+{"corpus":"bhag","from":"bhag:9.1.6","id":"seg:bhag:9.1.6","speaker_raw":"śrīsūta uvāca","to":"bhag:9.1.6"}
+{"corpus":"bhag","from":"bhag:9.1.7","id":"seg:bhag:9.1.7","speaker_raw":"śrīśuka uvāca","to":"bhag:9.1.27"}
+{"corpus":"bhag","from":"bhag:9.10.1","id":"seg:bhag:9.10.1","speaker_raw":"śrīśuka uvāca","to":"bhag:9.10.56"}
+{"corpus":"bhag","from":"bhag:9.11.1","id":"seg:bhag:9.11.1","speaker_raw":"śrīśuka uvāca","to":"bhag:9.11.23"}
+{"corpus":"bhag","from":"bhag:9.11.24","id":"seg:bhag:9.11.24","speaker_raw":"śrīrājovāca","to":"bhag:9.11.24"}
+{"corpus":"bhag","from":"bhag:9.11.25","id":"seg:bhag:9.11.25","speaker_raw":"śrīśuka uvāca","to":"bhag:9.11.36"}
+{"corpus":"bhag","from":"bhag:9.12.1","id":"seg:bhag:9.12.1","speaker_raw":"śrīśuka uvāca","to":"bhag:9.12.16"}
+{"corpus":"bhag","from":"bhag:9.13.1","id":"seg:bhag:9.13.1","speaker_raw":"śrīśuka uvāca","to":"bhag:9.13.10"}
+{"corpus":"bhag","from":"bhag:9.13.11","id":"seg:bhag:9.13.11","speaker_raw":"devā ūcuḥ","to":"bhag:9.13.27"}
+{"corpus":"bhag","from":"bhag:9.14.1","id":"seg:bhag:9.14.1","speaker_raw":"śrīśuka uvāca","to":"bhag:9.14.18"}
+{"corpus":"bhag","from":"bhag:9.14.19","id":"seg:bhag:9.14.19","speaker_raw":"śrīrājovāca","to":"bhag:9.14.19"}
+{"corpus":"bhag","from":"bhag:9.14.20","id":"seg:bhag:9.14.20","speaker_raw":"urvaśyuvāca","to":"bhag:9.14.49"}
+{"corpus":"bhag","from":"bhag:9.15.1","id":"seg:bhag:9.15.1","speaker_raw":"śrīśuka uvāca","to":"bhag:9.15.15"}
+{"corpus":"bhag","from":"bhag:9.15.16","id":"seg:bhag:9.15.16","speaker_raw":"śrīrājovāca","to":"bhag:9.15.16"}
+{"corpus":"bhag","from":"bhag:9.15.17","id":"seg:bhag:9.15.17","speaker_raw":"śrīśuka uvāca","to":"bhag:9.15.41"}
+{"corpus":"bhag","from":"bhag:9.16.1","id":"seg:bhag:9.16.1","speaker_raw":"śrīśuka uvāca","to":"bhag:9.16.37"}
+{"corpus":"bhag","from":"bhag:9.17.1","id":"seg:bhag:9.17.1","speaker_raw":"śrīśuka uvāca","to":"bhag:9.17.18"}
+{"corpus":"bhag","from":"bhag:9.18.1","id":"seg:bhag:9.18.1","speaker_raw":"śrīśuka uvāca","to":"bhag:9.18.4"}
+{"corpus":"bhag","from":"bhag:9.18.37","id":"seg:bhag:9.18.37","speaker_raw":"śrīyayātiruvāca","to":"bhag:9.18.39"}
+{"corpus":"bhag","from":"bhag:9.18.40","id":"seg:bhag:9.18.40","speaker_raw":"śrīyaduruvāca","to":"bhag:9.18.42"}
+{"corpus":"bhag","from":"bhag:9.18.43","id":"seg:bhag:9.18.43","speaker_raw":"śrīpūruruvāca","to":"bhag:9.18.51"}
+{"corpus":"bhag","from":"bhag:9.18.5","id":"seg:bhag:9.18.5","speaker_raw":"śrīrājovāca","to":"bhag:9.18.5"}
+{"corpus":"bhag","from":"bhag:9.18.6","id":"seg:bhag:9.18.6","speaker_raw":"śrīśuka uvāca","to":"bhag:9.18.36"}
+{"corpus":"bhag","from":"bhag:9.19.1","id":"seg:bhag:9.19.1","speaker_raw":"śrīśuka uvāca","to":"bhag:9.19.29"}
+{"corpus":"bhag","from":"bhag:9.2.1","id":"seg:bhag:9.2.1","speaker_raw":"śrīśuka uvāca","to":"bhag:9.2.36"}
+{"corpus":"bhag","from":"bhag:9.20.1","id":"seg:bhag:9.20.1","speaker_raw":"śrīśuka uvāca","to":"bhag:9.20.12"}
+{"corpus":"bhag","from":"bhag:9.20.13","id":"seg:bhag:9.20.13","speaker_raw":"śrīśakuntalovāca","to":"bhag:9.20.14"}
+{"corpus":"bhag","from":"bhag:9.20.15","id":"seg:bhag:9.20.15","speaker_raw":"duṣyanta uvāca","to":"bhag:9.20.39"}
+{"corpus":"bhag","from":"bhag:9.21.1","id":"seg:bhag:9.21.1","speaker_raw":"śrīśuka uvāca","to":"bhag:9.21.36"}
+{"corpus":"bhag","from":"bhag:9.22.1","id":"seg:bhag:9.22.1","speaker_raw":"śrīśuka uvāca","to":"bhag:9.22.49"}
+{"corpus":"bhag","from":"bhag:9.23.1","id":"seg:bhag:9.23.1","speaker_raw":"śrīśuka uvāca","to":"bhag:9.23.39"}
+{"corpus":"bhag","from":"bhag:9.24.1","id":"seg:bhag:9.24.1","speaker_raw":"śrīśuka uvāca","to":"bhag:9.24.67"}
+{"corpus":"bhag","from":"bhag:9.3.1","id":"seg:bhag:9.3.1","speaker_raw":"śrīśuka uvāca","to":"bhag:9.3.36"}
+{"corpus":"bhag","from":"bhag:9.4.1","id":"seg:bhag:9.4.1","speaker_raw":"śrīśuka uvāca","to":"bhag:9.4.13"}
+{"corpus":"bhag","from":"bhag:9.4.14","id":"seg:bhag:9.4.14","speaker_raw":"śrīrājovāca","to":"bhag:9.4.14"}
+{"corpus":"bhag","from":"bhag:9.4.16","id":"seg:bhag:9.4.16","speaker_raw":"śrīśuka uvāca","to":"bhag:9.4.52"}
+{"corpus":"bhag","from":"bhag:9.4.53","id":"seg:bhag:9.4.53","speaker_raw":"śrībrahmovāca","to":"bhag:9.4.55"}
+{"corpus":"bhag","from":"bhag:9.4.56","id":"seg:bhag:9.4.56","speaker":"bhag:person/shiva","speaker_raw":"śrīrudra uvāca","to":"bhag:9.4.62"}
+{"corpus":"bhag","from":"bhag:9.4.63","id":"seg:bhag:9.4.63","speaker_raw":"śrībhagavānuvāca","to":"bhag:9.4.71"}
+{"corpus":"bhag","from":"bhag:9.5.1","id":"seg:bhag:9.5.1","speaker_raw":"śrīśuka uvāca","to":"bhag:9.5.2"}
+{"corpus":"bhag","from":"bhag:9.5.12","id":"seg:bhag:9.5.12","speaker_raw":"śrīśuka uvāca","to":"bhag:9.5.13"}
+{"corpus":"bhag","from":"bhag:9.5.14","id":"seg:bhag:9.5.14","speaker_raw":"durvāsā uvāca","to":"bhag:9.5.21"}
+{"corpus":"bhag","from":"bhag:9.5.22","id":"seg:bhag:9.5.22","speaker_raw":"śrīśuka uvāca","to":"bhag:9.5.27"}
+{"corpus":"bhag","from":"bhag:9.5.3","id":"seg:bhag:9.5.3","speaker":"bhag:person/ambarisha","speaker_raw":"aṃbarīṣa uvāca","to":"bhag:9.5.11"}
+{"corpus":"bhag","from":"bhag:9.6.1","id":"seg:bhag:9.6.1","speaker_raw":"śrīśuka uvāca","to":"bhag:9.6.55"}
+{"corpus":"bhag","from":"bhag:9.7.1","id":"seg:bhag:9.7.1","speaker_raw":"śrīśuka uvāca","to":"bhag:9.7.27"}
+{"corpus":"bhag","from":"bhag:9.8.1","id":"seg:bhag:9.8.1","speaker_raw":"śrīśuka uvāca","to":"bhag:9.8.21"}
+{"corpus":"bhag","from":"bhag:9.8.22","id":"seg:bhag:9.8.22","speaker_raw":"aṃśumānuvāca","to":"bhag:9.8.27"}
+{"corpus":"bhag","from":"bhag:9.8.28","id":"seg:bhag:9.8.28","speaker_raw":"śrīśuka uvāca","to":"bhag:9.8.28"}
+{"corpus":"bhag","from":"bhag:9.8.29","id":"seg:bhag:9.8.29","speaker_raw":"śrībhagavānuvāca","to":"bhag:9.8.31"}
+{"corpus":"bhag","from":"bhag:9.9.1","id":"seg:bhag:9.9.1","speaker_raw":"śrīśuka uvāca","to":"bhag:9.9.5"}
+{"corpus":"bhag","from":"bhag:9.9.19","id":"seg:bhag:9.9.19","speaker_raw":"śrīrājovāca","to":"bhag:9.9.19"}
+{"corpus":"bhag","from":"bhag:9.9.20","id":"seg:bhag:9.9.20","speaker_raw":"śrīśuka uvāca","to":"bhag:9.9.49"}
+{"corpus":"bhag","from":"bhag:9.9.6","id":"seg:bhag:9.9.6","speaker":"bhag:person/bhagiratha","speaker_raw":"śrībhagīratha uvāca","to":"bhag:9.9.18"}

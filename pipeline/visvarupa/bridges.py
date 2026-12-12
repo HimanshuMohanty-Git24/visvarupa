@@ -24,7 +24,7 @@ from .util import read_json, read_jsonl, repo_root, write_json
 HUB_PREDICATES = {"INSTANCE_OF", "SAME_AS", "AUTHOR_OF"}
 TEXT_PREDICATES = {"PARALLEL", "QUOTES", "CITES", "CONTAINS_TEXT", "RETELLS", "COMMENTS_ON", "DERIVED_FROM",
                    "RELATED_TO", "RESONATES_WITH"}
-RESONANCE_PACKS = ("bhagavad-gita", "upanishads", "yoga-sutras", "ashtavakra-gita", "devi-mahatmya")
+RESONANCE_PACKS = ("bhagavad-gita", "upanishads", "yoga-sutras", "ashtavakra-gita", "devi-mahatmya", "bhagavata")
 BRIDGE_ONTOLOGY = {
     "contract": "visvarupa.ontology/1", "id": "bridges",
     "predicates": {
@@ -209,6 +209,71 @@ TEXT_HUBS = [("text", "gitartha-sangraha", "Gītārthasaṅgraha",
               "Abhinavagupta's commentary on the Bhagavad Gītā (Kashmir recension) – the Trika reading of the Gītā")]
 TEXT_HUB_AUTHORS = {"canon:text/gitartha-sangraha": ["trika:person/abhinavagupta"]}
 
+# These citations attest the Bhāgavata member. The earlier epic links retain
+# their own status, even when the new member has been verified.
+BHAGAVATA_VERIFIED = {
+    "person/ahalya": ("bhag:9.21.34", "Ahalyā, mother of Gautama's son Śatānanda"),
+    "person/bhagiratha": ("bhag:9.9.10", "the king who brings Gaṅgā to his ancestors' ashes"),
+    "person/diti": ("bhag:3.15.1", "Kaśyapa's Diti, carrying the twins in fear of the gods"),
+    "person/kardama": ("bhag:3.12.27", "the progenitor Kardama, husband of Devahūti"),
+    "person/kumbhakarna": ("bhag:9.10.18", "the rākṣasa sent into battle by Laṅkā's king"),
+    "person/lakshmana": ("bhag:5.19.6", "Rāma's companion Lakṣmaṇa"),
+    "person/mandodari": ("bhag:9.10.24", "Laṅkā's queen mourning Rāvaṇa"),
+    "person/marichi": ("bhag:3.24.22", "the sage Marīci, spouse of Kalā"),
+    "person/matali": ("bhag:8.11.16", "Indra's charioteer"),
+    "person/nahusha": ("bhag:6.13.16", "the king who rules heaven and falls into a serpent's state"),
+    "person/nalakubara": ("bhag:10.10.42", "Kubera's son addressed by Kṛṣṇa"),
+    "person/prahasta": ("bhag:9.10.18", "the rākṣasa warrior sent by Rāvaṇa"),
+    "person/ravana": ("bhag:4.1.37", "brother of Kumbhakarṇa and Vibhīṣaṇa"),
+    "person/shatrughna": ("bhag:9.10.2", "Daśaratha's son named with Rāma, Lakṣmaṇa and Bharata"),
+    "person/skamda": ("bhag:10.63.15", "Skanda riding his peacock against Pradyumna"),
+    "person/sugriva": ("bhag:11.12.6", "the vānara king named beside Hanumān"),
+    "person/valin": ("bhag:9.10.12", "the vānara king slain in Rāma's story"),
+    "person/vibhishana": ("bhag:9.10.32", "Rāma installs him as ruler of the rākṣasas"),
+    "place/godavari": ("bhag:5.19.18", "the river named among the rivers of Bhārata"),
+    "place/jambudvipa": ("bhag:5.19.29", "the cosmographic continent associated with Sagara's sons"),
+    "place/kosala": ("bhag:9.10.42", "the northern Kosalas welcoming Rāma"),
+    "place/mamdara": ("bhag:8.5.10", "the mountain that churns the ocean, supported by the Tortoise"),
+    "place/nandigrama": ("bhag:9.10.36", "Bharata's encampment during Rāma's exile"),
+    "place/prayaga": ("bhag:7.14.30", "the tīrtha named with Kurukṣetra and Gayā"),
+    "place/yamuna": ("bhag:5.19.18", "the river named among the rivers of Bhārata"),
+}
+for key, (_, why) in BHAGAVATA_VERIFIED.items():
+    hid = f"canon:{key}"
+    if hid not in HUB_VERIFIED:
+        HUB_VERIFIED[hid] = why
+        HUB_VERIFIED_PACKS[hid] = {"bhag"}
+
+for key, why in {
+    "person/dushana": "the common noun for harm or fault (bhag:10.62.29, bhag:11.28.25)",
+    "person/kaikeyi": "a Kekaya epithet of Kṛṣṇa's wife Bhadrā (bhag:10.58.56)",
+    "person/khara": "donkeys or harsh winds (bhag:8.10.9, bhag:12.9.13)",
+    "person/maricha": "Kaśyapa's patronymic in Aditi's address (bhag:8.16.14)",
+    "person/tara": "Bṛhaspati's wife, whom Soma seizes (bhag:9.14.4)",
+    "place/anga": "a body or the named king Aṅga (bhag:3.23.25, bhag:4.13.17)",
+    "place/chyavana": "the sage Cyavana, husband of Sukanyā (bhag:9.3.10)",
+}.items():
+    HUB_SPLIT.setdefault(f"canon:{key}", {})[f"bhag:{key}"] = why
+
+BHAGAVATA_HOMONYMS = {
+    "person/ambarisha": "the cited devotee is associated with Durvāsas (bhag:9.5.1); several kings share the name",
+    "person/dasharatha": "the lexical anchor names Romapāda's friend (bhag:9.23.7)",
+    "person/dilipa": "the list of kings gives no distinguishing genealogy (bhag:2.7.44)",
+    "person/dvivida": "the anchor lists Kṛṣṇa's opponents without identifying the epic vānara (bhag:3.3.11)",
+    "person/kapila": "the anchor names the teacher of Sāṃkhya (bhag:1.3.10); the name has multiple attestations",
+    "person/kumuda": "the name applies to a mountain and an attendant (bhag:5.16.11, bhag:8.21.16)",
+    "person/rambha": "the namesake in the solar retinue appears in a list (bhag:12.11.36)",
+    "person/shambara": "a dānava among Kṛṣṇa's opponents (bhag:3.3.11); several bear the name",
+    "place/gomati": "the river names require geographic comparison (bhag:5.19.18, bhag:10.79.11)",
+    "place/mahendra": "the tags include both Indra and a mountain (bhag:4.19.15, bhag:5.19.16)",
+    "place/malaya": "the tags include both an administrative division and a mountain (bhag:5.4.10, bhag:5.19.16)",
+    "place/mamdakini": "the attestations include the river at Kailāsa (bhag:10.10.2)",
+    "place/matsya": "the tags include both the country and the fish (bhag:1.10.34, bhag:1.15.7)",
+    "place/pampa": "the pilgrimage references require geographic comparison (bhag:7.14.31, bhag:10.79.12)",
+    "place/tripura": "the cities burned by Śiva need comparison with each epic use (bhag:7.10.68)",
+    "place/videha": "the tags include the disembodied state as well as the country (bhag:9.13.11, bhag:10.86.14)",
+}
+
 
 AUTO_HUB_KINDS = {"person", "place", "concept"}
 AUTO_HUB_MIN_KEY = 4
@@ -362,20 +427,34 @@ def build_bridges() -> dict:
         status = "auto" if kind == "concept" or epics_only else "review"
         why = f"{label}: named in {len(per)} Sacred Texts" + ("" if status == "auto" else
                                                               " (same name; identity not yet verified)")
-        if hid in HUB_VERIFIED:
+        covered = HUB_VERIFIED_PACKS.get(hid, ORIGINAL_CANON)
+        bhag_key = hid.removeprefix("canon:")
+        checked_bhag = BHAGAVATA_VERIFIED.get(bhag_key) if "bhag" in per else None
+        bhag_extension = set(per) == {"mbh", "ram", "bhag"}
+        verified_before_bhag = hid in HUB_VERIFIED and covered != {"bhag"}
+        if verified_before_bhag:
             status, why = "approved", f"{label}: identity verified across {len(per)} Sacred Texts ({HUB_VERIFIED[hid]})"
         elif hid in HUB_HOMONYMS:
             status, why = "review", f"{label}: same name, different figures? ({HUB_HOMONYMS[hid]})"
         hubs[hid] = {"id": hid, "kind": kind, "label": label, "keys": [label], "origin": origin,
                      "packs": sorted(per), **({"split": split} if split else {})}
-        covered = HUB_VERIFIED_PACKS.get(hid, ORIGINAL_CANON)
         for pid in sorted(per):
             nid = per[pid][0][0]
             loc = _anchor_locus(packs[pid]["nodes"][nid], packs[pid])
+            if pid == "bhag" and checked_bhag:
+                loc = checked_bhag[0]
             if not loc:
                 continue
             st, wy = status, why
-            if hid in HUB_VERIFIED and pid not in covered:
+            if pid == "bhag" and checked_bhag:
+                st, wy = "approved", f"{label}: {checked_bhag[1]}"
+            elif pid == "bhag" and bhag_key in BHAGAVATA_HOMONYMS:
+                st, wy = "review", f"{label}: {BHAGAVATA_HOMONYMS[bhag_key]}"
+            elif bhag_extension and pid in {"mbh", "ram"} and (
+                hid not in HUB_HOMONYMS and not verified_before_bhag
+            ):
+                st, wy = "auto", f"{label}: named in 2 Sacred Texts"
+            elif verified_before_bhag and pid not in covered:
                 st, wy = "review", f"{label}: verified for {', '.join(sorted(covered & set(per)))}; the {pid} member " \
                                    "is the same name, not yet verified"
             elif nid in HUB_EXTRA_MEMBERS.get(hid, {}):

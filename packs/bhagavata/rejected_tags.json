@@ -1,0 +1,24 @@
+{
+  "count": 3,
+  "items": [
+    {
+      "locus": "bhag:1.1.13",
+      "node": "bhag:concept/bhuta",
+      "run": "bhag-01-001",
+      "why": "Here bhūtānāṃ means the living beings for whose welfare the Lord descends, not the constituent elements."
+    },
+    {
+      "locus": "bhag:1.1.1",
+      "node": "bhag:concept/brahman",
+      "run": "bhag-01-001",
+      "why": "Here brahma is the revelation imparted to the first seer; the verse does not name the supreme truth by that word."
+    },
+    {
+      "locus": "bhag:1.1.20",
+      "node": "bhag:person/rama",
+      "run": "bhag-01-001",
+      "why": "The Rāma accompanying Keśava is Balarāma, not the Rāmāyaṇa's Rāma."
+    }
+  ],
+  "note": "hub tags rejected by an extraction agent (explicit choice in a batch); new-text --refresh and promote honour this list"
+}
