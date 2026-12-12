@@ -174,6 +174,21 @@ HUB_VERIFIED_PACKS = {
     "canon:person/markandeya": {"devi", "mbh"},
     "canon:person/parvati": {"devi", "mbh"},
 }
+
+# Arthaśāstra identities checked against the retained Sanskrit attestations.
+ARTHASHASTRA_IDENTITIES = {
+    "artha:person/agni": "Agni receives the ritual offering",
+    "artha:person/ambarisha": "Ambarīṣa is identified as Nābhāga's descendant",
+    "artha:person/duryodhana": "Duryodhana withholds the share of the kingdom",
+    "artha:person/indra": "Indra is paired with Yama as a model of royal authority",
+    "artha:person/krishna": "Kṛṣṇa is named with Kaṃsa in the invocation",
+    "artha:person/narada": "Nārada is invoked alongside Devala and other sages",
+    "artha:person/parashurama": "Paraśurāma is named by his patronymic Jāmadagnya",
+    "artha:person/ravana": "Rāvaṇa refuses to return another man's wife",
+    "artha:person/shiva": "Śiva is named in the list of shrines",
+    "artha:place/ganga": "Gaṅgā is named among those worshipped for rain",
+    "artha:place/kashi": "Kāśī is named in the title of its king",
+}
 ORIGINAL_CANON = {"gita", "mbh", "ram", "upan", "veda", "trika"}
 # HOMONYMS: epic-only hubs whose members are different figures of one name → "review", never "auto".
 HUB_HOMONYMS = {
@@ -313,10 +328,15 @@ def build_bridges() -> dict:
             loc = _anchor_locus(n, packs[pid])
             if not loc:
                 continue
+            status = "approved"
+            why = f"{n.label} ({pid}) ↔ shared {kind} {label} (curated hub: maintainer-reviewed identity)"
+            if nid in ARTHASHASTRA_IDENTITIES:
+                why = f"{label}: {ARTHASHASTRA_IDENTITIES[nid]}"
+            elif pid == "artha" and kind != "concept":
+                status, why = "review", f"{label}: Arthaśāstra identity awaits contextual review"
             links.append({"s": nid, "p": "INSTANCE_OF" if kind == "concept" else "SAME_AS", "t": hid,
-                          "kind": "hub", "basis": "derived", "status": "approved", "prov": [{"locus": loc}],
-                          "why": f"{n.label} ({pid}) ↔ shared {kind} {label} (curated hub: maintainer-reviewed "
-                                 "identity)", "method": "label-key"})
+                          "kind": "hub", "basis": "derived", "status": status, "prov": [{"locus": loc}],
+                          "why": why, "method": "label-key"})
     # ---- automatic cross-text hubs: a concept / figure / place named in ≥ 2 Sacred Texts --------------------
     # Key = kind + spelling-neutral name (parenthetical gloss and "-tattva" stripped: "prāṇa (breath)" = "Prāṇa").
     # Curated hubs win; a name with two candidates inside one text is skipped (never silently merged). Concept
@@ -369,13 +389,22 @@ def build_bridges() -> dict:
         hubs[hid] = {"id": hid, "kind": kind, "label": label, "keys": [label], "origin": origin,
                      "packs": sorted(per), **({"split": split} if split else {})}
         covered = HUB_VERIFIED_PACKS.get(hid, ORIGINAL_CANON)
+        artha_extends_epics = set(per) == {"mbh", "ram", "artha"} and kind != "concept"
         for pid in sorted(per):
             nid = per[pid][0][0]
             loc = _anchor_locus(packs[pid]["nodes"][nid], packs[pid])
             if not loc:
                 continue
             st, wy = status, why
-            if hid in HUB_VERIFIED and pid not in covered:
+            if nid in ARTHASHASTRA_IDENTITIES:
+                st, wy = "approved", f"{label}: {ARTHASHASTRA_IDENTITIES[nid]}"
+            elif pid == "artha" and kind != "concept":
+                st, wy = "review", f"{label}: Arthaśāstra identity awaits contextual review"
+            elif artha_extends_epics and pid in {"mbh", "ram"} and (
+                hid not in HUB_VERIFIED and hid not in HUB_HOMONYMS
+            ):
+                st, wy = "auto", f"{label}: named in 2 Sacred Texts"
+            elif hid in HUB_VERIFIED and pid not in covered:
                 st, wy = "review", f"{label}: verified for {', '.join(sorted(covered & set(per)))}; the {pid} member " \
                                    "is the same name, not yet verified"
             elif nid in HUB_EXTRA_MEMBERS.get(hid, {}):

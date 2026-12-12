@@ -1,0 +1,19 @@
+{
+  "count": 3,
+  "items": [
+    {
+      "chapter": "1.1",
+      "reason": "One unnumbered body block has no Kangle locus."
+    },
+    {
+      "chapter": "5.1",
+      "label": "KAZ04.4.46",
+      "reason": "This 4.4 label occurs inside chapter 5.1. The passage is withheld until its correct locus can be established."
+    },
+    {
+      "chapter": "14.3",
+      "label": "KAZ14.3.85",
+      "reason": "Two distinct readings share an unsuffixed label. Both are withheld until resolved against the edition."
+    }
+  ]
+}
