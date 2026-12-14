@@ -1,0 +1,36 @@
+{
+  "author": "Sanskrit Wikisource contributors",
+  "from_text": [
+    "numbered-hymn.txt"
+  ],
+  "levels": [
+    "chapter",
+    "verse"
+  ],
+  "lexicon_hubs": [
+    "canon:concept/dhriti",
+    "canon:concept/dhyana",
+    "canon:concept/gunatita",
+    "canon:concept/japa",
+    "canon:concept/maya",
+    "canon:concept/naishkarmya",
+    "canon:concept/nirvikalpa",
+    "canon:concept/shakti",
+    "canon:concept/shanti",
+    "canon:concept/smriti",
+    "canon:concept/vidya",
+    "canon:concept/vishvarupa",
+    "canon:person/maheshvari",
+    "canon:person/parvati",
+    "canon:person/rama",
+    "canon:person/shiva",
+    "canon:person/tara",
+    "canon:place/tripura"
+  ],
+  "licence": "CC BY-SA 4.0 (Wikisource transcription); underlying Sanskrit public domain",
+  "note": "recorded by visvarupa new-text; `uv run visvarupa new-text <slug> --refresh` replays it. Local sources are read from data/raw/lalita-sahasranama/ (gitignored): fetch them again from source_url if missing.",
+  "redistribute": true,
+  "source_title": "Sri Lalitasahasranamastotram, Sanskrit Wikisource revision 32228",
+  "source_url": "https://sa.wikisource.org/w/index.php?oldid=32228",
+  "title": "Lalita Sahasranama"
+}

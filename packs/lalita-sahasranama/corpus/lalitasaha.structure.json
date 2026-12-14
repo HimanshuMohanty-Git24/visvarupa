@@ -1,0 +1,15 @@
+{
+  "books": {},
+  "corpus": "lalitasaha",
+  "levels": [
+    "chapter",
+    "verse"
+  ],
+  "sections": [],
+  "units": [
+    {
+      "n": 182,
+      "path": "1"
+    }
+  ]
+}

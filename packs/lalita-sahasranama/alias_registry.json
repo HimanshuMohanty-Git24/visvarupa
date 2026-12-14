@@ -1,0 +1,179 @@
+{
+  "contract": "visvarupa.aliases/1",
+  "entities": [
+    {
+      "aliases": [
+        {
+          "a": "dhṛtiḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "lalitasaha:concept/dhriti",
+      "kind": "concept",
+      "label": "Dhṛti"
+    },
+    {
+      "aliases": [
+        {
+          "a": "dhyānam",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "lalitasaha:concept/dhyana",
+      "kind": "concept",
+      "label": "Dhyāna"
+    },
+    {
+      "aliases": [
+        {
+          "a": "guṇātītā",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "lalitasaha:concept/gunatita",
+      "kind": "concept",
+      "label": "Guṇātīta"
+    },
+    {
+      "aliases": [],
+      "id": "lalitasaha:concept/maya",
+      "kind": "concept",
+      "label": "Māyā"
+    },
+    {
+      "aliases": [
+        {
+          "a": "naiṣkarmyā",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "lalitasaha:concept/naishkarmya",
+      "kind": "concept",
+      "label": "Naiṣkarmya"
+    },
+    {
+      "aliases": [
+        {
+          "a": "nirvikalpā",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "lalitasaha:concept/nirvikalpa",
+      "kind": "concept",
+      "label": "Nirvikalpa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "śaktiḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "lalitasaha:concept/shakti",
+      "kind": "concept",
+      "label": "Śakti"
+    },
+    {
+      "aliases": [
+        {
+          "a": "śāntiḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "lalitasaha:concept/shanti",
+      "kind": "concept",
+      "label": "Śānti"
+    },
+    {
+      "aliases": [
+        {
+          "a": "smṛtir",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "lalitasaha:concept/smriti",
+      "kind": "concept",
+      "label": "Smṛti"
+    },
+    {
+      "aliases": [],
+      "id": "lalitasaha:concept/vidya",
+      "kind": "concept",
+      "label": "Vidyā"
+    },
+    {
+      "aliases": [
+        {
+          "a": "viśvarūpā",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "lalitasaha:concept/vishvarupa",
+      "kind": "concept",
+      "label": "Viśvarūpa"
+    },
+    {
+      "aliases": [],
+      "id": "lalitasaha:person/maheshvari",
+      "kind": "person",
+      "label": "Māheśvarī"
+    },
+    {
+      "aliases": [],
+      "id": "lalitasaha:person/parvati",
+      "kind": "person",
+      "label": "Pārvatī"
+    },
+    {
+      "aliases": [
+        {
+          "a": "rāmā",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "lalitasaha:person/rama",
+      "kind": "person",
+      "label": "Rāma"
+    },
+    {
+      "aliases": [
+        {
+          "a": "śivā",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "lalitasaha:person/shiva",
+      "kind": "person",
+      "label": "Śiva"
+    },
+    {
+      "aliases": [],
+      "id": "lalitasaha:person/tara",
+      "kind": "person",
+      "label": "Tārā"
+    },
+    {
+      "aliases": [
+        {
+          "a": "tripurā",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "lalitasaha:place/tripura",
+      "kind": "place",
+      "label": "Tripura"
+    }
+  ]
+}
