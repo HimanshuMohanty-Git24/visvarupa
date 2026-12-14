@@ -131,6 +131,43 @@ def promote_into(epic: str, root: Path, pack: str, corpus: str, qd: Path, text: 
     stats: Counter = Counter()
     rejected: list[dict] = []
 
+    # A contributor's checkout usually lacks earlier agents' gitignored outputs.
+    # Replay only readable local completions; retain published provenance from
+    # every other run. This also permits correcting/replacing a local batch.
+    replayed = set()
+    if not text:
+        for bid, x in st["batches"].items():
+            if x["status"] == "done":
+                outp = repo_root() / x["out"]
+                if outp.exists():
+                    json.loads(outp.read_text(encoding="utf-8"))  # fail before writing on corrupt output
+                    replayed.add(bid)
+        for f in sorted((root / "nodes").glob("extracted-*.jsonl")):
+            for n in read_jsonl(f):
+                n["prov"] = [pr for pr in n.get("prov", []) if pr.get("run") not in replayed]
+                if n["prov"]:
+                    nodes[n["id"]] = n
+        for f in sorted((root / "edges").glob("extracted-*.jsonl")):
+            for e in read_jsonl(f):
+                # Recompute shortcuts from the combined reified graph below.
+                if e.get("props", {}).get("derived_from"):
+                    continue
+                e["prov"] = [pr for pr in e.get("prov", []) if pr.get("run") not in replayed]
+                if e["prov"]:
+                    edges[(e["s"], e["p"], e["t"])] = e
+        # Nodes can have a capped provenance list: a retained edge is sufficient
+        # reason to retain its endpoint and its original attestation as well.
+        needed = {end for e in edges.values() for end in (e["s"], e["t"])}
+        for f in sorted((root / "nodes").glob("extracted-*.jsonl")):
+            for n in read_jsonl(f):
+                if n["id"] in needed and n["id"] not in nodes:
+                    nodes[n["id"]] = n
+        for n in nodes.values():
+            if n["kind"] in MERGE_BY_LABEL:
+                lk = (n["kind"], match_key(CONCEPT_SLUG.get(match_key(n["label"]), n["label"])))
+                label_canon.setdefault(lk, n["id"])
+        stats["retained_edges"] = len(edges)
+
     def ensure_node(eid: str, label: str | None, kind: str, cls: str | None, prov: dict) -> None:
         if eid in seed_nodes:
             return
@@ -154,6 +191,8 @@ def promote_into(epic: str, root: Path, pack: str, corpus: str, qd: Path, text: 
 
     for bid, x in sorted(st["batches"].items()):
         if x["status"] != "done":
+            continue
+        if not text and bid not in replayed:
             continue
         outp = repo_root() / x["out"]
         try:
@@ -349,6 +388,7 @@ def promote_into(epic: str, root: Path, pack: str, corpus: str, qd: Path, text: 
         if text else {}
     pc = Counter(e["p"] for e in edges.values())
     return {**text_out, "epic": epic, "batches_promoted": stats["batches"], "claims_promoted": stats["claims_promoted"],
+            "retained_edges": stats["retained_edges"],
             "rejected_claims": len(rejected), "new_nodes": len(nodes), "nodes_by_kind": {k: len(v) for k, v in by_kind.items()},
             "deduped_to_registry": stats["new_deduped_to_registry"], "edges": len(edges),
             "edges_auto": sum(1 for e in edges.values() if e["status"] == "auto"),
