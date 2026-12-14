@@ -18,7 +18,7 @@ from pathlib import Path
 
 from ..ids import parse_locus
 from ..translit import sa_norm
-from ..util import read_json, repo_root, write_json
+from ..util import read_json, read_jsonl, repo_root, write_json
 from .stage import connect
 
 PROMPT_VERSION = "itihasa-v1"
@@ -43,6 +43,12 @@ def qdir(epic: str) -> Path:
 
 def _now() -> str:
     return datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def published_batches(pack: Path) -> set[str]:
+    """Committed provenance survives the gitignored queue on a fresh checkout."""
+    return {pr["run"] for f in (pack / "edges").glob("extracted-*.jsonl")
+            for e in read_jsonl(f) for pr in e.get("prov", []) if pr.get("run")}
 
 
 # ------------------------------------------------------------------------------------------------ build
@@ -94,6 +100,7 @@ def _build(con, epic: str, cfg: dict) -> dict:
              "spec": "workqueue/EXTRACTION_SPEC.md", "schema": "workqueue/claims.schema.json", "batches": {}}
     old = d / "state.json"
     prev = read_json(old)["batches"] if old.exists() else {}
+    published = published_batches(repo_root() / "packs" / epic)
     pilot = set(PILOT.get(epic, []))
     tok_total = 0
     for (b, c), vs in sorted(verses.items()):
@@ -101,7 +108,7 @@ def _build(con, epic: str, cfg: dict) -> dict:
             vs[i:i + WINDOW + OVERLAP] for i in range(0, len(vs), WINDOW)]
         for wi, wv in enumerate(windows):
             bid = f"{corpus}-{b:02d}-{c:03d}" + (f"-{chr(97 + wi)}" if len(windows) > 1 else "")
-            p = prev.get(bid, {})
+            p = prev.get(bid, {"status": "done", "published": True} if bid in published else {})
             frozen = p.get("status") not in (None, "pending")  # claimed/done batches keep their handle table
             if frozen and (d / "batches" / f"{bid}.md").exists():
                 est = p.get("est_tokens", 0)
@@ -119,6 +126,7 @@ def _build(con, epic: str, cfg: dict) -> dict:
                 "priority": "pilot" if (b, c) in pilot else "causal" if causal else "normal",
                 "status": p.get("status", "pending"), "claimed_by": p.get("claimed_by"),
                 "claimed_at": p.get("claimed_at"), "done_at": p.get("done_at"),
+                **({"published": True} if p.get("published") else {}),
             }
             if p.get("checked"):
                 state["batches"][bid]["checked"] = p["checked"]

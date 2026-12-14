@@ -14,6 +14,11 @@ uv run visvarupa queue complete mahabharata <batch>                  # gate: loc
 - **The main session never reads batch files itself.** It dispatches one subagent per batch, in parallel.
 - **Each subagent returns only** `{batch, claims, new_entities, problems}`.
 
+On a fresh checkout, `queue build` marks batches attested by committed extracted-edge `prov[].run` as
+published/done, so `claim` skips them even without the original gitignored outputs. `promote` retains those
+published nodes and edges, replaying only local completed outputs. Replaying a local batch replaces its
+provenance; other batches' provenance survives, and shortcuts and karma chains are recomputed from the combined graph.
+
 ## What to extract
 
 All four kinds below are written as **claims**: `s`, `p`, `t`, `locus`, `quote`, `conf`, `why`.

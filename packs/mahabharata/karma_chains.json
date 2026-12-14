@@ -736,18 +736,13 @@
         {
           "cast": [
             {
-              "id": "mbh:person/rama",
-              "label": "Rāma",
-              "role": "FACES"
-            },
-            {
-              "id": "mbh:person/vayu",
-              "label": "Vāyu",
+              "id": "mbh:person/agni",
+              "label": "Agni",
               "role": "ADJUDICATED_BY"
             },
             {
-              "id": "mbh:person/agni",
-              "label": "Agni",
+              "id": "mbh:person/brahma",
+              "label": "Brahmā",
               "role": "ADJUDICATED_BY"
             },
             {
@@ -756,9 +751,14 @@
               "role": "ADJUDICATED_BY"
             },
             {
-              "id": "mbh:person/brahma",
-              "label": "Brahmā",
+              "id": "mbh:person/vayu",
+              "label": "Vāyu",
               "role": "ADJUDICATED_BY"
+            },
+            {
+              "id": "mbh:person/rama",
+              "label": "Rāma",
+              "role": "FACES"
             }
           ],
           "id": "mbh:conflict/rama-sita-acceptance",
@@ -852,12 +852,12 @@
             {
               "id": "mbh:person/amba",
               "label": "Ambā",
-              "role": "VOW_OF"
+              "role": "CONSTRAINS"
             },
             {
               "id": "mbh:person/amba",
               "label": "Ambā",
-              "role": "CONSTRAINS"
+              "role": "VOW_OF"
             }
           ],
           "id": "mbh:vow/amba-vow-to-destroy-bhishma",
@@ -875,6 +875,11 @@
         {
           "cast": [
             {
+              "id": "mbh:person/bhishma",
+              "label": "Bhīṣma",
+              "role": "CONSTRAINS"
+            },
+            {
               "id": "mbh:person/shiva",
               "label": "Śiva",
               "role": "GRANTED_BY"
@@ -883,11 +888,6 @@
               "id": "mbh:person/amba",
               "label": "Ambā",
               "role": "GRANTED_TO"
-            },
-            {
-              "id": "mbh:person/bhishma",
-              "label": "Bhīṣma",
-              "role": "CONSTRAINS"
             }
           ],
           "id": "mbh:boon/shiva-amba-slay-bhishma",
@@ -905,9 +905,9 @@
         {
           "cast": [
             {
-              "id": "mbh:person/kubera",
-              "label": "Kubera",
-              "role": "UTTERED_BY"
+              "id": "mbh:person/shikhandin",
+              "label": "Śikhaṇḍin",
+              "role": "CONSTRAINS"
             },
             {
               "id": "mbh:person/sthuna",
@@ -915,9 +915,9 @@
               "role": "CURSE_ON"
             },
             {
-              "id": "mbh:person/shikhandin",
-              "label": "Śikhaṇḍin",
-              "role": "CONSTRAINS"
+              "id": "mbh:person/kubera",
+              "label": "Kubera",
+              "role": "UTTERED_BY"
             }
           ],
           "id": "mbh:curse/kubera-curse-on-sthunakarna",
@@ -1011,12 +1011,12 @@
             {
               "id": "mbh:person/amba",
               "label": "Ambā",
-              "role": "VOW_OF"
+              "role": "CONSTRAINS"
             },
             {
               "id": "mbh:person/amba",
               "label": "Ambā",
-              "role": "CONSTRAINS"
+              "role": "VOW_OF"
             }
           ],
           "id": "mbh:vow/amba-vow-to-destroy-bhishma",
@@ -1034,6 +1034,11 @@
         {
           "cast": [
             {
+              "id": "mbh:person/bhishma",
+              "label": "Bhīṣma",
+              "role": "CONSTRAINS"
+            },
+            {
               "id": "mbh:person/shiva",
               "label": "Śiva",
               "role": "GRANTED_BY"
@@ -1042,11 +1047,6 @@
               "id": "mbh:person/amba",
               "label": "Ambā",
               "role": "GRANTED_TO"
-            },
-            {
-              "id": "mbh:person/bhishma",
-              "label": "Bhīṣma",
-              "role": "CONSTRAINS"
             }
           ],
           "id": "mbh:boon/shiva-amba-slay-bhishma",
@@ -1064,9 +1064,9 @@
         {
           "cast": [
             {
-              "id": "mbh:person/kubera",
-              "label": "Kubera",
-              "role": "UTTERED_BY"
+              "id": "mbh:person/shikhandin",
+              "label": "Śikhaṇḍin",
+              "role": "CONSTRAINS"
             },
             {
               "id": "mbh:person/sthuna",
@@ -1074,9 +1074,9 @@
               "role": "CURSE_ON"
             },
             {
-              "id": "mbh:person/shikhandin",
-              "label": "Śikhaṇḍin",
-              "role": "CONSTRAINS"
+              "id": "mbh:person/kubera",
+              "label": "Kubera",
+              "role": "UTTERED_BY"
             }
           ],
           "id": "mbh:curse/kubera-curse-on-sthunakarna",
@@ -1169,14 +1169,14 @@
         {
           "cast": [
             {
-              "id": "mbh:person/yudhishthira",
-              "label": "Yudhiṣṭhira",
-              "role": "FACES"
-            },
-            {
               "id": "mbh:person/krishna",
               "label": "Kṛṣṇa",
               "role": "ADJUDICATED_BY"
+            },
+            {
+              "id": "mbh:person/yudhishthira",
+              "label": "Yudhiṣṭhira",
+              "role": "FACES"
             }
           ],
           "id": "mbh:conflict/yudhishthira-truth-vs-victory",
@@ -1297,14 +1297,14 @@
         {
           "cast": [
             {
-              "id": "mbh:person/yudhishthira",
-              "label": "Yudhiṣṭhira",
-              "role": "FACES"
-            },
-            {
               "id": "mbh:person/krishna",
               "label": "Kṛṣṇa",
               "role": "ADJUDICATED_BY"
+            },
+            {
+              "id": "mbh:person/yudhishthira",
+              "label": "Yudhiṣṭhira",
+              "role": "FACES"
             }
           ],
           "id": "mbh:conflict/yudhishthira-truth-vs-victory",
@@ -1650,9 +1650,9 @@
         {
           "causal": "explicit",
           "from": "mbh:event/abduction-of-sita",
-          "locus": "mbh:3.275.11",
-          "p": "MOTIVATES",
-          "quote": "jarāṃ vrajethā iti me nihato",
+          "locus": "mbh:3.275.32",
+          "p": "CAUSES",
+          "quote": "vadhārtham ātmanas tena hṛtā sītā durātmanā",
           "status": "auto",
           "to": "mbh:event/death-of-ravana"
         }
@@ -1791,14 +1791,14 @@
         {
           "cast": [
             {
-              "id": "mbh:person/bhrigu",
-              "label": "Bhṛgu",
-              "role": "UTTERED_BY"
-            },
-            {
               "id": "mbh:person/gritsa",
               "label": "Gṛtsa",
               "role": "CURSE_ON"
+            },
+            {
+              "id": "mbh:person/bhrigu",
+              "label": "Bhṛgu",
+              "role": "UTTERED_BY"
             }
           ],
           "id": "mbh:curse/bhrigu-gritsa",
@@ -1823,23 +1823,23 @@
         {
           "cast": [
             {
-              "id": "mbh:person/parashurama",
-              "label": "Paraśurāma",
-              "role": "UTTERED_BY"
-            },
-            {
               "id": "mbh:person/karna",
               "label": "Karṇa",
               "role": "CURSE_ON"
             },
             {
-              "id": "mbh:person/karna",
-              "label": "Karṇa",
-              "role": "CONSTRAINS"
+              "id": "mbh:person/parashurama",
+              "label": "Paraśurāma",
+              "role": "UTTERED_BY"
             },
             {
               "id": "mbh:event/death-of-karna",
               "label": "Death of Karṇa",
+              "role": "CONSTRAINS"
+            },
+            {
+              "id": "mbh:person/karna",
+              "label": "Karṇa",
               "role": "CONSTRAINS"
             }
           ],
@@ -2310,12 +2310,12 @@
             {
               "id": "mbh:person/amba",
               "label": "Ambā",
-              "role": "VOW_OF"
+              "role": "CONSTRAINS"
             },
             {
               "id": "mbh:person/amba",
               "label": "Ambā",
-              "role": "CONSTRAINS"
+              "role": "VOW_OF"
             }
           ],
           "id": "mbh:vow/amba-vow-to-destroy-bhishma",
@@ -2326,6 +2326,11 @@
         {
           "cast": [
             {
+              "id": "mbh:person/bhishma",
+              "label": "Bhīṣma",
+              "role": "CONSTRAINS"
+            },
+            {
               "id": "mbh:person/shiva",
               "label": "Śiva",
               "role": "GRANTED_BY"
@@ -2334,11 +2339,6 @@
               "id": "mbh:person/amba",
               "label": "Ambā",
               "role": "GRANTED_TO"
-            },
-            {
-              "id": "mbh:person/bhishma",
-              "label": "Bhīṣma",
-              "role": "CONSTRAINS"
             }
           ],
           "id": "mbh:boon/shiva-amba-slay-bhishma",
@@ -2356,9 +2356,9 @@
         {
           "cast": [
             {
-              "id": "mbh:person/kubera",
-              "label": "Kubera",
-              "role": "UTTERED_BY"
+              "id": "mbh:person/shikhandin",
+              "label": "Śikhaṇḍin",
+              "role": "CONSTRAINS"
             },
             {
               "id": "mbh:person/sthuna",
@@ -2366,9 +2366,9 @@
               "role": "CURSE_ON"
             },
             {
-              "id": "mbh:person/shikhandin",
-              "label": "Śikhaṇḍin",
-              "role": "CONSTRAINS"
+              "id": "mbh:person/kubera",
+              "label": "Kubera",
+              "role": "UTTERED_BY"
             }
           ],
           "id": "mbh:curse/kubera-curse-on-sthunakarna",
@@ -2453,12 +2453,12 @@
             {
               "id": "mbh:person/amba",
               "label": "Ambā",
-              "role": "VOW_OF"
+              "role": "CONSTRAINS"
             },
             {
               "id": "mbh:person/amba",
               "label": "Ambā",
-              "role": "CONSTRAINS"
+              "role": "VOW_OF"
             }
           ],
           "id": "mbh:vow/amba-vow-to-destroy-bhishma",
@@ -2469,6 +2469,11 @@
         {
           "cast": [
             {
+              "id": "mbh:person/bhishma",
+              "label": "Bhīṣma",
+              "role": "CONSTRAINS"
+            },
+            {
               "id": "mbh:person/shiva",
               "label": "Śiva",
               "role": "GRANTED_BY"
@@ -2477,11 +2482,6 @@
               "id": "mbh:person/amba",
               "label": "Ambā",
               "role": "GRANTED_TO"
-            },
-            {
-              "id": "mbh:person/bhishma",
-              "label": "Bhīṣma",
-              "role": "CONSTRAINS"
             }
           ],
           "id": "mbh:boon/shiva-amba-slay-bhishma",
@@ -2499,9 +2499,9 @@
         {
           "cast": [
             {
-              "id": "mbh:person/kubera",
-              "label": "Kubera",
-              "role": "UTTERED_BY"
+              "id": "mbh:person/shikhandin",
+              "label": "Śikhaṇḍin",
+              "role": "CONSTRAINS"
             },
             {
               "id": "mbh:person/sthuna",
@@ -2509,9 +2509,9 @@
               "role": "CURSE_ON"
             },
             {
-              "id": "mbh:person/shikhandin",
-              "label": "Śikhaṇḍin",
-              "role": "CONSTRAINS"
+              "id": "mbh:person/kubera",
+              "label": "Kubera",
+              "role": "UTTERED_BY"
             }
           ],
           "id": "mbh:curse/kubera-curse-on-sthunakarna",
@@ -2531,10 +2531,143 @@
     },
     {
       "books": [
+        "1",
+        "7"
+      ],
+      "explicit_ratio": 0.6,
+      "id": "chain-019",
+      "length": 5,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "mbh:boon/shiva-jayadratha",
+          "locus": "mbh:7.51.9",
+          "p": "INVOKED_IN",
+          "quote": "varadānena rudrasya sarvān naḥ samavārayat",
+          "status": "auto",
+          "to": "mbh:event/jayadratha-holds-back-pandavas"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:event/jayadratha-holds-back-pandavas",
+          "locus": "mbh:7.51.22",
+          "p": "ENABLES",
+          "quote": "pāpaṃ bālavadhe hetuṃ",
+          "status": "auto",
+          "to": "mbh:event/death-of-abhimanyu"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:event/death-of-abhimanyu",
+          "locus": "mbh:1.1.134",
+          "p": "CAUSES",
+          "quote": "abhimanyuṃ nihatya; harṣān mūḍhān krośato dhārtarāṣṭrān krodhaṃ muktaṃ saindhave cārjunena;",
+          "status": "review",
+          "to": "mbh:event/arjuna-anger-at-jayadratha"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:event/arjuna-anger-at-jayadratha",
+          "locus": "mbh:1.1.135",
+          "p": "MOTIVATES",
+          "quote": "saindhavārthe pratijñāṃ; pratijñātāṃ tadvadhāyārjunena",
+          "status": "review",
+          "to": "mbh:vow/arjuna-vow-to-slay-jayadratha"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:vow/arjuna-vow-to-slay-jayadratha",
+          "locus": "mbh:1.1.135",
+          "p": "KEPT_IN",
+          "quote": "pratijñātāṃ tadvadhāyārjunena satyāṃ nistīrṇāṃ śatrumadhye ca tena;",
+          "status": "auto",
+          "to": "mbh:event/death-of-jayadratha"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [
+            {
+              "id": "mbh:person/shiva",
+              "label": "Śiva",
+              "role": "GRANTED_BY"
+            },
+            {
+              "id": "mbh:person/jayadratha",
+              "label": "Jayadratha",
+              "role": "GRANTED_TO"
+            }
+          ],
+          "id": "mbh:boon/shiva-jayadratha",
+          "kind": "boon",
+          "label": "Rudra's boon to Jayadratha",
+          "locus": "mbh:7.51.9"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/jayadratha-holds-back-pandavas",
+          "kind": "event",
+          "label": "Jayadratha holds back the Pāṇḍavas",
+          "locus": "mbh:7.51.8"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/death-of-abhimanyu",
+          "kind": "event",
+          "label": "Death of Abhimanyu",
+          "locus": "mbh:7.48.12"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/arjuna-anger-at-jayadratha",
+          "kind": "event",
+          "label": "Arjuna Saindhavakrodha",
+          "locus": "mbh:1.1.134"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:event/death-of-jayadratha",
+              "label": "Death of Jayadratha",
+              "role": "CONSTRAINS"
+            },
+            {
+              "id": "mbh:person/arjuna",
+              "label": "Arjuna",
+              "role": "CONSTRAINS"
+            },
+            {
+              "id": "mbh:person/jayadratha",
+              "label": "Jayadratha",
+              "role": "CONSTRAINS"
+            },
+            {
+              "id": "mbh:person/arjuna",
+              "label": "Arjuna",
+              "role": "VOW_OF"
+            }
+          ],
+          "id": "mbh:vow/arjuna-vow-to-slay-jayadratha",
+          "kind": "vow",
+          "label": "Arjuna's pratijñā to slay Jayadratha",
+          "locus": "mbh:7.51.16"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/death-of-jayadratha",
+          "kind": "event",
+          "label": "Death of Jayadratha",
+          "locus": "mbh:1.1.135"
+        }
+      ],
+      "title": "Rudra's boon to Jayadratha → Jayadratha holds back the Pāṇḍavas → Death of Abhimanyu → Arjuna Saindhavakrodha → Arjuna's pratijñā to slay Jayadratha → Death of Jayadratha"
+    },
+    {
+      "books": [
         "5"
       ],
       "explicit_ratio": 0.4,
-      "id": "chain-019",
+      "id": "chain-020",
       "length": 5,
       "links": [
         {
@@ -2596,12 +2729,12 @@
             {
               "id": "mbh:person/amba",
               "label": "Ambā",
-              "role": "VOW_OF"
+              "role": "CONSTRAINS"
             },
             {
               "id": "mbh:person/amba",
               "label": "Ambā",
-              "role": "CONSTRAINS"
+              "role": "VOW_OF"
             }
           ],
           "id": "mbh:vow/amba-vow-to-destroy-bhishma",
@@ -2619,6 +2752,11 @@
         {
           "cast": [
             {
+              "id": "mbh:person/bhishma",
+              "label": "Bhīṣma",
+              "role": "CONSTRAINS"
+            },
+            {
               "id": "mbh:person/shiva",
               "label": "Śiva",
               "role": "GRANTED_BY"
@@ -2627,11 +2765,6 @@
               "id": "mbh:person/amba",
               "label": "Ambā",
               "role": "GRANTED_TO"
-            },
-            {
-              "id": "mbh:person/bhishma",
-              "label": "Bhīṣma",
-              "role": "CONSTRAINS"
             }
           ],
           "id": "mbh:boon/shiva-amba-slay-bhishma",
@@ -2662,7 +2795,7 @@
         "13"
       ],
       "explicit_ratio": 0.4,
-      "id": "chain-020",
+      "id": "chain-021",
       "length": 5,
       "links": [
         {
@@ -2724,12 +2857,12 @@
             {
               "id": "mbh:person/amba",
               "label": "Ambā",
-              "role": "VOW_OF"
+              "role": "CONSTRAINS"
             },
             {
               "id": "mbh:person/amba",
               "label": "Ambā",
-              "role": "CONSTRAINS"
+              "role": "VOW_OF"
             }
           ],
           "id": "mbh:vow/amba-vow-to-destroy-bhishma",
@@ -2747,6 +2880,11 @@
         {
           "cast": [
             {
+              "id": "mbh:person/bhishma",
+              "label": "Bhīṣma",
+              "role": "CONSTRAINS"
+            },
+            {
               "id": "mbh:person/shiva",
               "label": "Śiva",
               "role": "GRANTED_BY"
@@ -2755,11 +2893,6 @@
               "id": "mbh:person/amba",
               "label": "Ambā",
               "role": "GRANTED_TO"
-            },
-            {
-              "id": "mbh:person/bhishma",
-              "label": "Bhīṣma",
-              "role": "CONSTRAINS"
             }
           ],
           "id": "mbh:boon/shiva-amba-slay-bhishma",
@@ -2789,7 +2922,7 @@
         "5"
       ],
       "explicit_ratio": 0.4,
-      "id": "chain-021",
+      "id": "chain-022",
       "length": 5,
       "links": [
         {
@@ -2851,12 +2984,12 @@
             {
               "id": "mbh:person/amba",
               "label": "Ambā",
-              "role": "VOW_OF"
+              "role": "CONSTRAINS"
             },
             {
               "id": "mbh:person/amba",
               "label": "Ambā",
-              "role": "CONSTRAINS"
+              "role": "VOW_OF"
             }
           ],
           "id": "mbh:vow/amba-vow-to-destroy-bhishma",
@@ -2874,6 +3007,11 @@
         {
           "cast": [
             {
+              "id": "mbh:person/bhishma",
+              "label": "Bhīṣma",
+              "role": "CONSTRAINS"
+            },
+            {
               "id": "mbh:person/shiva",
               "label": "Śiva",
               "role": "GRANTED_BY"
@@ -2882,11 +3020,6 @@
               "id": "mbh:person/amba",
               "label": "Ambā",
               "role": "GRANTED_TO"
-            },
-            {
-              "id": "mbh:person/bhishma",
-              "label": "Bhīṣma",
-              "role": "CONSTRAINS"
             }
           ],
           "id": "mbh:boon/shiva-amba-slay-bhishma",
@@ -2913,258 +3046,125 @@
     },
     {
       "books": [
-        "5"
-      ],
-      "explicit_ratio": 0.4,
-      "id": "chain-022",
-      "length": 5,
-      "links": [
-        {
-          "causal": "explicit",
-          "from": "mbh:event/duel-of-bhishma-and-parashurama",
-          "locus": "mbh:5.187.30",
-          "p": "MOTIVATES",
-          "quote": "bhīṣmo rāmeṇa samare na jitaś",
-          "status": "auto",
-          "to": "mbh:vow/amba-vow-to-destroy-bhishma"
-        },
-        {
-          "causal": "explicit",
-          "from": "mbh:vow/amba-vow-to-destroy-bhishma",
-          "locus": "mbh:5.187.31",
-          "p": "MOTIVATES",
-          "quote": "bhīṣmavināśāya tapas tapsye",
-          "status": "auto",
-          "to": "mbh:event/amba-austerities"
-        },
-        {
-          "causal": "implied",
-          "from": "mbh:boon/shiva-amba-slay-bhishma",
-          "locus": "mbh:5.188.8",
-          "p": "EARNED_BY",
-          "quote": "chandyamānā vareṇātha sā vavre",
-          "status": "review",
-          "to": "mbh:event/amba-austerities"
-        },
-        {
-          "causal": "implied",
-          "from": "mbh:boon/shiva-amba-slay-bhishma",
-          "locus": "mbh:5.188.16",
-          "p": "MOTIVATES",
-          "quote": "samāhṛtya vanāt tasmāt kāṣṭhāni",
-          "status": "review",
-          "to": "mbh:event/amba-self-immolation"
-        },
-        {
-          "causal": "implied",
-          "from": "mbh:event/amba-self-immolation",
-          "locus": "mbh:5.188.18",
-          "p": "CAUSES",
-          "quote": "bhīṣmavadhāyeti praviveśa hutāśanam",
-          "status": "review",
-          "to": "mbh:event/birth-of-shikhandin"
-        }
-      ],
-      "steps": [
-        {
-          "cast": [],
-          "id": "mbh:event/duel-of-bhishma-and-parashurama",
-          "kind": "event",
-          "label": "Duel of Bhīṣma and Paraśurāma",
-          "locus": "mbh:5.186.10"
-        },
-        {
-          "cast": [
-            {
-              "id": "mbh:person/amba",
-              "label": "Ambā",
-              "role": "VOW_OF"
-            },
-            {
-              "id": "mbh:person/amba",
-              "label": "Ambā",
-              "role": "CONSTRAINS"
-            }
-          ],
-          "id": "mbh:vow/amba-vow-to-destroy-bhishma",
-          "kind": "vow",
-          "label": "Ambā's vow to destroy Bhīṣma",
-          "locus": "mbh:5.187.9"
-        },
-        {
-          "cast": [],
-          "id": "mbh:event/amba-austerities",
-          "kind": "event",
-          "label": "Ambā's austerities",
-          "locus": "mbh:5.187.10"
-        },
-        {
-          "cast": [
-            {
-              "id": "mbh:person/shiva",
-              "label": "Śiva",
-              "role": "GRANTED_BY"
-            },
-            {
-              "id": "mbh:person/amba",
-              "label": "Ambā",
-              "role": "GRANTED_TO"
-            },
-            {
-              "id": "mbh:person/bhishma",
-              "label": "Bhīṣma",
-              "role": "CONSTRAINS"
-            }
-          ],
-          "id": "mbh:boon/shiva-amba-slay-bhishma",
-          "kind": "boon",
-          "label": "Śiva's boon to Ambā: she will slay Bhīṣma",
-          "locus": "mbh:5.188.8"
-        },
-        {
-          "cast": [],
-          "id": "mbh:event/amba-self-immolation",
-          "kind": "event",
-          "label": "Ambā's self-immolation",
-          "locus": "mbh:5.188.12"
-        },
-        {
-          "cast": [],
-          "id": "mbh:event/birth-of-shikhandin",
-          "kind": "event",
-          "label": "Birth of Śikhaṇḍin",
-          "locus": "mbh:5.188.12"
-        }
-      ],
-      "title": "Duel of Bhīṣma and Paraśurāma → Ambā's vow to destroy Bhīṣma → Ambā's austerities → Śiva's boon to Ambā: she will slay Bhīṣma → Ambā's self-immolation → Birth of Śikhaṇḍin"
-    },
-    {
-      "books": [
-        "5",
-        "13"
+        "1",
+        "7"
       ],
       "explicit_ratio": 0.4,
       "id": "chain-023",
       "length": 5,
       "links": [
         {
-          "causal": "explicit",
-          "from": "mbh:event/duel-of-bhishma-and-parashurama",
-          "locus": "mbh:5.187.30",
-          "p": "MOTIVATES",
-          "quote": "bhīṣmo rāmeṇa samare na jitaś",
-          "status": "auto",
-          "to": "mbh:vow/amba-vow-to-destroy-bhishma"
-        },
-        {
-          "causal": "explicit",
-          "from": "mbh:vow/amba-vow-to-destroy-bhishma",
-          "locus": "mbh:5.187.31",
-          "p": "MOTIVATES",
-          "quote": "bhīṣmavināśāya tapas tapsye",
-          "status": "auto",
-          "to": "mbh:event/amba-austerities"
-        },
-        {
           "causal": "implied",
-          "from": "mbh:boon/shiva-amba-slay-bhishma",
-          "locus": "mbh:5.188.8",
-          "p": "EARNED_BY",
-          "quote": "chandyamānā vareṇātha sā vavre",
+          "from": "mbh:conflict/kauravas-many-against-abhimanyu",
+          "locus": "mbh:7.48.13",
+          "p": "TRIGGERED_BY",
+          "quote": "eko bahubhir āhave",
           "status": "review",
-          "to": "mbh:event/amba-austerities"
+          "to": "mbh:event/chakravyuha-battle"
         },
         {
-          "causal": "implied",
-          "from": "mbh:boon/shiva-amba-slay-bhishma",
-          "locus": "mbh:5.188.12",
-          "p": "FULFILLED_IN",
-          "quote": "vadhiṣyasi raṇe bhīṣmaṃ puruṣatvaṃ ca lapsyase",
-          "status": "review",
-          "to": "mbh:event/death-of-bhishma"
-        },
-        {
-          "causal": "implied",
-          "from": "mbh:event/death-of-bhishma",
-          "locus": "mbh:13.154.22",
+          "causal": "explicit",
+          "from": "mbh:conflict/kauravas-many-against-abhimanyu",
+          "locus": "mbh:7.48.13",
           "p": "CAUSES",
-          "quote": "apaśyantyāḥ priyaṃ putraṃ",
+          "quote": "evaṃ vinihato rājann eko bahubhir āhave",
+          "status": "auto",
+          "to": "mbh:event/death-of-abhimanyu"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:event/death-of-abhimanyu",
+          "locus": "mbh:1.1.134",
+          "p": "CAUSES",
+          "quote": "abhimanyuṃ nihatya; harṣān mūḍhān krośato dhārtarāṣṭrān krodhaṃ muktaṃ saindhave cārjunena;",
           "status": "review",
-          "to": "mbh:event/ganga-laments-bhishma"
+          "to": "mbh:event/arjuna-anger-at-jayadratha"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:event/arjuna-anger-at-jayadratha",
+          "locus": "mbh:1.1.135",
+          "p": "MOTIVATES",
+          "quote": "saindhavārthe pratijñāṃ; pratijñātāṃ tadvadhāyārjunena",
+          "status": "review",
+          "to": "mbh:vow/arjuna-vow-to-slay-jayadratha"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:vow/arjuna-vow-to-slay-jayadratha",
+          "locus": "mbh:1.1.135",
+          "p": "KEPT_IN",
+          "quote": "pratijñātāṃ tadvadhāyārjunena satyāṃ nistīrṇāṃ śatrumadhye ca tena;",
+          "status": "auto",
+          "to": "mbh:event/death-of-jayadratha"
         }
       ],
       "steps": [
         {
           "cast": [],
-          "id": "mbh:event/duel-of-bhishma-and-parashurama",
+          "id": "mbh:event/chakravyuha-battle",
           "kind": "event",
-          "label": "Duel of Bhīṣma and Paraśurāma",
-          "locus": "mbh:5.186.10"
+          "label": "Cakravyūha battle",
+          "locus": "mbh:7.48.4"
+        },
+        {
+          "cast": [],
+          "id": "mbh:conflict/kauravas-many-against-abhimanyu",
+          "kind": "conflict",
+          "label": "Many against one: the Kaurava mahārathas and the lone Abhimanyu",
+          "locus": "mbh:7.48.13"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/death-of-abhimanyu",
+          "kind": "event",
+          "label": "Death of Abhimanyu",
+          "locus": "mbh:7.48.12"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/arjuna-anger-at-jayadratha",
+          "kind": "event",
+          "label": "Arjuna Saindhavakrodha",
+          "locus": "mbh:1.1.134"
         },
         {
           "cast": [
             {
-              "id": "mbh:person/amba",
-              "label": "Ambā",
+              "id": "mbh:event/death-of-jayadratha",
+              "label": "Death of Jayadratha",
+              "role": "CONSTRAINS"
+            },
+            {
+              "id": "mbh:person/arjuna",
+              "label": "Arjuna",
+              "role": "CONSTRAINS"
+            },
+            {
+              "id": "mbh:person/jayadratha",
+              "label": "Jayadratha",
+              "role": "CONSTRAINS"
+            },
+            {
+              "id": "mbh:person/arjuna",
+              "label": "Arjuna",
               "role": "VOW_OF"
-            },
-            {
-              "id": "mbh:person/amba",
-              "label": "Ambā",
-              "role": "CONSTRAINS"
             }
           ],
-          "id": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "id": "mbh:vow/arjuna-vow-to-slay-jayadratha",
           "kind": "vow",
-          "label": "Ambā's vow to destroy Bhīṣma",
-          "locus": "mbh:5.187.9"
+          "label": "Arjuna's pratijñā to slay Jayadratha",
+          "locus": "mbh:7.51.16"
         },
         {
           "cast": [],
-          "id": "mbh:event/amba-austerities",
+          "id": "mbh:event/death-of-jayadratha",
           "kind": "event",
-          "label": "Ambā's austerities",
-          "locus": "mbh:5.187.10"
-        },
-        {
-          "cast": [
-            {
-              "id": "mbh:person/shiva",
-              "label": "Śiva",
-              "role": "GRANTED_BY"
-            },
-            {
-              "id": "mbh:person/amba",
-              "label": "Ambā",
-              "role": "GRANTED_TO"
-            },
-            {
-              "id": "mbh:person/bhishma",
-              "label": "Bhīṣma",
-              "role": "CONSTRAINS"
-            }
-          ],
-          "id": "mbh:boon/shiva-amba-slay-bhishma",
-          "kind": "boon",
-          "label": "Śiva's boon to Ambā: she will slay Bhīṣma",
-          "locus": "mbh:5.188.8"
-        },
-        {
-          "cast": [],
-          "id": "mbh:event/death-of-bhishma",
-          "kind": "event",
-          "label": "Death of Bhīṣma",
-          "locus": "mbh:5.186.20"
-        },
-        {
-          "cast": [],
-          "id": "mbh:event/ganga-laments-bhishma",
-          "kind": "event",
-          "label": "Gaṅgā's lament for Bhīṣma",
-          "locus": "mbh:13.154.18"
+          "label": "Death of Jayadratha",
+          "locus": "mbh:1.1.135"
         }
       ],
-      "title": "Duel of Bhīṣma and Paraśurāma → Ambā's vow to destroy Bhīṣma → Ambā's austerities → Śiva's boon to Ambā: she will slay Bhīṣma → Death of Bhīṣma → Gaṅgā's lament for Bhīṣma"
+      "title": "Cakravyūha battle → Many against one: the Kaurava mahārathas and the lone Abhimanyu → Death of Abhimanyu → Arjuna Saindhavakrodha → Arjuna's pratijñā to slay Jayadratha → Death of Jayadratha"
     },
     {
       "books": [
@@ -3204,6 +3204,261 @@
         {
           "causal": "implied",
           "from": "mbh:boon/shiva-amba-slay-bhishma",
+          "locus": "mbh:5.188.16",
+          "p": "MOTIVATES",
+          "quote": "samāhṛtya vanāt tasmāt kāṣṭhāni",
+          "status": "review",
+          "to": "mbh:event/amba-self-immolation"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:event/amba-self-immolation",
+          "locus": "mbh:5.188.18",
+          "p": "CAUSES",
+          "quote": "bhīṣmavadhāyeti praviveśa hutāśanam",
+          "status": "review",
+          "to": "mbh:event/birth-of-shikhandin"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "mbh:event/duel-of-bhishma-and-parashurama",
+          "kind": "event",
+          "label": "Duel of Bhīṣma and Paraśurāma",
+          "locus": "mbh:5.186.10"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "CONSTRAINS"
+            },
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "VOW_OF"
+            }
+          ],
+          "id": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "kind": "vow",
+          "label": "Ambā's vow to destroy Bhīṣma",
+          "locus": "mbh:5.187.9"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/amba-austerities",
+          "kind": "event",
+          "label": "Ambā's austerities",
+          "locus": "mbh:5.187.10"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/bhishma",
+              "label": "Bhīṣma",
+              "role": "CONSTRAINS"
+            },
+            {
+              "id": "mbh:person/shiva",
+              "label": "Śiva",
+              "role": "GRANTED_BY"
+            },
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "GRANTED_TO"
+            }
+          ],
+          "id": "mbh:boon/shiva-amba-slay-bhishma",
+          "kind": "boon",
+          "label": "Śiva's boon to Ambā: she will slay Bhīṣma",
+          "locus": "mbh:5.188.8"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/amba-self-immolation",
+          "kind": "event",
+          "label": "Ambā's self-immolation",
+          "locus": "mbh:5.188.12"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/birth-of-shikhandin",
+          "kind": "event",
+          "label": "Birth of Śikhaṇḍin",
+          "locus": "mbh:5.188.12"
+        }
+      ],
+      "title": "Duel of Bhīṣma and Paraśurāma → Ambā's vow to destroy Bhīṣma → Ambā's austerities → Śiva's boon to Ambā: she will slay Bhīṣma → Ambā's self-immolation → Birth of Śikhaṇḍin"
+    },
+    {
+      "books": [
+        "5",
+        "13"
+      ],
+      "explicit_ratio": 0.4,
+      "id": "chain-025",
+      "length": 5,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "mbh:event/duel-of-bhishma-and-parashurama",
+          "locus": "mbh:5.187.30",
+          "p": "MOTIVATES",
+          "quote": "bhīṣmo rāmeṇa samare na jitaś",
+          "status": "auto",
+          "to": "mbh:vow/amba-vow-to-destroy-bhishma"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "locus": "mbh:5.187.31",
+          "p": "MOTIVATES",
+          "quote": "bhīṣmavināśāya tapas tapsye",
+          "status": "auto",
+          "to": "mbh:event/amba-austerities"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:boon/shiva-amba-slay-bhishma",
+          "locus": "mbh:5.188.8",
+          "p": "EARNED_BY",
+          "quote": "chandyamānā vareṇātha sā vavre",
+          "status": "review",
+          "to": "mbh:event/amba-austerities"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:boon/shiva-amba-slay-bhishma",
+          "locus": "mbh:5.188.12",
+          "p": "FULFILLED_IN",
+          "quote": "vadhiṣyasi raṇe bhīṣmaṃ puruṣatvaṃ ca lapsyase",
+          "status": "review",
+          "to": "mbh:event/death-of-bhishma"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:event/death-of-bhishma",
+          "locus": "mbh:13.154.22",
+          "p": "CAUSES",
+          "quote": "apaśyantyāḥ priyaṃ putraṃ",
+          "status": "review",
+          "to": "mbh:event/ganga-laments-bhishma"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "mbh:event/duel-of-bhishma-and-parashurama",
+          "kind": "event",
+          "label": "Duel of Bhīṣma and Paraśurāma",
+          "locus": "mbh:5.186.10"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "CONSTRAINS"
+            },
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "VOW_OF"
+            }
+          ],
+          "id": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "kind": "vow",
+          "label": "Ambā's vow to destroy Bhīṣma",
+          "locus": "mbh:5.187.9"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/amba-austerities",
+          "kind": "event",
+          "label": "Ambā's austerities",
+          "locus": "mbh:5.187.10"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/bhishma",
+              "label": "Bhīṣma",
+              "role": "CONSTRAINS"
+            },
+            {
+              "id": "mbh:person/shiva",
+              "label": "Śiva",
+              "role": "GRANTED_BY"
+            },
+            {
+              "id": "mbh:person/amba",
+              "label": "Ambā",
+              "role": "GRANTED_TO"
+            }
+          ],
+          "id": "mbh:boon/shiva-amba-slay-bhishma",
+          "kind": "boon",
+          "label": "Śiva's boon to Ambā: she will slay Bhīṣma",
+          "locus": "mbh:5.188.8"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/death-of-bhishma",
+          "kind": "event",
+          "label": "Death of Bhīṣma",
+          "locus": "mbh:5.186.20"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/ganga-laments-bhishma",
+          "kind": "event",
+          "label": "Gaṅgā's lament for Bhīṣma",
+          "locus": "mbh:13.154.18"
+        }
+      ],
+      "title": "Duel of Bhīṣma and Paraśurāma → Ambā's vow to destroy Bhīṣma → Ambā's austerities → Śiva's boon to Ambā: she will slay Bhīṣma → Death of Bhīṣma → Gaṅgā's lament for Bhīṣma"
+    },
+    {
+      "books": [
+        "5"
+      ],
+      "explicit_ratio": 0.4,
+      "id": "chain-026",
+      "length": 5,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "mbh:event/duel-of-bhishma-and-parashurama",
+          "locus": "mbh:5.187.30",
+          "p": "MOTIVATES",
+          "quote": "bhīṣmo rāmeṇa samare na jitaś",
+          "status": "auto",
+          "to": "mbh:vow/amba-vow-to-destroy-bhishma"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:vow/amba-vow-to-destroy-bhishma",
+          "locus": "mbh:5.187.31",
+          "p": "MOTIVATES",
+          "quote": "bhīṣmavināśāya tapas tapsye",
+          "status": "auto",
+          "to": "mbh:event/amba-austerities"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:boon/shiva-amba-slay-bhishma",
+          "locus": "mbh:5.188.8",
+          "p": "EARNED_BY",
+          "quote": "chandyamānā vareṇātha sā vavre",
+          "status": "review",
+          "to": "mbh:event/amba-austerities"
+        },
+        {
+          "causal": "implied",
+          "from": "mbh:boon/shiva-amba-slay-bhishma",
           "locus": "mbh:5.188.14",
           "p": "FULFILLED_IN",
           "quote": "bhaviṣyasi pumān paścāt kasmāc cit kālaparyayāt",
@@ -3233,12 +3488,12 @@
             {
               "id": "mbh:person/amba",
               "label": "Ambā",
-              "role": "VOW_OF"
+              "role": "CONSTRAINS"
             },
             {
               "id": "mbh:person/amba",
               "label": "Ambā",
-              "role": "CONSTRAINS"
+              "role": "VOW_OF"
             }
           ],
           "id": "mbh:vow/amba-vow-to-destroy-bhishma",
@@ -3256,6 +3511,11 @@
         {
           "cast": [
             {
+              "id": "mbh:person/bhishma",
+              "label": "Bhīṣma",
+              "role": "CONSTRAINS"
+            },
+            {
               "id": "mbh:person/shiva",
               "label": "Śiva",
               "role": "GRANTED_BY"
@@ -3264,11 +3524,6 @@
               "id": "mbh:person/amba",
               "label": "Ambā",
               "role": "GRANTED_TO"
-            },
-            {
-              "id": "mbh:person/bhishma",
-              "label": "Bhīṣma",
-              "role": "CONSTRAINS"
             }
           ],
           "id": "mbh:boon/shiva-amba-slay-bhishma",
@@ -3299,7 +3554,7 @@
         "13"
       ],
       "explicit_ratio": 0.4,
-      "id": "chain-025",
+      "id": "chain-027",
       "length": 5,
       "links": [
         {
@@ -3368,12 +3623,12 @@
             {
               "id": "mbh:person/bhishma",
               "label": "Bhīṣma",
-              "role": "VOW_OF"
+              "role": "CONSTRAINS"
             },
             {
               "id": "mbh:person/bhishma",
               "label": "Bhīṣma",
-              "role": "CONSTRAINS"
+              "role": "VOW_OF"
             }
           ],
           "id": "mbh:vow/bhishma-vow-of-celibacy",
@@ -3421,7 +3676,7 @@
         "1"
       ],
       "explicit_ratio": 0.4,
-      "id": "chain-026",
+      "id": "chain-028",
       "length": 5,
       "links": [
         {
@@ -3488,9 +3743,9 @@
         {
           "cast": [
             {
-              "id": "mbh:person/kindama",
-              "label": "Kindama",
-              "role": "UTTERED_BY"
+              "id": "mbh:person/pandu",
+              "label": "Pāṇḍu",
+              "role": "CONSTRAINS"
             },
             {
               "id": "mbh:person/pandu",
@@ -3498,9 +3753,9 @@
               "role": "CURSE_ON"
             },
             {
-              "id": "mbh:person/pandu",
-              "label": "Pāṇḍu",
-              "role": "CONSTRAINS"
+              "id": "mbh:person/kindama",
+              "label": "Kindama",
+              "role": "UTTERED_BY"
             }
           ],
           "id": "mbh:curse/kindama-curse-on-pandu",
@@ -3549,7 +3804,7 @@
         "18"
       ],
       "explicit_ratio": 0.4,
-      "id": "chain-027",
+      "id": "chain-029",
       "length": 5,
       "links": [
         {
@@ -3609,14 +3864,14 @@
         {
           "cast": [
             {
-              "id": "mbh:person/yudhishthira",
-              "label": "Yudhiṣṭhira",
-              "role": "FACES"
-            },
-            {
               "id": "mbh:person/krishna",
               "label": "Kṛṣṇa",
               "role": "ADJUDICATED_BY"
+            },
+            {
+              "id": "mbh:person/yudhishthira",
+              "label": "Yudhiṣṭhira",
+              "role": "FACES"
             }
           ],
           "id": "mbh:conflict/yudhishthira-truth-vs-victory",
@@ -3671,7 +3926,7 @@
         "3"
       ],
       "explicit_ratio": 0.4,
-      "id": "chain-028",
+      "id": "chain-030",
       "length": 5,
       "links": [
         {
@@ -3784,7 +4039,7 @@
         "13"
       ],
       "explicit_ratio": 0.2,
-      "id": "chain-029",
+      "id": "chain-031",
       "length": 5,
       "links": [
         {
@@ -3902,7 +4157,7 @@
         "12"
       ],
       "explicit_ratio": 0.2,
-      "id": "chain-030",
+      "id": "chain-032",
       "length": 5,
       "links": [
         {
@@ -3962,14 +4217,14 @@
         {
           "cast": [
             {
-              "id": "mbh:person/bhrigu",
-              "label": "Bhṛgu",
-              "role": "UTTERED_BY"
-            },
-            {
               "id": "mbh:person/gritsa",
               "label": "Gṛtsa",
               "role": "CURSE_ON"
+            },
+            {
+              "id": "mbh:person/bhrigu",
+              "label": "Bhṛgu",
+              "role": "UTTERED_BY"
             }
           ],
           "id": "mbh:curse/bhrigu-gritsa",
@@ -3987,23 +4242,23 @@
         {
           "cast": [
             {
-              "id": "mbh:person/parashurama",
-              "label": "Paraśurāma",
-              "role": "UTTERED_BY"
-            },
-            {
               "id": "mbh:person/karna",
               "label": "Karṇa",
               "role": "CURSE_ON"
             },
             {
-              "id": "mbh:person/karna",
-              "label": "Karṇa",
-              "role": "CONSTRAINS"
+              "id": "mbh:person/parashurama",
+              "label": "Paraśurāma",
+              "role": "UTTERED_BY"
             },
             {
               "id": "mbh:event/death-of-karna",
               "label": "Death of Karṇa",
+              "role": "CONSTRAINS"
+            },
+            {
+              "id": "mbh:person/karna",
+              "label": "Karṇa",
               "role": "CONSTRAINS"
             }
           ],
@@ -4035,7 +4290,7 @@
         "14"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-031",
+      "id": "chain-033",
       "length": 4,
       "links": [
         {
@@ -4132,10 +4387,127 @@
     },
     {
       "books": [
+        "1",
         "7"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-032",
+      "id": "chain-034",
+      "length": 4,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "mbh:boon/shiva-jayadratha",
+          "locus": "mbh:7.51.9",
+          "p": "INVOKED_IN",
+          "quote": "varadānena rudrasya sarvān naḥ samavārayat",
+          "status": "auto",
+          "to": "mbh:event/jayadratha-holds-back-pandavas"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:event/jayadratha-holds-back-pandavas",
+          "locus": "mbh:7.51.22",
+          "p": "ENABLES",
+          "quote": "pāpaṃ bālavadhe hetuṃ",
+          "status": "auto",
+          "to": "mbh:event/death-of-abhimanyu"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:vow/arjuna-vow-to-slay-jayadratha",
+          "locus": "mbh:7.51.22",
+          "p": "TRIGGERED_BY",
+          "quote": "pāpaṃ bālavadhe hetuṃ śvo ’smi hantā jayadratham",
+          "status": "auto",
+          "to": "mbh:event/death-of-abhimanyu"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:vow/arjuna-vow-to-slay-jayadratha",
+          "locus": "mbh:1.1.135",
+          "p": "KEPT_IN",
+          "quote": "pratijñātāṃ tadvadhāyārjunena satyāṃ nistīrṇāṃ śatrumadhye ca tena;",
+          "status": "auto",
+          "to": "mbh:event/death-of-jayadratha"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [
+            {
+              "id": "mbh:person/shiva",
+              "label": "Śiva",
+              "role": "GRANTED_BY"
+            },
+            {
+              "id": "mbh:person/jayadratha",
+              "label": "Jayadratha",
+              "role": "GRANTED_TO"
+            }
+          ],
+          "id": "mbh:boon/shiva-jayadratha",
+          "kind": "boon",
+          "label": "Rudra's boon to Jayadratha",
+          "locus": "mbh:7.51.9"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/jayadratha-holds-back-pandavas",
+          "kind": "event",
+          "label": "Jayadratha holds back the Pāṇḍavas",
+          "locus": "mbh:7.51.8"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/death-of-abhimanyu",
+          "kind": "event",
+          "label": "Death of Abhimanyu",
+          "locus": "mbh:7.48.12"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:event/death-of-jayadratha",
+              "label": "Death of Jayadratha",
+              "role": "CONSTRAINS"
+            },
+            {
+              "id": "mbh:person/arjuna",
+              "label": "Arjuna",
+              "role": "CONSTRAINS"
+            },
+            {
+              "id": "mbh:person/jayadratha",
+              "label": "Jayadratha",
+              "role": "CONSTRAINS"
+            },
+            {
+              "id": "mbh:person/arjuna",
+              "label": "Arjuna",
+              "role": "VOW_OF"
+            }
+          ],
+          "id": "mbh:vow/arjuna-vow-to-slay-jayadratha",
+          "kind": "vow",
+          "label": "Arjuna's pratijñā to slay Jayadratha",
+          "locus": "mbh:7.51.16"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/death-of-jayadratha",
+          "kind": "event",
+          "label": "Death of Jayadratha",
+          "locus": "mbh:1.1.135"
+        }
+      ],
+      "title": "Rudra's boon to Jayadratha → Jayadratha holds back the Pāṇḍavas → Death of Abhimanyu → Arjuna's pratijñā to slay Jayadratha → Death of Jayadratha"
+    },
+    {
+      "books": [
+        "7"
+      ],
+      "explicit_ratio": 1.0,
+      "id": "chain-035",
       "length": 4,
       "links": [
         {
@@ -4227,10 +4599,116 @@
     },
     {
       "books": [
+        "1",
         "7"
       ],
       "explicit_ratio": 0.75,
-      "id": "chain-033",
+      "id": "chain-036",
+      "length": 4,
+      "links": [
+        {
+          "causal": "implied",
+          "from": "mbh:conflict/kauravas-many-against-abhimanyu",
+          "locus": "mbh:7.48.13",
+          "p": "TRIGGERED_BY",
+          "quote": "eko bahubhir āhave",
+          "status": "review",
+          "to": "mbh:event/chakravyuha-battle"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:conflict/kauravas-many-against-abhimanyu",
+          "locus": "mbh:7.48.13",
+          "p": "CAUSES",
+          "quote": "evaṃ vinihato rājann eko bahubhir āhave",
+          "status": "auto",
+          "to": "mbh:event/death-of-abhimanyu"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:vow/arjuna-vow-to-slay-jayadratha",
+          "locus": "mbh:7.51.22",
+          "p": "TRIGGERED_BY",
+          "quote": "pāpaṃ bālavadhe hetuṃ śvo ’smi hantā jayadratham",
+          "status": "auto",
+          "to": "mbh:event/death-of-abhimanyu"
+        },
+        {
+          "causal": "explicit",
+          "from": "mbh:vow/arjuna-vow-to-slay-jayadratha",
+          "locus": "mbh:1.1.135",
+          "p": "KEPT_IN",
+          "quote": "pratijñātāṃ tadvadhāyārjunena satyāṃ nistīrṇāṃ śatrumadhye ca tena;",
+          "status": "auto",
+          "to": "mbh:event/death-of-jayadratha"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "mbh:event/chakravyuha-battle",
+          "kind": "event",
+          "label": "Cakravyūha battle",
+          "locus": "mbh:7.48.4"
+        },
+        {
+          "cast": [],
+          "id": "mbh:conflict/kauravas-many-against-abhimanyu",
+          "kind": "conflict",
+          "label": "Many against one: the Kaurava mahārathas and the lone Abhimanyu",
+          "locus": "mbh:7.48.13"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/death-of-abhimanyu",
+          "kind": "event",
+          "label": "Death of Abhimanyu",
+          "locus": "mbh:7.48.12"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:event/death-of-jayadratha",
+              "label": "Death of Jayadratha",
+              "role": "CONSTRAINS"
+            },
+            {
+              "id": "mbh:person/arjuna",
+              "label": "Arjuna",
+              "role": "CONSTRAINS"
+            },
+            {
+              "id": "mbh:person/jayadratha",
+              "label": "Jayadratha",
+              "role": "CONSTRAINS"
+            },
+            {
+              "id": "mbh:person/arjuna",
+              "label": "Arjuna",
+              "role": "VOW_OF"
+            }
+          ],
+          "id": "mbh:vow/arjuna-vow-to-slay-jayadratha",
+          "kind": "vow",
+          "label": "Arjuna's pratijñā to slay Jayadratha",
+          "locus": "mbh:7.51.16"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/death-of-jayadratha",
+          "kind": "event",
+          "label": "Death of Jayadratha",
+          "locus": "mbh:1.1.135"
+        }
+      ],
+      "title": "Cakravyūha battle → Many against one: the Kaurava mahārathas and the lone Abhimanyu → Death of Abhimanyu → Arjuna's pratijñā to slay Jayadratha → Death of Jayadratha"
+    },
+    {
+      "books": [
+        "7"
+      ],
+      "explicit_ratio": 0.75,
+      "id": "chain-037",
       "length": 4,
       "links": [
         {
@@ -4314,7 +4792,7 @@
         "1"
       ],
       "explicit_ratio": 0.75,
-      "id": "chain-034",
+      "id": "chain-038",
       "length": 4,
       "links": [
         {
@@ -4372,9 +4850,9 @@
         {
           "cast": [
             {
-              "id": "mbh:person/kindama",
-              "label": "Kindama",
-              "role": "UTTERED_BY"
+              "id": "mbh:person/pandu",
+              "label": "Pāṇḍu",
+              "role": "CONSTRAINS"
             },
             {
               "id": "mbh:person/pandu",
@@ -4382,9 +4860,9 @@
               "role": "CURSE_ON"
             },
             {
-              "id": "mbh:person/pandu",
-              "label": "Pāṇḍu",
-              "role": "CONSTRAINS"
+              "id": "mbh:person/kindama",
+              "label": "Kindama",
+              "role": "UTTERED_BY"
             }
           ],
           "id": "mbh:curse/kindama-curse-on-pandu",
@@ -4414,7 +4892,7 @@
         "7"
       ],
       "explicit_ratio": 0.75,
-      "id": "chain-035",
+      "id": "chain-039",
       "length": 4,
       "links": [
         {
@@ -4465,14 +4943,14 @@
         {
           "cast": [
             {
-              "id": "mbh:person/yudhishthira",
-              "label": "Yudhiṣṭhira",
-              "role": "FACES"
-            },
-            {
               "id": "mbh:person/krishna",
               "label": "Kṛṣṇa",
               "role": "ADJUDICATED_BY"
+            },
+            {
+              "id": "mbh:person/yudhishthira",
+              "label": "Yudhiṣṭhira",
+              "role": "FACES"
             }
           ],
           "id": "mbh:conflict/yudhishthira-truth-vs-victory",
@@ -4509,7 +4987,7 @@
         "7"
       ],
       "explicit_ratio": 0.75,
-      "id": "chain-036",
+      "id": "chain-040",
       "length": 4,
       "links": [
         {
@@ -4560,14 +5038,14 @@
         {
           "cast": [
             {
-              "id": "mbh:person/yudhishthira",
-              "label": "Yudhiṣṭhira",
-              "role": "FACES"
-            },
-            {
               "id": "mbh:person/krishna",
               "label": "Kṛṣṇa",
               "role": "ADJUDICATED_BY"
+            },
+            {
+              "id": "mbh:person/yudhishthira",
+              "label": "Yudhiṣṭhira",
+              "role": "FACES"
             }
           ],
           "id": "mbh:conflict/yudhishthira-truth-vs-victory",
@@ -4604,7 +5082,7 @@
         "3"
       ],
       "explicit_ratio": 0.75,
-      "id": "chain-037",
+      "id": "chain-041",
       "length": 4,
       "links": [
         {
@@ -4705,7 +5183,7 @@
         "3"
       ],
       "explicit_ratio": 0.75,
-      "id": "chain-038",
+      "id": "chain-042",
       "length": 4,
       "links": [
         {
@@ -4800,7 +5278,7 @@
         "5"
       ],
       "explicit_ratio": 0.5,
-      "id": "chain-039",
+      "id": "chain-043",
       "length": 4,
       "links": [
         {
@@ -4853,12 +5331,12 @@
             {
               "id": "mbh:person/amba",
               "label": "Ambā",
-              "role": "VOW_OF"
+              "role": "CONSTRAINS"
             },
             {
               "id": "mbh:person/amba",
               "label": "Ambā",
-              "role": "CONSTRAINS"
+              "role": "VOW_OF"
             }
           ],
           "id": "mbh:vow/amba-vow-to-destroy-bhishma",
@@ -4876,6 +5354,11 @@
         {
           "cast": [
             {
+              "id": "mbh:person/bhishma",
+              "label": "Bhīṣma",
+              "role": "CONSTRAINS"
+            },
+            {
               "id": "mbh:person/shiva",
               "label": "Śiva",
               "role": "GRANTED_BY"
@@ -4884,11 +5367,6 @@
               "id": "mbh:person/amba",
               "label": "Ambā",
               "role": "GRANTED_TO"
-            },
-            {
-              "id": "mbh:person/bhishma",
-              "label": "Bhīṣma",
-              "role": "CONSTRAINS"
             }
           ],
           "id": "mbh:boon/shiva-amba-slay-bhishma",
@@ -4911,7 +5389,7 @@
         "5"
       ],
       "explicit_ratio": 0.5,
-      "id": "chain-040",
+      "id": "chain-044",
       "length": 4,
       "links": [
         {
@@ -4964,12 +5442,12 @@
             {
               "id": "mbh:person/amba",
               "label": "Ambā",
-              "role": "VOW_OF"
+              "role": "CONSTRAINS"
             },
             {
               "id": "mbh:person/amba",
               "label": "Ambā",
-              "role": "CONSTRAINS"
+              "role": "VOW_OF"
             }
           ],
           "id": "mbh:vow/amba-vow-to-destroy-bhishma",
@@ -4987,6 +5465,11 @@
         {
           "cast": [
             {
+              "id": "mbh:person/bhishma",
+              "label": "Bhīṣma",
+              "role": "CONSTRAINS"
+            },
+            {
               "id": "mbh:person/shiva",
               "label": "Śiva",
               "role": "GRANTED_BY"
@@ -4995,11 +5478,6 @@
               "id": "mbh:person/amba",
               "label": "Ambā",
               "role": "GRANTED_TO"
-            },
-            {
-              "id": "mbh:person/bhishma",
-              "label": "Bhīṣma",
-              "role": "CONSTRAINS"
             }
           ],
           "id": "mbh:boon/shiva-amba-slay-bhishma",
@@ -5023,7 +5501,7 @@
         "18"
       ],
       "explicit_ratio": 0.5,
-      "id": "chain-041",
+      "id": "chain-045",
       "length": 4,
       "links": [
         {
@@ -5118,7 +5596,7 @@
         "3"
       ],
       "explicit_ratio": 0.5,
-      "id": "chain-042",
+      "id": "chain-046",
       "length": 4,
       "links": [
         {
@@ -5208,7 +5686,7 @@
         "3"
       ],
       "explicit_ratio": 0.5,
-      "id": "chain-043",
+      "id": "chain-047",
       "length": 4,
       "links": [
         {
@@ -5298,7 +5776,7 @@
         "5"
       ],
       "explicit_ratio": 0.25,
-      "id": "chain-044",
+      "id": "chain-048",
       "length": 4,
       "links": [
         {
@@ -5351,12 +5829,12 @@
             {
               "id": "mbh:person/amba",
               "label": "Ambā",
-              "role": "VOW_OF"
+              "role": "CONSTRAINS"
             },
             {
               "id": "mbh:person/amba",
               "label": "Ambā",
-              "role": "CONSTRAINS"
+              "role": "VOW_OF"
             }
           ],
           "id": "mbh:vow/amba-vow-to-destroy-bhishma",
@@ -5367,6 +5845,11 @@
         {
           "cast": [
             {
+              "id": "mbh:person/bhishma",
+              "label": "Bhīṣma",
+              "role": "CONSTRAINS"
+            },
+            {
               "id": "mbh:person/shiva",
               "label": "Śiva",
               "role": "GRANTED_BY"
@@ -5375,11 +5858,6 @@
               "id": "mbh:person/amba",
               "label": "Ambā",
               "role": "GRANTED_TO"
-            },
-            {
-              "id": "mbh:person/bhishma",
-              "label": "Bhīṣma",
-              "role": "CONSTRAINS"
             }
           ],
           "id": "mbh:boon/shiva-amba-slay-bhishma",
@@ -5410,7 +5888,7 @@
         "13"
       ],
       "explicit_ratio": 0.25,
-      "id": "chain-045",
+      "id": "chain-049",
       "length": 4,
       "links": [
         {
@@ -5463,12 +5941,12 @@
             {
               "id": "mbh:person/amba",
               "label": "Ambā",
-              "role": "VOW_OF"
+              "role": "CONSTRAINS"
             },
             {
               "id": "mbh:person/amba",
               "label": "Ambā",
-              "role": "CONSTRAINS"
+              "role": "VOW_OF"
             }
           ],
           "id": "mbh:vow/amba-vow-to-destroy-bhishma",
@@ -5479,6 +5957,11 @@
         {
           "cast": [
             {
+              "id": "mbh:person/bhishma",
+              "label": "Bhīṣma",
+              "role": "CONSTRAINS"
+            },
+            {
               "id": "mbh:person/shiva",
               "label": "Śiva",
               "role": "GRANTED_BY"
@@ -5487,11 +5970,6 @@
               "id": "mbh:person/amba",
               "label": "Ambā",
               "role": "GRANTED_TO"
-            },
-            {
-              "id": "mbh:person/bhishma",
-              "label": "Bhīṣma",
-              "role": "CONSTRAINS"
             }
           ],
           "id": "mbh:boon/shiva-amba-slay-bhishma",
@@ -5521,7 +5999,7 @@
         "5"
       ],
       "explicit_ratio": 0.25,
-      "id": "chain-046",
+      "id": "chain-050",
       "length": 4,
       "links": [
         {
@@ -5574,12 +6052,12 @@
             {
               "id": "mbh:person/amba",
               "label": "Ambā",
-              "role": "VOW_OF"
+              "role": "CONSTRAINS"
             },
             {
               "id": "mbh:person/amba",
               "label": "Ambā",
-              "role": "CONSTRAINS"
+              "role": "VOW_OF"
             }
           ],
           "id": "mbh:vow/amba-vow-to-destroy-bhishma",
@@ -5590,6 +6068,11 @@
         {
           "cast": [
             {
+              "id": "mbh:person/bhishma",
+              "label": "Bhīṣma",
+              "role": "CONSTRAINS"
+            },
+            {
               "id": "mbh:person/shiva",
               "label": "Śiva",
               "role": "GRANTED_BY"
@@ -5598,11 +6081,6 @@
               "id": "mbh:person/amba",
               "label": "Ambā",
               "role": "GRANTED_TO"
-            },
-            {
-              "id": "mbh:person/bhishma",
-              "label": "Bhīṣma",
-              "role": "CONSTRAINS"
             }
           ],
           "id": "mbh:boon/shiva-amba-slay-bhishma",
@@ -5632,7 +6110,7 @@
         "3"
       ],
       "explicit_ratio": 0.25,
-      "id": "chain-047",
+      "id": "chain-051",
       "length": 4,
       "links": [
         {
@@ -5697,18 +6175,13 @@
         {
           "cast": [
             {
-              "id": "mbh:person/rama",
-              "label": "Rāma",
-              "role": "FACES"
-            },
-            {
-              "id": "mbh:person/vayu",
-              "label": "Vāyu",
+              "id": "mbh:person/agni",
+              "label": "Agni",
               "role": "ADJUDICATED_BY"
             },
             {
-              "id": "mbh:person/agni",
-              "label": "Agni",
+              "id": "mbh:person/brahma",
+              "label": "Brahmā",
               "role": "ADJUDICATED_BY"
             },
             {
@@ -5717,9 +6190,14 @@
               "role": "ADJUDICATED_BY"
             },
             {
-              "id": "mbh:person/brahma",
-              "label": "Brahmā",
+              "id": "mbh:person/vayu",
+              "label": "Vāyu",
               "role": "ADJUDICATED_BY"
+            },
+            {
+              "id": "mbh:person/rama",
+              "label": "Rāma",
+              "role": "FACES"
             }
           ],
           "id": "mbh:conflict/rama-sita-acceptance",
@@ -5742,7 +6220,7 @@
         "5"
       ],
       "explicit_ratio": 0.25,
-      "id": "chain-048",
+      "id": "chain-052",
       "length": 4,
       "links": [
         {
@@ -5795,12 +6273,12 @@
             {
               "id": "mbh:person/amba",
               "label": "Ambā",
-              "role": "VOW_OF"
+              "role": "CONSTRAINS"
             },
             {
               "id": "mbh:person/amba",
               "label": "Ambā",
-              "role": "CONSTRAINS"
+              "role": "VOW_OF"
             }
           ],
           "id": "mbh:vow/amba-vow-to-destroy-bhishma",
@@ -5811,6 +6289,11 @@
         {
           "cast": [
             {
+              "id": "mbh:person/bhishma",
+              "label": "Bhīṣma",
+              "role": "CONSTRAINS"
+            },
+            {
               "id": "mbh:person/shiva",
               "label": "Śiva",
               "role": "GRANTED_BY"
@@ -5819,11 +6302,6 @@
               "id": "mbh:person/amba",
               "label": "Ambā",
               "role": "GRANTED_TO"
-            },
-            {
-              "id": "mbh:person/bhishma",
-              "label": "Bhīṣma",
-              "role": "CONSTRAINS"
             }
           ],
           "id": "mbh:boon/shiva-amba-slay-bhishma",
@@ -5854,7 +6332,7 @@
         "13"
       ],
       "explicit_ratio": 0.25,
-      "id": "chain-049",
+      "id": "chain-053",
       "length": 4,
       "links": [
         {
@@ -5907,12 +6385,12 @@
             {
               "id": "mbh:person/amba",
               "label": "Ambā",
-              "role": "VOW_OF"
+              "role": "CONSTRAINS"
             },
             {
               "id": "mbh:person/amba",
               "label": "Ambā",
-              "role": "CONSTRAINS"
+              "role": "VOW_OF"
             }
           ],
           "id": "mbh:vow/amba-vow-to-destroy-bhishma",
@@ -5923,6 +6401,11 @@
         {
           "cast": [
             {
+              "id": "mbh:person/bhishma",
+              "label": "Bhīṣma",
+              "role": "CONSTRAINS"
+            },
+            {
               "id": "mbh:person/shiva",
               "label": "Śiva",
               "role": "GRANTED_BY"
@@ -5931,11 +6414,6 @@
               "id": "mbh:person/amba",
               "label": "Ambā",
               "role": "GRANTED_TO"
-            },
-            {
-              "id": "mbh:person/bhishma",
-              "label": "Bhīṣma",
-              "role": "CONSTRAINS"
             }
           ],
           "id": "mbh:boon/shiva-amba-slay-bhishma",
@@ -5965,7 +6443,7 @@
         "5"
       ],
       "explicit_ratio": 0.25,
-      "id": "chain-050",
+      "id": "chain-054",
       "length": 4,
       "links": [
         {
@@ -6018,12 +6496,12 @@
             {
               "id": "mbh:person/amba",
               "label": "Ambā",
-              "role": "VOW_OF"
+              "role": "CONSTRAINS"
             },
             {
               "id": "mbh:person/amba",
               "label": "Ambā",
-              "role": "CONSTRAINS"
+              "role": "VOW_OF"
             }
           ],
           "id": "mbh:vow/amba-vow-to-destroy-bhishma",
@@ -6034,6 +6512,11 @@
         {
           "cast": [
             {
+              "id": "mbh:person/bhishma",
+              "label": "Bhīṣma",
+              "role": "CONSTRAINS"
+            },
+            {
               "id": "mbh:person/shiva",
               "label": "Śiva",
               "role": "GRANTED_BY"
@@ -6042,11 +6525,6 @@
               "id": "mbh:person/amba",
               "label": "Ambā",
               "role": "GRANTED_TO"
-            },
-            {
-              "id": "mbh:person/bhishma",
-              "label": "Bhīṣma",
-              "role": "CONSTRAINS"
             }
           ],
           "id": "mbh:boon/shiva-amba-slay-bhishma",
@@ -6077,7 +6555,7 @@
         "13"
       ],
       "explicit_ratio": 0.25,
-      "id": "chain-051",
+      "id": "chain-055",
       "length": 4,
       "links": [
         {
@@ -6130,12 +6608,12 @@
             {
               "id": "mbh:person/bhishma",
               "label": "Bhīṣma",
-              "role": "VOW_OF"
+              "role": "CONSTRAINS"
             },
             {
               "id": "mbh:person/bhishma",
               "label": "Bhīṣma",
-              "role": "CONSTRAINS"
+              "role": "VOW_OF"
             }
           ],
           "id": "mbh:vow/bhishma-vow-of-celibacy",
@@ -6183,7 +6661,7 @@
         "16"
       ],
       "explicit_ratio": 0.25,
-      "id": "chain-052",
+      "id": "chain-056",
       "length": 4,
       "links": [
         {
@@ -6273,7 +6751,7 @@
         "1"
       ],
       "explicit_ratio": 0.25,
-      "id": "chain-053",
+      "id": "chain-057",
       "length": 4,
       "links": [
         {
@@ -6324,6 +6802,16 @@
         {
           "cast": [
             {
+              "id": "mbh:event/kunti-invokes-the-gods",
+              "label": "Kuntī invokes the gods",
+              "role": "CONSTRAINS"
+            },
+            {
+              "id": "mbh:person/kunti",
+              "label": "Kuntī",
+              "role": "CONSTRAINS"
+            },
+            {
               "id": "mbh:person/durvasas",
               "label": "Durvāsas",
               "role": "GRANTED_BY"
@@ -6332,16 +6820,6 @@
               "id": "mbh:person/kunti",
               "label": "Kuntī",
               "role": "GRANTED_TO"
-            },
-            {
-              "id": "mbh:person/kunti",
-              "label": "Kuntī",
-              "role": "CONSTRAINS"
-            },
-            {
-              "id": "mbh:event/kunti-invokes-the-gods",
-              "label": "Kuntī invokes the gods",
-              "role": "CONSTRAINS"
             }
           ],
           "id": "mbh:boon/durvasas-mantra-to-kunti",
@@ -6378,7 +6856,7 @@
         "1"
       ],
       "explicit_ratio": 0.25,
-      "id": "chain-054",
+      "id": "chain-058",
       "length": 4,
       "links": [
         {
@@ -6429,9 +6907,9 @@
         {
           "cast": [
             {
-              "id": "mbh:person/kindama",
-              "label": "Kindama",
-              "role": "UTTERED_BY"
+              "id": "mbh:person/pandu",
+              "label": "Pāṇḍu",
+              "role": "CONSTRAINS"
             },
             {
               "id": "mbh:person/pandu",
@@ -6439,9 +6917,9 @@
               "role": "CURSE_ON"
             },
             {
-              "id": "mbh:person/pandu",
-              "label": "Pāṇḍu",
-              "role": "CONSTRAINS"
+              "id": "mbh:person/kindama",
+              "label": "Kindama",
+              "role": "UTTERED_BY"
             }
           ],
           "id": "mbh:curse/kindama-pandu",
@@ -6489,7 +6967,7 @@
         "16"
       ],
       "explicit_ratio": 0.25,
-      "id": "chain-055",
+      "id": "chain-059",
       "length": 4,
       "links": [
         {
@@ -6579,7 +7057,7 @@
         "3"
       ],
       "explicit_ratio": 0.0,
-      "id": "chain-056",
+      "id": "chain-060",
       "length": 4,
       "links": [
         {
@@ -6650,18 +7128,13 @@
         {
           "cast": [
             {
-              "id": "mbh:person/rama",
-              "label": "Rāma",
-              "role": "FACES"
-            },
-            {
-              "id": "mbh:person/vayu",
-              "label": "Vāyu",
+              "id": "mbh:person/agni",
+              "label": "Agni",
               "role": "ADJUDICATED_BY"
             },
             {
-              "id": "mbh:person/agni",
-              "label": "Agni",
+              "id": "mbh:person/brahma",
+              "label": "Brahmā",
               "role": "ADJUDICATED_BY"
             },
             {
@@ -6670,9 +7143,14 @@
               "role": "ADJUDICATED_BY"
             },
             {
-              "id": "mbh:person/brahma",
-              "label": "Brahmā",
+              "id": "mbh:person/vayu",
+              "label": "Vāyu",
               "role": "ADJUDICATED_BY"
+            },
+            {
+              "id": "mbh:person/rama",
+              "label": "Rāma",
+              "role": "FACES"
             }
           ],
           "id": "mbh:conflict/rama-sita-acceptance",
@@ -6695,7 +7173,7 @@
         "11"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-057",
+      "id": "chain-061",
       "length": 3,
       "links": [
         {
@@ -6730,9 +7208,9 @@
         {
           "cast": [
             {
-              "id": "mbh:person/vidura",
-              "label": "Vidura",
-              "role": "PROPHESIED_BY"
+              "id": "mbh:group/kauravas",
+              "label": "Kauravas",
+              "role": "PROPHECY_ABOUT"
             },
             {
               "id": "mbh:person/bhishma",
@@ -6740,9 +7218,9 @@
               "role": "PROPHESIED_BY"
             },
             {
-              "id": "mbh:group/kauravas",
-              "label": "Kauravas",
-              "role": "PROPHECY_ABOUT"
+              "id": "mbh:person/vidura",
+              "label": "Vidura",
+              "role": "PROPHESIED_BY"
             }
           ],
           "id": "mbh:prophecy/bhishma-vidura-doom-of-gandhari-sons",
@@ -6760,9 +7238,9 @@
         {
           "cast": [
             {
-              "id": "mbh:person/gandhari",
-              "label": "Gāndhārī",
-              "role": "UTTERED_BY"
+              "id": "mbh:group/yadavas",
+              "label": "Yādavas",
+              "role": "CURSE_ON"
             },
             {
               "id": "mbh:person/krishna",
@@ -6770,9 +7248,9 @@
               "role": "CURSE_ON"
             },
             {
-              "id": "mbh:group/yadavas",
-              "label": "Yādavas",
-              "role": "CURSE_ON"
+              "id": "mbh:person/gandhari",
+              "label": "Gāndhārī",
+              "role": "UTTERED_BY"
             }
           ],
           "id": "mbh:curse/gandhari-curse-on-krishna",
@@ -6795,7 +7273,7 @@
         "11"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-058",
+      "id": "chain-062",
       "length": 3,
       "links": [
         {
@@ -6830,9 +7308,9 @@
         {
           "cast": [
             {
-              "id": "mbh:person/vidura",
-              "label": "Vidura",
-              "role": "PROPHESIED_BY"
+              "id": "mbh:group/kauravas",
+              "label": "Kauravas",
+              "role": "PROPHECY_ABOUT"
             },
             {
               "id": "mbh:person/bhishma",
@@ -6840,9 +7318,9 @@
               "role": "PROPHESIED_BY"
             },
             {
-              "id": "mbh:group/kauravas",
-              "label": "Kauravas",
-              "role": "PROPHECY_ABOUT"
+              "id": "mbh:person/vidura",
+              "label": "Vidura",
+              "role": "PROPHESIED_BY"
             }
           ],
           "id": "mbh:prophecy/bhishma-vidura-doom-of-gandhari-sons",
@@ -6860,9 +7338,9 @@
         {
           "cast": [
             {
-              "id": "mbh:person/gandhari",
-              "label": "Gāndhārī",
-              "role": "UTTERED_BY"
+              "id": "mbh:group/yadavas",
+              "label": "Yādavas",
+              "role": "CURSE_ON"
             },
             {
               "id": "mbh:person/krishna",
@@ -6870,9 +7348,9 @@
               "role": "CURSE_ON"
             },
             {
-              "id": "mbh:group/yadavas",
-              "label": "Yādavas",
-              "role": "CURSE_ON"
+              "id": "mbh:person/gandhari",
+              "label": "Gāndhārī",
+              "role": "UTTERED_BY"
             }
           ],
           "id": "mbh:curse/gandhari-curse-on-krishna",
@@ -6895,7 +7373,7 @@
         "5"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-059",
+      "id": "chain-063",
       "length": 3,
       "links": [
         {
@@ -6939,12 +7417,12 @@
             {
               "id": "mbh:person/amba",
               "label": "Ambā",
-              "role": "VOW_OF"
+              "role": "CONSTRAINS"
             },
             {
               "id": "mbh:person/amba",
               "label": "Ambā",
-              "role": "CONSTRAINS"
+              "role": "VOW_OF"
             }
           ],
           "id": "mbh:vow/amba-vow-to-destroy-bhishma",
@@ -6974,7 +7452,7 @@
         "15"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-060",
+      "id": "chain-064",
       "length": 3,
       "links": [
         {
@@ -7048,7 +7526,7 @@
         "5"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-061",
+      "id": "chain-065",
       "length": 3,
       "links": [
         {
@@ -7092,12 +7570,12 @@
             {
               "id": "mbh:person/amba",
               "label": "Ambā",
-              "role": "VOW_OF"
+              "role": "CONSTRAINS"
             },
             {
               "id": "mbh:person/amba",
               "label": "Ambā",
-              "role": "CONSTRAINS"
+              "role": "VOW_OF"
             }
           ],
           "id": "mbh:vow/amba-vow-to-destroy-bhishma",
@@ -7124,10 +7602,11 @@
     },
     {
       "books": [
+        "1",
         "7"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-062",
+      "id": "chain-066",
       "length": 3,
       "links": [
         {
@@ -7143,19 +7622,19 @@
           "causal": "explicit",
           "from": "mbh:event/jayadratha-holds-back-pandavas",
           "locus": "mbh:7.51.22",
-          "p": "ENABLES",
-          "quote": "pāpaṃ bālavadhe hetuṃ",
+          "p": "MOTIVATES",
+          "quote": "dhārtarāṣṭrapriyakaraṃ mayi vismṛtasauhṛdam pāpaṃ bālavadhe hetuṃ",
           "status": "auto",
-          "to": "mbh:event/death-of-abhimanyu"
+          "to": "mbh:vow/arjuna-vow-to-slay-jayadratha"
         },
         {
           "causal": "explicit",
           "from": "mbh:vow/arjuna-vow-to-slay-jayadratha",
-          "locus": "mbh:7.51.22",
-          "p": "TRIGGERED_BY",
-          "quote": "pāpaṃ bālavadhe hetuṃ śvo ’smi hantā jayadratham",
+          "locus": "mbh:1.1.135",
+          "p": "KEPT_IN",
+          "quote": "pratijñātāṃ tadvadhāyārjunena satyāṃ nistīrṇāṃ śatrumadhye ca tena;",
           "status": "auto",
-          "to": "mbh:event/death-of-abhimanyu"
+          "to": "mbh:event/death-of-jayadratha"
         }
       ],
       "steps": [
@@ -7185,19 +7664,7 @@
           "locus": "mbh:7.51.8"
         },
         {
-          "cast": [],
-          "id": "mbh:event/death-of-abhimanyu",
-          "kind": "event",
-          "label": "Death of Abhimanyu",
-          "locus": "mbh:7.48.12"
-        },
-        {
           "cast": [
-            {
-              "id": "mbh:person/arjuna",
-              "label": "Arjuna",
-              "role": "VOW_OF"
-            },
             {
               "id": "mbh:event/death-of-jayadratha",
               "label": "Death of Jayadratha",
@@ -7212,22 +7679,34 @@
               "id": "mbh:person/jayadratha",
               "label": "Jayadratha",
               "role": "CONSTRAINS"
+            },
+            {
+              "id": "mbh:person/arjuna",
+              "label": "Arjuna",
+              "role": "VOW_OF"
             }
           ],
           "id": "mbh:vow/arjuna-vow-to-slay-jayadratha",
           "kind": "vow",
           "label": "Arjuna's pratijñā to slay Jayadratha",
           "locus": "mbh:7.51.16"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/death-of-jayadratha",
+          "kind": "event",
+          "label": "Death of Jayadratha",
+          "locus": "mbh:1.1.135"
         }
       ],
-      "title": "Rudra's boon to Jayadratha → Jayadratha holds back the Pāṇḍavas → Death of Abhimanyu → Arjuna's pratijñā to slay Jayadratha"
+      "title": "Rudra's boon to Jayadratha → Jayadratha holds back the Pāṇḍavas → Arjuna's pratijñā to slay Jayadratha → Death of Jayadratha"
     },
     {
       "books": [
         "5"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-063",
+      "id": "chain-067",
       "length": 3,
       "links": [
         {
@@ -7287,9 +7766,9 @@
         {
           "cast": [
             {
-              "id": "mbh:person/kubera",
-              "label": "Kubera",
-              "role": "UTTERED_BY"
+              "id": "mbh:person/shikhandin",
+              "label": "Śikhaṇḍin",
+              "role": "CONSTRAINS"
             },
             {
               "id": "mbh:person/sthuna",
@@ -7297,9 +7776,9 @@
               "role": "CURSE_ON"
             },
             {
-              "id": "mbh:person/shikhandin",
-              "label": "Śikhaṇḍin",
-              "role": "CONSTRAINS"
+              "id": "mbh:person/kubera",
+              "label": "Kubera",
+              "role": "UTTERED_BY"
             }
           ],
           "id": "mbh:curse/kubera-curse-on-sthunakarna",
@@ -7322,7 +7801,7 @@
         "16"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-064",
+      "id": "chain-068",
       "length": 3,
       "links": [
         {
@@ -7364,9 +7843,14 @@
         {
           "cast": [
             {
-              "id": "mbh:person/vishvamitra",
-              "label": "Viśvāmitra",
-              "role": "UTTERED_BY"
+              "id": "mbh:group/yadavas",
+              "label": "Yādavas",
+              "role": "CURSE_ON"
+            },
+            {
+              "id": "mbh:person/samba",
+              "label": "Sāmba",
+              "role": "CURSE_ON"
             },
             {
               "id": "mbh:person/kanva",
@@ -7379,14 +7863,9 @@
               "role": "UTTERED_BY"
             },
             {
-              "id": "mbh:person/samba",
-              "label": "Sāmba",
-              "role": "CURSE_ON"
-            },
-            {
-              "id": "mbh:group/yadavas",
-              "label": "Yādavas",
-              "role": "CURSE_ON"
+              "id": "mbh:person/vishvamitra",
+              "label": "Viśvāmitra",
+              "role": "UTTERED_BY"
             }
           ],
           "id": "mbh:curse/sages-curse-on-yadavas",
@@ -7416,7 +7895,7 @@
         "3"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-065",
+      "id": "chain-069",
       "length": 3,
       "links": [
         {
@@ -7496,7 +7975,7 @@
         "11"
       ],
       "explicit_ratio": 0.67,
-      "id": "chain-066",
+      "id": "chain-070",
       "length": 3,
       "links": [
         {
@@ -7531,9 +8010,9 @@
         {
           "cast": [
             {
-              "id": "mbh:person/vidura",
-              "label": "Vidura",
-              "role": "PROPHESIED_BY"
+              "id": "mbh:group/kauravas",
+              "label": "Kauravas",
+              "role": "PROPHECY_ABOUT"
             },
             {
               "id": "mbh:person/bhishma",
@@ -7541,9 +8020,9 @@
               "role": "PROPHESIED_BY"
             },
             {
-              "id": "mbh:group/kauravas",
-              "label": "Kauravas",
-              "role": "PROPHECY_ABOUT"
+              "id": "mbh:person/vidura",
+              "label": "Vidura",
+              "role": "PROPHESIED_BY"
             }
           ],
           "id": "mbh:prophecy/bhishma-vidura-doom-of-gandhari-sons",
@@ -7561,14 +8040,14 @@
         {
           "cast": [
             {
-              "id": "mbh:person/arjuna",
-              "label": "Arjuna",
-              "role": "FACES"
-            },
-            {
               "id": "mbh:person/krishna",
               "label": "Kṛṣṇa",
               "role": "ADJUDICATED_BY"
+            },
+            {
+              "id": "mbh:person/arjuna",
+              "label": "Arjuna",
+              "role": "FACES"
             }
           ],
           "id": "mbh:conflict/arjuna-kurukshetra",
@@ -7598,7 +8077,7 @@
         "11"
       ],
       "explicit_ratio": 0.67,
-      "id": "chain-067",
+      "id": "chain-071",
       "length": 3,
       "links": [
         {
@@ -7633,9 +8112,9 @@
         {
           "cast": [
             {
-              "id": "mbh:person/vidura",
-              "label": "Vidura",
-              "role": "PROPHESIED_BY"
+              "id": "mbh:group/kauravas",
+              "label": "Kauravas",
+              "role": "PROPHECY_ABOUT"
             },
             {
               "id": "mbh:person/bhishma",
@@ -7643,9 +8122,9 @@
               "role": "PROPHESIED_BY"
             },
             {
-              "id": "mbh:group/kauravas",
-              "label": "Kauravas",
-              "role": "PROPHECY_ABOUT"
+              "id": "mbh:person/vidura",
+              "label": "Vidura",
+              "role": "PROPHESIED_BY"
             }
           ],
           "id": "mbh:prophecy/bhishma-vidura-doom-of-gandhari-sons",
@@ -7663,14 +8142,14 @@
         {
           "cast": [
             {
-              "id": "mbh:person/arjuna",
-              "label": "Arjuna",
-              "role": "FACES"
-            },
-            {
               "id": "mbh:person/krishna",
               "label": "Kṛṣṇa",
               "role": "ADJUDICATED_BY"
+            },
+            {
+              "id": "mbh:person/arjuna",
+              "label": "Arjuna",
+              "role": "FACES"
             }
           ],
           "id": "mbh:conflict/arjuna-kurukshetra",
@@ -7693,7 +8172,7 @@
         "5"
       ],
       "explicit_ratio": 0.67,
-      "id": "chain-068",
+      "id": "chain-072",
       "length": 3,
       "links": [
         {
@@ -7737,12 +8216,12 @@
             {
               "id": "mbh:person/amba",
               "label": "Ambā",
-              "role": "VOW_OF"
+              "role": "CONSTRAINS"
             },
             {
               "id": "mbh:person/amba",
               "label": "Ambā",
-              "role": "CONSTRAINS"
+              "role": "VOW_OF"
             }
           ],
           "id": "mbh:vow/amba-vow-to-destroy-bhishma",
@@ -7772,7 +8251,7 @@
         "5"
       ],
       "explicit_ratio": 0.67,
-      "id": "chain-069",
+      "id": "chain-073",
       "length": 3,
       "links": [
         {
@@ -7816,12 +8295,12 @@
             {
               "id": "mbh:person/amba",
               "label": "Ambā",
-              "role": "VOW_OF"
+              "role": "CONSTRAINS"
             },
             {
               "id": "mbh:person/amba",
               "label": "Ambā",
-              "role": "CONSTRAINS"
+              "role": "VOW_OF"
             }
           ],
           "id": "mbh:vow/amba-vow-to-destroy-bhishma",
@@ -7851,7 +8330,7 @@
         "5"
       ],
       "explicit_ratio": 0.67,
-      "id": "chain-070",
+      "id": "chain-074",
       "length": 3,
       "links": [
         {
@@ -7895,12 +8374,12 @@
             {
               "id": "mbh:person/amba",
               "label": "Ambā",
-              "role": "VOW_OF"
+              "role": "CONSTRAINS"
             },
             {
               "id": "mbh:person/amba",
               "label": "Ambā",
-              "role": "CONSTRAINS"
+              "role": "VOW_OF"
             }
           ],
           "id": "mbh:vow/amba-vow-to-destroy-bhishma",
@@ -7911,14 +8390,14 @@
         {
           "cast": [
             {
-              "id": "mbh:person/ganga",
-              "label": "Gaṅgā",
-              "role": "UTTERED_BY"
-            },
-            {
               "id": "mbh:person/amba",
               "label": "Ambā",
               "role": "CURSE_ON"
+            },
+            {
+              "id": "mbh:person/ganga",
+              "label": "Gaṅgā",
+              "role": "UTTERED_BY"
             }
           ],
           "id": "mbh:curse/ganga-curse-on-amba",
@@ -7938,99 +8417,10 @@
     },
     {
       "books": [
-        "7"
-      ],
-      "explicit_ratio": 0.67,
-      "id": "chain-071",
-      "length": 3,
-      "links": [
-        {
-          "causal": "implied",
-          "from": "mbh:conflict/kauravas-many-against-abhimanyu",
-          "locus": "mbh:7.48.13",
-          "p": "TRIGGERED_BY",
-          "quote": "eko bahubhir āhave",
-          "status": "review",
-          "to": "mbh:event/chakravyuha-battle"
-        },
-        {
-          "causal": "explicit",
-          "from": "mbh:conflict/kauravas-many-against-abhimanyu",
-          "locus": "mbh:7.48.13",
-          "p": "CAUSES",
-          "quote": "evaṃ vinihato rājann eko bahubhir āhave",
-          "status": "auto",
-          "to": "mbh:event/death-of-abhimanyu"
-        },
-        {
-          "causal": "explicit",
-          "from": "mbh:vow/arjuna-vow-to-slay-jayadratha",
-          "locus": "mbh:7.51.22",
-          "p": "TRIGGERED_BY",
-          "quote": "pāpaṃ bālavadhe hetuṃ śvo ’smi hantā jayadratham",
-          "status": "auto",
-          "to": "mbh:event/death-of-abhimanyu"
-        }
-      ],
-      "steps": [
-        {
-          "cast": [],
-          "id": "mbh:event/chakravyuha-battle",
-          "kind": "event",
-          "label": "Cakravyūha battle",
-          "locus": "mbh:7.48.4"
-        },
-        {
-          "cast": [],
-          "id": "mbh:conflict/kauravas-many-against-abhimanyu",
-          "kind": "conflict",
-          "label": "Many against one: the Kaurava mahārathas and the lone Abhimanyu",
-          "locus": "mbh:7.48.13"
-        },
-        {
-          "cast": [],
-          "id": "mbh:event/death-of-abhimanyu",
-          "kind": "event",
-          "label": "Death of Abhimanyu",
-          "locus": "mbh:7.48.12"
-        },
-        {
-          "cast": [
-            {
-              "id": "mbh:person/arjuna",
-              "label": "Arjuna",
-              "role": "VOW_OF"
-            },
-            {
-              "id": "mbh:event/death-of-jayadratha",
-              "label": "Death of Jayadratha",
-              "role": "CONSTRAINS"
-            },
-            {
-              "id": "mbh:person/arjuna",
-              "label": "Arjuna",
-              "role": "CONSTRAINS"
-            },
-            {
-              "id": "mbh:person/jayadratha",
-              "label": "Jayadratha",
-              "role": "CONSTRAINS"
-            }
-          ],
-          "id": "mbh:vow/arjuna-vow-to-slay-jayadratha",
-          "kind": "vow",
-          "label": "Arjuna's pratijñā to slay Jayadratha",
-          "locus": "mbh:7.51.16"
-        }
-      ],
-      "title": "Cakravyūha battle → Many against one: the Kaurava mahārathas and the lone Abhimanyu → Death of Abhimanyu → Arjuna's pratijñā to slay Jayadratha"
-    },
-    {
-      "books": [
         "5"
       ],
       "explicit_ratio": 0.67,
-      "id": "chain-072",
+      "id": "chain-075",
       "length": 3,
       "links": [
         {
@@ -8074,12 +8464,12 @@
             {
               "id": "mbh:person/amba",
               "label": "Ambā",
-              "role": "VOW_OF"
+              "role": "CONSTRAINS"
             },
             {
               "id": "mbh:person/amba",
               "label": "Ambā",
-              "role": "CONSTRAINS"
+              "role": "VOW_OF"
             }
           ],
           "id": "mbh:vow/amba-vow-to-destroy-bhishma",
@@ -8109,7 +8499,7 @@
         "5"
       ],
       "explicit_ratio": 0.67,
-      "id": "chain-073",
+      "id": "chain-076",
       "length": 3,
       "links": [
         {
@@ -8153,12 +8543,12 @@
             {
               "id": "mbh:person/amba",
               "label": "Ambā",
-              "role": "VOW_OF"
+              "role": "CONSTRAINS"
             },
             {
               "id": "mbh:person/amba",
               "label": "Ambā",
-              "role": "CONSTRAINS"
+              "role": "VOW_OF"
             }
           ],
           "id": "mbh:vow/amba-vow-to-destroy-bhishma",
@@ -8188,7 +8578,7 @@
         "5"
       ],
       "explicit_ratio": 0.67,
-      "id": "chain-074",
+      "id": "chain-077",
       "length": 3,
       "links": [
         {
@@ -8232,12 +8622,12 @@
             {
               "id": "mbh:person/amba",
               "label": "Ambā",
-              "role": "VOW_OF"
+              "role": "CONSTRAINS"
             },
             {
               "id": "mbh:person/amba",
               "label": "Ambā",
-              "role": "CONSTRAINS"
+              "role": "VOW_OF"
             }
           ],
           "id": "mbh:vow/amba-vow-to-destroy-bhishma",
@@ -8248,14 +8638,14 @@
         {
           "cast": [
             {
-              "id": "mbh:person/ganga",
-              "label": "Gaṅgā",
-              "role": "UTTERED_BY"
-            },
-            {
               "id": "mbh:person/amba",
               "label": "Ambā",
               "role": "CURSE_ON"
+            },
+            {
+              "id": "mbh:person/ganga",
+              "label": "Gaṅgā",
+              "role": "UTTERED_BY"
             }
           ],
           "id": "mbh:curse/ganga-curse-on-amba",
@@ -8279,7 +8669,7 @@
         "9"
       ],
       "explicit_ratio": 0.67,
-      "id": "chain-075",
+      "id": "chain-078",
       "length": 3,
       "links": [
         {
@@ -8353,7 +8743,7 @@
         "5"
       ],
       "explicit_ratio": 0.67,
-      "id": "chain-076",
+      "id": "chain-079",
       "length": 3,
       "links": [
         {
@@ -8402,9 +8792,9 @@
         {
           "cast": [
             {
-              "id": "mbh:person/kubera",
-              "label": "Kubera",
-              "role": "UTTERED_BY"
+              "id": "mbh:person/shikhandin",
+              "label": "Śikhaṇḍin",
+              "role": "CONSTRAINS"
             },
             {
               "id": "mbh:person/sthuna",
@@ -8412,9 +8802,9 @@
               "role": "CURSE_ON"
             },
             {
-              "id": "mbh:person/shikhandin",
-              "label": "Śikhaṇḍin",
-              "role": "CONSTRAINS"
+              "id": "mbh:person/kubera",
+              "label": "Kubera",
+              "role": "UTTERED_BY"
             }
           ],
           "id": "mbh:curse/kubera-curse-on-sthunakarna",
@@ -8437,7 +8827,7 @@
         "17"
       ],
       "explicit_ratio": 0.67,
-      "id": "chain-077",
+      "id": "chain-080",
       "length": 3,
       "links": [
         {
@@ -8479,14 +8869,14 @@
         {
           "cast": [
             {
-              "id": "mbh:person/yudhishthira",
-              "label": "Yudhiṣṭhira",
-              "role": "FACES"
-            },
-            {
               "id": "mbh:person/dharma-deva",
               "label": "Dharma (deva)",
               "role": "ADJUDICATED_BY"
+            },
+            {
+              "id": "mbh:person/yudhishthira",
+              "label": "Yudhiṣṭhira",
+              "role": "FACES"
             }
           ],
           "id": "mbh:conflict/yudhishthira-heaven-vs-the-dog",
@@ -8516,7 +8906,7 @@
         "1"
       ],
       "explicit_ratio": 0.67,
-      "id": "chain-078",
+      "id": "chain-081",
       "length": 3,
       "links": [
         {
@@ -8565,9 +8955,9 @@
         {
           "cast": [
             {
-              "id": "mbh:person/kindama",
-              "label": "Kindama",
-              "role": "UTTERED_BY"
+              "id": "mbh:person/pandu",
+              "label": "Pāṇḍu",
+              "role": "CONSTRAINS"
             },
             {
               "id": "mbh:person/pandu",
@@ -8575,9 +8965,9 @@
               "role": "CURSE_ON"
             },
             {
-              "id": "mbh:person/pandu",
-              "label": "Pāṇḍu",
-              "role": "CONSTRAINS"
+              "id": "mbh:person/kindama",
+              "label": "Kindama",
+              "role": "UTTERED_BY"
             }
           ],
           "id": "mbh:curse/kindama-curse-on-pandu",
@@ -8600,7 +8990,7 @@
         "3"
       ],
       "explicit_ratio": 0.67,
-      "id": "chain-079",
+      "id": "chain-082",
       "length": 3,
       "links": [
         {
@@ -8640,8 +9030,8 @@
               "role": "GRANTED_BY"
             },
             {
-              "id": "mbh:person/rama",
-              "label": "Rāma",
+              "id": "mbh:person/hanumat",
+              "label": "Hanūmat",
               "role": "GRANTED_TO"
             },
             {
@@ -8650,13 +9040,13 @@
               "role": "GRANTED_TO"
             },
             {
-              "id": "mbh:person/sugriva",
-              "label": "Sugrīva",
+              "id": "mbh:person/rama",
+              "label": "Rāma",
               "role": "GRANTED_TO"
             },
             {
-              "id": "mbh:person/hanumat",
-              "label": "Hanūmat",
+              "id": "mbh:person/sugriva",
+              "label": "Sugrīva",
               "role": "GRANTED_TO"
             }
           ],
@@ -8675,14 +9065,14 @@
         {
           "cast": [
             {
-              "id": "mbh:person/ravana",
-              "label": "Rāvaṇa",
-              "role": "FACES"
-            },
-            {
               "id": "mbh:person/avimdhya",
               "label": "Avindhya",
               "role": "ADJUDICATED_BY"
+            },
+            {
+              "id": "mbh:person/ravana",
+              "label": "Rāvaṇa",
+              "role": "FACES"
             }
           ],
           "id": "mbh:conflict/ravana-killing-sita",
@@ -8705,7 +9095,7 @@
         "11"
       ],
       "explicit_ratio": 0.67,
-      "id": "chain-080",
+      "id": "chain-083",
       "length": 3,
       "links": [
         {
@@ -8754,9 +9144,9 @@
         {
           "cast": [
             {
-              "id": "mbh:person/gandhari",
-              "label": "Gāndhārī",
-              "role": "UTTERED_BY"
+              "id": "mbh:group/yadavas",
+              "label": "Yādavas",
+              "role": "CURSE_ON"
             },
             {
               "id": "mbh:person/krishna",
@@ -8764,9 +9154,9 @@
               "role": "CURSE_ON"
             },
             {
-              "id": "mbh:group/yadavas",
-              "label": "Yādavas",
-              "role": "CURSE_ON"
+              "id": "mbh:person/gandhari",
+              "label": "Gāndhārī",
+              "role": "UTTERED_BY"
             }
           ],
           "id": "mbh:curse/gandhari-curse-on-krishna",
@@ -8789,7 +9179,7 @@
         "11"
       ],
       "explicit_ratio": 0.67,
-      "id": "chain-081",
+      "id": "chain-084",
       "length": 3,
       "links": [
         {
@@ -8838,9 +9228,9 @@
         {
           "cast": [
             {
-              "id": "mbh:person/gandhari",
-              "label": "Gāndhārī",
-              "role": "UTTERED_BY"
+              "id": "mbh:group/yadavas",
+              "label": "Yādavas",
+              "role": "CURSE_ON"
             },
             {
               "id": "mbh:person/krishna",
@@ -8848,9 +9238,9 @@
               "role": "CURSE_ON"
             },
             {
-              "id": "mbh:group/yadavas",
-              "label": "Yādavas",
-              "role": "CURSE_ON"
+              "id": "mbh:person/gandhari",
+              "label": "Gāndhārī",
+              "role": "UTTERED_BY"
             }
           ],
           "id": "mbh:curse/gandhari-curse-on-krishna",
@@ -8873,7 +9263,7 @@
         "5"
       ],
       "explicit_ratio": 0.67,
-      "id": "chain-082",
+      "id": "chain-085",
       "length": 3,
       "links": [
         {
@@ -8933,9 +9323,9 @@
         {
           "cast": [
             {
-              "id": "mbh:person/kubera",
-              "label": "Kubera",
-              "role": "UTTERED_BY"
+              "id": "mbh:person/shikhandin",
+              "label": "Śikhaṇḍin",
+              "role": "CONSTRAINS"
             },
             {
               "id": "mbh:person/sthuna",
@@ -8943,9 +9333,9 @@
               "role": "CURSE_ON"
             },
             {
-              "id": "mbh:person/shikhandin",
-              "label": "Śikhaṇḍin",
-              "role": "CONSTRAINS"
+              "id": "mbh:person/kubera",
+              "label": "Kubera",
+              "role": "UTTERED_BY"
             }
           ],
           "id": "mbh:curse/kubera-curse-on-sthunakarna",
@@ -8968,7 +9358,7 @@
         "1"
       ],
       "explicit_ratio": 0.67,
-      "id": "chain-083",
+      "id": "chain-086",
       "length": 3,
       "links": [
         {
@@ -9010,9 +9400,9 @@
         {
           "cast": [
             {
-              "id": "mbh:person/kindama",
-              "label": "Kindama",
-              "role": "UTTERED_BY"
+              "id": "mbh:person/pandu",
+              "label": "Pāṇḍu",
+              "role": "CONSTRAINS"
             },
             {
               "id": "mbh:person/pandu",
@@ -9020,9 +9410,9 @@
               "role": "CURSE_ON"
             },
             {
-              "id": "mbh:person/pandu",
-              "label": "Pāṇḍu",
-              "role": "CONSTRAINS"
+              "id": "mbh:person/kindama",
+              "label": "Kindama",
+              "role": "UTTERED_BY"
             }
           ],
           "id": "mbh:curse/kindama-pandu",
@@ -9052,7 +9442,7 @@
         "16"
       ],
       "explicit_ratio": 0.67,
-      "id": "chain-084",
+      "id": "chain-087",
       "length": 3,
       "links": [
         {
@@ -9126,7 +9516,7 @@
         "16"
       ],
       "explicit_ratio": 0.67,
-      "id": "chain-085",
+      "id": "chain-088",
       "length": 3,
       "links": [
         {
@@ -9168,9 +9558,14 @@
         {
           "cast": [
             {
-              "id": "mbh:person/vishvamitra",
-              "label": "Viśvāmitra",
-              "role": "UTTERED_BY"
+              "id": "mbh:group/yadavas",
+              "label": "Yādavas",
+              "role": "CURSE_ON"
+            },
+            {
+              "id": "mbh:person/samba",
+              "label": "Sāmba",
+              "role": "CURSE_ON"
             },
             {
               "id": "mbh:person/kanva",
@@ -9183,14 +9578,9 @@
               "role": "UTTERED_BY"
             },
             {
-              "id": "mbh:person/samba",
-              "label": "Sāmba",
-              "role": "CURSE_ON"
-            },
-            {
-              "id": "mbh:group/yadavas",
-              "label": "Yādavas",
-              "role": "CURSE_ON"
+              "id": "mbh:person/vishvamitra",
+              "label": "Viśvāmitra",
+              "role": "UTTERED_BY"
             }
           ],
           "id": "mbh:curse/sages-curse-on-yadavas",
@@ -9220,7 +9610,7 @@
         "16"
       ],
       "explicit_ratio": 0.67,
-      "id": "chain-086",
+      "id": "chain-089",
       "length": 3,
       "links": [
         {
@@ -9262,9 +9652,14 @@
         {
           "cast": [
             {
-              "id": "mbh:person/vishvamitra",
-              "label": "Viśvāmitra",
-              "role": "UTTERED_BY"
+              "id": "mbh:group/yadavas",
+              "label": "Yādavas",
+              "role": "CURSE_ON"
+            },
+            {
+              "id": "mbh:person/samba",
+              "label": "Sāmba",
+              "role": "CURSE_ON"
             },
             {
               "id": "mbh:person/kanva",
@@ -9277,14 +9672,9 @@
               "role": "UTTERED_BY"
             },
             {
-              "id": "mbh:person/samba",
-              "label": "Sāmba",
-              "role": "CURSE_ON"
-            },
-            {
-              "id": "mbh:group/yadavas",
-              "label": "Yādavas",
-              "role": "CURSE_ON"
+              "id": "mbh:person/vishvamitra",
+              "label": "Viśvāmitra",
+              "role": "UTTERED_BY"
             }
           ],
           "id": "mbh:curse/sages-curse-on-yadavas",
@@ -9314,7 +9704,7 @@
         "3"
       ],
       "explicit_ratio": 0.67,
-      "id": "chain-087",
+      "id": "chain-090",
       "length": 3,
       "links": [
         {
@@ -9393,7 +9783,7 @@
         "3"
       ],
       "explicit_ratio": 0.33,
-      "id": "chain-088",
+      "id": "chain-091",
       "length": 3,
       "links": [
         {
@@ -9467,7 +9857,7 @@
         "5"
       ],
       "explicit_ratio": 0.33,
-      "id": "chain-089",
+      "id": "chain-092",
       "length": 3,
       "links": [
         {
@@ -9511,12 +9901,12 @@
             {
               "id": "mbh:person/amba",
               "label": "Ambā",
-              "role": "VOW_OF"
+              "role": "CONSTRAINS"
             },
             {
               "id": "mbh:person/amba",
               "label": "Ambā",
-              "role": "CONSTRAINS"
+              "role": "VOW_OF"
             }
           ],
           "id": "mbh:vow/amba-vow-to-destroy-bhishma",
@@ -9527,6 +9917,11 @@
         {
           "cast": [
             {
+              "id": "mbh:person/bhishma",
+              "label": "Bhīṣma",
+              "role": "CONSTRAINS"
+            },
+            {
               "id": "mbh:person/shiva",
               "label": "Śiva",
               "role": "GRANTED_BY"
@@ -9535,11 +9930,6 @@
               "id": "mbh:person/amba",
               "label": "Ambā",
               "role": "GRANTED_TO"
-            },
-            {
-              "id": "mbh:person/bhishma",
-              "label": "Bhīṣma",
-              "role": "CONSTRAINS"
             }
           ],
           "id": "mbh:boon/shiva-amba-slay-bhishma",
@@ -9562,7 +9952,7 @@
         "3"
       ],
       "explicit_ratio": 0.33,
-      "id": "chain-090",
+      "id": "chain-093",
       "length": 3,
       "links": [
         {
@@ -9647,7 +10037,7 @@
         "3"
       ],
       "explicit_ratio": 0.33,
-      "id": "chain-091",
+      "id": "chain-094",
       "length": 3,
       "links": [
         {
@@ -9721,7 +10111,7 @@
         "5"
       ],
       "explicit_ratio": 0.33,
-      "id": "chain-092",
+      "id": "chain-095",
       "length": 3,
       "links": [
         {
@@ -9765,12 +10155,12 @@
             {
               "id": "mbh:person/amba",
               "label": "Ambā",
-              "role": "VOW_OF"
+              "role": "CONSTRAINS"
             },
             {
               "id": "mbh:person/amba",
               "label": "Ambā",
-              "role": "CONSTRAINS"
+              "role": "VOW_OF"
             }
           ],
           "id": "mbh:vow/amba-vow-to-destroy-bhishma",
@@ -9781,6 +10171,11 @@
         {
           "cast": [
             {
+              "id": "mbh:person/bhishma",
+              "label": "Bhīṣma",
+              "role": "CONSTRAINS"
+            },
+            {
               "id": "mbh:person/shiva",
               "label": "Śiva",
               "role": "GRANTED_BY"
@@ -9789,11 +10184,6 @@
               "id": "mbh:person/amba",
               "label": "Ambā",
               "role": "GRANTED_TO"
-            },
-            {
-              "id": "mbh:person/bhishma",
-              "label": "Bhīṣma",
-              "role": "CONSTRAINS"
             }
           ],
           "id": "mbh:boon/shiva-amba-slay-bhishma",
@@ -9816,7 +10206,7 @@
         "1"
       ],
       "explicit_ratio": 0.33,
-      "id": "chain-093",
+      "id": "chain-096",
       "length": 3,
       "links": [
         {
@@ -9867,12 +10257,12 @@
             {
               "id": "mbh:person/bhishma",
               "label": "Bhīṣma",
-              "role": "VOW_OF"
+              "role": "CONSTRAINS"
             },
             {
               "id": "mbh:person/bhishma",
               "label": "Bhīṣma",
-              "role": "CONSTRAINS"
+              "role": "VOW_OF"
             }
           ],
           "id": "mbh:vow/bhishma-vow-of-celibacy",
@@ -9895,7 +10285,7 @@
         "17"
       ],
       "explicit_ratio": 0.33,
-      "id": "chain-094",
+      "id": "chain-097",
       "length": 3,
       "links": [
         {
@@ -9937,14 +10327,14 @@
         {
           "cast": [
             {
-              "id": "mbh:person/yudhishthira",
-              "label": "Yudhiṣṭhira",
-              "role": "FACES"
-            },
-            {
               "id": "mbh:person/dharma-deva",
               "label": "Dharma (deva)",
               "role": "ADJUDICATED_BY"
+            },
+            {
+              "id": "mbh:person/yudhishthira",
+              "label": "Yudhiṣṭhira",
+              "role": "FACES"
             }
           ],
           "id": "mbh:conflict/yudhishthira-heaven-vs-the-dog",
@@ -9974,7 +10364,7 @@
         "8"
       ],
       "explicit_ratio": 0.33,
-      "id": "chain-095",
+      "id": "chain-098",
       "length": 3,
       "links": [
         {
@@ -10016,23 +10406,23 @@
         {
           "cast": [
             {
-              "id": "mbh:person/parashurama",
-              "label": "Paraśurāma",
-              "role": "UTTERED_BY"
-            },
-            {
               "id": "mbh:person/karna",
               "label": "Karṇa",
               "role": "CURSE_ON"
             },
             {
-              "id": "mbh:person/karna",
-              "label": "Karṇa",
-              "role": "CONSTRAINS"
+              "id": "mbh:person/parashurama",
+              "label": "Paraśurāma",
+              "role": "UTTERED_BY"
             },
             {
               "id": "mbh:event/death-of-karna",
               "label": "Death of Karṇa",
+              "role": "CONSTRAINS"
+            },
+            {
+              "id": "mbh:person/karna",
+              "label": "Karṇa",
               "role": "CONSTRAINS"
             }
           ],
@@ -10063,7 +10453,7 @@
         "1"
       ],
       "explicit_ratio": 0.33,
-      "id": "chain-096",
+      "id": "chain-099",
       "length": 3,
       "links": [
         {
@@ -10105,6 +10495,16 @@
         {
           "cast": [
             {
+              "id": "mbh:event/kunti-invokes-the-gods",
+              "label": "Kuntī invokes the gods",
+              "role": "CONSTRAINS"
+            },
+            {
+              "id": "mbh:person/kunti",
+              "label": "Kuntī",
+              "role": "CONSTRAINS"
+            },
+            {
               "id": "mbh:person/durvasas",
               "label": "Durvāsas",
               "role": "GRANTED_BY"
@@ -10113,16 +10513,6 @@
               "id": "mbh:person/kunti",
               "label": "Kuntī",
               "role": "GRANTED_TO"
-            },
-            {
-              "id": "mbh:person/kunti",
-              "label": "Kuntī",
-              "role": "CONSTRAINS"
-            },
-            {
-              "id": "mbh:event/kunti-invokes-the-gods",
-              "label": "Kuntī invokes the gods",
-              "role": "CONSTRAINS"
             }
           ],
           "id": "mbh:boon/durvasas-mantra-to-kunti",
@@ -10152,7 +10542,7 @@
         "7"
       ],
       "explicit_ratio": 0.33,
-      "id": "chain-097",
+      "id": "chain-100",
       "length": 3,
       "links": [
         {
@@ -10194,14 +10584,14 @@
         {
           "cast": [
             {
-              "id": "mbh:person/yudhishthira",
-              "label": "Yudhiṣṭhira",
-              "role": "FACES"
-            },
-            {
               "id": "mbh:person/krishna",
               "label": "Kṛṣṇa",
               "role": "ADJUDICATED_BY"
+            },
+            {
+              "id": "mbh:person/yudhishthira",
+              "label": "Yudhiṣṭhira",
+              "role": "FACES"
             }
           ],
           "id": "mbh:conflict/yudhishthira-truth-vs-victory",
@@ -10232,7 +10622,7 @@
         "11"
       ],
       "explicit_ratio": 0.33,
-      "id": "chain-098",
+      "id": "chain-101",
       "length": 3,
       "links": [
         {
@@ -10281,14 +10671,14 @@
         {
           "cast": [
             {
-              "id": "mbh:person/arjuna",
-              "label": "Arjuna",
-              "role": "FACES"
-            },
-            {
               "id": "mbh:person/krishna",
               "label": "Kṛṣṇa",
               "role": "ADJUDICATED_BY"
+            },
+            {
+              "id": "mbh:person/arjuna",
+              "label": "Arjuna",
+              "role": "FACES"
             }
           ],
           "id": "mbh:conflict/arjuna-kurukshetra",
@@ -10318,7 +10708,7 @@
         "11"
       ],
       "explicit_ratio": 0.33,
-      "id": "chain-099",
+      "id": "chain-102",
       "length": 3,
       "links": [
         {
@@ -10367,14 +10757,14 @@
         {
           "cast": [
             {
-              "id": "mbh:person/arjuna",
-              "label": "Arjuna",
-              "role": "FACES"
-            },
-            {
               "id": "mbh:person/krishna",
               "label": "Kṛṣṇa",
               "role": "ADJUDICATED_BY"
+            },
+            {
+              "id": "mbh:person/arjuna",
+              "label": "Arjuna",
+              "role": "FACES"
             }
           ],
           "id": "mbh:conflict/arjuna-kurukshetra",
@@ -10397,7 +10787,7 @@
         "1"
       ],
       "explicit_ratio": 0.33,
-      "id": "chain-100",
+      "id": "chain-103",
       "length": 3,
       "links": [
         {
@@ -10476,7 +10866,7 @@
         "3"
       ],
       "explicit_ratio": 0.33,
-      "id": "chain-101",
+      "id": "chain-104",
       "length": 3,
       "links": [
         {
@@ -10550,7 +10940,7 @@
         "3"
       ],
       "explicit_ratio": 0.33,
-      "id": "chain-102",
+      "id": "chain-105",
       "length": 3,
       "links": [
         {
@@ -10624,7 +11014,7 @@
         "3"
       ],
       "explicit_ratio": 0.33,
-      "id": "chain-103",
+      "id": "chain-106",
       "length": 3,
       "links": [
         {
@@ -10648,9 +11038,9 @@
         {
           "causal": "explicit",
           "from": "mbh:event/abduction-of-sita",
-          "locus": "mbh:3.275.11",
-          "p": "MOTIVATES",
-          "quote": "jarāṃ vrajethā iti me nihato",
+          "locus": "mbh:3.275.32",
+          "p": "CAUSES",
+          "quote": "vadhārtham ātmanas tena hṛtā sītā durātmanā",
           "status": "auto",
           "to": "mbh:event/death-of-ravana"
         }
@@ -10699,7 +11089,7 @@
         "13"
       ],
       "explicit_ratio": 0.33,
-      "id": "chain-104",
+      "id": "chain-107",
       "length": 3,
       "links": [
         {
@@ -10741,14 +11131,14 @@
         {
           "cast": [
             {
-              "id": "mbh:person/vasishtha",
-              "label": "Vasiṣṭha",
-              "role": "UTTERED_BY"
-            },
-            {
               "id": "mbh:group/vasus",
               "label": "Vasus",
               "role": "CURSE_ON"
+            },
+            {
+              "id": "mbh:person/vasishtha",
+              "label": "Vasiṣṭha",
+              "role": "UTTERED_BY"
             },
             {
               "id": "mbh:person/bhishma",
@@ -10783,7 +11173,7 @@
         "4"
       ],
       "explicit_ratio": 0.33,
-      "id": "chain-105",
+      "id": "chain-108",
       "length": 3,
       "links": [
         {
@@ -10818,14 +11208,14 @@
         {
           "cast": [
             {
-              "id": "mbh:person/uttara-vairati",
-              "label": "Uttara",
-              "role": "FACES"
-            },
-            {
               "id": "mbh:person/arjuna",
               "label": "Arjuna",
               "role": "ADJUDICATED_BY"
+            },
+            {
+              "id": "mbh:person/uttara-vairati",
+              "label": "Uttara",
+              "role": "FACES"
             }
           ],
           "id": "mbh:conflict/uttara-shami-corpse",
@@ -10862,7 +11252,7 @@
         "9"
       ],
       "explicit_ratio": 0.33,
-      "id": "chain-106",
+      "id": "chain-109",
       "length": 3,
       "links": [
         {
@@ -10936,7 +11326,7 @@
         "3"
       ],
       "explicit_ratio": 0.0,
-      "id": "chain-107",
+      "id": "chain-110",
       "length": 3,
       "links": [
         {
@@ -11010,7 +11400,7 @@
         "9"
       ],
       "explicit_ratio": 0.0,
-      "id": "chain-108",
+      "id": "chain-111",
       "length": 3,
       "links": [
         {
@@ -11052,14 +11442,14 @@
         {
           "cast": [
             {
-              "id": "mbh:person/bhima",
-              "label": "Bhīma",
-              "role": "FACES"
-            },
-            {
               "id": "mbh:person/krishna",
               "label": "Kṛṣṇa",
               "role": "ADJUDICATED_BY"
+            },
+            {
+              "id": "mbh:person/bhima",
+              "label": "Bhīma",
+              "role": "FACES"
             }
           ],
           "id": "mbh:conflict/bhima-blow-below-the-navel",
@@ -11089,7 +11479,7 @@
         "4"
       ],
       "explicit_ratio": 0.0,
-      "id": "chain-109",
+      "id": "chain-112",
       "length": 3,
       "links": [
         {
@@ -11163,7 +11553,7 @@
         "3"
       ],
       "explicit_ratio": 0.0,
-      "id": "chain-110",
+      "id": "chain-113",
       "length": 3,
       "links": [
         {
@@ -11237,7 +11627,7 @@
         "3"
       ],
       "explicit_ratio": 0.0,
-      "id": "chain-111",
+      "id": "chain-114",
       "length": 3,
       "links": [
         {
@@ -11317,7 +11707,7 @@
         "1"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-112",
+      "id": "chain-115",
       "length": 2,
       "links": [
         {
@@ -11350,14 +11740,14 @@
         {
           "cast": [
             {
-              "id": "mbh:person/shvetaketu",
-              "label": "Śvetaketu",
-              "role": "FACES"
-            },
-            {
               "id": "mbh:person/uddalaka",
               "label": "Uddālaka",
               "role": "ADJUDICATED_BY"
+            },
+            {
+              "id": "mbh:person/shvetaketu",
+              "label": "Śvetaketu",
+              "role": "FACES"
             }
           ],
           "id": "mbh:conflict/shvetaketu-ancient-custom",
@@ -11380,7 +11770,7 @@
         "3"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-113",
+      "id": "chain-116",
       "length": 2,
       "links": [
         {
@@ -11443,7 +11833,7 @@
         "3"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-114",
+      "id": "chain-117",
       "length": 2,
       "links": [
         {
@@ -11506,7 +11896,7 @@
         "11"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-115",
+      "id": "chain-118",
       "length": 2,
       "links": [
         {
@@ -11539,9 +11929,9 @@
         {
           "cast": [
             {
-              "id": "mbh:person/gandhari",
-              "label": "Gāndhārī",
-              "role": "UTTERED_BY"
+              "id": "mbh:group/yadavas",
+              "label": "Yādavas",
+              "role": "CURSE_ON"
             },
             {
               "id": "mbh:person/krishna",
@@ -11549,9 +11939,9 @@
               "role": "CURSE_ON"
             },
             {
-              "id": "mbh:group/yadavas",
-              "label": "Yādavas",
-              "role": "CURSE_ON"
+              "id": "mbh:person/gandhari",
+              "label": "Gāndhārī",
+              "role": "UTTERED_BY"
             }
           ],
           "id": "mbh:curse/gandhari-curse-on-krishna",
@@ -11574,7 +11964,7 @@
         "11"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-116",
+      "id": "chain-119",
       "length": 2,
       "links": [
         {
@@ -11607,9 +11997,9 @@
         {
           "cast": [
             {
-              "id": "mbh:person/gandhari",
-              "label": "Gāndhārī",
-              "role": "UTTERED_BY"
+              "id": "mbh:group/yadavas",
+              "label": "Yādavas",
+              "role": "CURSE_ON"
             },
             {
               "id": "mbh:person/krishna",
@@ -11617,9 +12007,9 @@
               "role": "CURSE_ON"
             },
             {
-              "id": "mbh:group/yadavas",
-              "label": "Yādavas",
-              "role": "CURSE_ON"
+              "id": "mbh:person/gandhari",
+              "label": "Gāndhārī",
+              "role": "UTTERED_BY"
             }
           ],
           "id": "mbh:curse/gandhari-curse-on-krishna",
@@ -11642,7 +12032,7 @@
         "12"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-117",
+      "id": "chain-120",
       "length": 2,
       "links": [
         {
@@ -11675,14 +12065,14 @@
         {
           "cast": [
             {
-              "id": "mbh:person/bhrigu",
-              "label": "Bhṛgu",
-              "role": "UTTERED_BY"
-            },
-            {
               "id": "mbh:person/gritsa",
               "label": "Gṛtsa",
               "role": "CURSE_ON"
+            },
+            {
+              "id": "mbh:person/bhrigu",
+              "label": "Bhṛgu",
+              "role": "UTTERED_BY"
             }
           ],
           "id": "mbh:curse/bhrigu-gritsa",
@@ -11705,7 +12095,7 @@
         "1"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-118",
+      "id": "chain-121",
       "length": 2,
       "links": [
         {
@@ -11731,14 +12121,14 @@
         {
           "cast": [
             {
-              "id": "mbh:person/satyavati",
-              "label": "Satyavatī",
-              "role": "GRANTED_TO"
-            },
-            {
               "id": "mbh:person/parashara",
               "label": "Parāśara",
               "role": "GRANTED_BY"
+            },
+            {
+              "id": "mbh:person/satyavati",
+              "label": "Satyavatī",
+              "role": "GRANTED_TO"
             }
           ],
           "id": "mbh:boon/parashara-satyavati-fragrance",
@@ -11768,7 +12158,7 @@
         "1"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-119",
+      "id": "chain-122",
       "length": 2,
       "links": [
         {
@@ -11801,9 +12191,9 @@
         {
           "cast": [
             {
-              "id": "mbh:person/kindama",
-              "label": "Kindama",
-              "role": "UTTERED_BY"
+              "id": "mbh:person/pandu",
+              "label": "Pāṇḍu",
+              "role": "CONSTRAINS"
             },
             {
               "id": "mbh:person/pandu",
@@ -11811,9 +12201,9 @@
               "role": "CURSE_ON"
             },
             {
-              "id": "mbh:person/pandu",
-              "label": "Pāṇḍu",
-              "role": "CONSTRAINS"
+              "id": "mbh:person/kindama",
+              "label": "Kindama",
+              "role": "UTTERED_BY"
             }
           ],
           "id": "mbh:curse/kindama-pandu",
@@ -11833,94 +12223,10 @@
     },
     {
       "books": [
-        "7"
-      ],
-      "explicit_ratio": 1.0,
-      "id": "chain-120",
-      "length": 2,
-      "links": [
-        {
-          "causal": "explicit",
-          "from": "mbh:boon/shiva-jayadratha",
-          "locus": "mbh:7.51.9",
-          "p": "INVOKED_IN",
-          "quote": "varadānena rudrasya sarvān naḥ samavārayat",
-          "status": "auto",
-          "to": "mbh:event/jayadratha-holds-back-pandavas"
-        },
-        {
-          "causal": "explicit",
-          "from": "mbh:event/jayadratha-holds-back-pandavas",
-          "locus": "mbh:7.51.22",
-          "p": "MOTIVATES",
-          "quote": "dhārtarāṣṭrapriyakaraṃ mayi vismṛtasauhṛdam pāpaṃ bālavadhe hetuṃ",
-          "status": "auto",
-          "to": "mbh:vow/arjuna-vow-to-slay-jayadratha"
-        }
-      ],
-      "steps": [
-        {
-          "cast": [
-            {
-              "id": "mbh:person/shiva",
-              "label": "Śiva",
-              "role": "GRANTED_BY"
-            },
-            {
-              "id": "mbh:person/jayadratha",
-              "label": "Jayadratha",
-              "role": "GRANTED_TO"
-            }
-          ],
-          "id": "mbh:boon/shiva-jayadratha",
-          "kind": "boon",
-          "label": "Rudra's boon to Jayadratha",
-          "locus": "mbh:7.51.9"
-        },
-        {
-          "cast": [],
-          "id": "mbh:event/jayadratha-holds-back-pandavas",
-          "kind": "event",
-          "label": "Jayadratha holds back the Pāṇḍavas",
-          "locus": "mbh:7.51.8"
-        },
-        {
-          "cast": [
-            {
-              "id": "mbh:person/arjuna",
-              "label": "Arjuna",
-              "role": "VOW_OF"
-            },
-            {
-              "id": "mbh:event/death-of-jayadratha",
-              "label": "Death of Jayadratha",
-              "role": "CONSTRAINS"
-            },
-            {
-              "id": "mbh:person/arjuna",
-              "label": "Arjuna",
-              "role": "CONSTRAINS"
-            },
-            {
-              "id": "mbh:person/jayadratha",
-              "label": "Jayadratha",
-              "role": "CONSTRAINS"
-            }
-          ],
-          "id": "mbh:vow/arjuna-vow-to-slay-jayadratha",
-          "kind": "vow",
-          "label": "Arjuna's pratijñā to slay Jayadratha",
-          "locus": "mbh:7.51.16"
-        }
-      ],
-      "title": "Rudra's boon to Jayadratha → Jayadratha holds back the Pāṇḍavas → Arjuna's pratijñā to slay Jayadratha"
-    },
-    {
-      "books": [
         "16"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-121",
+      "id": "chain-123",
       "length": 2,
       "links": [
         {
@@ -11953,9 +12259,14 @@
         {
           "cast": [
             {
-              "id": "mbh:person/vishvamitra",
-              "label": "Viśvāmitra",
-              "role": "UTTERED_BY"
+              "id": "mbh:group/yadavas",
+              "label": "Yādavas",
+              "role": "CURSE_ON"
+            },
+            {
+              "id": "mbh:person/samba",
+              "label": "Sāmba",
+              "role": "CURSE_ON"
             },
             {
               "id": "mbh:person/kanva",
@@ -11968,14 +12279,9 @@
               "role": "UTTERED_BY"
             },
             {
-              "id": "mbh:person/samba",
-              "label": "Sāmba",
-              "role": "CURSE_ON"
-            },
-            {
-              "id": "mbh:group/yadavas",
-              "label": "Yādavas",
-              "role": "CURSE_ON"
+              "id": "mbh:person/vishvamitra",
+              "label": "Viśvāmitra",
+              "role": "UTTERED_BY"
             }
           ],
           "id": "mbh:curse/sages-curse-on-yadavas",
@@ -11999,7 +12305,7 @@
         "13"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-122",
+      "id": "chain-124",
       "length": 2,
       "links": [
         {
@@ -12032,14 +12338,14 @@
         {
           "cast": [
             {
-              "id": "mbh:person/vasishtha",
-              "label": "Vasiṣṭha",
-              "role": "UTTERED_BY"
-            },
-            {
               "id": "mbh:group/vasus",
               "label": "Vasus",
               "role": "CURSE_ON"
+            },
+            {
+              "id": "mbh:person/vasishtha",
+              "label": "Vasiṣṭha",
+              "role": "UTTERED_BY"
             },
             {
               "id": "mbh:person/bhishma",
@@ -12067,7 +12373,7 @@
         "1"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-123",
+      "id": "chain-125",
       "length": 2,
       "links": [
         {
@@ -12100,14 +12406,14 @@
         {
           "cast": [
             {
-              "id": "mbh:person/vasishtha",
-              "label": "Vasiṣṭha",
-              "role": "UTTERED_BY"
-            },
-            {
               "id": "mbh:group/vasus",
               "label": "Vasus",
               "role": "CURSE_ON"
+            },
+            {
+              "id": "mbh:person/vasishtha",
+              "label": "Vasiṣṭha",
+              "role": "UTTERED_BY"
             },
             {
               "id": "mbh:person/bhishma",
@@ -12123,19 +12429,19 @@
         {
           "cast": [
             {
-              "id": "mbh:person/ganga",
-              "label": "Gaṅgā",
-              "role": "VOW_OF"
-            },
-            {
-              "id": "mbh:person/ganga",
-              "label": "Gaṅgā",
-              "role": "CONSTRAINS"
-            },
-            {
               "id": "mbh:person/bhishma",
               "label": "Bhīṣma",
               "role": "CONSTRAINS"
+            },
+            {
+              "id": "mbh:person/ganga",
+              "label": "Gaṅgā",
+              "role": "CONSTRAINS"
+            },
+            {
+              "id": "mbh:person/ganga",
+              "label": "Gaṅgā",
+              "role": "VOW_OF"
             }
           ],
           "id": "mbh:vow/ganga-vasus-pact",
@@ -12151,7 +12457,7 @@
         "3"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-124",
+      "id": "chain-126",
       "length": 2,
       "links": [
         {
@@ -12214,7 +12520,7 @@
         "3"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-125",
+      "id": "chain-127",
       "length": 2,
       "links": [
         {
@@ -12252,6 +12558,11 @@
               "role": "GRANTED_BY"
             },
             {
+              "id": "mbh:person/malini",
+              "label": "Mālinī",
+              "role": "GRANTED_TO"
+            },
+            {
               "id": "mbh:person/pushpotkata",
               "label": "Puṣpotkaṭā",
               "role": "GRANTED_TO"
@@ -12259,11 +12570,6 @@
             {
               "id": "mbh:person/raka",
               "label": "Rākā",
-              "role": "GRANTED_TO"
-            },
-            {
-              "id": "mbh:person/malini",
-              "label": "Mālinī",
               "role": "GRANTED_TO"
             }
           ],
@@ -12287,7 +12593,7 @@
         "10"
       ],
       "explicit_ratio": 0.5,
-      "id": "chain-126",
+      "id": "chain-128",
       "length": 2,
       "links": [
         {
@@ -12320,9 +12626,9 @@
         {
           "cast": [
             {
-              "id": "mbh:person/krishna",
-              "label": "Kṛṣṇa",
-              "role": "UTTERED_BY"
+              "id": "mbh:person/ashvatthaman",
+              "label": "Aśvatthāman",
+              "role": "CONSTRAINS"
             },
             {
               "id": "mbh:person/ashvatthaman",
@@ -12330,9 +12636,9 @@
               "role": "CURSE_ON"
             },
             {
-              "id": "mbh:person/ashvatthaman",
-              "label": "Aśvatthāman",
-              "role": "CONSTRAINS"
+              "id": "mbh:person/krishna",
+              "label": "Kṛṣṇa",
+              "role": "UTTERED_BY"
             }
           ],
           "id": "mbh:curse/krishna-curse-on-ashvatthaman",
@@ -12356,7 +12662,7 @@
         "10"
       ],
       "explicit_ratio": 0.5,
-      "id": "chain-127",
+      "id": "chain-129",
       "length": 2,
       "links": [
         {
@@ -12424,7 +12730,7 @@
         "5"
       ],
       "explicit_ratio": 0.5,
-      "id": "chain-128",
+      "id": "chain-130",
       "length": 2,
       "links": [
         {
@@ -12482,7 +12788,7 @@
         "3"
       ],
       "explicit_ratio": 0.5,
-      "id": "chain-129",
+      "id": "chain-131",
       "length": 2,
       "links": [
         {
@@ -12540,7 +12846,7 @@
         "2"
       ],
       "explicit_ratio": 0.5,
-      "id": "chain-130",
+      "id": "chain-132",
       "length": 2,
       "links": [
         {
@@ -12586,9 +12892,9 @@
         {
           "cast": [
             {
-              "id": "mbh:person/vidura",
-              "label": "Vidura",
-              "role": "PROPHESIED_BY"
+              "id": "mbh:group/kauravas",
+              "label": "Kauravas",
+              "role": "PROPHECY_ABOUT"
             },
             {
               "id": "mbh:person/bhima",
@@ -12596,9 +12902,9 @@
               "role": "PROPHECY_ABOUT"
             },
             {
-              "id": "mbh:group/kauravas",
-              "label": "Kauravas",
-              "role": "PROPHECY_ABOUT"
+              "id": "mbh:person/vidura",
+              "label": "Vidura",
+              "role": "PROPHESIED_BY"
             }
           ],
           "id": "mbh:prophecy/vidura-danger-from-bhima",
@@ -12615,7 +12921,7 @@
         "10"
       ],
       "explicit_ratio": 0.5,
-      "id": "chain-131",
+      "id": "chain-133",
       "length": 2,
       "links": [
         {
@@ -12673,7 +12979,7 @@
         "1"
       ],
       "explicit_ratio": 0.5,
-      "id": "chain-132",
+      "id": "chain-134",
       "length": 2,
       "links": [
         {
@@ -12715,12 +13021,12 @@
             {
               "id": "mbh:person/bhishma",
               "label": "Bhīṣma",
-              "role": "VOW_OF"
+              "role": "CONSTRAINS"
             },
             {
               "id": "mbh:person/bhishma",
               "label": "Bhīṣma",
-              "role": "CONSTRAINS"
+              "role": "VOW_OF"
             }
           ],
           "id": "mbh:vow/bhishma-renounces-the-throne",
@@ -12736,7 +13042,7 @@
         "1"
       ],
       "explicit_ratio": 0.5,
-      "id": "chain-133",
+      "id": "chain-135",
       "length": 2,
       "links": [
         {
@@ -12769,14 +13075,14 @@
         {
           "cast": [
             {
-              "id": "mbh:person/animamdavya",
-              "label": "Aṇīmāṇḍavya",
-              "role": "UTTERED_BY"
-            },
-            {
               "id": "mbh:person/dharma-deva",
               "label": "Dharma (deva)",
               "role": "CURSE_ON"
+            },
+            {
+              "id": "mbh:person/animamdavya",
+              "label": "Aṇīmāṇḍavya",
+              "role": "UTTERED_BY"
             }
           ],
           "id": "mbh:curse/animandavya-dharma",
@@ -12799,7 +13105,7 @@
         "1"
       ],
       "explicit_ratio": 0.5,
-      "id": "chain-134",
+      "id": "chain-136",
       "length": 2,
       "links": [
         {
@@ -12827,12 +13133,12 @@
             {
               "id": "mbh:person/karna",
               "label": "Karṇa",
-              "role": "VOW_OF"
+              "role": "CONSTRAINS"
             },
             {
               "id": "mbh:person/karna",
               "label": "Karṇa",
-              "role": "CONSTRAINS"
+              "role": "VOW_OF"
             }
           ],
           "id": "mbh:vow/karna-gives-to-brahmins",
@@ -12862,7 +13168,7 @@
         "5"
       ],
       "explicit_ratio": 0.5,
-      "id": "chain-135",
+      "id": "chain-137",
       "length": 2,
       "links": [
         {
@@ -12895,9 +13201,9 @@
         {
           "cast": [
             {
-              "id": "mbh:person/kubera",
-              "label": "Kubera",
-              "role": "UTTERED_BY"
+              "id": "mbh:person/shikhandin",
+              "label": "Śikhaṇḍin",
+              "role": "CONSTRAINS"
             },
             {
               "id": "mbh:person/sthuna",
@@ -12905,9 +13211,9 @@
               "role": "CURSE_ON"
             },
             {
-              "id": "mbh:person/shikhandin",
-              "label": "Śikhaṇḍin",
-              "role": "CONSTRAINS"
+              "id": "mbh:person/kubera",
+              "label": "Kubera",
+              "role": "UTTERED_BY"
             }
           ],
           "id": "mbh:curse/kubera-curse-on-sthunakarna",
@@ -12930,7 +13236,7 @@
         "3"
       ],
       "explicit_ratio": 0.5,
-      "id": "chain-136",
+      "id": "chain-138",
       "length": 2,
       "links": [
         {
@@ -12961,8 +13267,8 @@
               "role": "GRANTED_BY"
             },
             {
-              "id": "mbh:person/rama",
-              "label": "Rāma",
+              "id": "mbh:person/hanumat",
+              "label": "Hanūmat",
               "role": "GRANTED_TO"
             },
             {
@@ -12971,13 +13277,13 @@
               "role": "GRANTED_TO"
             },
             {
-              "id": "mbh:person/sugriva",
-              "label": "Sugrīva",
+              "id": "mbh:person/rama",
+              "label": "Rāma",
               "role": "GRANTED_TO"
             },
             {
-              "id": "mbh:person/hanumat",
-              "label": "Hanūmat",
+              "id": "mbh:person/sugriva",
+              "label": "Sugrīva",
               "role": "GRANTED_TO"
             }
           ],
@@ -13008,7 +13314,7 @@
         "1"
       ],
       "explicit_ratio": 0.5,
-      "id": "chain-137",
+      "id": "chain-139",
       "length": 2,
       "links": [
         {
@@ -13041,6 +13347,16 @@
         {
           "cast": [
             {
+              "id": "mbh:event/kunti-invokes-the-gods",
+              "label": "Kuntī invokes the gods",
+              "role": "CONSTRAINS"
+            },
+            {
+              "id": "mbh:person/kunti",
+              "label": "Kuntī",
+              "role": "CONSTRAINS"
+            },
+            {
               "id": "mbh:person/durvasas",
               "label": "Durvāsas",
               "role": "GRANTED_BY"
@@ -13049,16 +13365,6 @@
               "id": "mbh:person/kunti",
               "label": "Kuntī",
               "role": "GRANTED_TO"
-            },
-            {
-              "id": "mbh:person/kunti",
-              "label": "Kuntī",
-              "role": "CONSTRAINS"
-            },
-            {
-              "id": "mbh:event/kunti-invokes-the-gods",
-              "label": "Kuntī invokes the gods",
-              "role": "CONSTRAINS"
             }
           ],
           "id": "mbh:boon/durvasas-mantra-to-kunti",
@@ -13081,7 +13387,7 @@
         "1"
       ],
       "explicit_ratio": 0.5,
-      "id": "chain-138",
+      "id": "chain-140",
       "length": 2,
       "links": [
         {
@@ -13144,7 +13450,7 @@
         "3"
       ],
       "explicit_ratio": 0.5,
-      "id": "chain-139",
+      "id": "chain-141",
       "length": 2,
       "links": [
         {
@@ -13202,7 +13508,7 @@
         "5"
       ],
       "explicit_ratio": 0.5,
-      "id": "chain-140",
+      "id": "chain-142",
       "length": 2,
       "links": [
         {
@@ -13265,7 +13571,7 @@
         "3"
       ],
       "explicit_ratio": 0.5,
-      "id": "chain-141",
+      "id": "chain-143",
       "length": 2,
       "links": [
         {
@@ -13329,7 +13635,7 @@
         "3"
       ],
       "explicit_ratio": 0.5,
-      "id": "chain-142",
+      "id": "chain-144",
       "length": 2,
       "links": [
         {
@@ -13392,7 +13698,7 @@
         "4"
       ],
       "explicit_ratio": 0.5,
-      "id": "chain-143",
+      "id": "chain-145",
       "length": 2,
       "links": [
         {
@@ -13418,14 +13724,14 @@
         {
           "cast": [
             {
-              "id": "mbh:person/uttara-vairati",
-              "label": "Uttara",
-              "role": "FACES"
-            },
-            {
               "id": "mbh:person/arjuna",
               "label": "Arjuna",
               "role": "ADJUDICATED_BY"
+            },
+            {
+              "id": "mbh:person/uttara-vairati",
+              "label": "Uttara",
+              "role": "FACES"
             }
           ],
           "id": "mbh:conflict/uttara-shami-corpse",
@@ -13455,7 +13761,7 @@
         "6"
       ],
       "explicit_ratio": 0.5,
-      "id": "chain-144",
+      "id": "chain-146",
       "length": 2,
       "links": [
         {
@@ -13513,7 +13819,7 @@
         "1"
       ],
       "explicit_ratio": 0.0,
-      "id": "chain-145",
+      "id": "chain-147",
       "length": 2,
       "links": [
         {
@@ -13548,12 +13854,12 @@
             {
               "id": "mbh:person/bhishma",
               "label": "Bhīṣma",
-              "role": "VOW_OF"
+              "role": "CONSTRAINS"
             },
             {
               "id": "mbh:person/bhishma",
               "label": "Bhīṣma",
-              "role": "CONSTRAINS"
+              "role": "VOW_OF"
             }
           ],
           "id": "mbh:vow/bhishma-vow-of-celibacy",
@@ -13576,7 +13882,7 @@
         "2"
       ],
       "explicit_ratio": 0.0,
-      "id": "chain-146",
+      "id": "chain-148",
       "length": 2,
       "links": [
         {
@@ -13639,7 +13945,7 @@
         "8"
       ],
       "explicit_ratio": 0.0,
-      "id": "chain-147",
+      "id": "chain-149",
       "length": 2,
       "links": [
         {
@@ -13672,14 +13978,14 @@
         {
           "cast": [
             {
-              "id": "mbh:person/brahmana-owner-of-the-homa-cow",
-              "label": "Brāhmaṇa",
-              "role": "UTTERED_BY"
-            },
-            {
               "id": "mbh:person/karna",
               "label": "Karṇa",
               "role": "CURSE_ON"
+            },
+            {
+              "id": "mbh:person/brahmana-owner-of-the-homa-cow",
+              "label": "Brāhmaṇa",
+              "role": "UTTERED_BY"
             }
           ],
           "id": "mbh:curse/brahmin-curse-on-karna",
@@ -13702,7 +14008,7 @@
         "1"
       ],
       "explicit_ratio": 0.0,
-      "id": "chain-148",
+      "id": "chain-150",
       "length": 2,
       "links": [
         {
@@ -13730,12 +14036,12 @@
             {
               "id": "mbh:person/karna",
               "label": "Karṇa",
-              "role": "VOW_OF"
+              "role": "CONSTRAINS"
             },
             {
               "id": "mbh:person/karna",
               "label": "Karṇa",
-              "role": "CONSTRAINS"
+              "role": "VOW_OF"
             }
           ],
           "id": "mbh:vow/karna-gives-to-brahmins",
@@ -13753,6 +14059,11 @@
         {
           "cast": [
             {
+              "id": "mbh:person/karna",
+              "label": "Karṇa",
+              "role": "CONSTRAINS"
+            },
+            {
               "id": "mbh:person/indra",
               "label": "Indra",
               "role": "GRANTED_BY"
@@ -13761,11 +14072,6 @@
               "id": "mbh:person/karna",
               "label": "Karṇa",
               "role": "GRANTED_TO"
-            },
-            {
-              "id": "mbh:person/karna",
-              "label": "Karṇa",
-              "role": "CONSTRAINS"
             }
           ],
           "id": "mbh:boon/indra-shakti-to-karna",
@@ -13781,7 +14087,7 @@
         "1"
       ],
       "explicit_ratio": 0.0,
-      "id": "chain-149",
+      "id": "chain-151",
       "length": 2,
       "links": [
         {
@@ -13839,7 +14145,7 @@
         "5"
       ],
       "explicit_ratio": 0.0,
-      "id": "chain-150",
+      "id": "chain-152",
       "length": 2,
       "links": [
         {
@@ -13902,7 +14208,7 @@
         "1"
       ],
       "explicit_ratio": 0.0,
-      "id": "chain-151",
+      "id": "chain-153",
       "length": 2,
       "links": [
         {
@@ -13935,14 +14241,14 @@
         {
           "cast": [
             {
-              "id": "mbh:person/brahma",
-              "label": "Brahmā",
-              "role": "UTTERED_BY"
-            },
-            {
               "id": "mbh:person/mahabhisha",
               "label": "Mahābhiṣa",
               "role": "CURSE_ON"
+            },
+            {
+              "id": "mbh:person/brahma",
+              "label": "Brahmā",
+              "role": "UTTERED_BY"
             }
           ],
           "id": "mbh:curse/brahma-mahabhisha",
@@ -13965,7 +14271,7 @@
         "10"
       ],
       "explicit_ratio": 0.0,
-      "id": "chain-152",
+      "id": "chain-154",
       "length": 2,
       "links": [
         {
@@ -14023,7 +14329,7 @@
         "10"
       ],
       "explicit_ratio": 0.0,
-      "id": "chain-153",
+      "id": "chain-155",
       "length": 2,
       "links": [
         {
@@ -14056,9 +14362,9 @@
         {
           "cast": [
             {
-              "id": "mbh:person/krishna",
-              "label": "Kṛṣṇa",
-              "role": "UTTERED_BY"
+              "id": "mbh:person/ashvatthaman",
+              "label": "Aśvatthāman",
+              "role": "CONSTRAINS"
             },
             {
               "id": "mbh:person/ashvatthaman",
@@ -14066,9 +14372,9 @@
               "role": "CURSE_ON"
             },
             {
-              "id": "mbh:person/ashvatthaman",
-              "label": "Aśvatthāman",
-              "role": "CONSTRAINS"
+              "id": "mbh:person/krishna",
+              "label": "Kṛṣṇa",
+              "role": "UTTERED_BY"
             }
           ],
           "id": "mbh:curse/krishna-curse-on-ashvatthaman",
@@ -14092,7 +14398,7 @@
         "9"
       ],
       "explicit_ratio": 0.0,
-      "id": "chain-154",
+      "id": "chain-156",
       "length": 2,
       "links": [
         {
@@ -14138,9 +14444,9 @@
         {
           "cast": [
             {
-              "id": "mbh:person/vidura",
-              "label": "Vidura",
-              "role": "PROPHESIED_BY"
+              "id": "mbh:group/kauravas",
+              "label": "Kauravas",
+              "role": "PROPHECY_ABOUT"
             },
             {
               "id": "mbh:person/bhima",
@@ -14148,9 +14454,9 @@
               "role": "PROPHECY_ABOUT"
             },
             {
-              "id": "mbh:group/kauravas",
-              "label": "Kauravas",
-              "role": "PROPHECY_ABOUT"
+              "id": "mbh:person/vidura",
+              "label": "Vidura",
+              "role": "PROPHESIED_BY"
             }
           ],
           "id": "mbh:prophecy/vidura-danger-from-bhima",
@@ -14163,10 +14469,109 @@
     },
     {
       "books": [
+        "1"
+      ],
+      "explicit_ratio": 1.0,
+      "id": "chain-157",
+      "length": 1,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "mbh:boon/shiva-arjuna-pashupata",
+          "locus": "mbh:1.1.109",
+          "p": "EARNED_BY",
+          "quote": "kirātarūpaṃ tryambakaṃ toṣya yuddhe avāpa tat pāśupataṃ mahāstraṃ;",
+          "status": "auto",
+          "to": "mbh:event/arjuna-shiva-kirata-duel"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "mbh:event/arjuna-shiva-kirata-duel",
+          "kind": "event",
+          "label": "Arjuna-Tryambaka yuddha",
+          "locus": "mbh:1.1.109"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/shiva",
+              "label": "Śiva",
+              "role": "GRANTED_BY"
+            },
+            {
+              "id": "mbh:person/arjuna",
+              "label": "Arjuna",
+              "role": "GRANTED_TO"
+            }
+          ],
+          "id": "mbh:boon/shiva-arjuna-pashupata",
+          "kind": "boon",
+          "label": "Arjuna pāśupataprāpti",
+          "locus": "mbh:1.1.109"
+        }
+      ],
+      "title": "Arjuna-Tryambaka yuddha → Arjuna pāśupataprāpti"
+    },
+    {
+      "books": [
+        "1"
+      ],
+      "explicit_ratio": 1.0,
+      "id": "chain-158",
+      "length": 1,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "mbh:curse/ashvatthaman-unborn-child-attack",
+          "locus": "mbh:1.1.156",
+          "p": "TRIGGERED_BY",
+          "quote": "droṇaputreṇa garbhe; vairāṭyā vai pātyamāne mahāstre",
+          "status": "auto",
+          "to": "mbh:event/ashvatthaman-weapon-on-the-wombs"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "mbh:event/ashvatthaman-weapon-on-the-wombs",
+          "kind": "event",
+          "label": "Aśvatthāman's weapon on the wombs",
+          "locus": "mbh:10.16.7"
+        },
+        {
+          "cast": [
+            {
+              "id": "mbh:person/vyasa",
+              "label": "Vyāsa",
+              "role": "UTTERED_BY"
+            },
+            {
+              "id": "mbh:person/krishna",
+              "label": "Kṛṣṇa",
+              "role": "UTTERED_BY"
+            },
+            {
+              "id": "mbh:person/ashvatthaman",
+              "label": "Aśvatthāman",
+              "role": "CURSE_ON"
+            }
+          ],
+          "id": "mbh:curse/ashvatthaman-unborn-child-attack",
+          "kind": "curse",
+          "label": "Droṇaputra abhiśāpa",
+          "locus": "mbh:1.1.156"
+        }
+      ],
+      "title": "Aśvatthāman's weapon on the wombs → Droṇaputra abhiśāpa"
+    },
+    {
+      "books": [
         "2"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-155",
+      "id": "chain-159",
       "length": 1,
       "links": [
         {
@@ -14183,11 +14588,6 @@
         {
           "cast": [
             {
-              "id": "mbh:person/bhima",
-              "label": "Bhīma",
-              "role": "PROPHESIED_BY"
-            },
-            {
               "id": "mbh:person/duryodhana",
               "label": "Duryodhana",
               "role": "PROPHECY_ABOUT"
@@ -14201,6 +14601,11 @@
               "id": "mbh:person/shakuni",
               "label": "Śakuni",
               "role": "PROPHECY_ABOUT"
+            },
+            {
+              "id": "mbh:person/bhima",
+              "label": "Bhīma",
+              "role": "PROPHESIED_BY"
             }
           ],
           "id": "mbh:prophecy/bhima-who-will-slay-whom",
@@ -14229,7 +14634,7 @@
         "2"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-156",
+      "id": "chain-160",
       "length": 1,
       "links": [
         {
@@ -14246,11 +14651,6 @@
         {
           "cast": [
             {
-              "id": "mbh:person/bhima",
-              "label": "Bhīma",
-              "role": "PROPHESIED_BY"
-            },
-            {
               "id": "mbh:person/duryodhana",
               "label": "Duryodhana",
               "role": "PROPHECY_ABOUT"
@@ -14264,6 +14664,11 @@
               "id": "mbh:person/shakuni",
               "label": "Śakuni",
               "role": "PROPHECY_ABOUT"
+            },
+            {
+              "id": "mbh:person/bhima",
+              "label": "Bhīma",
+              "role": "PROPHESIED_BY"
             }
           ],
           "id": "mbh:prophecy/bhima-who-will-slay-whom",
@@ -14292,7 +14697,7 @@
         "5"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-157",
+      "id": "chain-161",
       "length": 1,
       "links": [
         {
@@ -14334,7 +14739,7 @@
         "1"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-158",
+      "id": "chain-162",
       "length": 1,
       "links": [
         {
@@ -14376,7 +14781,7 @@
         "3"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-159",
+      "id": "chain-163",
       "length": 1,
       "links": [
         {
@@ -14423,7 +14828,7 @@
         "5"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-160",
+      "id": "chain-164",
       "length": 1,
       "links": [
         {
@@ -14442,17 +14847,17 @@
             {
               "id": "mbh:person/shikhandin",
               "label": "Śikhaṇḍin",
+              "role": "CONSTRAINS"
+            },
+            {
+              "id": "mbh:person/shikhandin",
+              "label": "Śikhaṇḍin",
               "role": "VOW_OF"
             },
             {
               "id": "mbh:person/sthuna",
               "label": "Sthūṇa",
               "role": "VOW_OF"
-            },
-            {
-              "id": "mbh:person/shikhandin",
-              "label": "Śikhaṇḍin",
-              "role": "CONSTRAINS"
             }
           ],
           "id": "mbh:vow/shikhandin-sthuna-covenant",
@@ -14475,7 +14880,7 @@
         "6"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-161",
+      "id": "chain-165",
       "length": 1,
       "links": [
         {
@@ -14522,7 +14927,7 @@
         "2"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-162",
+      "id": "chain-166",
       "length": 1,
       "links": [
         {
@@ -14564,7 +14969,7 @@
         "1"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-163",
+      "id": "chain-167",
       "length": 1,
       "links": [
         {
@@ -14611,7 +15016,7 @@
         "1"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-164",
+      "id": "chain-168",
       "length": 1,
       "links": [
         {
@@ -14635,19 +15040,19 @@
         {
           "cast": [
             {
-              "id": "mbh:person/ganga",
-              "label": "Gaṅgā",
-              "role": "VOW_OF"
-            },
-            {
-              "id": "mbh:person/ganga",
-              "label": "Gaṅgā",
-              "role": "CONSTRAINS"
-            },
-            {
               "id": "mbh:person/bhishma",
               "label": "Bhīṣma",
               "role": "CONSTRAINS"
+            },
+            {
+              "id": "mbh:person/ganga",
+              "label": "Gaṅgā",
+              "role": "CONSTRAINS"
+            },
+            {
+              "id": "mbh:person/ganga",
+              "label": "Gaṅgā",
+              "role": "VOW_OF"
             }
           ],
           "id": "mbh:vow/ganga-vasus-pact",
@@ -14663,7 +15068,7 @@
         "3"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-165",
+      "id": "chain-169",
       "length": 1,
       "links": [
         {
@@ -14702,10 +15107,57 @@
     },
     {
       "books": [
+        "1"
+      ],
+      "explicit_ratio": 1.0,
+      "id": "chain-170",
+      "length": 1,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "mbh:vow/karna-not-fight-under-bhishma",
+          "locus": "mbh:1.1.122",
+          "p": "KEPT_IN",
+          "quote": "nāhaṃ yotsye yudhyamāne tvayīti hitvā senām apacakrāma caiva;",
+          "status": "auto",
+          "to": "mbh:event/karna-withdrawal-under-bhishma"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [
+            {
+              "id": "mbh:person/karna",
+              "label": "Karṇa",
+              "role": "VOW_OF"
+            },
+            {
+              "id": "mbh:person/karna",
+              "label": "Karṇa",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "mbh:vow/karna-not-fight-under-bhishma",
+          "kind": "vow",
+          "label": "Karṇa yuddhavirati",
+          "locus": "mbh:1.1.122"
+        },
+        {
+          "cast": [],
+          "id": "mbh:event/karna-withdrawal-under-bhishma",
+          "kind": "event",
+          "label": "Karṇa senātyāga",
+          "locus": "mbh:1.1.122"
+        }
+      ],
+      "title": "Karṇa yuddhavirati → Karṇa senātyāga"
+    },
+    {
+      "books": [
         "5"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-166",
+      "id": "chain-171",
       "length": 1,
       "links": [
         {
@@ -14722,14 +15174,14 @@
         {
           "cast": [
             {
-              "id": "mbh:person/parashurama",
-              "label": "Paraśurāma",
-              "role": "FACES"
-            },
-            {
               "id": "mbh:person/jamadagni",
               "label": "Jamadagni",
               "role": "ADJUDICATED_BY"
+            },
+            {
+              "id": "mbh:person/parashurama",
+              "label": "Paraśurāma",
+              "role": "FACES"
             }
           ],
           "id": "mbh:conflict/parashurama-battle-vow-vs-brahmana-duty",
@@ -14752,7 +15204,7 @@
         "3"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-167",
+      "id": "chain-172",
       "length": 1,
       "links": [
         {
@@ -14776,9 +15228,9 @@
         {
           "cast": [
             {
-              "id": "mbh:person/kubera",
-              "label": "Kubera",
-              "role": "UTTERED_BY"
+              "id": "mbh:person/ravana",
+              "label": "Rāvaṇa",
+              "role": "CONSTRAINS"
             },
             {
               "id": "mbh:person/ravana",
@@ -14786,9 +15238,9 @@
               "role": "CURSE_ON"
             },
             {
-              "id": "mbh:person/ravana",
-              "label": "Rāvaṇa",
-              "role": "CONSTRAINS"
+              "id": "mbh:person/kubera",
+              "label": "Kubera",
+              "role": "UTTERED_BY"
             }
           ],
           "id": "mbh:curse/kubera-ravana",
@@ -14804,7 +15256,7 @@
         "3"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-168",
+      "id": "chain-173",
       "length": 1,
       "links": [
         {
@@ -14828,9 +15280,14 @@
         {
           "cast": [
             {
-              "id": "mbh:person/nalakubara",
-              "label": "Nalakūbara",
-              "role": "UTTERED_BY"
+              "id": "mbh:event/sita-captivity-in-lanka",
+              "label": "Sītā's captivity in Laṅkā",
+              "role": "CONSTRAINS"
+            },
+            {
+              "id": "mbh:person/ravana",
+              "label": "Rāvaṇa",
+              "role": "CONSTRAINS"
             },
             {
               "id": "mbh:person/ravana",
@@ -14838,14 +15295,9 @@
               "role": "CURSE_ON"
             },
             {
-              "id": "mbh:person/ravana",
-              "label": "Rāvaṇa",
-              "role": "CONSTRAINS"
-            },
-            {
-              "id": "mbh:event/sita-captivity-in-lanka",
-              "label": "Sītā's captivity in Laṅkā",
-              "role": "CONSTRAINS"
+              "id": "mbh:person/nalakubara",
+              "label": "Nalakūbara",
+              "role": "UTTERED_BY"
             }
           ],
           "id": "mbh:curse/nalakubara-ravana",
@@ -14861,7 +15313,7 @@
         "3"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-169",
+      "id": "chain-174",
       "length": 1,
       "links": [
         {
@@ -14878,14 +15330,14 @@
         {
           "cast": [
             {
-              "id": "mbh:person/vibhishana",
-              "label": "Vibhīṣaṇa",
-              "role": "GRANTED_TO"
-            },
-            {
               "id": "mbh:person/brahma",
               "label": "Brahmā",
               "role": "GRANTED_BY"
+            },
+            {
+              "id": "mbh:person/vibhishana",
+              "label": "Vibhīṣaṇa",
+              "role": "GRANTED_TO"
             }
           ],
           "id": "mbh:boon/brahma-vibhishana-dharma",
@@ -14919,7 +15371,7 @@
         "1"
       ],
       "explicit_ratio": 1.0,
-      "id": "chain-170",
+      "id": "chain-175",
       "length": 1,
       "links": [
         {
@@ -14961,7 +15413,7 @@
         "3"
       ],
       "explicit_ratio": 0.0,
-      "id": "chain-171",
+      "id": "chain-176",
       "length": 1,
       "links": [
         {
@@ -15003,7 +15455,7 @@
         "4"
       ],
       "explicit_ratio": 0.0,
-      "id": "chain-172",
+      "id": "chain-177",
       "length": 1,
       "links": [
         {
@@ -15020,14 +15472,14 @@
         {
           "cast": [
             {
-              "id": "mbh:person/bhima",
-              "label": "Bhīma",
-              "role": "FACES"
-            },
-            {
               "id": "mbh:person/draupadi",
               "label": "Draupadī",
               "role": "ADJUDICATED_BY"
+            },
+            {
+              "id": "mbh:person/bhima",
+              "label": "Bhīma",
+              "role": "FACES"
             }
           ],
           "id": "mbh:conflict/bhima-kichaka-secrecy",
@@ -15050,7 +15502,7 @@
         "3"
       ],
       "explicit_ratio": 0.0,
-      "id": "chain-173",
+      "id": "chain-178",
       "length": 1,
       "links": [
         {
@@ -15092,7 +15544,7 @@
         "3"
       ],
       "explicit_ratio": 0.0,
-      "id": "chain-174",
+      "id": "chain-179",
       "length": 1,
       "links": [
         {
@@ -15139,7 +15591,7 @@
         "2"
       ],
       "explicit_ratio": 0.0,
-      "id": "chain-175",
+      "id": "chain-180",
       "length": 1,
       "links": [
         {
@@ -15163,14 +15615,14 @@
         {
           "cast": [
             {
-              "id": "mbh:person/dhritarashtra",
-              "label": "Dhṛtarāṣṭra",
-              "role": "PROPHESIED_BY"
-            },
-            {
               "id": "mbh:person/duryodhana",
               "label": "Duryodhana",
               "role": "PROPHECY_ABOUT"
+            },
+            {
+              "id": "mbh:person/dhritarashtra",
+              "label": "Dhṛtarāṣṭra",
+              "role": "PROPHESIED_BY"
             }
           ],
           "id": "mbh:prophecy/dhritarashtra-duryodhana-is-doomed",
@@ -15186,7 +15638,7 @@
         "10"
       ],
       "explicit_ratio": 0.0,
-      "id": "chain-176",
+      "id": "chain-181",
       "length": 1,
       "links": [
         {
@@ -15233,7 +15685,7 @@
         "3"
       ],
       "explicit_ratio": 0.0,
-      "id": "chain-177",
+      "id": "chain-182",
       "length": 1,
       "links": [
         {
@@ -15275,7 +15727,7 @@
         "5"
       ],
       "explicit_ratio": 0.0,
-      "id": "chain-178",
+      "id": "chain-183",
       "length": 1,
       "links": [
         {
@@ -15317,7 +15769,7 @@
         "3"
       ],
       "explicit_ratio": 0.0,
-      "id": "chain-179",
+      "id": "chain-184",
       "length": 1,
       "links": [
         {
@@ -15359,7 +15811,7 @@
         "3"
       ],
       "explicit_ratio": 0.0,
-      "id": "chain-180",
+      "id": "chain-185",
       "length": 1,
       "links": [
         {
@@ -15406,7 +15858,7 @@
         "1"
       ],
       "explicit_ratio": 0.0,
-      "id": "chain-181",
+      "id": "chain-186",
       "length": 1,
       "links": [
         {
@@ -15448,7 +15900,7 @@
         "2"
       ],
       "explicit_ratio": 0.0,
-      "id": "chain-182",
+      "id": "chain-187",
       "length": 1,
       "links": [
         {
@@ -15472,8 +15924,13 @@
         {
           "cast": [
             {
-              "id": "mbh:person/yudhishthira",
-              "label": "Yudhiṣṭhira",
+              "id": "mbh:person/vidura",
+              "label": "Vidura",
+              "role": "ADJUDICATED_BY"
+            },
+            {
+              "id": "mbh:person/arjuna",
+              "label": "Arjuna",
               "role": "FACES"
             },
             {
@@ -15482,13 +15939,8 @@
               "role": "FACES"
             },
             {
-              "id": "mbh:person/vidura",
-              "label": "Vidura",
-              "role": "ADJUDICATED_BY"
-            },
-            {
-              "id": "mbh:person/arjuna",
-              "label": "Arjuna",
+              "id": "mbh:person/yudhishthira",
+              "label": "Yudhiṣṭhira",
               "role": "FACES"
             }
           ],
@@ -15505,7 +15957,7 @@
         "2"
       ],
       "explicit_ratio": 0.0,
-      "id": "chain-183",
+      "id": "chain-188",
       "length": 1,
       "links": [
         {
@@ -15543,5 +15995,5 @@
       "title": "dyūta (the dice game) → Nakula's vow to rid the earth of the Dhārtarāṣṭras"
     }
   ],
-  "count": 183
+  "count": 188
 }
