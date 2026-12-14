@@ -1,0 +1,30 @@
+{
+  "count": 4,
+  "items": [
+    {
+      "locus": "lalitasaha:1.53",
+      "node": "lalitasaha:person/maheshvari",
+      "run": "lalitasaha-001-a",
+      "why": "Māheśvarī is an epithet of the praised supreme Goddess here, not an independently introduced Mātṛkā figure."
+    },
+    {
+      "locus": "lalitasaha:1.72",
+      "node": "lalitasaha:person/rama",
+      "run": "lalitasaha-001-a",
+      "why": "Rāmā is a feminine epithet of the Goddess in a series of names; this is not the epic hero Rāma."
+    },
+    {
+      "locus": "lalitasaha:1.21",
+      "node": "lalitasaha:person/shiva",
+      "run": "lalitasaha-001-a",
+      "why": "Śivā is the feminine auspicious epithet of the Goddess here; the tag must not identify her with the male god Śiva."
+    },
+    {
+      "locus": "lalitasaha:1.125",
+      "node": "lalitasaha:place/tripura",
+      "run": "lalitasaha-001-b",
+      "why": "Tripura is a feminine epithet of the goddess here, not the triple city identified by the place hub."
+    }
+  ],
+  "note": "hub tags rejected by an extraction agent (explicit choice in a batch); new-text --refresh and promote honour this list"
+}

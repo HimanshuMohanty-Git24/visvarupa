@@ -1,0 +1,78 @@
+{
+  "contract": "visvarupa.pack/1",
+  "corpora": [
+    {
+      "edition": "Sri Lalitasahasranamastotram, Sanskrit Wikisource revision 32228",
+      "id": "lalitasaha",
+      "levels": [
+        "chapter",
+        "verse"
+      ],
+      "passages": "corpus/lalitasaha",
+      "sources": [
+        "src:lalita-sahasranama-text"
+      ],
+      "structure": "corpus/lalitasaha.structure.json",
+      "title": "Lalita Sahasranama"
+    }
+  ],
+  "coverage": {
+    "layers": [
+      "L1 spine",
+      "L2 hub-linked figures and ideas (new-text lexicon)"
+    ],
+    "pending": "Unnumbered ending, prefatory rites, phalashruti and aligned Indian public-domain English; see TODO_REPAIR.json."
+  },
+  "id": "lalitasaha",
+  "licence": {
+    "graph": "CC-BY-4.0",
+    "text": "CC BY-SA 4.0 (Wikisource transcription); underlying Sanskrit public domain"
+  },
+  "maintainers": [],
+  "ontology": "ontology.json",
+  "slug": "lalita-sahasranama",
+  "sources": [
+    {
+      "author": "Sanskrit Wikisource contributors",
+      "id": "src:lalita-sahasranama-text",
+      "lang": "sa",
+      "licence": "CC BY-SA 4.0 (Wikisource transcription); underlying Sanskrit public domain",
+      "notes": "ingested by visvarupa new-text from numbered-hymn.txt; Devanāgarī/IAST by deterministic transliteration Original revision SHA256: 3506192e31d7a4c00ba5060bfd21952874f6612258363bf6476295527209b6a4. prepare_source.py removes marginal variants and keeps source-numbered hymn verses only. Chapter 1 is a synthetic wrapper, not a Purana chapter address. Attribution: Sanskrit Wikisource contributors, revision 32228, https://creativecommons.org/licenses/by-sa/4.0/. Adaptations: variant-note removal and transliteration. Sanskrit retains CC BY-SA 4.0 separately from the CC BY 4.0 graph.",
+      "redistribute": true,
+      "retrieved": "2026-12-14",
+      "role": "primary-text",
+      "sha256": "9dd2c669fdeeccdc5bb3d3fafec3e23b7cd10df5de7557785e0b1efc5308093e",
+      "title": "Sri Lalitasahasranamastotram, Sanskrit Wikisource revision 32228",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=32228"
+    },
+    {
+      "id": "src:lalita-sahasranama-sastry-1925",
+      "role": "reference",
+      "lang": "sa",
+      "title": "Lalita Sahasranama with Bhaskararaya's Commentary, second edition, Madras, 1925 (Kerala State Library scan)",
+      "author": "Bhaskararaya; R. Ananthakrishna Sastry (Indian editor and translator)",
+      "url": "https://archive.org/details/pli.kerala.rare.25882",
+      "licence": "Underlying classical Sanskrit and Bhaskararaya commentary public domain; archive metadata supplies no explicit licence for this scan or English translation",
+      "redistribute": false,
+      "sha256": "998f6b9e88e98134ef007d711d5cb38ecfdf8ee17f3a6de64f619cbfb5559d46",
+      "retrieved": "2026-12-14",
+      "notes": "Fetched local sastry-1925.pdf; reference only, no passages or English copied. OCR SHA256 a72ff564a8a016d1c41f13dac186a3742d48b4802b811995edd898e1f5b484ca has no Sanskrit characters and cannot support Sanskrit ingestion or verse alignment. English rights and alignment unverified."
+    }
+  ],
+  "thesis": "A verse-grounded graph traces the hymn's praise of the one goddess through her many epithets and the ideas she embodies, connecting Shakta worship with the shared Sanskrit canon.",
+  "title": {
+    "en": "Lalita Sahasranama"
+  },
+  "tradition": "shakta",
+  "ui": {
+    "accent": "#C65A78",
+    "accent_light": "#9D3656",
+    "short": "Lalita",
+    "order": 12,
+    "featured": [
+      "lalitasaha:person/lalita"
+    ],
+    "default_view": "focus"
+  },
+  "version": "0.1.0"
+}

@@ -1,0 +1,20 @@
+{
+  "count": 3,
+  "items": [
+    {
+      "id": "lalitasaha:source/unnumbered-ending",
+      "kind": "source-gap",
+      "note": "Revision 32228 leaves the concluding half-verse and narrator's closing line unnumbered. Withheld rather than assigned an invented address: this pack covers the numbered hymn, not the entire thousand-name ending."
+    },
+    {
+      "id": "lalitasaha:source/preface-and-phalashruti",
+      "kind": "scope",
+      "note": "Nyasa, dhyana, purvapithika and phalashruti are outside this numbered-hymn spine. Chapter 1 is a synthetic wrapper, not a Brahmanda Purana chapter number."
+    },
+    {
+      "id": "lalitasaha:gloss/indian-pd-alignment",
+      "kind": "gloss-gap",
+      "note": "Indian Sastry 1925 scan fetched locally, but archive states no explicit licence and OCR is not verse-aligned. Verify English rights and alignment before adding an overlay. No Western translation or study rendering used."
+    }
+  ]
+}
