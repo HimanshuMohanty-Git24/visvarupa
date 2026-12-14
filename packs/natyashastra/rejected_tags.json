@@ -1,0 +1,204 @@
+{
+  "count": 33,
+  "items": [
+    {
+      "locus": "ns:6.10",
+      "node": "natya:concept/bhava",
+      "run": "ns-006",
+      "why": "The name refers to a technical dramatic state or its variants in this chapter."
+    },
+    {
+      "locus": "ns:6.21",
+      "node": "natya:concept/bhava",
+      "run": "ns-006",
+      "why": "The name refers to a technical dramatic state or its variants in this chapter."
+    },
+    {
+      "locus": "ns:6.32",
+      "node": "natya:concept/bhava",
+      "run": "ns-006",
+      "why": "The name refers to a technical dramatic state or its variants in this chapter."
+    },
+    {
+      "locus": "ns:6.34",
+      "node": "natya:concept/bhava",
+      "run": "ns-006",
+      "why": "The name refers to a technical dramatic state or its variants in this chapter."
+    },
+    {
+      "locus": "ns:6.35",
+      "node": "natya:concept/bhava",
+      "run": "ns-006",
+      "why": "The name refers to a technical dramatic state or its variants in this chapter."
+    },
+    {
+      "locus": "ns:6.36",
+      "node": "natya:concept/bhava",
+      "run": "ns-006",
+      "why": "The name refers to a technical dramatic state or its variants in this chapter."
+    },
+    {
+      "locus": "ns:6.37",
+      "node": "natya:concept/bhava",
+      "run": "ns-006",
+      "why": "The name refers to a technical dramatic state or its variants in this chapter."
+    },
+    {
+      "locus": "ns:6.38",
+      "node": "natya:concept/bhava",
+      "run": "ns-006",
+      "why": "The name refers to a technical dramatic state or its variants in this chapter."
+    },
+    {
+      "locus": "ns:6.46",
+      "node": "natya:concept/bhava",
+      "run": "ns-006",
+      "why": "The name refers to a technical dramatic state or its variants in this chapter."
+    },
+    {
+      "locus": "ns:6.71",
+      "node": "natya:concept/bhava",
+      "run": "ns-006",
+      "why": "The name refers to a technical dramatic state or its variants in this chapter."
+    },
+    {
+      "locus": "ns:6.83",
+      "node": "natya:concept/bhava",
+      "run": "ns-006",
+      "why": "The name refers to a technical dramatic state or its variants in this chapter."
+    },
+    {
+      "locus": "ns:6.83",
+      "node": "natya:concept/bhuta",
+      "run": "ns-006",
+      "why": "Bhūteṣu means living beings in the bracketed description of equanimity."
+    },
+    {
+      "locus": "ns:1.52",
+      "node": "natya:concept/brahman",
+      "run": "ns-001-a",
+      "why": "Brahmāṇaṃ is the creator addressed by Bharata."
+    },
+    {
+      "locus": "ns:1.77",
+      "node": "natya:concept/brahman",
+      "run": "ns-001-a",
+      "why": "Brahmāṇaṃ is the creator to whom Bharata appeals."
+    },
+    {
+      "locus": "ns:1.49",
+      "node": "natya:concept/dhriti",
+      "run": "ns-001-a",
+      "why": "Dhṛti is a named Apsaras in this list."
+    },
+    {
+      "locus": "ns:4.7",
+      "node": "natya:concept/prasada",
+      "run": "ns-004-a",
+      "why": "Prasāda is Śiva's favour in agreeing to see and hear the performance."
+    },
+    {
+      "locus": "ns:1.46",
+      "node": "natya:concept/purusha",
+      "run": "ns-001-a",
+      "why": "Puruṣaiḥ refers to male performers in this context."
+    },
+    {
+      "locus": "ns:6.32",
+      "node": "natya:concept/purusha",
+      "run": "ns-006",
+      "why": "Puruṣa refers to a person in the illustration of dramatic tasting."
+    },
+    {
+      "locus": "ns:6.46",
+      "node": "natya:concept/purusha",
+      "run": "ns-006",
+      "why": "Puruṣa refers to a person in the illustration of dramatic tasting."
+    },
+    {
+      "locus": "ns:4.7",
+      "node": "natya:concept/shravana",
+      "run": "ns-004-a",
+      "why": "Śravaṇa is the ordinary hearing of the production in a request to see and hear it."
+    },
+    {
+      "locus": "ns:6.10",
+      "node": "natya:concept/siddhi",
+      "run": "ns-006",
+      "why": "Siddhi refers to successful dramatic performance."
+    },
+    {
+      "locus": "ns:6.26",
+      "node": "natya:concept/siddhi",
+      "run": "ns-006",
+      "why": "Siddhi refers to successful dramatic performance."
+    },
+    {
+      "locus": "ns:6.77",
+      "node": "natya:concept/smriti",
+      "run": "ns-006",
+      "why": "Smṛtau is a dual participial form meaning the two are described."
+    },
+    {
+      "locus": "ns:6.42",
+      "node": "natya:concept/varna",
+      "run": "ns-006",
+      "why": "Varṇa refers to the color assigned to each dramatic flavor."
+    },
+    {
+      "locus": "ns:1.8",
+      "node": "natya:concept/vritti",
+      "run": "ns-001-a",
+      "why": "Vṛtte is a participle meaning elapsed."
+    },
+    {
+      "locus": "ns:1.32",
+      "node": "natya:person/gautama",
+      "run": "ns-001-a",
+      "why": "This Gautama is listed among Bharata’s sons."
+    },
+    {
+      "locus": "ns:1.31",
+      "node": "natya:person/shambara",
+      "run": "ns-001-a",
+      "why": "The name belongs to Bharata’s son in the performance roster."
+    },
+    {
+      "locus": "ns:1.62",
+      "node": "natya:person/shesha",
+      "run": "ns-001-a",
+      "why": "Śeṣā refers to the remaining gods and other beings."
+    },
+    {
+      "locus": "ns:1.74",
+      "node": "natya:person/shesha",
+      "run": "ns-001-a",
+      "why": "Śeṣā means the remaining assailants."
+    },
+    {
+      "locus": "ns:1.65",
+      "node": "natya:person/virupaksha",
+      "run": "ns-001-a",
+      "why": "This is Virūpākṣa of the disruptive troupe, whose cross-text identity is unresolved."
+    },
+    {
+      "locus": "ns:1.32",
+      "node": "natya:person/vyasa",
+      "run": "ns-001-a",
+      "why": "The roster lists Bharata’s son Bādarāyaṇa and supplies no Vyāsa identification."
+    },
+    {
+      "locus": "ns:1.54",
+      "node": "natya:place/mahendra",
+      "run": "ns-001-a",
+      "why": "Mahendra is the deity whose banner festival is described."
+    },
+    {
+      "locus": "ns:1.82",
+      "node": "natya:place/mahendra",
+      "run": "ns-001-a",
+      "why": "Mahendra accompanies the gods to view the playhouse."
+    }
+  ],
+  "note": "hub tags rejected by an extraction agent (explicit choice in a batch); new-text --refresh and promote honour this list"
+}

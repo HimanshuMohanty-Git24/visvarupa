@@ -1,0 +1,17 @@
+{
+  "count": 3,
+  "items": [
+    {
+      "reason": "The pinned Wikisource pages are empty of numbered text.",
+      "scope": "Chapters 31, 32 and 34"
+    },
+    {
+      "reason": "The source explicitly flags this chapter as incomplete.",
+      "scope": "Chapter 23"
+    },
+    {
+      "reason": "The source register reports missing and repeated numbers and the outlying marker 1655 in chapter 8. These await collation.",
+      "scope": "Other chapter gaps"
+    }
+  ]
+}

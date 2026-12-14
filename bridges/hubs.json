@@ -1224,6 +1224,7 @@
         "ashta",
         "devi",
         "gita",
+        "natya",
         "trika",
         "upan",
         "veda",
@@ -3165,6 +3166,7 @@
       "packs": [
         "devi",
         "mbh",
+        "natya",
         "ram",
         "upan",
         "veda"
@@ -3369,6 +3371,7 @@
       "packs": [
         "devi",
         "mbh",
+        "natya",
         "ram"
       ]
     },
@@ -3603,6 +3606,7 @@
       "origin": "curated",
       "packs": [
         "mbh",
+        "natya",
         "ram",
         "upan"
       ]
@@ -4001,6 +4005,7 @@
         "ashta",
         "devi",
         "mbh",
+        "natya",
         "ram",
         "trika",
         "upan",
@@ -4396,6 +4401,7 @@
         "ashta",
         "devi",
         "mbh",
+        "natya",
         "ram",
         "veda"
       ]
@@ -4411,6 +4417,7 @@
       "packs": [
         "devi",
         "mbh",
+        "natya",
         "veda"
       ]
     },
@@ -4626,7 +4633,8 @@
       "origin": "auto-cross-text",
       "packs": [
         "devi",
-        "mbh"
+        "mbh",
+        "natya"
       ]
     },
     {

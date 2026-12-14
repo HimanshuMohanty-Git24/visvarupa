@@ -4983,6 +4983,21 @@
       "why": "Yoga (mbh) ↔ shared concept Yoga (curated hub: maintainer-reviewed identity)"
     },
     {
+      "basis": "editorial",
+      "kind": "hub",
+      "method": "curated",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "ns:6.33"
+        }
+      ],
+      "s": "natya:concept/manas",
+      "status": "review",
+      "t": "canon:concept/manas",
+      "why": "Spectators savor the represented states with the mind; the hub offers a comparison with other accounts of mind."
+    },
+    {
       "basis": "derived",
       "kind": "hub",
       "method": "label-key",
@@ -11821,6 +11836,111 @@
       "status": "auto",
       "t": "canon:place/yamuna",
       "why": "Yamunā: named in 2 Sacred Texts"
+    },
+    {
+      "basis": "editorial",
+      "kind": "hub",
+      "method": "curated",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "ns:1.59"
+        }
+      ],
+      "s": "natya:person/indra",
+      "status": "approved",
+      "t": "canon:person/indra",
+      "why": "Śakra gives his banner to Bharata's troupe."
+    },
+    {
+      "basis": "editorial",
+      "kind": "hub",
+      "method": "curated",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "ns:1.61"
+        }
+      ],
+      "s": "natya:person/kubera",
+      "status": "approved",
+      "t": "canon:person/kubera",
+      "why": "Kubera is named among the divine patrons of Bharata's troupe."
+    },
+    {
+      "basis": "editorial",
+      "kind": "hub",
+      "method": "curated",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "ns:1.51"
+        }
+      ],
+      "s": "natya:person/narada",
+      "status": "approved",
+      "t": "canon:person/narada",
+      "why": "The Gandharvas led by Nārada are assigned to song."
+    },
+    {
+      "basis": "editorial",
+      "kind": "hub",
+      "method": "curated",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "ns:1.60"
+        }
+      ],
+      "s": "natya:person/shiva",
+      "status": "approved",
+      "t": "canon:person/shiva",
+      "why": "Śiva grants success to the performers."
+    },
+    {
+      "basis": "editorial",
+      "kind": "hub",
+      "method": "curated",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "ns:1.61"
+        }
+      ],
+      "s": "natya:person/vishnu",
+      "status": "approved",
+      "t": "canon:person/vishnu",
+      "why": "Viṣṇu gives the troupe its gift in the account of the first performance."
+    },
+    {
+      "basis": "editorial",
+      "kind": "hub",
+      "method": "curated",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "ns:1.80"
+        }
+      ],
+      "s": "natya:person/vishvakarman",
+      "status": "approved",
+      "t": "canon:person/vishvakarman",
+      "why": "Viśvakarman builds and presents the playhouse."
+    },
+    {
+      "basis": "editorial",
+      "kind": "hub",
+      "method": "curated",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "ns:4.9"
+        }
+      ],
+      "s": "natya:place/himavat",
+      "status": "approved",
+      "t": "canon:place/himavat",
+      "why": "The performers travel to Himavat to present the drama before Śiva."
     },
     {
       "basis": "derived",

@@ -1,0 +1,181 @@
+{
+  "contract": "visvarupa.aliases/1",
+  "entities": [
+    {
+      "aliases": [
+        {
+          "a": "manasaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "manaso",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "manasā",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "natya:concept/manas",
+      "kind": "concept",
+      "label": "Manas"
+    },
+    {
+      "aliases": [
+        {
+          "a": "puṇyaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "natya:concept/punya",
+      "kind": "concept",
+      "label": "Puṇya"
+    },
+    {
+      "aliases": [
+        {
+          "a": "kubero",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "natya:person/kubera",
+      "kind": "person",
+      "label": "Kubera"
+    },
+    {
+      "aliases": [
+        {
+          "a": "nāradam",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "nāradasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "nāradaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "nāradena",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "nārado",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "natya:person/narada",
+      "kind": "person",
+      "label": "Nārada"
+    },
+    {
+      "aliases": [
+        {
+          "a": "maheśvarasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "maheśvaraḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "maheśvarān",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "mahādeva",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "mahādevaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "rudrāḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śivaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śivaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śivo",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "natya:person/shiva",
+      "kind": "person",
+      "label": "Śiva"
+    },
+    {
+      "aliases": [
+        {
+          "a": "viṣṇunā",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "viṣṇuḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "natya:person/vishnu",
+      "kind": "person",
+      "label": "Viṣṇu"
+    },
+    {
+      "aliases": [
+        {
+          "a": "viśvakarmā",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "viśvakarmāṇaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "natya:person/vishvakarman",
+      "kind": "person",
+      "label": "Viśvakarman"
+    },
+    {
+      "aliases": [
+        {
+          "a": "himavataḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "natya:place/himavat",
+      "kind": "place",
+      "label": "Himavat"
+    }
+  ]
+}

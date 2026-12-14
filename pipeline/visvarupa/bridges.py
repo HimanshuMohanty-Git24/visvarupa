@@ -205,6 +205,27 @@ HUB_EXTRA_MEMBERS = {
     "canon:person/janaka": {"upan:person/janaka": "the Bṛhadāraṇyaka's Janaka of Videha, Yājñavalkya's royal pupil: "
                                                   "the dynastic name the epics and the Aṣṭāvakra Gītā share"},
 }
+
+# The dramatic frame and technical vocabulary supply explicit evidence for
+# these links. Do not infer identity from Sanskrit spelling alone.
+NATYA_MEMBERS = (
+    ("canon:person/indra", "natya:person/indra", "ns:1.59", "approved",
+     "Śakra gives his banner to Bharata's troupe."),
+    ("canon:person/shiva", "natya:person/shiva", "ns:1.60", "approved",
+     "Śiva grants success to the performers."),
+    ("canon:person/narada", "natya:person/narada", "ns:1.51", "approved",
+     "The Gandharvas led by Nārada are assigned to song."),
+    ("canon:person/vishnu", "natya:person/vishnu", "ns:1.61", "approved",
+     "Viṣṇu gives the troupe its gift in the account of the first performance."),
+    ("canon:person/kubera", "natya:person/kubera", "ns:1.61", "approved",
+     "Kubera is named among the divine patrons of Bharata's troupe."),
+    ("canon:person/vishvakarman", "natya:person/vishvakarman", "ns:1.80", "approved",
+     "Viśvakarman builds and presents the playhouse."),
+    ("canon:place/himavat", "natya:place/himavat", "ns:4.9", "approved",
+     "The performers travel to Himavat to present the drama before Śiva."),
+    ("canon:concept/manas", "natya:concept/manas", "ns:6.33", "review",
+     "Spectators savor the represented states with the mind; the hub offers a comparison with other accounts of mind."),
+)
 TEXT_HUBS = [("text", "gitartha-sangraha", "Gītārthasaṅgraha",
               "Abhinavagupta's commentary on the Bhagavad Gītā (Kashmir recension) – the Trika reading of the Gītā")]
 TEXT_HUB_AUTHORS = {"canon:text/gitartha-sangraha": ["trika:person/abhinavagupta"]}
@@ -290,6 +311,8 @@ def build_bridges() -> dict:
     def members_for(keys: set[str], kinds: list[str], hub_kind: str, hid: str) -> list[tuple[str, str]]:
         res = []
         for pid, P in packs.items():
+            if pid == "natya":
+                continue
             for nid, n in P["nodes"].items():
                 if n.kind not in kinds:
                     continue
@@ -326,6 +349,8 @@ def build_bridges() -> dict:
         sorted(set(packs) - {"mbh", "ram", "veda", "gita", "upan", "trika"})
     by_key: dict[tuple, dict] = defaultdict(lambda: defaultdict(list))
     for pid in order:
+        if pid == "natya":
+            continue
         for nid, n in packs[pid]["nodes"].items():
             if n.kind not in AUTO_HUB_KINDS:
                 continue
@@ -386,6 +411,20 @@ def build_bridges() -> dict:
             taken.add(nid)
         stats["auto_hubs"] += 1
         stats[f"auto_hubs:{origin}:{kind}"] += 1
+
+    natya = packs.get("natya")
+    if natya:
+        for hid, nid, locus, status, why in NATYA_MEMBERS:
+            node = natya["nodes"].get(nid)
+            if node is None or hid not in hubs or locus not in natya["texted"]:
+                continue
+            if not any(p.locus == locus for p in node.prov) and locus not in natya["edge_loci"].get(nid, ()):
+                continue
+            hub = hubs[hid]
+            hub["packs"] = sorted({*hub["packs"], "natya"})
+            links.append({"s": nid, "p": "INSTANCE_OF" if hub["kind"] == "concept" else "SAME_AS", "t": hid,
+                          "kind": "hub", "basis": "editorial", "status": status, "prov": [{"locus": locus}],
+                          "why": why, "method": "curated"})
 
     # ---- 1. Gītā ⊂ Bhīṣmaparvan ---------------------------------------------------------------------
     tsv = repo_root() / "bridges/align/gita~bhishma.tsv"
