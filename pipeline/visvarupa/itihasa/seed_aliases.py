@@ -37,6 +37,45 @@ person|human|Duḥśāsana|Dhārtarāṣṭra*, Dauḥśāsana~
 person|human|Vikarṇa|Dhārtarāṣṭra*
 person|human|Duḥśalā|
 person|human|Yuyutsu|Vaiśyāputra, Dhārtarāṣṭra*
+# Further sons of Dhṛtarāṣṭra named in the CE list (Mbh 1.108) and named again elsewhere in the epic (≥ 3 adhyāyas).
+# Left out: names shared with another figure already in this registry (Karṇa, Jarāsaṃdha, Ugrasena, Ugraśravas,
+# Vinda, Anuvinda, Suṣeṇa; Citrasena has its own disambiguated node), names with a known namesake elsewhere in the
+# epic (Subāhu, Ugrāyudha, Bhīmaratha, Suvarman), epithets that are ordinary words across the epic (sama, saha,
+# mahābāhu, ugra, citra, durdharṣa, satyasaṃdha, aparājita, abhaya, kavacin, anādhṛṣya, virajas, dīrghabāhu,
+# śarāsana; sunābha "well-naved", said of Kṛṣṇa's discus at 6.55 and 10.12) and names found only in the
+# genealogical lists, which extraction of 1.108 covers.
+person|human|Durmukha|Dhārtarāṣṭra*
+person|human|Durmarṣaṇa|Dhārtarāṣṭra*
+person|human|Viviṃśati|Dhārtarāṣṭra*
+person|human|Duṣkarṇa|Dhārtarāṣṭra*
+person|human|Jalasaṃdha|Dhārtarāṣṭra*
+person|human|Cārucitra|Dhārtarāṣṭra*
+person|human|Vivitsu|Dhārtarāṣṭra*
+person|human|Citravarman|Dhārtarāṣṭra*
+person|human|Kuṇḍabhedin|Dhārtarāṣṭra*
+# … the same, where the name is also an ordinary word (duḥsaha "hard to bear", sulocana "fair-eyed", pāśin "noose-
+# bearer", citrāṅga "with variegated body", kuṇḍāśin "pot-eater" …): seeded so batches offer them as candidates,
+# never auto-resolved (resolved in context by the extractor)
+person|human|Citrāṅga|Citrāṅga!, Dhārtarāṣṭra*
+person|human|Kuṇḍāśin|Kuṇḍāśin!, Dhārtarāṣṭra*
+person|human|Duḥsaha|Duḥsaha!, Dhārtarāṣṭra*
+person|human|Duṣpradharṣaṇa|Duṣpradharṣaṇa!, Dhārtarāṣṭra*
+person|human|Sulocana|Sulocana!, Dhārtarāṣṭra*
+person|human|Durmada|Durmada!, Dhārtarāṣṭra*
+person|human|Durvimocana|Durvimocana!, Dhārtarāṣṭra*
+person|human|Niṣaṅgin|Niṣaṅgin!, Dhārtarāṣṭra*
+person|human|Pāśin|Pāśin!, Dhārtarāṣṭra*
+person|human|Dṛḍhahasta|Dṛḍhahasta!, Dhārtarāṣṭra*
+person|human|Bahvāśin|Bahvāśin!, Dhārtarāṣṭra*
+person|human|Vīrabāhu|Vīrabāhu!, Dhārtarāṣṭra*
+person|human|Raudrakarman|Raudrakarman!, Dhārtarāṣṭra*
+person|human|Dṛḍharatha|Dṛḍharatha!, Dhārtarāṣṭra*
+person|human|Dīrghalocana|Dīrghalocana!, Dhārtarāṣṭra*
+person|human|Kanakadhvaja|Kanakadhvaja!, Dhārtarāṣṭra*
+person|human|Bhīmavega|Bhīmavega!, Dhārtarāṣṭra*
+person|human|Bhīmabala|Bhīmabala!, Dhārtarāṣṭra*
+person|human|Viśālākṣa|Viśālākṣa!, Dhārtarāṣṭra*
+person|human|Alolupa|Alolupa!, Dhārtarāṣṭra*
 person|human|Śakuni|Saubala, Gāndhārarāja, Saubaleya
 person|human|Droṇa|Droṇācārya, Bhāradvāja*, Kumbhayoni, Kalaśaja, Ācārya*
 person|human|Kṛpa|Śāradvata, Gautama*, Kṛpācārya
