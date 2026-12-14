@@ -1,0 +1,54 @@
+{
+  "count": 8,
+  "items": [
+    {
+      "locus": "hv:1.1.34",
+      "node": "hari:concept/kalpa",
+      "run": "hv-01-001",
+      "why": "The nominal form kalpaḥ is predicated of the speaker corresponding to the qualified listener, without identifying an eon."
+    },
+    {
+      "locus": "hv:2.7.14",
+      "node": "hari:concept/karman",
+      "run": "hv-02-007",
+      "why": "Here karma means the task Yaśodā resumes after binding the boy."
+    },
+    {
+      "locus": "hv:1.1.52",
+      "node": "hari:concept/purusha",
+      "run": "hv-01-001",
+      "why": "The verse explicitly identifies this created puruṣa as Manu."
+    },
+    {
+      "locus": "hv:1.1.53",
+      "node": "hari:concept/purusha",
+      "run": "hv-01-001",
+      "why": "Puruṣaḥ refers to the Manu called Vairāja in this same passage."
+    },
+    {
+      "locus": "hv:3.120.5",
+      "node": "hari:concept/purushottama",
+      "run": "hv-03-120",
+      "why": "The plural means foremost men in the army."
+    },
+    {
+      "locus": "hv:3.120.17",
+      "node": "hari:concept/sukha",
+      "run": "hv-03-120",
+      "why": "The adverb means the warriors went comfortably to their shelters."
+    },
+    {
+      "locus": "hv:1.1.33",
+      "node": "hari:person/shatrughna",
+      "run": "hv-01-001",
+      "why": "Śatrughnam means enemy-destroying here and describes the recitation."
+    },
+    {
+      "locus": "hv:1.1.2",
+      "node": "hari:person/shiva",
+      "run": "hv-01-001",
+      "why": "Śivam is an adjective meaning auspicious in the description of the Bhārata."
+    }
+  ],
+  "note": "hub tags rejected by an extraction agent (explicit choice in a batch); new-text --refresh and promote honour this list"
+}

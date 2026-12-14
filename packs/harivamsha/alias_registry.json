@@ -1,0 +1,612 @@
+{
+  "contract": "visvarupa.aliases/1",
+  "entities": [
+    {
+      "aliases": [
+        {
+          "a": "ahaṃkāraḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "ahaṃkārāt",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "hari:concept/ahamkara",
+      "kind": "concept",
+      "label": "Ahaṃkāra"
+    },
+    {
+      "aliases": [
+        {
+          "a": "bhūtasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "bhūtau",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "bhūtaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "bhūtaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "bhūte",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "bhūtebhya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "bhūtebhyo",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "bhūtena",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "bhūteṣu",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "bhūto",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "bhūtā",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "bhūtānāṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "bhūtāḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "hari:concept/bhuta",
+      "kind": "concept",
+      "label": "Bhūta"
+    },
+    {
+      "aliases": [
+        {
+          "a": "pramāṇam",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "pramāṇaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "pramāṇād",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "hari:concept/pramana",
+      "kind": "concept",
+      "label": "Pramāṇa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "sṛṣṭau",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "sṛṣṭiḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "sṛṣṭiṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "hari:concept/srishti",
+      "kind": "concept",
+      "label": "Sṛṣṭi"
+    },
+    {
+      "aliases": [
+        {
+          "a": "kṛṣṇaiḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kṛṣṇasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kṛṣṇau",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kṛṣṇaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kṛṣṇaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kṛṣṇe",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kṛṣṇena",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kṛṣṇo",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kṛṣṇā",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kṛṣṇād",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kṛṣṇān",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kṛṣṇānāṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kṛṣṇāt",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "kṛṣṇāya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "vāsudeva",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "vāsudevasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "vāsudevaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "vāsudevaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "vāsudeve",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "vāsudevena",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "vāsudevo",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "vāsudevāya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śrīkṛṣṇa",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "hari:person/krishna",
+      "kind": "person",
+      "label": "Kṛṣṇa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "parāśarasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "parāśaraḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "hari:person/parashara",
+      "kind": "person",
+      "label": "Parāśara"
+    },
+    {
+      "aliases": [
+        {
+          "a": "sanatkumārasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "sanatkumāraṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "sanatkumāro",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "hari:person/sanatkumara",
+      "kind": "person",
+      "label": "Sanatkumāra"
+    },
+    {
+      "aliases": [
+        {
+          "a": "maheśvara",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "maheśvaram",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "maheśvarau",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "maheśvaraḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "maheśvaraṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "maheśvareṇa",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "maheśvaro",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "mahādeva",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "mahādevasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "mahādevau",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "mahādevaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "mahādevaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "mahādeve",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "mahādevena",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "mahādevo",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "mahādevāya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "rudra",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "rudram",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "rudrasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "rudrau",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "rudraḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "rudraṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "rudreṇa",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "rudro",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "rudrā",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "rudrān",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "rudrāt",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "rudrāya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "rudrāṇāṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śivaiḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śivam",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śivasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śivaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śivaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śive",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śivena",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śivā",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śivāya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "śivāḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "hari:person/shiva",
+      "kind": "person",
+      "label": "Śiva"
+    },
+    {
+      "aliases": [
+        {
+          "a": "vasiṣṭhasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "vasiṣṭhaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "vasiṣṭhaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "vasiṣṭhe",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "vasiṣṭho",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "hari:person/vasishtha",
+      "kind": "person",
+      "label": "Vasiṣṭha"
+    },
+    {
+      "aliases": [
+        {
+          "a": "viṣṇau",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "viṣṇave",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "viṣṇo",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "viṣṇoḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "viṣṇum",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "viṣṇunā",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "viṣṇuḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "viṣṇuṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "hari:person/vishnu",
+      "kind": "person",
+      "label": "Viṣṇu"
+    },
+    {
+      "aliases": [
+        {
+          "a": "vyāsasya",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "vyāsaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "vyāsaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "vyāse",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "vyāsena",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "hari:person/vyasa",
+      "kind": "person",
+      "label": "Vyāsa"
+    }
+  ]
+}

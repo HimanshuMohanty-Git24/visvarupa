@@ -1,0 +1,78 @@
+{
+  "contract": "visvarupa.pack/1",
+  "corpora": [
+    {
+      "edition": "Harivaṃśapurāṇam (Sanskrit Wikisource three-parvan recension)",
+      "id": "hv",
+      "levels": [
+        "parvan",
+        "adhyaya",
+        "passage"
+      ],
+      "passages": "corpus/hv",
+      "sources": [
+        "src:harivamsha-text"
+      ],
+      "structure": "corpus/hv.structure.json",
+      "title": "Harivaṃśa"
+    }
+  ],
+  "coverage": {
+    "layers": [
+      "L1 numbered Sanskrit readings across 318 chapters",
+      "L2 contextual extraction in 1.1, 2.7, and 3.120"
+    ],
+    "pending": "Unnumbered, duplicated and anomalously numbered source material, and graph extraction in the remaining chapters."
+  },
+  "id": "hari",
+  "licence": {
+    "graph": "CC-BY-4.0",
+    "text": "CC-BY-SA-4.0"
+  },
+  "maintainers": [],
+  "ontology": "ontology.json",
+  "slug": "harivamsha",
+  "sources": [
+    {
+      "author": "Traditionally attributed to Vyāsa; Sanskrit Wikisource contributors",
+      "id": "src:harivamsha-text",
+      "lang": "sa",
+      "licence": "Creative Commons Attribution-ShareAlike 4.0 International",
+      "notes": "Each chapter revision, source URL, SHA-256 and numbering exceptions are recorded in source-witnesses.json. The underlying print edition has not been established.",
+      "redistribute": true,
+      "retrieved": "2026-12-12",
+      "role": "primary-text",
+      "sha256": "7c63593c9ea3fdcb22ce2575c35b1bed9e6804467b14e49b36d7cc9324e418f8",
+      "title": "Harivaṃśapurāṇam (Sanskrit Wikisource three-parvan recension)",
+      "url": "https://sa.wikisource.org/wiki/हरिवंशपुराणम्?oldid=407060"
+    },
+    {
+      "author": "Traditionally attributed to Vyāsa; edited by P. L. Vaidya",
+      "id": "src:harivamsha-vaidya",
+      "lang": "sa",
+      "licence": "CC BY-NC-SA 4.0 (GRETIL electronic file)",
+      "notes": "Independent critical recension for bibliographic comparison. Its wording and numbering are not incorporated.",
+      "redistribute": false,
+      "role": "reference",
+      "sha256": "911c72d84b954b54b7a7687c5969ab85bd08361cebc16d3684beb7cb912f84e5",
+      "title": "Harivaṃśa, ed. P. L. Vaidya (BORI, 1969), GRETIL electronic edition",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_harivaMza.htm"
+    }
+  ],
+  "thesis": "Follow the epic’s narrators into the genealogy, Kṛṣṇa’s childhood in Vraja, and the Yādavas’ journey to Puṣkara.",
+  "title": {
+    "en": "Harivaṃśa",
+    "sa": "हरिवंशः"
+  },
+  "tradition": "itihasa",
+  "ui": {
+    "accent": "#b68954",
+    "featured": [
+      "hari:person/krishna",
+      "hari:person/vyasa"
+    ],
+    "order": 19,
+    "short": "Harivaṃśa"
+  },
+  "version": "0.1.0"
+}

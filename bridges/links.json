@@ -9198,6 +9198,96 @@
       "why": "Yudhiṣṭhira: identity verified across 2 Sacred Texts (the Gītā is spoken inside the Mahābhārata; BG 1 names the same warrior)"
     },
     {
+      "basis": "editorial",
+      "kind": "hub",
+      "method": "curated",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "hv:2.7.36"
+        }
+      ],
+      "s": "hari:person/krishna",
+      "status": "approved",
+      "t": "canon:person/krishna",
+      "why": "The account explains Kṛṣṇa’s Dāmodara epithet after the binding episode."
+    },
+    {
+      "basis": "editorial",
+      "kind": "hub",
+      "method": "curated",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "hv:1.1.43"
+        }
+      ],
+      "s": "hari:person/sanatkumara",
+      "status": "approved",
+      "t": "canon:person/sanatkumara",
+      "why": "The genealogy names Sanatkumāra."
+    },
+    {
+      "basis": "editorial",
+      "kind": "hub",
+      "method": "curated",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "hv:1.1.43"
+        }
+      ],
+      "s": "hari:person/shiva",
+      "status": "approved",
+      "t": "canon:person/shiva",
+      "why": "The genealogy names Rudra and Sanatkumāra."
+    },
+    {
+      "basis": "editorial",
+      "kind": "hub",
+      "method": "curated",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "hv:1.1.41"
+        }
+      ],
+      "s": "hari:person/vasishtha",
+      "status": "approved",
+      "t": "canon:person/vasishtha",
+      "why": "The account explicitly names Vasiṣṭha in the genealogy."
+    },
+    {
+      "basis": "editorial",
+      "kind": "hub",
+      "method": "curated",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "hv:1.1.11"
+        }
+      ],
+      "s": "hari:person/vishnu",
+      "status": "approved",
+      "t": "canon:person/vishnu",
+      "why": "The opening invocation praises Viṣṇu."
+    },
+    {
+      "basis": "editorial",
+      "kind": "hub",
+      "method": "curated",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "hv:1.1.20"
+        }
+      ],
+      "s": "hari:person/vyasa",
+      "status": "approved",
+      "t": "canon:person/vyasa",
+      "why": "Vaiśaṃpāyana is introduced as the disciple of Vyāsa."
+    },
+    {
       "basis": "derived",
       "kind": "hub",
       "method": "label-key",

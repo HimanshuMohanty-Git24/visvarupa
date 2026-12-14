@@ -1,0 +1,60 @@
+{
+  "books": [
+    {
+      "batches": 59,
+      "causal_batches": 0,
+      "causal_done": 0,
+      "causal_edges": 63,
+      "claimed": 0,
+      "done": 1,
+      "n": 1,
+      "name": "Harivaṃśaparvan",
+      "needs_fix": 0,
+      "pct": 1.7,
+      "review_edges": 0
+    },
+    {
+      "batches": 135,
+      "causal_batches": 0,
+      "causal_done": 0,
+      "causal_edges": 41,
+      "claimed": 0,
+      "done": 1,
+      "n": 2,
+      "name": "Viṣṇuparvan",
+      "needs_fix": 0,
+      "pct": 0.7,
+      "review_edges": 0
+    },
+    {
+      "batches": 137,
+      "causal_batches": 0,
+      "causal_done": 0,
+      "causal_edges": 26,
+      "claimed": 0,
+      "done": 1,
+      "n": 3,
+      "name": "Bhaviṣyaparvan",
+      "needs_fix": 0,
+      "pct": 0.7,
+      "review_edges": 0
+    }
+  ],
+  "epic": "harivamsha",
+  "prompt_version": "text-v1",
+  "totals": {
+    "batches": 331,
+    "causal_edges": 130,
+    "done": 3,
+    "mechanics": {
+      "boon": 0,
+      "conflict": 0,
+      "curse": 0,
+      "prophecy": 0,
+      "vow": 0
+    },
+    "pct": 0.91,
+    "review_edges": 0
+  },
+  "updated": "2026-12-12"
+}

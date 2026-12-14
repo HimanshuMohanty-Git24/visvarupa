@@ -1,0 +1,17 @@
+{
+  "count": 3,
+  "items": [
+    {
+      "reason": "Collate gaps and repeated numbers logged per chapter in source-witnesses.json.",
+      "scope": "Source numbering"
+    },
+    {
+      "reason": "Collate 554 in 1.46, 315 in 2.12, 198 in 2.121, and 97 in 3.5 before assigning those groups canonical addresses.",
+      "scope": "Anomalous markers"
+    },
+    {
+      "reason": "Contextual extraction currently covers 1.1, 2.7, and 3.120.",
+      "scope": "Graph coverage"
+    }
+  ]
+}
