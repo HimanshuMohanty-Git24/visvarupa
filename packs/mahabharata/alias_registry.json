@@ -574,14 +574,6 @@
       "sa": "लकुच"
     },
     {
-      "aliases": [],
-      "id": "mbh:group/lokapalas",
-      "kind": "group",
-      "label": "Lokapālas",
-      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
-      "sa": "लोकपाल"
-    },
-    {
       "aliases": [
         {
           "a": "Madraka",
@@ -930,20 +922,6 @@
       "label": "Vedāṃtas",
       "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
       "sa": "वेदांत"
-    },
-    {
-      "aliases": [
-        {
-          "a": "Vidarbha",
-          "lang": "en",
-          "t": "gloss-name"
-        }
-      ],
-      "id": "mbh:group/vidarbhas",
-      "kind": "group",
-      "label": "Vidarbhas",
-      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
-      "sa": "विदर्भ"
     },
     {
       "aliases": [],
@@ -2539,21 +2517,6 @@
     {
       "aliases": [
         {
-          "a": "Vrihadaswa",
-          "lang": "en",
-          "t": "gloss-name"
-        }
-      ],
-      "class": "rishi",
-      "id": "mbh:person/brihadashva",
-      "kind": "person",
-      "label": "Bṛhadaśva",
-      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
-      "sa": "बृहदश्व"
-    },
-    {
-      "aliases": [
-        {
           "a": "Vrihadyumna",
           "lang": "en",
           "t": "gloss-name"
@@ -2732,15 +2695,6 @@
       "label": "Dālbhya",
       "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
       "sa": "दाल्भ्य"
-    },
-    {
-      "aliases": [],
-      "class": "human",
-      "id": "mbh:person/damana",
-      "kind": "person",
-      "label": "Damana",
-      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
-      "sa": "दमन"
     },
     {
       "aliases": [
@@ -3838,7 +3792,7 @@
         }
       ],
       "class": "human",
-      "id": "mbh:person/imdrasena",
+      "id": "mbh:person/imdrasena-indrasena",
       "kind": "person",
       "label": "Iṃdrasena",
       "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
@@ -4326,15 +4280,6 @@
       "sa": "कर्दम"
     },
     {
-      "aliases": [],
-      "class": "naga",
-      "id": "mbh:person/karkotaka",
-      "kind": "person",
-      "label": "Karkoṭaka",
-      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
-      "sa": "कर्कोटक"
-    },
-    {
       "aliases": [
         {
           "a": "Rādheya",
@@ -4459,15 +4404,6 @@
       "label": "Keśī",
       "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
       "sa": "केशी"
-    },
-    {
-      "aliases": [],
-      "class": "human",
-      "id": "mbh:person/keshini",
-      "kind": "person",
-      "label": "Keśinī",
-      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
-      "sa": "केशिनी"
     },
     {
       "aliases": [],
@@ -5632,15 +5568,6 @@
     {
       "aliases": [],
       "class": "human",
-      "id": "mbh:person/parnada",
-      "kind": "person",
-      "label": "Parṇāda",
-      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
-      "sa": "पर्णाद"
-    },
-    {
-      "aliases": [],
-      "class": "human",
       "id": "mbh:person/parshni",
       "kind": "person",
       "label": "Pārṣṇi",
@@ -6145,15 +6072,6 @@
       "label": "Ṛśyaśṛṃga",
       "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
       "sa": "ऋश्यशृंग"
-    },
-    {
-      "aliases": [],
-      "class": "human",
-      "id": "mbh:person/rituparna",
-      "kind": "person",
-      "label": "Ṛtuparṇa",
-      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
-      "sa": "ऋतुपर्ण"
     },
     {
       "aliases": [
@@ -7298,21 +7216,6 @@
     {
       "aliases": [
         {
-          "a": "Suvahu",
-          "lang": "en",
-          "t": "gloss-name"
-        }
-      ],
-      "class": "human",
-      "id": "mbh:person/subahu",
-      "kind": "person",
-      "label": "Subāhu",
-      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
-      "sa": "सुबाहु"
-    },
-    {
-      "aliases": [
-        {
           "a": "Bhadrā",
           "ambiguous": true,
           "t": "epithet"
@@ -7348,15 +7251,6 @@
       "id": "mbh:person/sudeshna",
       "kind": "person",
       "label": "Sudeṣṇā"
-    },
-    {
-      "aliases": [],
-      "class": "human",
-      "id": "mbh:person/sudeva",
-      "kind": "person",
-      "label": "Sudeva",
-      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
-      "sa": "सुदेव"
     },
     {
       "aliases": [
@@ -7491,7 +7385,7 @@
         }
       ],
       "class": "human",
-      "id": "mbh:person/sunamda",
+      "id": "mbh:person/sunamda-sunanda",
       "kind": "person",
       "label": "Sunaṃdā",
       "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
@@ -8473,15 +8367,6 @@
       "label": "Vīraketu",
       "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
       "sa": "वीरकेतु"
-    },
-    {
-      "aliases": [],
-      "class": "human",
-      "id": "mbh:person/virasena",
-      "kind": "person",
-      "label": "Vīrasena",
-      "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
-      "sa": "वीरसेन"
     },
     {
       "aliases": [
@@ -9706,7 +9591,7 @@
         }
       ],
       "class": "city",
-      "id": "mbh:place/kumdina",
+      "id": "mbh:place/kumdina-kundina",
       "kind": "place",
       "label": "Kuṃḍina",
       "note": "discovered by expand-itihasa (name attested in Sanskrit and in the aligned public-domain English)",
