@@ -1,0 +1,20 @@
+{
+  "source": "data/raw/guru-charitra/kamat_cc0_djvu.txt",
+  "lines": 33786,
+  "counts": {
+    "blank": 14912,
+    "keep": 11590,
+    "no-devanagari": 3902,
+    "latin-noise": 1742,
+    "furniture": 844,
+    "running-head": 327,
+    "decorative-band": 308,
+    "page-number": 146,
+    "footnote": 15
+  },
+  "dev_chars_kept": 724256,
+  "dev_chars_total": 793691,
+  "dev_share_kept": 0.9125,
+  "kept": "data/raw/guru-charitra/kamat_cc0.clean.txt",
+  "dropped": "data/raw/guru-charitra/kamat_cc0.dropped.txt"
+}

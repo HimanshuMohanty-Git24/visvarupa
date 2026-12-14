@@ -1,0 +1,109 @@
+{
+  "contract": "visvarupa.pack/1",
+  "corpora": [
+    {
+      "edition": "Marathi Wikibooks transcription of the 52-adhyāya Guru Charitra (work: Sarasvatī Gaṅgādhar, pre-1700)",
+      "id": "gc",
+      "levels": ["adhyaya", "ovi"],
+      "passages": "corpus/gc",
+      "sources": ["src:mr-wikibooks-gc"],
+      "structure": "corpus/gc.structure.json",
+      "title": "Śrī Gurucaritra"
+    }
+  ],
+  "coverage": {
+    "layers": [
+      "L1 spine complete: 52 adhyāyas, 7,174 ovis, every chapter checked at 8-gram coverage ≥ 0.93 against an independent transcription (mean 0.962)",
+      "L2 seed: 6 curated figures/place (Dattātreya, Śrīpāda Śrīvallabha, Nṛsiṃha Sarasvatī, Siddha Muni, Nāmadhāraka, Gaṇagāpura) with 346 MENTIONS edges, every quote a verbatim pada",
+      "English gloss (none: no Indian public-domain translation found, G10 — see NOTES-AUDIT.md)"
+    ],
+    "pending": "Lexical hub tagging and speaker turns (`new-text --refresh`), a curated Dattātreya bridge, and English. Verse-level collation against a printed edition is still advisable; the pack ships a labelled transcription, not an edition."
+  },
+  "id": "gurucar",
+  "licence": {
+    "graph": "CC-BY-4.0",
+    "text": "Work public domain (Sarasvatī Gaṅgādhar, pre-1700; PD-India). Transcription from Marathi Wikibooks, CC BY-SA 4.0."
+  },
+  "maintainers": [],
+  "ontology": "ontology.json",
+  "slug": "guru-charitra",
+  "sources": [
+    {
+      "id": "src:mr-wikibooks-gc",
+      "lang": "mr",
+      "licence": "Work public domain (pre-1700), marked प्रताधिकार मुक्त साहित्य / PD-India on the index page; wiki text CC BY-SA 4.0",
+      "notes": "52 chapters, 7,174 ovis. Revisions 2026-08-20 … 2026-09-06; pageids, revids and per-chapter hashes in reports/wikibooks-import.json. Mean 8-gram coverage 0.962 against the SUVRATSUT transcription, lowest chapter 0.930; per-chapter ovi counts agree with the witness within -2/+4 (reports/wikibooks-verify.json). The wiki's own ओवीसंख्या footers are recorded but not trusted: 49 chapters print one, 29 agree with the parsed count, 17 are off by 1–2, one by 23, and chapter 25 prints 180 against 79 numbered ovis. sha256 is computed over the 52 imported chapter files joined with newlines.",
+      "redistribute": true,
+      "retrieved": "2026-12-04",
+      "role": "primary-text",
+      "sha256": "9c4ab9bff11b22014e526250c14ec3f9391434424e72cf1e96f470d656643602",
+      "title": "गुरूचरित्र — 52 अध्याय (Marathi Wikibooks)",
+      "url": "https://mr.wikibooks.org/wiki/गुरूचरित्र"
+    },
+    {
+      "id": "src:suvratsut-2017",
+      "lang": "mr",
+      "licence": "CC BY-ND 3.0",
+      "notes": "Clean complete transcription with 53 chapter units; used as the independent witness for chapter order and coverage only. No text is copied from it.",
+      "redistribute": false,
+      "retrieved": "2026-12-04",
+      "role": "reference",
+      "sha256": "57201bb020edcb2587b546899275ff73b6fbecf33774047178328b9ea323cc0f",
+      "title": "Guru Charitra Marathi (SUVRATSUT)",
+      "url": "https://archive.org/details/144.gurucharitramarathi"
+    },
+    {
+      "id": "src:ramchandra-2019",
+      "lang": "mr",
+      "licence": "none stated by uploader; work itself public domain",
+      "notes": "Clean but incomplete scan (adhyāyas 12, 29 and 48 damaged). Used during the audit to establish chapter order; not redistributed and not a source of the committed text.",
+      "redistribute": false,
+      "retrieved": "2026-12-04",
+      "role": "reference",
+      "sha256": "b56a3a061045affd2429673327f2ed8be6a2c4cd26f68111ba903b0bb0789b8c",
+      "title": "गुरुचरित्र संपूर्ण (archive.org ramchandra_20190516)",
+      "url": "https://archive.org/details/ramchandra_20190516"
+    },
+    {
+      "id": "src:kamat-cc0",
+      "lang": "mr",
+      "licence": "CC0 1.0",
+      "notes": "Complete but OCR-damaged (mean 8-gram coverage 0.470) with running heads, decorative bands and footnotes on every page. Kept as a CC0 fallback and as a witness for individual verses.",
+      "redistribute": true,
+      "retrieved": "2026-12-04",
+      "role": "reference",
+      "sha256": "4042fe658ec1eb9a87aec3d6ff559b1001a54741839ab686d944e233ed67692c",
+      "title": "Shri Guru Charitra, compiled by Ram Chandra Kamat (eGangotri/Sarayu Trust)",
+      "url": "https://archive.org/details/ncgl_shri-guru-charitra-compiled-by-ram-chandra-kamat-mumbai-jyothi-dhananjay-dabade"
+    },
+    {
+      "id": "src:chitrashala-cc0",
+      "lang": "mr",
+      "licence": "CC0 1.0",
+      "notes": "Chitrashala Press edition with the ṭīkā of Prahlad Appaji Rishi Shastri; CC0 but the commentary is interleaved with the verse and mean 8-gram coverage is 0.372. Kept as a CC0 witness.",
+      "redistribute": true,
+      "retrieved": "2026-12-04",
+      "role": "reference",
+      "sha256": "b987f0e9ef84ec3cb14adc2af14428e3a20774f9dbf4eb8db150c2b3b1840b5f",
+      "title": "Guru Charitra with the ṭīkā of Prahlad Appaji Rishi Shastri (Chitrashala Press)",
+      "url": "https://archive.org/details/GWvA_guru-charitra-with-tika-of-prahalad-appaji-rishi-shastri-by-shankar-narahar-joshi-chitrashala-p"
+    }
+  ],
+  "thesis": "The Guru Charitra tells the two Dattātreya incarnations — Śrīpāda Śrīvallabha and Nṛsiṃha Sarasvatī — as the dialogue of Siddha Muni and Nāmadhāraka, and teaches that the guru's grace is the means to every human end.",
+  "title": {
+    "en": "Śrī Gurucaritra",
+    "iast": "gurucaritra",
+    "sa": "श्रीगुरुचरित्र"
+  },
+  "tradition": "dattatreya-bhakti",
+  "ui": {
+    "accent": "#8A5A2B",
+    "accent_light": "#6B421C",
+    "default_view": "focus",
+    "featured": [],
+    "order": 10,
+    "plate": "plate-guru-charitra",
+    "short": "Guru Caritra"
+  },
+  "version": "0.3.0"
+}

@@ -1,0 +1,554 @@
+{
+  "witness": "data/raw/guru-charitra/144_suvratsut_ccbynd_djvu.txt",
+  "texts": "data/raw/guru-charitra/wikibooks",
+  "mean_self": 0.9622,
+  "flagged": [],
+  "worst_count_deltas": [
+    [
+      36,
+      4
+    ],
+    [
+      6,
+      3
+    ],
+    [
+      20,
+      3
+    ],
+    [
+      22,
+      3
+    ],
+    [
+      30,
+      3
+    ],
+    [
+      1,
+      2
+    ]
+  ],
+  "rows": [
+    {
+      "chapter": 1,
+      "ovis": 149,
+      "witness_markers": 147,
+      "delta_vs_witness": 2,
+      "self": 0.9591,
+      "prev": null,
+      "next": 0.045,
+      "verdict": "ok"
+    },
+    {
+      "chapter": 2,
+      "ovis": 275,
+      "witness_markers": 274,
+      "delta_vs_witness": 1,
+      "self": 0.961,
+      "prev": 0.0218,
+      "next": 0.0216,
+      "verdict": "ok"
+    },
+    {
+      "chapter": 3,
+      "ovis": 84,
+      "witness_markers": 85,
+      "delta_vs_witness": -1,
+      "self": 0.9539,
+      "prev": 0.0671,
+      "next": 0.0348,
+      "verdict": "ok"
+    },
+    {
+      "chapter": 4,
+      "ovis": 77,
+      "witness_markers": 77,
+      "delta_vs_witness": 0,
+      "self": 0.9553,
+      "prev": 0.0355,
+      "next": 0.0263,
+      "verdict": "ok"
+    },
+    {
+      "chapter": 5,
+      "ovis": 78,
+      "witness_markers": 78,
+      "delta_vs_witness": 0,
+      "self": 0.9676,
+      "prev": 0.0264,
+      "next": 0.0404,
+      "verdict": "ok"
+    },
+    {
+      "chapter": 6,
+      "ovis": 192,
+      "witness_markers": 189,
+      "delta_vs_witness": 3,
+      "self": 0.9615,
+      "prev": 0.0181,
+      "next": 0.0345,
+      "verdict": "ok"
+    },
+    {
+      "chapter": 7,
+      "ovis": 209,
+      "witness_markers": 209,
+      "delta_vs_witness": 0,
+      "self": 0.9674,
+      "prev": 0.0289,
+      "next": 0.0247,
+      "verdict": "ok"
+    },
+    {
+      "chapter": 8,
+      "ovis": 115,
+      "witness_markers": 113,
+      "delta_vs_witness": 2,
+      "self": 0.9682,
+      "prev": 0.0437,
+      "next": 0.0269,
+      "verdict": "ok"
+    },
+    {
+      "chapter": 9,
+      "ovis": 53,
+      "witness_markers": 54,
+      "delta_vs_witness": -1,
+      "self": 0.9702,
+      "prev": 0.0668,
+      "next": 0.053,
+      "verdict": "ok"
+    },
+    {
+      "chapter": 10,
+      "ovis": 43,
+      "witness_markers": 43,
+      "delta_vs_witness": 0,
+      "self": 0.9747,
+      "prev": 0.0586,
+      "next": 0.0371,
+      "verdict": "ok"
+    },
+    {
+      "chapter": 11,
+      "ovis": 107,
+      "witness_markers": 106,
+      "delta_vs_witness": 1,
+      "self": 0.965,
+      "prev": 0.0124,
+      "next": 0.0565,
+      "verdict": "ok"
+    },
+    {
+      "chapter": 12,
+      "ovis": 130,
+      "witness_markers": 130,
+      "delta_vs_witness": 0,
+      "self": 0.9667,
+      "prev": 0.0501,
+      "next": 0.0625,
+      "verdict": "ok"
+    },
+    {
+      "chapter": 13,
+      "ovis": 168,
+      "witness_markers": 168,
+      "delta_vs_witness": 0,
+      "self": 0.9565,
+      "prev": 0.049,
+      "next": 0.0369,
+      "verdict": "ok"
+    },
+    {
+      "chapter": 14,
+      "ovis": 49,
+      "witness_markers": 50,
+      "delta_vs_witness": -1,
+      "self": 0.9625,
+      "prev": 0.1257,
+      "next": 0.0527,
+      "verdict": "ok"
+    },
+    {
+      "chapter": 15,
+      "ovis": 102,
+      "witness_markers": 103,
+      "delta_vs_witness": -1,
+      "self": 0.953,
+      "prev": 0.0263,
+      "next": 0.0446,
+      "verdict": "ok"
+    },
+    {
+      "chapter": 16,
+      "ovis": 167,
+      "witness_markers": 165,
+      "delta_vs_witness": 2,
+      "self": 0.9775,
+      "prev": 0.0281,
+      "next": 0.0374,
+      "verdict": "ok"
+    },
+    {
+      "chapter": 17,
+      "ovis": 61,
+      "witness_markers": 60,
+      "delta_vs_witness": 1,
+      "self": 0.9752,
+      "prev": 0.0968,
+      "next": 0.0405,
+      "verdict": "ok"
+    },
+    {
+      "chapter": 18,
+      "ovis": 72,
+      "witness_markers": 73,
+      "delta_vs_witness": -1,
+      "self": 0.9597,
+      "prev": 0.0344,
+      "next": 0.059,
+      "verdict": "ok"
+    },
+    {
+      "chapter": 19,
+      "ovis": 98,
+      "witness_markers": 99,
+      "delta_vs_witness": -1,
+      "self": 0.944,
+      "prev": 0.0435,
+      "next": 0.0552,
+      "verdict": "ok"
+    },
+    {
+      "chapter": 20,
+      "ovis": 119,
+      "witness_markers": 116,
+      "delta_vs_witness": 3,
+      "self": 0.9576,
+      "prev": 0.0475,
+      "next": 0.033,
+      "verdict": "ok"
+    },
+    {
+      "chapter": 21,
+      "ovis": 89,
+      "witness_markers": 90,
+      "delta_vs_witness": -1,
+      "self": 0.9676,
+      "prev": 0.0477,
+      "next": 0.0329,
+      "verdict": "ok"
+    },
+    {
+      "chapter": 22,
+      "ovis": 64,
+      "witness_markers": 61,
+      "delta_vs_witness": 3,
+      "self": 0.9564,
+      "prev": 0.0462,
+      "next": 0.0666,
+      "verdict": "ok"
+    },
+    {
+      "chapter": 23,
+      "ovis": 57,
+      "witness_markers": 59,
+      "delta_vs_witness": -2,
+      "self": 0.976,
+      "prev": 0.0731,
+      "next": 0.0721,
+      "verdict": "ok"
+    },
+    {
+      "chapter": 24,
+      "ovis": 52,
+      "witness_markers": 50,
+      "delta_vs_witness": 2,
+      "self": 0.9779,
+      "prev": 0.0816,
+      "next": 0.0695,
+      "verdict": "ok"
+    },
+    {
+      "chapter": 25,
+      "ovis": 80,
+      "witness_markers": 82,
+      "delta_vs_witness": -2,
+      "self": 0.9716,
+      "prev": 0.0453,
+      "next": 0.0516,
+      "verdict": "ok"
+    },
+    {
+      "chapter": 26,
+      "ovis": 242,
+      "witness_markers": 240,
+      "delta_vs_witness": 2,
+      "self": 0.962,
+      "prev": 0.0183,
+      "next": 0.0164,
+      "verdict": "ok"
+    },
+    {
+      "chapter": 27,
+      "ovis": 56,
+      "witness_markers": 57,
+      "delta_vs_witness": -1,
+      "self": 0.9682,
+      "prev": 0.0636,
+      "next": 0.0771,
+      "verdict": "ok"
+    },
+    {
+      "chapter": 28,
+      "ovis": 194,
+      "witness_markers": 192,
+      "delta_vs_witness": 2,
+      "self": 0.9654,
+      "prev": 0.0219,
+      "next": 0.0348,
+      "verdict": "ok"
+    },
+    {
+      "chapter": 29,
+      "ovis": 261,
+      "witness_markers": 261,
+      "delta_vs_witness": 0,
+      "self": 0.963,
+      "prev": 0.025,
+      "next": 0.0253,
+      "verdict": "ok"
+    },
+    {
+      "chapter": 30,
+      "ovis": 154,
+      "witness_markers": 151,
+      "delta_vs_witness": 3,
+      "self": 0.9726,
+      "prev": 0.043,
+      "next": 0.0168,
+      "verdict": "ok"
+    },
+    {
+      "chapter": 31,
+      "ovis": 133,
+      "witness_markers": 133,
+      "delta_vs_witness": 0,
+      "self": 0.9461,
+      "prev": 0.0194,
+      "next": 0.0388,
+      "verdict": "ok"
+    },
+    {
+      "chapter": 32,
+      "ovis": 192,
+      "witness_markers": 191,
+      "delta_vs_witness": 1,
+      "self": 0.9598,
+      "prev": 0.0291,
+      "next": 0.0297,
+      "verdict": "ok"
+    },
+    {
+      "chapter": 33,
+      "ovis": 128,
+      "witness_markers": 128,
+      "delta_vs_witness": 0,
+      "self": 0.9621,
+      "prev": 0.0454,
+      "next": 0.0439,
+      "verdict": "ok"
+    },
+    {
+      "chapter": 34,
+      "ovis": 120,
+      "witness_markers": 120,
+      "delta_vs_witness": 0,
+      "self": 0.9631,
+      "prev": 0.0459,
+      "next": 0.0543,
+      "verdict": "ok"
+    },
+    {
+      "chapter": 35,
+      "ovis": 339,
+      "witness_markers": 340,
+      "delta_vs_witness": -1,
+      "self": 0.9756,
+      "prev": 0.0191,
+      "next": 0.031,
+      "verdict": "ok"
+    },
+    {
+      "chapter": 36,
+      "ovis": 560,
+      "witness_markers": 556,
+      "delta_vs_witness": 4,
+      "self": 0.9296,
+      "prev": 0.0207,
+      "next": 0.0387,
+      "verdict": "ok"
+    },
+    {
+      "chapter": 37,
+      "ovis": 271,
+      "witness_markers": 271,
+      "delta_vs_witness": 0,
+      "self": 0.9558,
+      "prev": 0.0722,
+      "next": 0.0145,
+      "verdict": "ok"
+    },
+    {
+      "chapter": 38,
+      "ovis": 90,
+      "witness_markers": 91,
+      "delta_vs_witness": -1,
+      "self": 0.9745,
+      "prev": 0.0399,
+      "next": 0.0592,
+      "verdict": "ok"
+    },
+    {
+      "chapter": 39,
+      "ovis": 168,
+      "witness_markers": 168,
+      "delta_vs_witness": 0,
+      "self": 0.9442,
+      "prev": 0.0337,
+      "next": 0.0337,
+      "verdict": "ok"
+    },
+    {
+      "chapter": 40,
+      "ovis": 143,
+      "witness_markers": 143,
+      "delta_vs_witness": 0,
+      "self": 0.969,
+      "prev": 0.0412,
+      "next": 0.0562,
+      "verdict": "ok"
+    },
+    {
+      "chapter": 41,
+      "ovis": 268,
+      "witness_markers": 270,
+      "delta_vs_witness": -2,
+      "self": 0.9546,
+      "prev": 0.0327,
+      "next": 0.0878,
+      "verdict": "ok"
+    },
+    {
+      "chapter": 42,
+      "ovis": 210,
+      "witness_markers": 211,
+      "delta_vs_witness": -1,
+      "self": 0.9405,
+      "prev": 0.1074,
+      "next": 0.0206,
+      "verdict": "ok"
+    },
+    {
+      "chapter": 43,
+      "ovis": 108,
+      "witness_markers": 109,
+      "delta_vs_witness": -1,
+      "self": 0.9627,
+      "prev": 0.0343,
+      "next": 0.0352,
+      "verdict": "ok"
+    },
+    {
+      "chapter": 44,
+      "ovis": 122,
+      "witness_markers": 122,
+      "delta_vs_witness": 0,
+      "self": 0.9663,
+      "prev": 0.0316,
+      "next": 0.0296,
+      "verdict": "ok"
+    },
+    {
+      "chapter": 45,
+      "ovis": 42,
+      "witness_markers": 42,
+      "delta_vs_witness": 0,
+      "self": 0.9647,
+      "prev": 0.0828,
+      "next": 0.0589,
+      "verdict": "ok"
+    },
+    {
+      "chapter": 46,
+      "ovis": 47,
+      "witness_markers": 47,
+      "delta_vs_witness": 0,
+      "self": 0.9696,
+      "prev": 0.0541,
+      "next": 0.0591,
+      "verdict": "ok"
+    },
+    {
+      "chapter": 47,
+      "ovis": 63,
+      "witness_markers": 62,
+      "delta_vs_witness": 1,
+      "self": 0.9566,
+      "prev": 0.0413,
+      "next": 0.4716,
+      "verdict": "ok"
+    },
+    {
+      "chapter": 48,
+      "ovis": 65,
+      "witness_markers": 66,
+      "delta_vs_witness": -1,
+      "self": 0.9614,
+      "prev": 0.4807,
+      "next": 0.0579,
+      "verdict": "ok"
+    },
+    {
+      "chapter": 49,
+      "ovis": 105,
+      "witness_markers": 106,
+      "delta_vs_witness": -1,
+      "self": 0.9529,
+      "prev": 0.0349,
+      "next": 0.0662,
+      "verdict": "ok"
+    },
+    {
+      "chapter": 50,
+      "ovis": 267,
+      "witness_markers": 266,
+      "delta_vs_witness": 1,
+      "self": 0.965,
+      "prev": 0.027,
+      "next": 0.0217,
+      "verdict": "ok"
+    },
+    {
+      "chapter": 51,
+      "ovis": 75,
+      "witness_markers": 77,
+      "delta_vs_witness": -2,
+      "self": 0.9528,
+      "prev": 0.0743,
+      "next": 0.0605,
+      "verdict": "ok"
+    },
+    {
+      "chapter": 52,
+      "ovis": 61,
+      "witness_markers": 62,
+      "delta_vs_witness": -1,
+      "self": 0.9712,
+      "prev": 0.0625,
+      "next": null,
+      "verdict": "ok"
+    }
+  ]
+}

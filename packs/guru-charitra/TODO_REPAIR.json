@@ -1,0 +1,35 @@
+{
+  "count": 6,
+  "items": [
+    {
+      "id": "gurucar:english",
+      "kind": "gloss-gap",
+      "note": "No Indian public-domain English translation was found, so the pack ships no passage.en (G10). A Viśvarūpa study rendering is the documented fallback, labelled for what it is."
+    },
+    {
+      "id": "gurucar:lexical-hubs",
+      "kind": "pending-pass",
+      "note": "Only the curated figure layer is committed (6 nodes, 346 MENTIONS). The lexical hub tagging — guru, bhakti, avatara, moksha, yoga, shakti and the divine names — is produced by `uv run visvarupa new-text guru-charitra --refresh`, which needs indic-transliteration and could not run in an offline checkout."
+    },
+    {
+      "id": "gurucar:speakers",
+      "kind": "pending-pass",
+      "note": "The text is a dialogue (Siddha Muni ↔ Nāmadhāraka). Speaker turns, segments.jsonl and SPOKE edges come from the same new-text pass; only the two speakers exist as nodes so far, without per-verse speaker attribution."
+    },
+    {
+      "id": "gurucar:bridges",
+      "kind": "pending-pass",
+      "note": "No cross-pack bridge yet. Dattātreya has no canon hub — the only canon foothold is mbh:person/dattatreya with three Mahābhārata verses — so a bridge must be curated before build-bridges can join this pack to the canon."
+    },
+    {
+      "id": "gurucar:text-collation",
+      "kind": "scholarly",
+      "note": "The Wikibooks transcription is verified against a second transcription (0.962 mean 8-gram, counts within −2/+4) but is not a critical edition. A verse-level collation against a printed edition remains."
+    },
+    {
+      "id": "gurucar:text-notes",
+      "kind": "text-note",
+      "note": "Adhyāya 48's colophon repeats adhyāya 47's name (शूद्रवरप्रदानं) as printed; 49 chapters print an ओवीसंख्या footer, of which 29 match the parsed count, 17 differ by 1–2, one by 23 and chapter 25 prints 180 against 79. Loci are positional, so addresses are unaffected."
+    }
+  ]
+}

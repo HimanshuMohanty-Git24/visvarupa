@@ -1,0 +1,28 @@
+{
+  "from_text": [
+    "wikibooks:गुरूचरित्र"
+  ],
+  "levels": ["adhyaya", "ovi"],
+  "lexicon_hubs": [
+    "canon:concept/avatara",
+    "canon:concept/bhakti",
+    "canon:concept/guru",
+    "canon:concept/moksha",
+    "canon:concept/yoga",
+    "canon:concept/shakti",
+    "canon:person/krishna",
+    "canon:person/narada",
+    "canon:person/shiva",
+    "canon:person/vishnu"
+  ],
+  "licence": "Work public domain (Sarasvatī Gaṅgādhar, pre-1700; PD-India). Transcription: Marathi Wikibooks, CC BY-SA 4.0.",
+  "gloss": [],
+  "gloss_note": "No Indian public-domain English translation found; all located English versions are modern copyrighted editions (G10). See NOTES-AUDIT.md.",
+  "note": "52 adhyāyas, 7,174 ovis. Text imported from the 52 Wikibooks subpages; chapter order follows the मागील/पुढील links. Every chapter checked at 8-gram coverage ≥ 0.93 against an independent transcription (mean 0.962); ovi counts agree with it within -2/+4.",
+  "witness": "144_suvratsut_ccbynd_djvu.txt",
+  "reference_sources": [
+    "ramchandra_20190516",
+    "ncgl_shri-guru-charitra-compiled-by-ram-chandra-kamat-mumbai-jyothi-dhananjay-dabade",
+    "GWvA_guru-charitra-with-tika-of-prahalad-appaji-rishi-shastri-by-shankar-narahar-joshi-chitrashala-p"
+  ]
+}

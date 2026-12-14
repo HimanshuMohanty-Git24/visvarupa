@@ -1,0 +1,65 @@
+{
+  "lexicon": [
+    {
+      "id": "gurucar:person/nrisimha-sarasvati",
+      "label": "Nṛsiṃha Sarasvatī",
+      "patterns": [
+        "नृसिंह\\s*सरस्वती",
+        "नृसिंहसरस्वती"
+      ]
+    },
+    {
+      "id": "gurucar:person/sripada-srivallabha",
+      "label": "Śrīpāda Śrīvallabha",
+      "patterns": [
+        "श्रीपाद\\s*श्रीवल्लभ",
+        "श्रीपाद"
+      ]
+    },
+    {
+      "id": "gurucar:person/dattatreya",
+      "label": "Dattātreya",
+      "patterns": [
+        "दत्तात्रेय",
+        "दत्तात्रेया"
+      ]
+    },
+    {
+      "id": "gurucar:person/siddha-muni",
+      "label": "Siddha Muni",
+      "patterns": [
+        "सिद्ध\\s*मुनी",
+        "सिद्धमुनी",
+        "सिद्धमुनि"
+      ]
+    },
+    {
+      "id": "gurucar:person/namadharaka",
+      "label": "Nāmadhāraka",
+      "patterns": [
+        "नामधारक",
+        "नामकरणी"
+      ]
+    },
+    {
+      "id": "gurucar:place/ganagapura",
+      "label": "Gaṇagāpura",
+      "patterns": [
+        "गाणगापूर",
+        "गाणगापुर",
+        "गाणगाभुवन",
+        "गाणगापुरी"
+      ]
+    }
+  ],
+  "nodes": 6,
+  "edges": 346,
+  "mentions": {
+    "gurucar:person/namadharaka": 156,
+    "gurucar:person/sripada-srivallabha": 62,
+    "gurucar:place/ganagapura": 59,
+    "gurucar:person/nrisimha-sarasvati": 27,
+    "gurucar:person/siddha-muni": 26,
+    "gurucar:person/dattatreya": 16
+  }
+}

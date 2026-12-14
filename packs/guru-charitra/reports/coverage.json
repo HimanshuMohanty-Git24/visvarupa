@@ -1,0 +1,1298 @@
+{
+  "witness": "data/raw/guru-charitra/144_suvratsut_ccbynd_djvu.txt",
+  "n": 8,
+  "sources": {
+    "144_suvratsut_ccbynd_djvu.txt": {
+      "mean_coverage": 1.0,
+      "chapters": [
+        {
+          "chapter": 1,
+          "ordinal": "पहिला",
+          "markers": 147,
+          "coverage": 1.0
+        },
+        {
+          "chapter": 2,
+          "ordinal": "दुसरा",
+          "markers": 274,
+          "coverage": 1.0
+        },
+        {
+          "chapter": 3,
+          "ordinal": "तिसरा",
+          "markers": 85,
+          "coverage": 1.0
+        },
+        {
+          "chapter": 4,
+          "ordinal": "चौथा",
+          "markers": 77,
+          "coverage": 1.0
+        },
+        {
+          "chapter": 5,
+          "ordinal": "पाचवा",
+          "markers": 78,
+          "coverage": 1.0
+        },
+        {
+          "chapter": 6,
+          "ordinal": "सहावा",
+          "markers": 189,
+          "coverage": 1.0
+        },
+        {
+          "chapter": 7,
+          "ordinal": "सातवा",
+          "markers": 209,
+          "coverage": 1.0
+        },
+        {
+          "chapter": 8,
+          "ordinal": "आठवा",
+          "markers": 113,
+          "coverage": 1.0
+        },
+        {
+          "chapter": 9,
+          "ordinal": "नववा",
+          "markers": 54,
+          "coverage": 1.0
+        },
+        {
+          "chapter": 10,
+          "ordinal": "दहावा",
+          "markers": 43,
+          "coverage": 1.0
+        },
+        {
+          "chapter": 11,
+          "ordinal": "अकरावा",
+          "markers": 106,
+          "coverage": 1.0
+        },
+        {
+          "chapter": 12,
+          "ordinal": "बारावा",
+          "markers": 130,
+          "coverage": 1.0
+        },
+        {
+          "chapter": 13,
+          "ordinal": "तेरावा",
+          "markers": 168,
+          "coverage": 1.0
+        },
+        {
+          "chapter": 14,
+          "ordinal": "चौदावा",
+          "markers": 50,
+          "coverage": 1.0
+        },
+        {
+          "chapter": 15,
+          "ordinal": "पंधरावा",
+          "markers": 103,
+          "coverage": 1.0
+        },
+        {
+          "chapter": 16,
+          "ordinal": "सोळावा",
+          "markers": 165,
+          "coverage": 1.0
+        },
+        {
+          "chapter": 17,
+          "ordinal": "सतरावा",
+          "markers": 60,
+          "coverage": 1.0
+        },
+        {
+          "chapter": 18,
+          "ordinal": "अठरावा",
+          "markers": 73,
+          "coverage": 1.0
+        },
+        {
+          "chapter": 19,
+          "ordinal": "एकोणीसावा",
+          "markers": 99,
+          "coverage": 1.0
+        },
+        {
+          "chapter": 20,
+          "ordinal": "विसावा",
+          "markers": 116,
+          "coverage": 1.0
+        },
+        {
+          "chapter": 21,
+          "ordinal": "एकविसावा",
+          "markers": 90,
+          "coverage": 1.0
+        },
+        {
+          "chapter": 22,
+          "ordinal": "बाविसावा",
+          "markers": 61,
+          "coverage": 1.0
+        },
+        {
+          "chapter": 23,
+          "ordinal": "तेविसावा",
+          "markers": 59,
+          "coverage": 1.0
+        },
+        {
+          "chapter": 24,
+          "ordinal": "चोविसावा",
+          "markers": 50,
+          "coverage": 1.0
+        },
+        {
+          "chapter": 25,
+          "ordinal": "पंचविसावा",
+          "markers": 82,
+          "coverage": 1.0
+        },
+        {
+          "chapter": 26,
+          "ordinal": "सव्विसावा",
+          "markers": 240,
+          "coverage": 1.0
+        },
+        {
+          "chapter": 27,
+          "ordinal": "सत्ताविसावा",
+          "markers": 57,
+          "coverage": 1.0
+        },
+        {
+          "chapter": 28,
+          "ordinal": "अठ्ठाविसावा",
+          "markers": 192,
+          "coverage": 1.0
+        },
+        {
+          "chapter": 29,
+          "ordinal": "एकोणतिसावा",
+          "markers": 261,
+          "coverage": 1.0
+        },
+        {
+          "chapter": 30,
+          "ordinal": "तिसावा",
+          "markers": 151,
+          "coverage": 1.0
+        },
+        {
+          "chapter": 31,
+          "ordinal": "एकतिसावा",
+          "markers": 133,
+          "coverage": 1.0
+        },
+        {
+          "chapter": 32,
+          "ordinal": "बत्तिसावा",
+          "markers": 191,
+          "coverage": 1.0
+        },
+        {
+          "chapter": 33,
+          "ordinal": "तेहेतिसावा",
+          "markers": 128,
+          "coverage": 1.0
+        },
+        {
+          "chapter": 34,
+          "ordinal": "चौतिसावा",
+          "markers": 120,
+          "coverage": 1.0
+        },
+        {
+          "chapter": 35,
+          "ordinal": "पस्तीसावा",
+          "markers": 340,
+          "coverage": 1.0
+        },
+        {
+          "chapter": 36,
+          "ordinal": "छत्तिसावा",
+          "markers": 556,
+          "coverage": 1.0
+        },
+        {
+          "chapter": 37,
+          "ordinal": "सदतीसावा",
+          "markers": 271,
+          "coverage": 1.0
+        },
+        {
+          "chapter": 38,
+          "ordinal": "अडतिसावा",
+          "markers": 91,
+          "coverage": 1.0
+        },
+        {
+          "chapter": 39,
+          "ordinal": "एकोणचाळीसावा",
+          "markers": 168,
+          "coverage": 1.0
+        },
+        {
+          "chapter": 40,
+          "ordinal": "चाळीसावा",
+          "markers": 143,
+          "coverage": 1.0
+        },
+        {
+          "chapter": 41,
+          "ordinal": "एकेचाळीसावा",
+          "markers": 270,
+          "coverage": 1.0
+        },
+        {
+          "chapter": 42,
+          "ordinal": "बेचाळीसावा",
+          "markers": 211,
+          "coverage": 1.0
+        },
+        {
+          "chapter": 43,
+          "ordinal": "त्रेचाळीसावा",
+          "markers": 109,
+          "coverage": 1.0
+        },
+        {
+          "chapter": 44,
+          "ordinal": "चव्वेचाळीसावा",
+          "markers": 122,
+          "coverage": 1.0
+        },
+        {
+          "chapter": 45,
+          "ordinal": "पंचेचाळीसावा",
+          "markers": 42,
+          "coverage": 1.0
+        },
+        {
+          "chapter": 46,
+          "ordinal": "सेहेचाळीसावा",
+          "markers": 47,
+          "coverage": 1.0
+        },
+        {
+          "chapter": 47,
+          "ordinal": "सत्तेचाळीसावा",
+          "markers": 62,
+          "coverage": 1.0
+        },
+        {
+          "chapter": 48,
+          "ordinal": "अठ्ठेचाळीसावा",
+          "markers": 66,
+          "coverage": 1.0
+        },
+        {
+          "chapter": 49,
+          "ordinal": "एकोणपन्नासावा",
+          "markers": 106,
+          "coverage": 1.0
+        },
+        {
+          "chapter": 50,
+          "ordinal": "पन्नासावा",
+          "markers": 266,
+          "coverage": 1.0
+        },
+        {
+          "chapter": 51,
+          "ordinal": "एकावन्नावा",
+          "markers": 77,
+          "coverage": 1.0
+        },
+        {
+          "chapter": 52,
+          "ordinal": "बावन्नावा",
+          "markers": 62,
+          "coverage": 1.0
+        },
+        {
+          "chapter": 53,
+          "ordinal": "त्रेपन्नावा",
+          "markers": 106,
+          "coverage": 1.0
+        }
+      ]
+    },
+    "chitrashala_cc0_djvu.txt": {
+      "mean_coverage": 0.3717,
+      "chapters": [
+        {
+          "chapter": 1,
+          "ordinal": "पहिला",
+          "markers": 147,
+          "coverage": 0.305
+        },
+        {
+          "chapter": 2,
+          "ordinal": "दुसरा",
+          "markers": 274,
+          "coverage": 0.3929
+        },
+        {
+          "chapter": 3,
+          "ordinal": "तिसरा",
+          "markers": 85,
+          "coverage": 0.4078
+        },
+        {
+          "chapter": 4,
+          "ordinal": "चौथा",
+          "markers": 77,
+          "coverage": 0.3971
+        },
+        {
+          "chapter": 5,
+          "ordinal": "पाचवा",
+          "markers": 78,
+          "coverage": 0.3792
+        },
+        {
+          "chapter": 6,
+          "ordinal": "सहावा",
+          "markers": 189,
+          "coverage": 0.3789
+        },
+        {
+          "chapter": 7,
+          "ordinal": "सातवा",
+          "markers": 209,
+          "coverage": 0.3722
+        },
+        {
+          "chapter": 8,
+          "ordinal": "आठवा",
+          "markers": 113,
+          "coverage": 0.42
+        },
+        {
+          "chapter": 9,
+          "ordinal": "नववा",
+          "markers": 54,
+          "coverage": 0.4183
+        },
+        {
+          "chapter": 10,
+          "ordinal": "दहावा",
+          "markers": 43,
+          "coverage": 0.4088
+        },
+        {
+          "chapter": 11,
+          "ordinal": "अकरावा",
+          "markers": 106,
+          "coverage": 0.3457
+        },
+        {
+          "chapter": 12,
+          "ordinal": "बारावा",
+          "markers": 130,
+          "coverage": 0.3561
+        },
+        {
+          "chapter": 13,
+          "ordinal": "तेरावा",
+          "markers": 168,
+          "coverage": 0.3324
+        },
+        {
+          "chapter": 14,
+          "ordinal": "चौदावा",
+          "markers": 50,
+          "coverage": 0.3772
+        },
+        {
+          "chapter": 15,
+          "ordinal": "पंधरावा",
+          "markers": 103,
+          "coverage": 0.3253
+        },
+        {
+          "chapter": 16,
+          "ordinal": "सोळावा",
+          "markers": 165,
+          "coverage": 0.3112
+        },
+        {
+          "chapter": 17,
+          "ordinal": "सतरावा",
+          "markers": 60,
+          "coverage": 0.3228
+        },
+        {
+          "chapter": 18,
+          "ordinal": "अठरावा",
+          "markers": 73,
+          "coverage": 0.3277
+        },
+        {
+          "chapter": 19,
+          "ordinal": "एकोणीसावा",
+          "markers": 99,
+          "coverage": 0.3068
+        },
+        {
+          "chapter": 20,
+          "ordinal": "विसावा",
+          "markers": 116,
+          "coverage": 0.316
+        },
+        {
+          "chapter": 21,
+          "ordinal": "एकविसावा",
+          "markers": 90,
+          "coverage": 0.3851
+        },
+        {
+          "chapter": 22,
+          "ordinal": "बाविसावा",
+          "markers": 61,
+          "coverage": 0.4192
+        },
+        {
+          "chapter": 23,
+          "ordinal": "तेविसावा",
+          "markers": 59,
+          "coverage": 0.4058
+        },
+        {
+          "chapter": 24,
+          "ordinal": "चोविसावा",
+          "markers": 50,
+          "coverage": 0.4323
+        },
+        {
+          "chapter": 25,
+          "ordinal": "पंचविसावा",
+          "markers": 82,
+          "coverage": 0.3924
+        },
+        {
+          "chapter": 26,
+          "ordinal": "सव्विसावा",
+          "markers": 240,
+          "coverage": 0.4077
+        },
+        {
+          "chapter": 27,
+          "ordinal": "सत्ताविसावा",
+          "markers": 57,
+          "coverage": 0.4163
+        },
+        {
+          "chapter": 28,
+          "ordinal": "अठ्ठाविसावा",
+          "markers": 192,
+          "coverage": 0.368
+        },
+        {
+          "chapter": 29,
+          "ordinal": "एकोणतिसावा",
+          "markers": 261,
+          "coverage": 0.2553
+        },
+        {
+          "chapter": 30,
+          "ordinal": "तिसावा",
+          "markers": 151,
+          "coverage": 0.2457
+        },
+        {
+          "chapter": 31,
+          "ordinal": "एकतिसावा",
+          "markers": 133,
+          "coverage": 0.4009
+        },
+        {
+          "chapter": 32,
+          "ordinal": "बत्तिसावा",
+          "markers": 191,
+          "coverage": 0.3638
+        },
+        {
+          "chapter": 33,
+          "ordinal": "तेहेतिसावा",
+          "markers": 128,
+          "coverage": 0.374
+        },
+        {
+          "chapter": 34,
+          "ordinal": "चौतिसावा",
+          "markers": 120,
+          "coverage": 0.3887
+        },
+        {
+          "chapter": 35,
+          "ordinal": "पस्तीसावा",
+          "markers": 340,
+          "coverage": 0.3721
+        },
+        {
+          "chapter": 36,
+          "ordinal": "छत्तिसावा",
+          "markers": 556,
+          "coverage": 0.3546
+        },
+        {
+          "chapter": 37,
+          "ordinal": "सदतीसावा",
+          "markers": 271,
+          "coverage": 0.3557
+        },
+        {
+          "chapter": 38,
+          "ordinal": "अडतिसावा",
+          "markers": 91,
+          "coverage": 0.367
+        },
+        {
+          "chapter": 39,
+          "ordinal": "एकोणचाळीसावा",
+          "markers": 168,
+          "coverage": 0.3384
+        },
+        {
+          "chapter": 40,
+          "ordinal": "चाळीसावा",
+          "markers": 143,
+          "coverage": 0.3635
+        },
+        {
+          "chapter": 41,
+          "ordinal": "एकेचाळीसावा",
+          "markers": 270,
+          "coverage": 0.4372
+        },
+        {
+          "chapter": 42,
+          "ordinal": "बेचाळीसावा",
+          "markers": 211,
+          "coverage": 0.4104
+        },
+        {
+          "chapter": 43,
+          "ordinal": "त्रेचाळीसावा",
+          "markers": 109,
+          "coverage": 0.3289
+        },
+        {
+          "chapter": 44,
+          "ordinal": "चव्वेचाळीसावा",
+          "markers": 122,
+          "coverage": 0.2827
+        },
+        {
+          "chapter": 45,
+          "ordinal": "पंचेचाळीसावा",
+          "markers": 42,
+          "coverage": 0.3544
+        },
+        {
+          "chapter": 46,
+          "ordinal": "सेहेचाळीसावा",
+          "markers": 47,
+          "coverage": 0.3423
+        },
+        {
+          "chapter": 47,
+          "ordinal": "सत्तेचाळीसावा",
+          "markers": 62,
+          "coverage": 0.3112
+        },
+        {
+          "chapter": 48,
+          "ordinal": "अठ्ठेचाळीसावा",
+          "markers": 66,
+          "coverage": 0.428
+        },
+        {
+          "chapter": 49,
+          "ordinal": "एकोणपन्नासावा",
+          "markers": 106,
+          "coverage": 0.4415
+        },
+        {
+          "chapter": 50,
+          "ordinal": "पन्नासावा",
+          "markers": 266,
+          "coverage": 0.4334
+        },
+        {
+          "chapter": 51,
+          "ordinal": "एकावन्नावा",
+          "markers": 77,
+          "coverage": 0.4428
+        },
+        {
+          "chapter": 52,
+          "ordinal": "बावन्नावा",
+          "markers": 62,
+          "coverage": 0.4605
+        },
+        {
+          "chapter": 53,
+          "ordinal": "त्रेपन्नावा",
+          "markers": 106,
+          "coverage": 0.4204
+        }
+      ]
+    },
+    "kamat_cc0_djvu.txt": {
+      "mean_coverage": 0.4704,
+      "chapters": [
+        {
+          "chapter": 1,
+          "ordinal": "पहिला",
+          "markers": 147,
+          "coverage": 0.4116
+        },
+        {
+          "chapter": 2,
+          "ordinal": "दुसरा",
+          "markers": 274,
+          "coverage": 0.4384
+        },
+        {
+          "chapter": 3,
+          "ordinal": "तिसरा",
+          "markers": 85,
+          "coverage": 0.439
+        },
+        {
+          "chapter": 4,
+          "ordinal": "चौथा",
+          "markers": 77,
+          "coverage": 0.4168
+        },
+        {
+          "chapter": 5,
+          "ordinal": "पाचवा",
+          "markers": 78,
+          "coverage": 0.445
+        },
+        {
+          "chapter": 6,
+          "ordinal": "सहावा",
+          "markers": 189,
+          "coverage": 0.3691
+        },
+        {
+          "chapter": 7,
+          "ordinal": "सातवा",
+          "markers": 209,
+          "coverage": 0.3952
+        },
+        {
+          "chapter": 8,
+          "ordinal": "आठवा",
+          "markers": 113,
+          "coverage": 0.4347
+        },
+        {
+          "chapter": 9,
+          "ordinal": "नववा",
+          "markers": 54,
+          "coverage": 0.4344
+        },
+        {
+          "chapter": 10,
+          "ordinal": "दहावा",
+          "markers": 43,
+          "coverage": 0.4196
+        },
+        {
+          "chapter": 11,
+          "ordinal": "अकरावा",
+          "markers": 106,
+          "coverage": 0.5923
+        },
+        {
+          "chapter": 12,
+          "ordinal": "बारावा",
+          "markers": 130,
+          "coverage": 0.611
+        },
+        {
+          "chapter": 13,
+          "ordinal": "तेरावा",
+          "markers": 168,
+          "coverage": 0.609
+        },
+        {
+          "chapter": 14,
+          "ordinal": "चौदावा",
+          "markers": 50,
+          "coverage": 0.6721
+        },
+        {
+          "chapter": 15,
+          "ordinal": "पंधरावा",
+          "markers": 103,
+          "coverage": 0.6021
+        },
+        {
+          "chapter": 16,
+          "ordinal": "सोळावा",
+          "markers": 165,
+          "coverage": 0.5946
+        },
+        {
+          "chapter": 17,
+          "ordinal": "सतरावा",
+          "markers": 60,
+          "coverage": 0.608
+        },
+        {
+          "chapter": 18,
+          "ordinal": "अठरावा",
+          "markers": 73,
+          "coverage": 0.597
+        },
+        {
+          "chapter": 19,
+          "ordinal": "एकोणीसावा",
+          "markers": 99,
+          "coverage": 0.6011
+        },
+        {
+          "chapter": 20,
+          "ordinal": "विसावा",
+          "markers": 116,
+          "coverage": 0.5913
+        },
+        {
+          "chapter": 21,
+          "ordinal": "एकविसावा",
+          "markers": 90,
+          "coverage": 0.426
+        },
+        {
+          "chapter": 22,
+          "ordinal": "बाविसावा",
+          "markers": 61,
+          "coverage": 0.4695
+        },
+        {
+          "chapter": 23,
+          "ordinal": "तेविसावा",
+          "markers": 59,
+          "coverage": 0.4271
+        },
+        {
+          "chapter": 24,
+          "ordinal": "चोविसावा",
+          "markers": 50,
+          "coverage": 0.436
+        },
+        {
+          "chapter": 25,
+          "ordinal": "पंचविसावा",
+          "markers": 82,
+          "coverage": 0.4188
+        },
+        {
+          "chapter": 26,
+          "ordinal": "सव्विसावा",
+          "markers": 240,
+          "coverage": 0.3948
+        },
+        {
+          "chapter": 27,
+          "ordinal": "सत्ताविसावा",
+          "markers": 57,
+          "coverage": 0.4621
+        },
+        {
+          "chapter": 28,
+          "ordinal": "अठ्ठाविसावा",
+          "markers": 192,
+          "coverage": 0.3449
+        },
+        {
+          "chapter": 29,
+          "ordinal": "एकोणतिसावा",
+          "markers": 261,
+          "coverage": 0.5058
+        },
+        {
+          "chapter": 30,
+          "ordinal": "तिसावा",
+          "markers": 151,
+          "coverage": 0.509
+        },
+        {
+          "chapter": 31,
+          "ordinal": "एकतिसावा",
+          "markers": 133,
+          "coverage": 0.3086
+        },
+        {
+          "chapter": 32,
+          "ordinal": "बत्तिसावा",
+          "markers": 191,
+          "coverage": 0.379
+        },
+        {
+          "chapter": 33,
+          "ordinal": "तेहेतिसावा",
+          "markers": 128,
+          "coverage": 0.4122
+        },
+        {
+          "chapter": 34,
+          "ordinal": "चौतिसावा",
+          "markers": 120,
+          "coverage": 0.3907
+        },
+        {
+          "chapter": 35,
+          "ordinal": "पस्तीसावा",
+          "markers": 340,
+          "coverage": 0.3235
+        },
+        {
+          "chapter": 36,
+          "ordinal": "छत्तिसावा",
+          "markers": 556,
+          "coverage": 0.3438
+        },
+        {
+          "chapter": 37,
+          "ordinal": "सदतीसावा",
+          "markers": 271,
+          "coverage": 0.3706
+        },
+        {
+          "chapter": 38,
+          "ordinal": "अडतिसावा",
+          "markers": 91,
+          "coverage": 0.5629
+        },
+        {
+          "chapter": 39,
+          "ordinal": "एकोणचाळीसावा",
+          "markers": 168,
+          "coverage": 0.5806
+        },
+        {
+          "chapter": 40,
+          "ordinal": "चाळीसावा",
+          "markers": 143,
+          "coverage": 0.3941
+        },
+        {
+          "chapter": 41,
+          "ordinal": "एकेचाळीसावा",
+          "markers": 270,
+          "coverage": 0.4307
+        },
+        {
+          "chapter": 42,
+          "ordinal": "बेचाळीसावा",
+          "markers": 211,
+          "coverage": 0.3896
+        },
+        {
+          "chapter": 43,
+          "ordinal": "त्रेचाळीसावा",
+          "markers": 109,
+          "coverage": 0.5887
+        },
+        {
+          "chapter": 44,
+          "ordinal": "चव्वेचाळीसावा",
+          "markers": 122,
+          "coverage": 0.5582
+        },
+        {
+          "chapter": 45,
+          "ordinal": "पंचेचाळीसावा",
+          "markers": 42,
+          "coverage": 0.6367
+        },
+        {
+          "chapter": 46,
+          "ordinal": "सेहेचाळीसावा",
+          "markers": 47,
+          "coverage": 0.6068
+        },
+        {
+          "chapter": 47,
+          "ordinal": "सत्तेचाळीसावा",
+          "markers": 62,
+          "coverage": 0.6184
+        },
+        {
+          "chapter": 48,
+          "ordinal": "अठ्ठेचाळीसावा",
+          "markers": 66,
+          "coverage": 0.3991
+        },
+        {
+          "chapter": 49,
+          "ordinal": "एकोणपन्नासावा",
+          "markers": 106,
+          "coverage": 0.4332
+        },
+        {
+          "chapter": 50,
+          "ordinal": "पन्नासावा",
+          "markers": 266,
+          "coverage": 0.4035
+        },
+        {
+          "chapter": 51,
+          "ordinal": "एकावन्नावा",
+          "markers": 77,
+          "coverage": 0.4287
+        },
+        {
+          "chapter": 52,
+          "ordinal": "बावन्नावा",
+          "markers": 62,
+          "coverage": 0.2046
+        },
+        {
+          "chapter": 53,
+          "ordinal": "त्रेपन्नावा",
+          "markers": 106,
+          "coverage": 0.4892
+        }
+      ]
+    },
+    "ramchandra_20190516_djvu.txt": {
+      "mean_coverage": 0.7157,
+      "chapters": [
+        {
+          "chapter": 1,
+          "ordinal": "पहिला",
+          "markers": 147,
+          "coverage": 0.7614
+        },
+        {
+          "chapter": 2,
+          "ordinal": "दुसरा",
+          "markers": 274,
+          "coverage": 0.729
+        },
+        {
+          "chapter": 3,
+          "ordinal": "तिसरा",
+          "markers": 85,
+          "coverage": 0.7465
+        },
+        {
+          "chapter": 4,
+          "ordinal": "चौथा",
+          "markers": 77,
+          "coverage": 0.764
+        },
+        {
+          "chapter": 5,
+          "ordinal": "पाचवा",
+          "markers": 78,
+          "coverage": 0.7975
+        },
+        {
+          "chapter": 6,
+          "ordinal": "सहावा",
+          "markers": 189,
+          "coverage": 0.7829
+        },
+        {
+          "chapter": 7,
+          "ordinal": "सातवा",
+          "markers": 209,
+          "coverage": 0.7472
+        },
+        {
+          "chapter": 8,
+          "ordinal": "आठवा",
+          "markers": 113,
+          "coverage": 0.7715
+        },
+        {
+          "chapter": 9,
+          "ordinal": "नववा",
+          "markers": 54,
+          "coverage": 0.7902
+        },
+        {
+          "chapter": 10,
+          "ordinal": "दहावा",
+          "markers": 43,
+          "coverage": 0.804
+        },
+        {
+          "chapter": 11,
+          "ordinal": "अकरावा",
+          "markers": 106,
+          "coverage": 0.7216
+        },
+        {
+          "chapter": 12,
+          "ordinal": "बारावा",
+          "markers": 130,
+          "coverage": 0.2649
+        },
+        {
+          "chapter": 13,
+          "ordinal": "तेरावा",
+          "markers": 168,
+          "coverage": 0.7976
+        },
+        {
+          "chapter": 14,
+          "ordinal": "चौदावा",
+          "markers": 50,
+          "coverage": 0.7071
+        },
+        {
+          "chapter": 15,
+          "ordinal": "पंधरावा",
+          "markers": 103,
+          "coverage": 0.7034
+        },
+        {
+          "chapter": 16,
+          "ordinal": "सोळावा",
+          "markers": 165,
+          "coverage": 0.707
+        },
+        {
+          "chapter": 17,
+          "ordinal": "सतरावा",
+          "markers": 60,
+          "coverage": 0.7842
+        },
+        {
+          "chapter": 18,
+          "ordinal": "अठरावा",
+          "markers": 73,
+          "coverage": 0.7742
+        },
+        {
+          "chapter": 19,
+          "ordinal": "एकोणीसावा",
+          "markers": 99,
+          "coverage": 0.7337
+        },
+        {
+          "chapter": 20,
+          "ordinal": "विसावा",
+          "markers": 116,
+          "coverage": 0.7432
+        },
+        {
+          "chapter": 21,
+          "ordinal": "एकविसावा",
+          "markers": 90,
+          "coverage": 0.7998
+        },
+        {
+          "chapter": 22,
+          "ordinal": "बाविसावा",
+          "markers": 61,
+          "coverage": 0.7313
+        },
+        {
+          "chapter": 23,
+          "ordinal": "तेविसावा",
+          "markers": 59,
+          "coverage": 0.7879
+        },
+        {
+          "chapter": 24,
+          "ordinal": "चोविसावा",
+          "markers": 50,
+          "coverage": 0.7858
+        },
+        {
+          "chapter": 25,
+          "ordinal": "पंचविसावा",
+          "markers": 82,
+          "coverage": 0.7729
+        },
+        {
+          "chapter": 26,
+          "ordinal": "सव्विसावा",
+          "markers": 240,
+          "coverage": 0.7869
+        },
+        {
+          "chapter": 27,
+          "ordinal": "सत्ताविसावा",
+          "markers": 57,
+          "coverage": 0.7998
+        },
+        {
+          "chapter": 28,
+          "ordinal": "अठ्ठाविसावा",
+          "markers": 192,
+          "coverage": 0.7424
+        },
+        {
+          "chapter": 29,
+          "ordinal": "एकोणतिसावा",
+          "markers": 261,
+          "coverage": 0.1847
+        },
+        {
+          "chapter": 30,
+          "ordinal": "तिसावा",
+          "markers": 151,
+          "coverage": 0.7899
+        },
+        {
+          "chapter": 31,
+          "ordinal": "एकतिसावा",
+          "markers": 133,
+          "coverage": 0.7251
+        },
+        {
+          "chapter": 32,
+          "ordinal": "बत्तिसावा",
+          "markers": 191,
+          "coverage": 0.7675
+        },
+        {
+          "chapter": 33,
+          "ordinal": "तेहेतिसावा",
+          "markers": 128,
+          "coverage": 0.7774
+        },
+        {
+          "chapter": 34,
+          "ordinal": "चौतिसावा",
+          "markers": 120,
+          "coverage": 0.767
+        },
+        {
+          "chapter": 35,
+          "ordinal": "पस्तीसावा",
+          "markers": 340,
+          "coverage": 0.7569
+        },
+        {
+          "chapter": 36,
+          "ordinal": "छत्तिसावा",
+          "markers": 556,
+          "coverage": 0.7292
+        },
+        {
+          "chapter": 37,
+          "ordinal": "सदतीसावा",
+          "markers": 271,
+          "coverage": 0.7333
+        },
+        {
+          "chapter": 38,
+          "ordinal": "अडतिसावा",
+          "markers": 91,
+          "coverage": 0.7281
+        },
+        {
+          "chapter": 39,
+          "ordinal": "एकोणचाळीसावा",
+          "markers": 168,
+          "coverage": 0.7127
+        },
+        {
+          "chapter": 40,
+          "ordinal": "चाळीसावा",
+          "markers": 143,
+          "coverage": 0.7144
+        },
+        {
+          "chapter": 41,
+          "ordinal": "एकेचाळीसावा",
+          "markers": 270,
+          "coverage": 0.6942
+        },
+        {
+          "chapter": 42,
+          "ordinal": "बेचाळीसावा",
+          "markers": 211,
+          "coverage": 0.6705
+        },
+        {
+          "chapter": 43,
+          "ordinal": "त्रेचाळीसावा",
+          "markers": 109,
+          "coverage": 0.745
+        },
+        {
+          "chapter": 44,
+          "ordinal": "चव्वेचाळीसावा",
+          "markers": 122,
+          "coverage": 0.7162
+        },
+        {
+          "chapter": 45,
+          "ordinal": "पंचेचाळीसावा",
+          "markers": 42,
+          "coverage": 0.728
+        },
+        {
+          "chapter": 46,
+          "ordinal": "सेहेचाळीसावा",
+          "markers": 47,
+          "coverage": 0.7418
+        },
+        {
+          "chapter": 47,
+          "ordinal": "सत्तेचाळीसावा",
+          "markers": 62,
+          "coverage": 0.7166
+        },
+        {
+          "chapter": 48,
+          "ordinal": "अठ्ठेचाळीसावा",
+          "markers": 66,
+          "coverage": 0.4683
+        },
+        {
+          "chapter": 49,
+          "ordinal": "एकोणपन्नासावा",
+          "markers": 106,
+          "coverage": 0.8439
+        },
+        {
+          "chapter": 50,
+          "ordinal": "पन्नासावा",
+          "markers": 266,
+          "coverage": 0.7315
+        },
+        {
+          "chapter": 51,
+          "ordinal": "एकावन्नावा",
+          "markers": 77,
+          "coverage": 0.7461
+        },
+        {
+          "chapter": 52,
+          "ordinal": "बावन्नावा",
+          "markers": 62,
+          "coverage": 0.7443
+        },
+        {
+          "chapter": 53,
+          "ordinal": "त्रेपन्नावा",
+          "markers": 106,
+          "coverage": 0.1598
+        }
+      ]
+    }
+  }
+}
