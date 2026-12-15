@@ -1,0 +1,60 @@
+{
+  "books": [
+    {
+      "batches": 56,
+      "causal_batches": 0,
+      "causal_done": 0,
+      "causal_edges": 3494,
+      "claimed": 0,
+      "done": 22,
+      "n": 1,
+      "name": "Pūrvabhāga",
+      "needs_fix": 0,
+      "pct": 39.3,
+      "review_edges": 154
+    },
+    {
+      "batches": 93,
+      "causal_batches": 0,
+      "causal_done": 0,
+      "causal_edges": 0,
+      "claimed": 0,
+      "done": 0,
+      "n": 2,
+      "name": "Madhyabhāga",
+      "needs_fix": 0,
+      "pct": 0.0,
+      "review_edges": 0
+    },
+    {
+      "batches": 57,
+      "causal_batches": 0,
+      "causal_done": 0,
+      "causal_edges": 0,
+      "claimed": 0,
+      "done": 0,
+      "n": 3,
+      "name": "Uttarabhāga",
+      "needs_fix": 0,
+      "pct": 0.0,
+      "review_edges": 0
+    }
+  ],
+  "epic": "brahmanda-purana",
+  "prompt_version": "text-v1",
+  "totals": {
+    "batches": 206,
+    "causal_edges": 3494,
+    "done": 22,
+    "mechanics": {
+      "boon": 0,
+      "conflict": 0,
+      "curse": 3,
+      "prophecy": 1,
+      "vow": 1
+    },
+    "pct": 10.68,
+    "review_edges": 154
+  },
+  "updated": "2026-12-15"
+}

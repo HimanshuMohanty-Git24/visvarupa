@@ -1,0 +1,40 @@
+{
+  "count": 7,
+  "items": [
+    {
+      "id": "brahmandap:source/2.10",
+      "kind": "source-number-gap",
+      "note": "Source chapter 2.10 omits numeric labels 76. No verse or address is invented to fill them."
+    },
+    {
+      "id": "brahmandap:source/mixed-speaker-1.16.3",
+      "kind": "speaker-review",
+      "note": "Verse brahmandap:1.1.16.3 combines the sages question and a reported narrator transition, so no single full-verse speaker is assigned. The attested reply begins at4; repair_speakers.py applies the audited metadata scope without altering Sanskrit."
+    },
+    {
+      "id": "brahmandap:source/incomplete-2.10.77",
+      "kind": "textual-review",
+      "note": "Madhyabhaga10 verse77 lacks its opening pada in the electronic sources. Only surviving words are shipped at brahmandap:2.1.10.77; interpretations remain review. Scan-attested75 was separated without changing words;76 remains absent. See SOURCE_MADHYA10_GAP_AUDIT.json."
+    },
+    {
+      "id": "brahmandap:source/composite-185",
+      "kind": "source-numbering-review",
+      "note": "Printed Uttarabhaga1 repeats185 on adjacent fragments. Retain their words at brahmandap:3.1.1.185 as a documented composite. Quotes must stay within one original fragment; interpretations there remain review. See SOURCE_ADJUSTMENTS.json."
+    },
+    {
+      "id": "brahmandap:source/uttara44-numbering",
+      "kind": "source-numbering-review",
+      "note": "Printed Uttarabhaga44 restarts shortened numbers. Loci are bhaga.numbering_run.adhyaya.shloka; run is an explicit editorial disambiguator, while the final verse label remains printed. No unprinted hundreds are inferred."
+    },
+    {
+      "id": "brahmandap:source/readings",
+      "kind": "textual-review",
+      "note": "The transcription contains damaged readings. Agent uncertainty remains status review; no spelling repair or later-story completion is silently inserted."
+    },
+    {
+      "id": "brahmandap:gloss/indian-pd",
+      "kind": "gloss-gap",
+      "note": "No verse-aligned Indian public-domain English translation has been verified. Sanskrit/IAST are shipped, with no Western translation or study rendering."
+    }
+  ]
+}

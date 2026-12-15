@@ -1,0 +1,143 @@
+{
+  "completed_batches": {
+    "brahmandap-01-01-001-a": {
+      "from": "brahmandap:1.1.1.1",
+      "output_sha256": "6fb47396d88724be64e4cb3e261fad1cbd6da183b4f8e199edcb6ee93f025500",
+      "to": "brahmandap:1.1.1.84",
+      "verses": 84
+    },
+    "brahmandap-01-01-001-b": {
+      "from": "brahmandap:1.1.1.81",
+      "output_sha256": "9b1afebde30dc164299abded9e2fb58a14a2439a8fde32c60a743a4f20436515",
+      "to": "brahmandap:1.1.1.164",
+      "verses": 84
+    },
+    "brahmandap-01-01-001-c": {
+      "from": "brahmandap:1.1.1.161",
+      "output_sha256": "c15e482145f72f9c5159210f919f7ddbdc6ef5bf3bc64ff81e9a1b588dbb5312",
+      "to": "brahmandap:1.1.1.174",
+      "verses": 14
+    },
+    "brahmandap-01-01-002": {
+      "from": "brahmandap:1.1.2.1",
+      "output_sha256": "cb4c3f2ed1d7cd42b430be1018e2acfbf83427073c7d7263615dfe5b1bad2c52",
+      "to": "brahmandap:1.1.2.48",
+      "verses": 48
+    },
+    "brahmandap-01-01-003": {
+      "from": "brahmandap:1.1.3.1",
+      "output_sha256": "98482018ac719fc9eb6a5feeb409476710af898093fb827d6e05bf48c5acefdb",
+      "to": "brahmandap:1.1.3.38",
+      "verses": 38
+    },
+    "brahmandap-01-01-004": {
+      "from": "brahmandap:1.1.4.1",
+      "output_sha256": "6e89f715be7af38d7e096a16ba2ba5a2f4a35b2cfba85ea641485b2199f91fb2",
+      "to": "brahmandap:1.1.4.34",
+      "verses": 34
+    },
+    "brahmandap-01-01-005-a": {
+      "from": "brahmandap:1.1.5.1",
+      "output_sha256": "7398b6c9ff82fcb0d365372469c62f5cb4ce767fb657488ebd85ab60bdf95d74",
+      "to": "brahmandap:1.1.5.84",
+      "verses": 84
+    },
+    "brahmandap-01-01-005-b": {
+      "from": "brahmandap:1.1.5.81",
+      "output_sha256": "a0b2df72e4a156a1090ddcfb23acea8c35690ef0e54a4ddab5f584b46101e6b2",
+      "to": "brahmandap:1.1.5.141",
+      "verses": 61
+    },
+    "brahmandap-01-01-006": {
+      "from": "brahmandap:1.1.6.1",
+      "output_sha256": "060e24a44ee90e50215e0055186ccca0b77a8c4a5f4c7419c9d6f2e7cd3f92fd",
+      "to": "brahmandap:1.1.6.77",
+      "verses": 77
+    },
+    "brahmandap-01-01-007-a": {
+      "from": "brahmandap:1.1.7.1",
+      "output_sha256": "daea90eb2f8a534238e0938321523bed46ee9b37f352aa588c0ab537481d9cb1",
+      "to": "brahmandap:1.1.7.84",
+      "verses": 84
+    },
+    "brahmandap-01-01-007-b": {
+      "from": "brahmandap:1.1.7.81",
+      "output_sha256": "6efe5c7ab141040c7020ca38a955dd49f9013884c2c8d6e4bd1336003d47b4d6",
+      "to": "brahmandap:1.1.7.164",
+      "verses": 84
+    },
+    "brahmandap-01-01-007-c": {
+      "from": "brahmandap:1.1.7.161",
+      "output_sha256": "6064d4f8d81d39f1ff4572c33422641600b58e9609716a3cc767447b8d11f009",
+      "to": "brahmandap:1.1.7.195",
+      "verses": 35
+    },
+    "brahmandap-01-01-008": {
+      "from": "brahmandap:1.1.8.1",
+      "output_sha256": "c86e9108822b931f7a4c9fd4656dcda02b6eff938c62657c2d1e26a6eb4af7a2",
+      "to": "brahmandap:1.1.8.66",
+      "verses": 66
+    },
+    "brahmandap-01-01-009": {
+      "from": "brahmandap:1.1.9.1",
+      "output_sha256": "0024044bf6a87ca68b72db86bffa7c9ed8a4dfc4f68c3651fb6f83ad146aa06c",
+      "to": "brahmandap:1.1.9.92",
+      "verses": 92
+    },
+    "brahmandap-01-01-010": {
+      "from": "brahmandap:1.1.10.1",
+      "output_sha256": "83ab926961b1c06881b9c2d9bb40cba93b4275ad7b3af938c829c436f13134ad",
+      "to": "brahmandap:1.1.10.88",
+      "verses": 88
+    },
+    "brahmandap-01-01-011": {
+      "from": "brahmandap:1.1.11.1",
+      "output_sha256": "f4b3d5f33f118a7e2ced7a2c55e0ac9520e3a6ae3bfb26c7b75e7338abbcd3c2",
+      "to": "brahmandap:1.1.11.44",
+      "verses": 44
+    },
+    "brahmandap-01-01-012": {
+      "from": "brahmandap:1.1.12.1",
+      "output_sha256": "c686c7fa80c41daefbca0cd7704d3aee5e5a9949e33037cc3067bfb92a825eb5",
+      "to": "brahmandap:1.1.12.53",
+      "verses": 53
+    },
+    "brahmandap-01-01-013-a": {
+      "from": "brahmandap:1.1.13.1",
+      "output_sha256": "6d4b218539e5b099882e854462677025e23a24bd4a0f02490a30452f568e0caa",
+      "to": "brahmandap:1.1.13.84",
+      "verses": 84
+    },
+    "brahmandap-01-01-013-b": {
+      "from": "brahmandap:1.1.13.81",
+      "output_sha256": "e9efcfc30bec3679ce20551dad77ad57f6d521fc63cde3639efcb238a9542aa6",
+      "to": "brahmandap:1.1.13.151",
+      "verses": 71
+    },
+    "brahmandap-01-01-014": {
+      "from": "brahmandap:1.1.14.1",
+      "output_sha256": "6fb60b43e461b3a63609b362b1b39d9f0f3cc5c478e835916a7b006b98b07272",
+      "to": "brahmandap:1.1.14.75",
+      "verses": 75
+    },
+    "brahmandap-01-01-015": {
+      "from": "brahmandap:1.1.15.1",
+      "output_sha256": "02983b2475c3c0b03d3346abd8c0fcae1942ffbc0e389d492a0e09983c8c6b19",
+      "to": "brahmandap:1.1.15.80",
+      "verses": 80
+    },
+    "brahmandap-01-01-016": {
+      "from": "brahmandap:1.1.16.1",
+      "output_sha256": "549ad018b4b882e11a3d4bd67e50116f981a9996c644036bbdc4df03aeee559c",
+      "to": "brahmandap:1.1.16.69",
+      "verses": 69
+    }
+  },
+  "contract": "visvarupa.extraction-checkpoint/1",
+  "explicitly_covered_verses": 1425,
+  "note": "Metadata only, not a workqueue backup. Never mark a fresh local batch done without a gated output.",
+  "pack": "brahmanda-purana",
+  "prompt_version": "text-v1",
+  "quote_errors": 0,
+  "source_verses": 13802
+}

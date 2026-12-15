@@ -126,6 +126,12 @@ Texts, validate all gates, and verify it in the browser."*
 
 ## 5. Extraction protocol (in-agent, resumable, no API)
 
+**Continuation work on the website:** Contribute → Deepen a chapter includes Mahābhārata, Rāmāyaṇa and Brahmanda Purana.
+For Brahmanda Purana, build with `queue build brahmanda-purana` from the committed Sanskrit, then choose open IDs
+absent from `packs/brahmanda-purana/EXTRACTION_CHECKPOINT.json` and claim them with `--ids`. Follow its pack README's
+continuation workflow to preserve earlier published extraction when promoting from a fresh checkout. The epic-only
+`expand-itihasa` step below does not apply to that text pack.
+
 1. `uv run visvarupa queue claim mahabharata --n 4 --agent <name> --priority causal` claims batches in this order:
    - pilot batches;
    - then the batches with curse/boon/vow cues (513 Mahābhārata, 167 Rāmāyaṇa in total);

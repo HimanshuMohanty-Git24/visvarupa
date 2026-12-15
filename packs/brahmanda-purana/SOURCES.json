@@ -1,0 +1,3061 @@
+{
+  "contract": "visvarupa.source-inventory/1",
+  "retrieved": "2026-12-14",
+  "archive_metadata": {
+    "metadata": {
+      "identifier": "Fwtd_brahmand-maha-puran-sanskrit-printed-khemraj-1914-mumukshu-bhawan-collection",
+      "mediatype": "texts",
+      "collection": [
+        "mumukshubhawhncollection",
+        "patron-library-collection"
+      ],
+      "creator": "Mumukshu Bhawan Collection",
+      "description": "Mumukshu Bhawan Varanasi Collection, 'Brahmand Maha Puran Sanskrit Printed Khemraj 1914 - Mumukshu Bhawan Collection'",
+      "language": "san",
+      "licenseurl": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "scanner": "Internet Archive HTML5 Uploader 1.6.4",
+      "subject": [
+        "eGangotri-35",
+        "Mumukshu Bhawan Varanasi Collection",
+        "मुमुक्षु भवन संग्रह वाराणसी",
+        "Mumukshu Bhawan Manuscript Collection"
+      ],
+      "title": "Brahmand Maha Puran Sanskrit Printed Khemraj 1914 Mumukshu Bhawan Collection",
+      "uploader": "mumukshu.bhawan.vns@gmail.com",
+      "publicdate": "2021-01-07 03:28:10",
+      "addeddate": "2021-01-07 03:28:10",
+      "curation": "[curator]validator@archive.org[/curator][date]20210107032931[/date][comment]checked for malware[/comment]",
+      "identifier-access": "http://archive.org/details/Fwtd_brahmand-maha-puran-sanskrit-printed-khemraj-1914-mumukshu-bhawan-collection",
+      "identifier-ark": "ark:/13960/t25c0281k",
+      "ppi": "600",
+      "ocr": "tesseract 4.1.1",
+      "ocr_parameters": "-l san",
+      "ocr_module_version": "0.0.10",
+      "ocr_detected_script": "Devanagari",
+      "ocr_detected_script_conf": "0.9916",
+      "ocr_detected_lang": "hi",
+      "ocr_detected_lang_conf": "1.0000",
+      "collection_added": "patron-library-collection"
+    },
+    "files": [
+      {
+        "name": "Brahmand Maha Puran Sanskrit Printed Khemraj 1914 - Mumukshu Bhawan Collection_djvu.txt"
+      }
+    ]
+  },
+  "wikisource": {
+    "retrieved": "2026-12-14",
+    "licence": "CC BY-SA 4.0 (Sanskrit Wikisource transcription); underlying Sanskrit public domain",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "redistribute": true,
+    "author": "Sanskrit Wikisource contributors",
+    "pages": [
+      {
+        "title": "ब्रह्माण्डपुराणम्",
+        "revision": 218192,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=218192",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=218192&action=raw",
+        "file": "ws-218192.wiki",
+        "sha256": "304b247899a75a2fcd92c5d5921500528b7577900e3e974cd2941bed9083b59c",
+        "bytes": 801
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/अध्यायः ११",
+        "revision": 334604,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=334604",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=334604&action=raw",
+        "file": "ws-334604.wiki",
+        "sha256": "a313491bc3aaa7e5603e1a8bdd25f2c73b32b28b7b1dbfdb3eb2734cca34dd56",
+        "bytes": 12436
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/अध्यायः १२",
+        "revision": 400664,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=400664",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=400664&action=raw",
+        "file": "ws-400664.wiki",
+        "sha256": "612e0cc4e44aea7de045eaea903ca3f53519c126b32b3f1731b6fd452b52d26c",
+        "bytes": 14595
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/अध्यायः १३",
+        "revision": 368752,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=368752",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=368752&action=raw",
+        "file": "ws-368752.wiki",
+        "sha256": "6dd8e55b6eb7a45bb5c9854f9a7fa704cc526d1e63ab18141041d32e1beccab0",
+        "bytes": 41223
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/अध्यायः १४",
+        "revision": 122778,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=122778",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=122778&action=raw",
+        "file": "ws-122778.wiki",
+        "sha256": "76424bf7791da200b23ced324ef6dbbb8f09ce428f737639197b91441dc8e61f",
+        "bytes": 20923
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/अध्यायः १५",
+        "revision": 401092,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=401092",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=401092&action=raw",
+        "file": "ws-401092.wiki",
+        "sha256": "d4fe5c09ea28eca8996da1ed6d5a572b3c74fe25c760bd841c9b42d91498e7dd",
+        "bytes": 21181
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/अध्यायः १६",
+        "revision": 122782,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=122782",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=122782&action=raw",
+        "file": "ws-122782.wiki",
+        "sha256": "c8db53e7b721180b8e10cc4effa5042a3172fa196dca236bc0c7dd47ef1b9d8f",
+        "bytes": 18608
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/अध्यायः १७",
+        "revision": 398650,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=398650",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=398650&action=raw",
+        "file": "ws-398650.wiki",
+        "sha256": "5182d91785927ab438dc3113369cef29a891850873b0ae4cd036a142ae674cc5",
+        "bytes": 10327
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/अध्यायः १८",
+        "revision": 322820,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=322820",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=322820&action=raw",
+        "file": "ws-322820.wiki",
+        "sha256": "8443a525f0870a798373555ef97a5ae81b41b64514e7f63ea7ee5dd0a5ba3afb",
+        "bytes": 22726
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/अध्यायः १९",
+        "revision": 402477,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=402477",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=402477&action=raw",
+        "file": "ws-402477.wiki",
+        "sha256": "4a3ec8ba690a77198287c67bdfef6aaeaa15300b044a970406c0329a2b03a909",
+        "bytes": 51731
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/अध्यायः २०",
+        "revision": 122790,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=122790",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=122790&action=raw",
+        "file": "ws-122790.wiki",
+        "sha256": "accb1f2098051abb399f21aec075302d5a4816845bf7d4642a9a699d3d600ffe",
+        "bytes": 15093
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/अध्यायः २१",
+        "revision": 402658,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=402658",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=402658&action=raw",
+        "file": "ws-402658.wiki",
+        "sha256": "a4c87f30cecb7c667adb4317e82b387e70e1a5677a8d9bc598b3d09b18b97eb8",
+        "bytes": 48067
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/अध्यायः २२",
+        "revision": 305494,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=305494",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=305494&action=raw",
+        "file": "ws-305494.wiki",
+        "sha256": "be4668dccceaa1d8172a4b91afdbb50e44a0475d55d2dcbab3762c25b9d517d1",
+        "bytes": 22629
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/अध्यायः २३",
+        "revision": 400986,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=400986",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=400986&action=raw",
+        "file": "ws-400986.wiki",
+        "sha256": "b4874dbb4a5f0d09a2275162ac4a99e6c1f1eb82ead55e6cfcbab7c5166ba694",
+        "bytes": 29733
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/अध्यायः २४",
+        "revision": 401250,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=401250",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=401250&action=raw",
+        "file": "ws-401250.wiki",
+        "sha256": "74b6367fbd77159808f26f2c7859f6cdeab38b8134b8d8039d0f3bced515b807",
+        "bytes": 42059
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/अध्यायः २५",
+        "revision": 122822,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=122822",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=122822&action=raw",
+        "file": "ws-122822.wiki",
+        "sha256": "c53eb8457e0456f192500093e551d6fa7e791bfa69e9d63b329658e9aba9d808",
+        "bytes": 32051
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/अध्यायः २६",
+        "revision": 209257,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=209257",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=209257&action=raw",
+        "file": "ws-209257.wiki",
+        "sha256": "fd22028c080a792c5d9813078e54c3509583077cf9f86f4176fd4d5bd76656f9",
+        "bytes": 18587
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/अध्यायः २७",
+        "revision": 393806,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=393806",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=393806&action=raw",
+        "file": "ws-393806.wiki",
+        "sha256": "6f536662ce3aea1363660498dc2f237fe8acd34254b7baebdb71f81c80f6df17",
+        "bytes": 33977
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/अध्यायः २८",
+        "revision": 222172,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=222172",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=222172&action=raw",
+        "file": "ws-222172.wiki",
+        "sha256": "a8f8b8ce6275b778063ad491e2271b9bfe35fa12e21e0b3f5e8104fe4611a40b",
+        "bytes": 27583
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/अध्यायः २९",
+        "revision": 170537,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=170537",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=170537&action=raw",
+        "file": "ws-170537.wiki",
+        "sha256": "b0ef3b74ed30d5a17d443f53a3cc6268cfbc56d52da7bb163ad8e9a8387de6dc",
+        "bytes": 25489
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/अध्यायः ३०",
+        "revision": 336660,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=336660",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=336660&action=raw",
+        "file": "ws-336660.wiki",
+        "sha256": "a00484b85cf73e0e09dbba2d1f28a3bfbb9958a61d2b3ee20f42e4e36faf5974",
+        "bytes": 13501
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/अध्यायः ३१",
+        "revision": 122834,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=122834",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=122834&action=raw",
+        "file": "ws-122834.wiki",
+        "sha256": "ec769fad9de95b02c6353a1a7635c586a189e4998dc252c134367fc6abb8f98c",
+        "bytes": 35309
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/अध्यायः ३२",
+        "revision": 364537,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=364537",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=364537&action=raw",
+        "file": "ws-364537.wiki",
+        "sha256": "0e3855a9a3a03af409c17a395d01309fc9b71af1b3db586ba2fe4c758cc1eb33",
+        "bytes": 33169
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/अध्यायः ३३",
+        "revision": 122838,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=122838",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=122838&action=raw",
+        "file": "ws-122838.wiki",
+        "sha256": "c9e56fc745bc23544e47ad83ed51b28256dd1ec5ad4e89ea7f8915e3e55a9b38",
+        "bytes": 16297
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/अध्यायः ३४",
+        "revision": 324064,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=324064",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=324064&action=raw",
+        "file": "ws-324064.wiki",
+        "sha256": "368d561bfacb8cfca845ce84b52a31d2b93128f0a3f9a2eaf00a59e577af2c25",
+        "bytes": 18871
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/अध्यायः ३५",
+        "revision": 122842,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=122842",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=122842&action=raw",
+        "file": "ws-122842.wiki",
+        "sha256": "57ad80765b1e8bf3e3fb1487a41a8f06838b0ac2fe556bfbc13247a6dc10a7ae",
+        "bytes": 59241
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/अध्यायः ३६",
+        "revision": 402677,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=402677",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=402677&action=raw",
+        "file": "ws-402677.wiki",
+        "sha256": "9eed7ff46be597d97ec234f9533fc1af8c4d509c6bca382cf9355de43b7be79c",
+        "bytes": 60702
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/अध्यायः ३७",
+        "revision": 362702,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=362702",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=362702&action=raw",
+        "file": "ws-362702.wiki",
+        "sha256": "001b3b15d4fc17178ba2f6745005dab20e1c62326d119f65e28205baa19204a5",
+        "bytes": 16565
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/अध्यायः ३८",
+        "revision": 316297,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=316297",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=316297&action=raw",
+        "file": "ws-316297.wiki",
+        "sha256": "b314310465c24d22548e2e83308e4f1261cfa4c4f5ec346ad4577dc1494b68bb",
+        "bytes": 9603
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/उत्तरभागः",
+        "revision": 116707,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=116707",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=116707&action=raw",
+        "file": "ws-116707.wiki",
+        "sha256": "266e23f6ceb62034f083963722ab1e886cbfb0909e41aa8354d7501d5348dc9c",
+        "bytes": 3114
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः १",
+        "revision": 365923,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=365923",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=365923&action=raw",
+        "file": "ws-365923.wiki",
+        "sha256": "4b5ad01ebbac1f5e44e79cb4379d98b02fb4840a291a2e15915bc9c203fc94b2",
+        "bytes": 64456
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः १०",
+        "revision": 48554,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48554",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48554&action=raw",
+        "file": "ws-48554.wiki",
+        "sha256": "e477b9555440d20634ea50718c0f68ed08141974b00c9db34da475c007d0fb07",
+        "bytes": 24221
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः ११",
+        "revision": 48557,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48557",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48557&action=raw",
+        "file": "ws-48557.wiki",
+        "sha256": "88a31e17a1c1b725528e6403bf7b4574e873b1ac7901835ad24ff867b4bdc60d",
+        "bytes": 10577
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः १२",
+        "revision": 226554,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=226554",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=226554&action=raw",
+        "file": "ws-226554.wiki",
+        "sha256": "981a2d641b8867c91910eadf4280a933cc4a60fa20b2c26abb58bebe6fd6f839",
+        "bytes": 20475
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः १३",
+        "revision": 209256,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=209256",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=209256&action=raw",
+        "file": "ws-209256.wiki",
+        "sha256": "3862fc6e03e4de9aa798e906a0b7dff2a8f80b2903b4f210a93ec35c77821776",
+        "bytes": 9541
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः १४",
+        "revision": 48563,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48563",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48563&action=raw",
+        "file": "ws-48563.wiki",
+        "sha256": "215859066cfc4a8f3696b84a59f36aa84466c9cec4a77ed8845b3842520acf24",
+        "bytes": 8741
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः १५",
+        "revision": 48567,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48567",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48567&action=raw",
+        "file": "ws-48567.wiki",
+        "sha256": "cc1ce24e3a0dc91b93802ac8ccf2407901ba54f88138186f08abfd21565499b4",
+        "bytes": 16432
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः १६",
+        "revision": 202000,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=202000",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=202000&action=raw",
+        "file": "ws-202000.wiki",
+        "sha256": "5127cc0d5d1f89b307031369c391744e31eb77b79da033b4c70ec3a2c6ab9879",
+        "bytes": 9702
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः १७",
+        "revision": 221863,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=221863",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=221863&action=raw",
+        "file": "ws-221863.wiki",
+        "sha256": "fc949bd27618dfe326eb129360c4ce0a53bfdf254b6a982de78faa5d9858717c",
+        "bytes": 13813
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः १८",
+        "revision": 48573,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48573",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48573&action=raw",
+        "file": "ws-48573.wiki",
+        "sha256": "e2d1848c2dcfb2cf80bb09e829038e5a13cb1bcc9b6d2586f75e2cee37a6aa7b",
+        "bytes": 6886
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः १९",
+        "revision": 309700,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=309700",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=309700&action=raw",
+        "file": "ws-309700.wiki",
+        "sha256": "9c32bcd1e2670aeed6129449042266f1ad17e446b6a40d3029a0785775fa8411",
+        "bytes": 25285
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः २",
+        "revision": 223608,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=223608",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=223608&action=raw",
+        "file": "ws-223608.wiki",
+        "sha256": "4d24cfdbf275d5f4b30f6b987856cd804cb48731df0f3dfe71cf9f9e4f74e5f9",
+        "bytes": 83173
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः २०",
+        "revision": 48577,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48577",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48577&action=raw",
+        "file": "ws-48577.wiki",
+        "sha256": "c056c8c994261be563519cd6909d23b60a05ac76a343c8cd4cb253a58440af1a",
+        "bytes": 27841
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः २१",
+        "revision": 57274,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=57274",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=57274&action=raw",
+        "file": "ws-57274.wiki",
+        "sha256": "6513224774f919c7263184abee39792995e20036062d348a18c32433c15bf740",
+        "bytes": 27014
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः २२",
+        "revision": 48582,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48582",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48582&action=raw",
+        "file": "ws-48582.wiki",
+        "sha256": "df3a197a9a1722f53fb57734389a1167cf7e98dcf6a7b777674957352574afd2",
+        "bytes": 28890
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः २३",
+        "revision": 57211,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=57211",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=57211&action=raw",
+        "file": "ws-57211.wiki",
+        "sha256": "a2580ca4a30522aca1cf5f0e8d8c1fc7a6a8dc4b67aafa518d1007f8a2f91734",
+        "bytes": 25889
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः २४",
+        "revision": 333850,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=333850",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=333850&action=raw",
+        "file": "ws-333850.wiki",
+        "sha256": "859cc0d151fde5f84141fec42c21c53a4d10a48e9a3db6806368948dbba48c60",
+        "bytes": 27080
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः २५",
+        "revision": 48588,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48588",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48588&action=raw",
+        "file": "ws-48588.wiki",
+        "sha256": "21df9498fd4f7f87eb18dd069f39b84f440ee6b9dcd96d7c627611e10fb2cabf",
+        "bytes": 29413
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः २६",
+        "revision": 48591,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48591",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48591&action=raw",
+        "file": "ws-48591.wiki",
+        "sha256": "b9eb93db30d205891a8c0e00db7738e3eb7bd874159ca7f762a0efa6062ef76a",
+        "bytes": 32103
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः २७",
+        "revision": 48593,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48593",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48593&action=raw",
+        "file": "ws-48593.wiki",
+        "sha256": "d3b5d1287e0b7cd53c85a4eb1ae6f312437637763a0eabd5597ca5e1fb358be5",
+        "bytes": 27601
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः २८",
+        "revision": 57212,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=57212",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=57212&action=raw",
+        "file": "ws-57212.wiki",
+        "sha256": "6aef580585b78c887229182b8f42983de0dbc5ccb199229ba0b5da32877b434a",
+        "bytes": 30921
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः २९",
+        "revision": 333497,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=333497",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=333497&action=raw",
+        "file": "ws-333497.wiki",
+        "sha256": "4432d86dd960067904ce40027dabe39dd81bf1f57fee63bbebf55440b0bd4d63",
+        "bytes": 40031
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः ३",
+        "revision": 48541,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48541",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48541&action=raw",
+        "file": "ws-48541.wiki",
+        "sha256": "3ad9dc5b616c0d56c57e2eff9a02b100a45253905ab4f77b65698a9bb60cb3aa",
+        "bytes": 31426
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः ३०",
+        "revision": 48601,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48601",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48601&action=raw",
+        "file": "ws-48601.wiki",
+        "sha256": "2bfc0c15b5aa6c4b6fd533f365c7eef67193a0f0c1277bb193a3c383a8dd3d30",
+        "bytes": 31797
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः ३१",
+        "revision": 48603,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48603",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48603&action=raw",
+        "file": "ws-48603.wiki",
+        "sha256": "6d0af580237dacc7031cf9c4fab0eaf25febd8ec5faa553865999109b4eacb7b",
+        "bytes": 29594
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः ३२",
+        "revision": 359176,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=359176",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=359176&action=raw",
+        "file": "ws-359176.wiki",
+        "sha256": "81e16aad84372659b872a4b4350fdbf0fcb9fe1dd26d8995a1969fa29f0bf122",
+        "bytes": 18969
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः ३३",
+        "revision": 48607,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48607",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48607&action=raw",
+        "file": "ws-48607.wiki",
+        "sha256": "af9e610a1309a12483b4405d24e5e170bb4f961048e248899f9d5821214d44ad",
+        "bytes": 26855
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः ३४",
+        "revision": 365433,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=365433",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=365433&action=raw",
+        "file": "ws-365433.wiki",
+        "sha256": "2f47503fa827381127a60e46d790924def19d14c73b6f39aebb5d9158f9513a6",
+        "bytes": 25781
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः ३५",
+        "revision": 364902,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=364902",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=364902&action=raw",
+        "file": "ws-364902.wiki",
+        "sha256": "f082f5c727f6079df9205b30a79375814c900f84d8a57ea10a4ebf8ea8196420",
+        "bytes": 28121
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः ३६",
+        "revision": 48613,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48613",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48613&action=raw",
+        "file": "ws-48613.wiki",
+        "sha256": "ab8a1868700d6b8f92af7331d7d7fe81dd7c915a27e5ba0b63eb6fb1933befc2",
+        "bytes": 27260
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः ३७",
+        "revision": 396276,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=396276",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=396276&action=raw",
+        "file": "ws-396276.wiki",
+        "sha256": "1ac5782b5ca2e2076769ef470c0424fee09be6bf32339e72ea7b88498ce9efa9",
+        "bytes": 27582
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः ३८",
+        "revision": 48617,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48617",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48617&action=raw",
+        "file": "ws-48617.wiki",
+        "sha256": "689e0d6e0a45c14231c9bdf8218734de62ca8d3ad1917c3d59b53f18a7998ad6",
+        "bytes": 23642
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः ३९",
+        "revision": 48620,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48620",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48620&action=raw",
+        "file": "ws-48620.wiki",
+        "sha256": "7464d7cb2ae6985450c54b86b94e1e6ffe781a12f0b724b930e9311a83e66074",
+        "bytes": 32683
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः ४",
+        "revision": 48543,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48543",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48543&action=raw",
+        "file": "ws-48543.wiki",
+        "sha256": "68b85d347b40fedc76f5d6209815d490cd61254ac12a944c54d7517f76548bcd",
+        "bytes": 21075
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः ४०",
+        "revision": 48623,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48623",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48623&action=raw",
+        "file": "ws-48623.wiki",
+        "sha256": "e4a1c83ca3b5b1f60b1b85aefdfee5cb611a52ebc55d83819fc8daa3a0504fdb",
+        "bytes": 41041
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः ४१",
+        "revision": 48625,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48625",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48625&action=raw",
+        "file": "ws-48625.wiki",
+        "sha256": "ced71ca36616bd804c65e1f250c9369f5e72dcf8ae637fa33ed18b7eb9a21bda",
+        "bytes": 23373
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः ४२",
+        "revision": 48627,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48627",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48627&action=raw",
+        "file": "ws-48627.wiki",
+        "sha256": "d067364fcac48e712a450a8b1426b4c8d110ed58df89310eba8657f359a45a89",
+        "bytes": 6038
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः ४३",
+        "revision": 48628,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48628",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48628&action=raw",
+        "file": "ws-48628.wiki",
+        "sha256": "a9245b0f1102152b6a39588e7bc807cdee07a5c67a75b25742e318922e545ac9",
+        "bytes": 32131
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः ४४",
+        "revision": 326514,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=326514",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=326514&action=raw",
+        "file": "ws-326514.wiki",
+        "sha256": "341c3f53116f14f6c5451608d56d7f6f41172b0bae922f615f33d20bd6af3a66",
+        "bytes": 40739
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः ५",
+        "revision": 365926,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=365926",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=365926&action=raw",
+        "file": "ws-365926.wiki",
+        "sha256": "232502ca851bb6abeac92b3d4691f1cd88190ec54527983ea0775ee009c920ca",
+        "bytes": 10666
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः ६",
+        "revision": 365928,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=365928",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=365928&action=raw",
+        "file": "ws-365928.wiki",
+        "sha256": "9158d275c4fa5a2fc5b5d40919ed62b168c94de4159d7629228123f37531b6e3",
+        "bytes": 20095
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः ७",
+        "revision": 48549,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48549",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48549&action=raw",
+        "file": "ws-48549.wiki",
+        "sha256": "c6e7b89c4df0c47fe21a6cb5938e58755ec9a11e07873b578ee9dbd58b4035ff",
+        "bytes": 21570
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः ८",
+        "revision": 218186,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=218186",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=218186&action=raw",
+        "file": "ws-218186.wiki",
+        "sha256": "44dd6114456d60287db1c5499c6d0a8fec584f47277a7c8a8c3a2029265ea440",
+        "bytes": 16611
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः ९",
+        "revision": 48552,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48552",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48552&action=raw",
+        "file": "ws-48552.wiki",
+        "sha256": "ece09a40e2ade3bd93441447819c6a79411903502d2b15b49100c584c3e012f0",
+        "bytes": 22302
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/पूर्वभागः",
+        "revision": 219469,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=219469",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=219469&action=raw",
+        "file": "ws-219469.wiki",
+        "sha256": "7a0cdbf2d13b98501e3166013cf5075427400af7872ebb01e201380d7291018d",
+        "bytes": 503
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः ०१",
+        "revision": 142071,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=142071",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=142071&action=raw",
+        "file": "ws-142071.wiki",
+        "sha256": "3d32488c8ce99104dba7a69914f16b90bd04b4507cea80e386d88b818a7fee12",
+        "bytes": 46874
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः ०२",
+        "revision": 222310,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=222310",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=222310&action=raw",
+        "file": "ws-222310.wiki",
+        "sha256": "28471967fe539da578459e7523f712f18d95e2b91c01d5b14b8124f25e9b8357",
+        "bytes": 12552
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः ०३",
+        "revision": 291304,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=291304",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=291304&action=raw",
+        "file": "ws-291304.wiki",
+        "sha256": "55848da4bdb6dffcff2f54bef411f29e7c2d42241ea68a1ec823a8d188ac078a",
+        "bytes": 9943
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः ०४",
+        "revision": 142068,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=142068",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=142068&action=raw",
+        "file": "ws-142068.wiki",
+        "sha256": "294ca36e7f15a7ed1bdc3d2e90e1eb4a7d23cd550ed114886a61c62bc545d21b",
+        "bytes": 9461
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः ०५",
+        "revision": 402165,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=402165",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=402165&action=raw",
+        "file": "ws-402165.wiki",
+        "sha256": "b56b711b0ea247bf7236bff7bbadfe1bf71bc8aad25c8cfc633b5200230d4d1a",
+        "bytes": 38723
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः ०६",
+        "revision": 218195,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=218195",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=218195&action=raw",
+        "file": "ws-218195.wiki",
+        "sha256": "5ab8dbab7514a0fd124a768bf714818db6a872c7ebe97454521f27a2577b8c92",
+        "bytes": 21293
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः ०७",
+        "revision": 401858,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=401858",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=401858&action=raw",
+        "file": "ws-401858.wiki",
+        "sha256": "4dcd4e736eb0b1428edebcdfd641d550ce16c37157342f22c39454bceadb0ca2",
+        "bytes": 49793
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः ०८",
+        "revision": 355761,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=355761",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=355761&action=raw",
+        "file": "ws-355761.wiki",
+        "sha256": "9bee74415f4e1c7392f38b4cf006f0911dcfa7434763e60afcdbdfb94c724831",
+        "bytes": 18059
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः ०९",
+        "revision": 355757,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=355757",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=355757&action=raw",
+        "file": "ws-355757.wiki",
+        "sha256": "5533d2ae0d0b825a7c4f5aebcfaa4868b0cd60f6acd47267dffc49276a24d54a",
+        "bytes": 24679
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः १०",
+        "revision": 219965,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=219965",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=219965&action=raw",
+        "file": "ws-219965.wiki",
+        "sha256": "298f8621bc5be1c5b87956ac5a8896057e23637ef8930c5abb7b348190e32425",
+        "bytes": 23915
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः ११",
+        "revision": 334604,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=334604",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=334604&action=raw",
+        "file": "ws-334604.wiki",
+        "sha256": "a313491bc3aaa7e5603e1a8bdd25f2c73b32b28b7b1dbfdb3eb2734cca34dd56",
+        "bytes": 12436
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः १२",
+        "revision": 400664,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=400664",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=400664&action=raw",
+        "file": "ws-400664.wiki",
+        "sha256": "612e0cc4e44aea7de045eaea903ca3f53519c126b32b3f1731b6fd452b52d26c",
+        "bytes": 14595
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः १३",
+        "revision": 368752,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=368752",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=368752&action=raw",
+        "file": "ws-368752.wiki",
+        "sha256": "6dd8e55b6eb7a45bb5c9854f9a7fa704cc526d1e63ab18141041d32e1beccab0",
+        "bytes": 41223
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः १४",
+        "revision": 122778,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=122778",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=122778&action=raw",
+        "file": "ws-122778.wiki",
+        "sha256": "76424bf7791da200b23ced324ef6dbbb8f09ce428f737639197b91441dc8e61f",
+        "bytes": 20923
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः १५",
+        "revision": 401092,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=401092",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=401092&action=raw",
+        "file": "ws-401092.wiki",
+        "sha256": "d4fe5c09ea28eca8996da1ed6d5a572b3c74fe25c760bd841c9b42d91498e7dd",
+        "bytes": 21181
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः १६",
+        "revision": 122782,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=122782",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=122782&action=raw",
+        "file": "ws-122782.wiki",
+        "sha256": "c8db53e7b721180b8e10cc4effa5042a3172fa196dca236bc0c7dd47ef1b9d8f",
+        "bytes": 18608
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः १७",
+        "revision": 398650,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=398650",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=398650&action=raw",
+        "file": "ws-398650.wiki",
+        "sha256": "5182d91785927ab438dc3113369cef29a891850873b0ae4cd036a142ae674cc5",
+        "bytes": 10327
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः १८",
+        "revision": 322820,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=322820",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=322820&action=raw",
+        "file": "ws-322820.wiki",
+        "sha256": "8443a525f0870a798373555ef97a5ae81b41b64514e7f63ea7ee5dd0a5ba3afb",
+        "bytes": 22726
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः १९",
+        "revision": 402477,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=402477",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=402477&action=raw",
+        "file": "ws-402477.wiki",
+        "sha256": "4a3ec8ba690a77198287c67bdfef6aaeaa15300b044a970406c0329a2b03a909",
+        "bytes": 51731
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः २०",
+        "revision": 122790,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=122790",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=122790&action=raw",
+        "file": "ws-122790.wiki",
+        "sha256": "accb1f2098051abb399f21aec075302d5a4816845bf7d4642a9a699d3d600ffe",
+        "bytes": 15093
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः २१",
+        "revision": 402658,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=402658",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=402658&action=raw",
+        "file": "ws-402658.wiki",
+        "sha256": "a4c87f30cecb7c667adb4317e82b387e70e1a5677a8d9bc598b3d09b18b97eb8",
+        "bytes": 48067
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः २२",
+        "revision": 305494,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=305494",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=305494&action=raw",
+        "file": "ws-305494.wiki",
+        "sha256": "be4668dccceaa1d8172a4b91afdbb50e44a0475d55d2dcbab3762c25b9d517d1",
+        "bytes": 22629
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः २३",
+        "revision": 400986,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=400986",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=400986&action=raw",
+        "file": "ws-400986.wiki",
+        "sha256": "b4874dbb4a5f0d09a2275162ac4a99e6c1f1eb82ead55e6cfcbab7c5166ba694",
+        "bytes": 29733
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः २४",
+        "revision": 401250,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=401250",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=401250&action=raw",
+        "file": "ws-401250.wiki",
+        "sha256": "74b6367fbd77159808f26f2c7859f6cdeab38b8134b8d8039d0f3bced515b807",
+        "bytes": 42059
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः २५",
+        "revision": 122822,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=122822",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=122822&action=raw",
+        "file": "ws-122822.wiki",
+        "sha256": "c53eb8457e0456f192500093e551d6fa7e791bfa69e9d63b329658e9aba9d808",
+        "bytes": 32051
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः २६",
+        "revision": 209257,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=209257",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=209257&action=raw",
+        "file": "ws-209257.wiki",
+        "sha256": "fd22028c080a792c5d9813078e54c3509583077cf9f86f4176fd4d5bd76656f9",
+        "bytes": 18587
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः २७",
+        "revision": 393806,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=393806",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=393806&action=raw",
+        "file": "ws-393806.wiki",
+        "sha256": "6f536662ce3aea1363660498dc2f237fe8acd34254b7baebdb71f81c80f6df17",
+        "bytes": 33977
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः २८",
+        "revision": 222172,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=222172",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=222172&action=raw",
+        "file": "ws-222172.wiki",
+        "sha256": "a8f8b8ce6275b778063ad491e2271b9bfe35fa12e21e0b3f5e8104fe4611a40b",
+        "bytes": 27583
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः २९",
+        "revision": 170537,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=170537",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=170537&action=raw",
+        "file": "ws-170537.wiki",
+        "sha256": "b0ef3b74ed30d5a17d443f53a3cc6268cfbc56d52da7bb163ad8e9a8387de6dc",
+        "bytes": 25489
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः ३०",
+        "revision": 336660,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=336660",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=336660&action=raw",
+        "file": "ws-336660.wiki",
+        "sha256": "a00484b85cf73e0e09dbba2d1f28a3bfbb9958a61d2b3ee20f42e4e36faf5974",
+        "bytes": 13501
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः ३१",
+        "revision": 122834,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=122834",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=122834&action=raw",
+        "file": "ws-122834.wiki",
+        "sha256": "ec769fad9de95b02c6353a1a7635c586a189e4998dc252c134367fc6abb8f98c",
+        "bytes": 35309
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः ३२",
+        "revision": 364537,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=364537",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=364537&action=raw",
+        "file": "ws-364537.wiki",
+        "sha256": "0e3855a9a3a03af409c17a395d01309fc9b71af1b3db586ba2fe4c758cc1eb33",
+        "bytes": 33169
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः ३३",
+        "revision": 122838,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=122838",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=122838&action=raw",
+        "file": "ws-122838.wiki",
+        "sha256": "c9e56fc745bc23544e47ad83ed51b28256dd1ec5ad4e89ea7f8915e3e55a9b38",
+        "bytes": 16297
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः ३४",
+        "revision": 324064,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=324064",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=324064&action=raw",
+        "file": "ws-324064.wiki",
+        "sha256": "368d561bfacb8cfca845ce84b52a31d2b93128f0a3f9a2eaf00a59e577af2c25",
+        "bytes": 18871
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः ३५",
+        "revision": 122842,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=122842",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=122842&action=raw",
+        "file": "ws-122842.wiki",
+        "sha256": "57ad80765b1e8bf3e3fb1487a41a8f06838b0ac2fe556bfbc13247a6dc10a7ae",
+        "bytes": 59241
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः ३६",
+        "revision": 402677,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=402677",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=402677&action=raw",
+        "file": "ws-402677.wiki",
+        "sha256": "9eed7ff46be597d97ec234f9533fc1af8c4d509c6bca382cf9355de43b7be79c",
+        "bytes": 60702
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः ३७",
+        "revision": 362702,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=362702",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=362702&action=raw",
+        "file": "ws-362702.wiki",
+        "sha256": "001b3b15d4fc17178ba2f6745005dab20e1c62326d119f65e28205baa19204a5",
+        "bytes": 16565
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः ३८",
+        "revision": 316297,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=316297",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=316297&action=raw",
+        "file": "ws-316297.wiki",
+        "sha256": "b314310465c24d22548e2e83308e4f1261cfa4c4f5ec346ad4577dc1494b68bb",
+        "bytes": 9603
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अनुषङ्गपादः",
+        "revision": 219467,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=219467",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=219467&action=raw",
+        "file": "ws-219467.wiki",
+        "sha256": "68f35f13c1bb2e18a9666090f95c3c19bbb6da191094128d41da23206f8e83c5",
+        "bytes": 2997
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अनुषङ्गापादः",
+        "revision": 219467,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=219467",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=219467&action=raw",
+        "file": "ws-219467.wiki",
+        "sha256": "68f35f13c1bb2e18a9666090f95c3c19bbb6da191094128d41da23206f8e83c5",
+        "bytes": 2997
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/प्रक्रियापादः",
+        "revision": 122810,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=122810",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=122810&action=raw",
+        "file": "ws-122810.wiki",
+        "sha256": "a04f59b833f057c410830b5b7de5fac267c096bcd0888b7045d02ad715414ee0",
+        "bytes": 762
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः",
+        "revision": 107888,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=107888",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=107888&action=raw",
+        "file": "ws-107888.wiki",
+        "sha256": "8c08790c2f950498cd957b8865a760685ea884d507209969558119b192ddd35b",
+        "bytes": 5093
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः १",
+        "revision": 372223,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=372223",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=372223&action=raw",
+        "file": "ws-372223.wiki",
+        "sha256": "d543fc4f9774f3d4636e530687fcb1e8a50555788cad8f5b7fc6dce66b78089f",
+        "bytes": 33156
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः १०",
+        "revision": 330122,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=330122",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=330122&action=raw",
+        "file": "ws-330122.wiki",
+        "sha256": "ef2894343dc8b055a4e058ccfd1260155f1fd289b4a3abf307c63b8cbc789e4e",
+        "bytes": 31449
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ११",
+        "revision": 402907,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=402907",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=402907&action=raw",
+        "file": "ws-402907.wiki",
+        "sha256": "cc590d83d614a640859c6da314aa257df5f57a43b634552b02ebaa01147f4647",
+        "bytes": 31925
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः १२",
+        "revision": 138725,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=138725",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=138725&action=raw",
+        "file": "ws-138725.wiki",
+        "sha256": "f970d72b6e4635b2174d9a1c4e9848a9b34a1a60a22104bf88ca5775d64bd7a1",
+        "bytes": 13221
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः १३",
+        "revision": 321547,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=321547",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=321547&action=raw",
+        "file": "ws-321547.wiki",
+        "sha256": "3a8fed89f8be9142c03ccfce466387557def516487bea8a50153d36308b9cae0",
+        "bytes": 38652
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः १४",
+        "revision": 48566,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48566",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48566&action=raw",
+        "file": "ws-48566.wiki",
+        "sha256": "468a1153b85aab7db5a9a424549b96b8dae6970603a2151851711fcd23749543",
+        "bytes": 32445
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः १५",
+        "revision": 370346,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=370346",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=370346&action=raw",
+        "file": "ws-370346.wiki",
+        "sha256": "59d6fa2cc7aba61962bd7443ea8c65c8e04a1a165fc1005831a8ff25e071dc73",
+        "bytes": 19196
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः १६",
+        "revision": 48570,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48570",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48570&action=raw",
+        "file": "ws-48570.wiki",
+        "sha256": "108c46a7993bfe8cf5338a312c0d36d6bdc2c36178b57bf103288ff28877f836",
+        "bytes": 16933
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः १७",
+        "revision": 48572,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48572",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48572&action=raw",
+        "file": "ws-48572.wiki",
+        "sha256": "0be7423e04e91274142885ae43f887dc071ed79cae54df16ba760d83d7dd8769",
+        "bytes": 7148
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः १८",
+        "revision": 48574,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48574",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48574&action=raw",
+        "file": "ws-48574.wiki",
+        "sha256": "f29e16000483766a482e1b4782947f102cb42591bcefc89c15e9ece45c131abb",
+        "bytes": 5163
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः १९",
+        "revision": 400942,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=400942",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=400942&action=raw",
+        "file": "ws-400942.wiki",
+        "sha256": "3427d4a1b1f4ab48eb61966859f48c45cd04a78e039ffca899eb431965679c33",
+        "bytes": 20967
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः २",
+        "revision": 401668,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=401668",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=401668&action=raw",
+        "file": "ws-401668.wiki",
+        "sha256": "f248eb6a6dfbd876717681734a1181c3e0ca55675810be78f4956bb4c3b86cc9",
+        "bytes": 9363
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः २०",
+        "revision": 48579,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48579",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48579&action=raw",
+        "file": "ws-48579.wiki",
+        "sha256": "da33f6b74f2480e0c8fa94e96658d40c9f0f968cec3b4cf039a436359f32ae31",
+        "bytes": 7420
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः २१",
+        "revision": 48581,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48581",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48581&action=raw",
+        "file": "ws-48581.wiki",
+        "sha256": "3452129611aa49c4977f751f0dfc5a297409e5ec6836cd5e167543885fc224da",
+        "bytes": 21424
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः २२",
+        "revision": 48583,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48583",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48583&action=raw",
+        "file": "ws-48583.wiki",
+        "sha256": "52f93da8c1698b7a613aa2cf3ecda9f771ce46944ff84f9226669372784556c9",
+        "bytes": 21147
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः २३",
+        "revision": 48585,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48585",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48585&action=raw",
+        "file": "ws-48585.wiki",
+        "sha256": "ed2f6766ff00b99e06cbcbdef126e72887441852de0f9d141dde70caa3c84936",
+        "bytes": 21648
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः २४",
+        "revision": 48587,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48587",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48587&action=raw",
+        "file": "ws-48587.wiki",
+        "sha256": "8967cec50be5efa43d1ec6fdbacf8d62250f3bb88cc6d903a61673d4dc6679bf",
+        "bytes": 23535
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः २५",
+        "revision": 48590,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48590",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48590&action=raw",
+        "file": "ws-48590.wiki",
+        "sha256": "6747118ac606c980ac70088b68b0c13c371217d39942c647487391f477fc9cf8",
+        "bytes": 24329
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः २६",
+        "revision": 48592,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48592",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48592&action=raw",
+        "file": "ws-48592.wiki",
+        "sha256": "8d34d87d0fa170b206fe7a0b654885d3cb3197fce444f42e8f97a117e5984a5a",
+        "bytes": 17354
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः २७",
+        "revision": 48594,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48594",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48594&action=raw",
+        "file": "ws-48594.wiki",
+        "sha256": "ecf869595ba979089460adb4cfade2430b3fd6794ea39c58e05622e14321c830",
+        "bytes": 17954
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः २८",
+        "revision": 48596,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48596",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48596&action=raw",
+        "file": "ws-48596.wiki",
+        "sha256": "8bb5e2cc466c93d321a265e308d7aeac94fd3500b8711a007299aa838ca023c5",
+        "bytes": 20827
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः २९",
+        "revision": 48597,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48597",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48597&action=raw",
+        "file": "ws-48597.wiki",
+        "sha256": "45e58be104edebccb57256c9bcda06f49d0981f5af545c2bccccb96a8e212294",
+        "bytes": 7184
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ३",
+        "revision": 363463,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=363463",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=363463&action=raw",
+        "file": "ws-363463.wiki",
+        "sha256": "15d9a61b24b59255ddcb68e5f404b591d80cba6a8a40ac6cda0b96dbdffb69fb",
+        "bytes": 34622
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ३०",
+        "revision": 330452,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=330452",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=330452&action=raw",
+        "file": "ws-330452.wiki",
+        "sha256": "34e9b23ad63d3e108c323a8e279482d13f117f465b79d645e64216352ef586d3",
+        "bytes": 20141
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ३१",
+        "revision": 48602,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48602",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48602&action=raw",
+        "file": "ws-48602.wiki",
+        "sha256": "1e59c52134537e4f456160d7dc1e04cf85a542786180d36dc691f2ee45c20836",
+        "bytes": 11363
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ३२",
+        "revision": 48604,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48604",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48604&action=raw",
+        "file": "ws-48604.wiki",
+        "sha256": "2e118acef593771a62d225ee61355d3f6e6e529f01ed1f7082972f89de66ceb3",
+        "bytes": 17550
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ३३",
+        "revision": 48606,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48606",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48606&action=raw",
+        "file": "ws-48606.wiki",
+        "sha256": "4569ee84fef99031295cbc396a9204932fdc027a79290cbd4d3b6b151c3fb986",
+        "bytes": 10536
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ३४",
+        "revision": 315738,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=315738",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=315738&action=raw",
+        "file": "ws-315738.wiki",
+        "sha256": "f5b814c1e1c56f8fb7db2ce84476e42ec6a2b866c595a2c4c65a7eeb944f4add",
+        "bytes": 14814
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ३५",
+        "revision": 315739,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=315739",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=315739&action=raw",
+        "file": "ws-315739.wiki",
+        "sha256": "a2b5abea398dc647943256e47b2b2e0c1a86daa62d260b7b415f8d7041e41997",
+        "bytes": 16267
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ३६",
+        "revision": 48612,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48612",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48612&action=raw",
+        "file": "ws-48612.wiki",
+        "sha256": "807e5de54f79968ac3306476e82b9a72613ffcfb49cb1204de43fb08320de406",
+        "bytes": 17211
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ३७",
+        "revision": 48614,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48614",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48614&action=raw",
+        "file": "ws-48614.wiki",
+        "sha256": "e8e84c275e71c2dbc329d0043ed888f1ed5cfe3a0b5aab633da9167d5cad22de",
+        "bytes": 10585
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ३८",
+        "revision": 332933,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=332933",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=332933&action=raw",
+        "file": "ws-332933.wiki",
+        "sha256": "5f1dcc3c026795c21de64cfc5c979dc9a3779e68bcaac405b67a04a19d5acdc6",
+        "bytes": 14454
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ३९",
+        "revision": 48618,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48618",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48618&action=raw",
+        "file": "ws-48618.wiki",
+        "sha256": "8be49256d9c146255570b77b12164cc4b8d64d1cb11a6cc1a25bc1cf212592a6",
+        "bytes": 15492
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ४",
+        "revision": 48540,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48540",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48540&action=raw",
+        "file": "ws-48540.wiki",
+        "sha256": "48c3bcf85c1422011921ba533be6f4abc0f51f377048455126938e9b5b99e00e",
+        "bytes": 10765
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ४०",
+        "revision": 325208,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=325208",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=325208&action=raw",
+        "file": "ws-325208.wiki",
+        "sha256": "0d05359a068c9b2137ef0330cf7ae75a78c5f59c45e937fb7eb9627e288cb2a1",
+        "bytes": 20010
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ४१",
+        "revision": 305116,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=305116",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=305116&action=raw",
+        "file": "ws-305116.wiki",
+        "sha256": "88c71e736cf8981969fcca6be9e5847d48b3da0ff80e56fe4d67ebbd4c37f02c",
+        "bytes": 16460
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ४२",
+        "revision": 270662,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=270662",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=270662&action=raw",
+        "file": "ws-270662.wiki",
+        "sha256": "22195b6df5e9c521610b74d8771ee5990a82cd57c3c9ddfbbf5903146cef55df",
+        "bytes": 15434
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ४३",
+        "revision": 48626,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48626",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48626&action=raw",
+        "file": "ws-48626.wiki",
+        "sha256": "a750307fcd717eb0ddca14fef22830eac5101c15fd8b7c0024a568da26fd2973",
+        "bytes": 11259
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ४४",
+        "revision": 48629,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48629",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48629&action=raw",
+        "file": "ws-48629.wiki",
+        "sha256": "ca57a0683cb34b60b2341bdeb6afddea6b797c15654abc5c1390181889f285e4",
+        "bytes": 10693
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ४५",
+        "revision": 48630,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48630",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48630&action=raw",
+        "file": "ws-48630.wiki",
+        "sha256": "8691c7c111a9ad4c55aedc99e4aad5e5a8fb06e4ccecd67003551a52f7b4a1b6",
+        "bytes": 5421
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ४६",
+        "revision": 48633,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48633",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48633&action=raw",
+        "file": "ws-48633.wiki",
+        "sha256": "dca155518a0655930103adc1d561b19fe0d89759ef3a9ea97d0697b677df4fdb",
+        "bytes": 10233
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ४७",
+        "revision": 327765,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=327765",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=327765&action=raw",
+        "file": "ws-327765.wiki",
+        "sha256": "593378159776f7834cfb7e4ad2109946807bbbc2958e06ad07e42b207ce01d37",
+        "bytes": 25976
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ४८",
+        "revision": 48636,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48636",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48636&action=raw",
+        "file": "ws-48636.wiki",
+        "sha256": "53083e0639fea30527d73ff2bf43e767eb0daefa1432403dbd3272d64fcf24a4",
+        "bytes": 17986
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ४९",
+        "revision": 48637,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48637",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48637&action=raw",
+        "file": "ws-48637.wiki",
+        "sha256": "173db6b625f062bff96f16720f41a24e6c13bce6198e2d2f1e172c697b793d3c",
+        "bytes": 17397
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ५",
+        "revision": 369180,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=369180",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=369180&action=raw",
+        "file": "ws-369180.wiki",
+        "sha256": "40f2043192b5d98118251f59d2b73b6a3a5edeb031fdceebeeb17569f62bf861",
+        "bytes": 27479
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ५०",
+        "revision": 48638,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48638",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48638&action=raw",
+        "file": "ws-48638.wiki",
+        "sha256": "b3eeb66de5bff2059791fb0bf23aa3fe1104aa9980e28debc8b2f3cf480e2c2b",
+        "bytes": 16482
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ५१",
+        "revision": 48639,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48639",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48639&action=raw",
+        "file": "ws-48639.wiki",
+        "sha256": "2f5498ab34c59e74f4341177762e170684d14e582d6ce9ffc3283c83d40d9b43",
+        "bytes": 18436
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ५२",
+        "revision": 48640,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48640",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48640&action=raw",
+        "file": "ws-48640.wiki",
+        "sha256": "455cb4984e4bb6b774eccbdd8d2ca6e74630c8d3ea803a728b0e099fa0c508d9",
+        "bytes": 12012
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ५३",
+        "revision": 48641,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48641",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48641&action=raw",
+        "file": "ws-48641.wiki",
+        "sha256": "1c6f64c8333f140a291c56ab2889929ac56c58354d45ee6cd918c4c2ebe5421c",
+        "bytes": 14642
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ५४",
+        "revision": 48642,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48642",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48642&action=raw",
+        "file": "ws-48642.wiki",
+        "sha256": "e58450ac50dd97f8e883e30fc4ea8c7d53edf42b75a56bcff95ca75d9e0e1bff",
+        "bytes": 15450
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ५५",
+        "revision": 48643,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48643",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48643&action=raw",
+        "file": "ws-48643.wiki",
+        "sha256": "6adcbfa4dd50103f58fab7287c0a6d18bf9542b2d27b94203f15bd73776434ae",
+        "bytes": 7779
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ५६",
+        "revision": 48644,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48644",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48644&action=raw",
+        "file": "ws-48644.wiki",
+        "sha256": "7d7c615e524b6ab60753168c576a28e5f9ef002b2e82108f8e1737d18ded1aef",
+        "bytes": 15842
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ५७",
+        "revision": 48645,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48645",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48645&action=raw",
+        "file": "ws-48645.wiki",
+        "sha256": "3d76a20168b36e4a97fed17bc671c1858206a6e36a027d0afeedfb972c6513fe",
+        "bytes": 19949
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ५८",
+        "revision": 48646,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48646",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48646&action=raw",
+        "file": "ws-48646.wiki",
+        "sha256": "5ab9b2e11b23e8a4d7f9b0dfb54f01aebb9f14b36125a509a3f773a2a68ae1be",
+        "bytes": 10407
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ५९",
+        "revision": 363068,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=363068",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=363068&action=raw",
+        "file": "ws-363068.wiki",
+        "sha256": "60f95efce91bd5842b7e69d1cd1f3819fcb6ca7ed3e67df84b2feaf75f44b619",
+        "bytes": 23021
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ६",
+        "revision": 403534,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=403534",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=403534&action=raw",
+        "file": "ws-403534.wiki",
+        "sha256": "d0780d9153060c5026d4b1e1ec8bf794335b9d02b48730635ab3528c2661bfbd",
+        "bytes": 10900
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ६०",
+        "revision": 48648,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48648",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48648&action=raw",
+        "file": "ws-48648.wiki",
+        "sha256": "8aab6573f66d5aebb9117dc03358490712a7f75a5dfb414eab93aa62a8d7d9d2",
+        "bytes": 8422
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ६१",
+        "revision": 336638,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=336638",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=336638&action=raw",
+        "file": "ws-336638.wiki",
+        "sha256": "13f933f3589d95f45eddb337faa5fc6dd6a1ae2a9cc96cdea3be6b7de564f633",
+        "bytes": 14820
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ६२",
+        "revision": 48650,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48650",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48650&action=raw",
+        "file": "ws-48650.wiki",
+        "sha256": "7f6081c9ab9e740ef3fb666df42991969359362d0cb32557522a068b3516431a",
+        "bytes": 12159
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ६३",
+        "revision": 232501,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=232501",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=232501&action=raw",
+        "file": "ws-232501.wiki",
+        "sha256": "b95444bb21750309615d7f31566232c5c25d472aac66726a9e93a7a0a962d1a1",
+        "bytes": 56239
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ६४",
+        "revision": 48652,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48652",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48652&action=raw",
+        "file": "ws-48652.wiki",
+        "sha256": "cfd84c4fa7c59d0333857426f3de376b12cb89acf792d8ee2f4b789cd2b072cd",
+        "bytes": 7288
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ६५",
+        "revision": 364295,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=364295",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=364295&action=raw",
+        "file": "ws-364295.wiki",
+        "sha256": "7f5afdb858544c74ccc1c8d0c5dbc0408837e049eae7edf11068503640f22d96",
+        "bytes": 13863
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ६६",
+        "revision": 136787,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=136787",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=136787&action=raw",
+        "file": "ws-136787.wiki",
+        "sha256": "018a8591cde904f002af84584ece3f6e9a93293a2f6f0ce96f42980dffc38162",
+        "bytes": 24200
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ६७",
+        "revision": 344589,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=344589",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=344589&action=raw",
+        "file": "ws-344589.wiki",
+        "sha256": "952890709ccaa41c96384e5fb92a558a1de6e1fc8c3dc200e95a8e847b927d26",
+        "bytes": 28314
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ६८",
+        "revision": 403356,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=403356",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=403356&action=raw",
+        "file": "ws-403356.wiki",
+        "sha256": "7386e2f80243be8b74092c8b7147014eabc0e053f546be0f74e8d3c84fe69f10",
+        "bytes": 28676
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ६९",
+        "revision": 360459,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=360459",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=360459&action=raw",
+        "file": "ws-360459.wiki",
+        "sha256": "3a03a161afb3e5fd49205f5f2a5b333725221390ada4fce0b44c6c68cae2f7ac",
+        "bytes": 15078
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ७",
+        "revision": 403355,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=403355",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=403355&action=raw",
+        "file": "ws-403355.wiki",
+        "sha256": "e99553937aac49888e8f3bc1913494c46b2fc584ca49360910125bc08cfc65a2",
+        "bytes": 123575
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ७०",
+        "revision": 353395,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=353395",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=353395&action=raw",
+        "file": "ws-353395.wiki",
+        "sha256": "6a9bbb3758abc2bffc0b923eed2dec4c464fa500e641ee79d6e6892a1f64cf34",
+        "bytes": 12552
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ७१",
+        "revision": 402805,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=402805",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=402805&action=raw",
+        "file": "ws-402805.wiki",
+        "sha256": "d2a496c59b6d1ed5daf7b80cb70d5d358438a2c05e6bd3acca9bfdc6dec23ee8",
+        "bytes": 68018
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ७२",
+        "revision": 73795,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=73795",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=73795&action=raw",
+        "file": "ws-73795.wiki",
+        "sha256": "10cd1b3cda8006038dd7ae1394260d26b5ccb855ab70c2ebbb1fba8b62637fd4",
+        "bytes": 50606
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ७३",
+        "revision": 48661,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=48661",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=48661&action=raw",
+        "file": "ws-48661.wiki",
+        "sha256": "aaf89f37ed53a5837a2be8d1bc12f5196dc5e17cb13eb0299c9bbea375a37c9e",
+        "bytes": 34515
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ७४",
+        "revision": 400189,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=400189",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=400189&action=raw",
+        "file": "ws-400189.wiki",
+        "sha256": "5052e6101e1267afb2c0041e4315ace81c48d736d0bb36ffcb64221bcc7aff6e",
+        "bytes": 73640
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ८",
+        "revision": 324538,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=324538",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=324538&action=raw",
+        "file": "ws-324538.wiki",
+        "sha256": "58a3184cd47408697d1f83a81f8cc4135e27df81695dacb89cfeec4baf02e0db",
+        "bytes": 26812
+      },
+      {
+        "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ९",
+        "revision": 329062,
+        "url": "https://sa.wikisource.org/w/index.php?oldid=329062",
+        "raw_url": "https://sa.wikisource.org/w/index.php?oldid=329062&action=raw",
+        "file": "ws-329062.wiki",
+        "sha256": "8ca892f16fb10ab596a9565c0f941edc9bba408004ce82f883d260f69c1eaa96",
+        "bytes": 19443
+      }
+    ]
+  },
+  "references": [
+    {
+      "file": "gretil-part-1.html",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/3_purana/brndp1_u.htm",
+      "sha256": "4b1e8bab1b5f8330c53007d192a62662a740bcc8456de86587aecccf7d02203a",
+      "part": 1,
+      "licence": "THIS GRETIL TEXT FILE IS FOR REFERENCE PURPOSES ONLY! COPYRIGHT AND TERMS OF USAGE AS FOR SOURCE FILE.",
+      "redistribute": false
+    },
+    {
+      "file": "gretil-part-2.html",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/3_purana/brndp2_u.htm",
+      "sha256": "759c2d5a2807ffdf18a47507d1b5f274c556cb3193d7fe8dc629e6db0f0b9c01",
+      "part": 2,
+      "licence": "THIS GRETIL TEXT FILE IS FOR REFERENCE PURPOSES ONLY! COPYRIGHT AND TERMS OF USAGE AS FOR SOURCE FILE.",
+      "redistribute": false
+    },
+    {
+      "file": "gretil-part-3.html",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/3_purana/brndp3_u.htm",
+      "sha256": "7a2c0a906e28fe400fe6cf1a7d7c5a6a6f4d69e9e4ec17b35bd5f64ea55e55fd",
+      "part": 3,
+      "licence": "THIS GRETIL TEXT FILE IS FOR REFERENCE PURPOSES ONLY! COPYRIGHT AND TERMS OF USAGE AS FOR SOURCE FILE.",
+      "redistribute": false
+    },
+    {
+      "file": "khemraj-1914-ocr.txt",
+      "url": "https://archive.org/download/Fwtd_brahmand-maha-puran-sanskrit-printed-khemraj-1914-mumukshu-bhawan-collection/Brahmand%20Maha%20Puran%20Sanskrit%20Printed%20Khemraj%201914%20-%20Mumukshu%20Bhawan%20Collection_djvu.txt",
+      "sha256": "3b8032b2a916df5c32cd0bc7fae047115d01193d092d88dfa7b1e10b1002c0de",
+      "licence": "CC0 1.0 Universal",
+      "redistribute": true
+    }
+  ],
+  "primary_pages": [
+    {
+      "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः ०१",
+      "revision": 142071,
+      "file": "ws-142071.wiki",
+      "sha256": "3d32488c8ce99104dba7a69914f16b90bd04b4507cea80e386d88b818a7fee12",
+      "bhaga": 1,
+      "chapter": 1
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः ०२",
+      "revision": 222310,
+      "file": "ws-222310.wiki",
+      "sha256": "28471967fe539da578459e7523f712f18d95e2b91c01d5b14b8124f25e9b8357",
+      "bhaga": 1,
+      "chapter": 2
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः ०३",
+      "revision": 291304,
+      "file": "ws-291304.wiki",
+      "sha256": "55848da4bdb6dffcff2f54bef411f29e7c2d42241ea68a1ec823a8d188ac078a",
+      "bhaga": 1,
+      "chapter": 3
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः ०४",
+      "revision": 142068,
+      "file": "ws-142068.wiki",
+      "sha256": "294ca36e7f15a7ed1bdc3d2e90e1eb4a7d23cd550ed114886a61c62bc545d21b",
+      "bhaga": 1,
+      "chapter": 4
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः ०५",
+      "revision": 402165,
+      "file": "ws-402165.wiki",
+      "sha256": "b56b711b0ea247bf7236bff7bbadfe1bf71bc8aad25c8cfc633b5200230d4d1a",
+      "bhaga": 1,
+      "chapter": 5
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः ०६",
+      "revision": 218195,
+      "file": "ws-218195.wiki",
+      "sha256": "5ab8dbab7514a0fd124a768bf714818db6a872c7ebe97454521f27a2577b8c92",
+      "bhaga": 1,
+      "chapter": 6
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः ०७",
+      "revision": 401858,
+      "file": "ws-401858.wiki",
+      "sha256": "4dcd4e736eb0b1428edebcdfd641d550ce16c37157342f22c39454bceadb0ca2",
+      "bhaga": 1,
+      "chapter": 7
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः ०८",
+      "revision": 355761,
+      "file": "ws-355761.wiki",
+      "sha256": "9bee74415f4e1c7392f38b4cf006f0911dcfa7434763e60afcdbdfb94c724831",
+      "bhaga": 1,
+      "chapter": 8
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः ०९",
+      "revision": 355757,
+      "file": "ws-355757.wiki",
+      "sha256": "5533d2ae0d0b825a7c4f5aebcfaa4868b0cd60f6acd47267dffc49276a24d54a",
+      "bhaga": 1,
+      "chapter": 9
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः १०",
+      "revision": 219965,
+      "file": "ws-219965.wiki",
+      "sha256": "298f8621bc5be1c5b87956ac5a8896057e23637ef8930c5abb7b348190e32425",
+      "bhaga": 1,
+      "chapter": 10
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः ११",
+      "revision": 334604,
+      "file": "ws-334604.wiki",
+      "sha256": "a313491bc3aaa7e5603e1a8bdd25f2c73b32b28b7b1dbfdb3eb2734cca34dd56",
+      "bhaga": 1,
+      "chapter": 11
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः १२",
+      "revision": 400664,
+      "file": "ws-400664.wiki",
+      "sha256": "612e0cc4e44aea7de045eaea903ca3f53519c126b32b3f1731b6fd452b52d26c",
+      "bhaga": 1,
+      "chapter": 12
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः १३",
+      "revision": 368752,
+      "file": "ws-368752.wiki",
+      "sha256": "6dd8e55b6eb7a45bb5c9854f9a7fa704cc526d1e63ab18141041d32e1beccab0",
+      "bhaga": 1,
+      "chapter": 13
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः १४",
+      "revision": 122778,
+      "file": "ws-122778.wiki",
+      "sha256": "76424bf7791da200b23ced324ef6dbbb8f09ce428f737639197b91441dc8e61f",
+      "bhaga": 1,
+      "chapter": 14
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः १५",
+      "revision": 401092,
+      "file": "ws-401092.wiki",
+      "sha256": "d4fe5c09ea28eca8996da1ed6d5a572b3c74fe25c760bd841c9b42d91498e7dd",
+      "bhaga": 1,
+      "chapter": 15
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः १६",
+      "revision": 122782,
+      "file": "ws-122782.wiki",
+      "sha256": "c8db53e7b721180b8e10cc4effa5042a3172fa196dca236bc0c7dd47ef1b9d8f",
+      "bhaga": 1,
+      "chapter": 16
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः १७",
+      "revision": 398650,
+      "file": "ws-398650.wiki",
+      "sha256": "5182d91785927ab438dc3113369cef29a891850873b0ae4cd036a142ae674cc5",
+      "bhaga": 1,
+      "chapter": 17
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः १८",
+      "revision": 322820,
+      "file": "ws-322820.wiki",
+      "sha256": "8443a525f0870a798373555ef97a5ae81b41b64514e7f63ea7ee5dd0a5ba3afb",
+      "bhaga": 1,
+      "chapter": 18
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः १९",
+      "revision": 402477,
+      "file": "ws-402477.wiki",
+      "sha256": "4a3ec8ba690a77198287c67bdfef6aaeaa15300b044a970406c0329a2b03a909",
+      "bhaga": 1,
+      "chapter": 19
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः २०",
+      "revision": 122790,
+      "file": "ws-122790.wiki",
+      "sha256": "accb1f2098051abb399f21aec075302d5a4816845bf7d4642a9a699d3d600ffe",
+      "bhaga": 1,
+      "chapter": 20
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः २१",
+      "revision": 402658,
+      "file": "ws-402658.wiki",
+      "sha256": "a4c87f30cecb7c667adb4317e82b387e70e1a5677a8d9bc598b3d09b18b97eb8",
+      "bhaga": 1,
+      "chapter": 21
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः २२",
+      "revision": 305494,
+      "file": "ws-305494.wiki",
+      "sha256": "be4668dccceaa1d8172a4b91afdbb50e44a0475d55d2dcbab3762c25b9d517d1",
+      "bhaga": 1,
+      "chapter": 22
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः २३",
+      "revision": 400986,
+      "file": "ws-400986.wiki",
+      "sha256": "b4874dbb4a5f0d09a2275162ac4a99e6c1f1eb82ead55e6cfcbab7c5166ba694",
+      "bhaga": 1,
+      "chapter": 23
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः २४",
+      "revision": 401250,
+      "file": "ws-401250.wiki",
+      "sha256": "74b6367fbd77159808f26f2c7859f6cdeab38b8134b8d8039d0f3bced515b807",
+      "bhaga": 1,
+      "chapter": 24
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः २५",
+      "revision": 122822,
+      "file": "ws-122822.wiki",
+      "sha256": "c53eb8457e0456f192500093e551d6fa7e791bfa69e9d63b329658e9aba9d808",
+      "bhaga": 1,
+      "chapter": 25
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः २६",
+      "revision": 209257,
+      "file": "ws-209257.wiki",
+      "sha256": "fd22028c080a792c5d9813078e54c3509583077cf9f86f4176fd4d5bd76656f9",
+      "bhaga": 1,
+      "chapter": 26
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः २७",
+      "revision": 393806,
+      "file": "ws-393806.wiki",
+      "sha256": "6f536662ce3aea1363660498dc2f237fe8acd34254b7baebdb71f81c80f6df17",
+      "bhaga": 1,
+      "chapter": 27
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः २८",
+      "revision": 222172,
+      "file": "ws-222172.wiki",
+      "sha256": "a8f8b8ce6275b778063ad491e2271b9bfe35fa12e21e0b3f5e8104fe4611a40b",
+      "bhaga": 1,
+      "chapter": 28
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः २९",
+      "revision": 170537,
+      "file": "ws-170537.wiki",
+      "sha256": "b0ef3b74ed30d5a17d443f53a3cc6268cfbc56d52da7bb163ad8e9a8387de6dc",
+      "bhaga": 1,
+      "chapter": 29
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः ३०",
+      "revision": 336660,
+      "file": "ws-336660.wiki",
+      "sha256": "a00484b85cf73e0e09dbba2d1f28a3bfbb9958a61d2b3ee20f42e4e36faf5974",
+      "bhaga": 1,
+      "chapter": 30
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः ३१",
+      "revision": 122834,
+      "file": "ws-122834.wiki",
+      "sha256": "ec769fad9de95b02c6353a1a7635c586a189e4998dc252c134367fc6abb8f98c",
+      "bhaga": 1,
+      "chapter": 31
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः ३२",
+      "revision": 364537,
+      "file": "ws-364537.wiki",
+      "sha256": "0e3855a9a3a03af409c17a395d01309fc9b71af1b3db586ba2fe4c758cc1eb33",
+      "bhaga": 1,
+      "chapter": 32
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः ३३",
+      "revision": 122838,
+      "file": "ws-122838.wiki",
+      "sha256": "c9e56fc745bc23544e47ad83ed51b28256dd1ec5ad4e89ea7f8915e3e55a9b38",
+      "bhaga": 1,
+      "chapter": 33
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः ३४",
+      "revision": 324064,
+      "file": "ws-324064.wiki",
+      "sha256": "368d561bfacb8cfca845ce84b52a31d2b93128f0a3f9a2eaf00a59e577af2c25",
+      "bhaga": 1,
+      "chapter": 34
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः ३५",
+      "revision": 122842,
+      "file": "ws-122842.wiki",
+      "sha256": "57ad80765b1e8bf3e3fb1487a41a8f06838b0ac2fe556bfbc13247a6dc10a7ae",
+      "bhaga": 1,
+      "chapter": 35
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः ३६",
+      "revision": 402677,
+      "file": "ws-402677.wiki",
+      "sha256": "9eed7ff46be597d97ec234f9533fc1af8c4d509c6bca382cf9355de43b7be79c",
+      "bhaga": 1,
+      "chapter": 36
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः ३७",
+      "revision": 362702,
+      "file": "ws-362702.wiki",
+      "sha256": "001b3b15d4fc17178ba2f6745005dab20e1c62326d119f65e28205baa19204a5",
+      "bhaga": 1,
+      "chapter": 37
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः ३८",
+      "revision": 316297,
+      "file": "ws-316297.wiki",
+      "sha256": "b314310465c24d22548e2e83308e4f1261cfa4c4f5ec346ad4577dc1494b68bb",
+      "bhaga": 1,
+      "chapter": 38
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः १",
+      "revision": 372223,
+      "file": "ws-372223.wiki",
+      "sha256": "d543fc4f9774f3d4636e530687fcb1e8a50555788cad8f5b7fc6dce66b78089f",
+      "bhaga": 2,
+      "chapter": 1
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः २",
+      "revision": 401668,
+      "file": "ws-401668.wiki",
+      "sha256": "f248eb6a6dfbd876717681734a1181c3e0ca55675810be78f4956bb4c3b86cc9",
+      "bhaga": 2,
+      "chapter": 2
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ३",
+      "revision": 363463,
+      "file": "ws-363463.wiki",
+      "sha256": "15d9a61b24b59255ddcb68e5f404b591d80cba6a8a40ac6cda0b96dbdffb69fb",
+      "bhaga": 2,
+      "chapter": 3
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ४",
+      "revision": 48540,
+      "file": "ws-48540.wiki",
+      "sha256": "48c3bcf85c1422011921ba533be6f4abc0f51f377048455126938e9b5b99e00e",
+      "bhaga": 2,
+      "chapter": 4
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ५",
+      "revision": 369180,
+      "file": "ws-369180.wiki",
+      "sha256": "40f2043192b5d98118251f59d2b73b6a3a5edeb031fdceebeeb17569f62bf861",
+      "bhaga": 2,
+      "chapter": 5
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ६",
+      "revision": 403534,
+      "file": "ws-403534.wiki",
+      "sha256": "d0780d9153060c5026d4b1e1ec8bf794335b9d02b48730635ab3528c2661bfbd",
+      "bhaga": 2,
+      "chapter": 6
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ७",
+      "revision": 403355,
+      "file": "ws-403355.wiki",
+      "sha256": "e99553937aac49888e8f3bc1913494c46b2fc584ca49360910125bc08cfc65a2",
+      "bhaga": 2,
+      "chapter": 7
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ८",
+      "revision": 324538,
+      "file": "ws-324538.wiki",
+      "sha256": "58a3184cd47408697d1f83a81f8cc4135e27df81695dacb89cfeec4baf02e0db",
+      "bhaga": 2,
+      "chapter": 8
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ९",
+      "revision": 329062,
+      "file": "ws-329062.wiki",
+      "sha256": "8ca892f16fb10ab596a9565c0f941edc9bba408004ce82f883d260f69c1eaa96",
+      "bhaga": 2,
+      "chapter": 9
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः १०",
+      "revision": 330122,
+      "file": "ws-330122.wiki",
+      "sha256": "ef2894343dc8b055a4e058ccfd1260155f1fd289b4a3abf307c63b8cbc789e4e",
+      "bhaga": 2,
+      "chapter": 10
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ११",
+      "revision": 402907,
+      "file": "ws-402907.wiki",
+      "sha256": "cc590d83d614a640859c6da314aa257df5f57a43b634552b02ebaa01147f4647",
+      "bhaga": 2,
+      "chapter": 11
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः १२",
+      "revision": 138725,
+      "file": "ws-138725.wiki",
+      "sha256": "f970d72b6e4635b2174d9a1c4e9848a9b34a1a60a22104bf88ca5775d64bd7a1",
+      "bhaga": 2,
+      "chapter": 12
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः १३",
+      "revision": 321547,
+      "file": "ws-321547.wiki",
+      "sha256": "3a8fed89f8be9142c03ccfce466387557def516487bea8a50153d36308b9cae0",
+      "bhaga": 2,
+      "chapter": 13
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः १४",
+      "revision": 48566,
+      "file": "ws-48566.wiki",
+      "sha256": "468a1153b85aab7db5a9a424549b96b8dae6970603a2151851711fcd23749543",
+      "bhaga": 2,
+      "chapter": 14
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः १५",
+      "revision": 370346,
+      "file": "ws-370346.wiki",
+      "sha256": "59d6fa2cc7aba61962bd7443ea8c65c8e04a1a165fc1005831a8ff25e071dc73",
+      "bhaga": 2,
+      "chapter": 15
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः १६",
+      "revision": 48570,
+      "file": "ws-48570.wiki",
+      "sha256": "108c46a7993bfe8cf5338a312c0d36d6bdc2c36178b57bf103288ff28877f836",
+      "bhaga": 2,
+      "chapter": 16
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः १७",
+      "revision": 48572,
+      "file": "ws-48572.wiki",
+      "sha256": "0be7423e04e91274142885ae43f887dc071ed79cae54df16ba760d83d7dd8769",
+      "bhaga": 2,
+      "chapter": 17
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः १८",
+      "revision": 48574,
+      "file": "ws-48574.wiki",
+      "sha256": "f29e16000483766a482e1b4782947f102cb42591bcefc89c15e9ece45c131abb",
+      "bhaga": 2,
+      "chapter": 18
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः १९",
+      "revision": 400942,
+      "file": "ws-400942.wiki",
+      "sha256": "3427d4a1b1f4ab48eb61966859f48c45cd04a78e039ffca899eb431965679c33",
+      "bhaga": 2,
+      "chapter": 19
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः २०",
+      "revision": 48579,
+      "file": "ws-48579.wiki",
+      "sha256": "da33f6b74f2480e0c8fa94e96658d40c9f0f968cec3b4cf039a436359f32ae31",
+      "bhaga": 2,
+      "chapter": 20
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः २१",
+      "revision": 48581,
+      "file": "ws-48581.wiki",
+      "sha256": "3452129611aa49c4977f751f0dfc5a297409e5ec6836cd5e167543885fc224da",
+      "bhaga": 2,
+      "chapter": 21
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः २२",
+      "revision": 48583,
+      "file": "ws-48583.wiki",
+      "sha256": "52f93da8c1698b7a613aa2cf3ecda9f771ce46944ff84f9226669372784556c9",
+      "bhaga": 2,
+      "chapter": 22
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः २३",
+      "revision": 48585,
+      "file": "ws-48585.wiki",
+      "sha256": "ed2f6766ff00b99e06cbcbdef126e72887441852de0f9d141dde70caa3c84936",
+      "bhaga": 2,
+      "chapter": 23
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः २४",
+      "revision": 48587,
+      "file": "ws-48587.wiki",
+      "sha256": "8967cec50be5efa43d1ec6fdbacf8d62250f3bb88cc6d903a61673d4dc6679bf",
+      "bhaga": 2,
+      "chapter": 24
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः २५",
+      "revision": 48590,
+      "file": "ws-48590.wiki",
+      "sha256": "6747118ac606c980ac70088b68b0c13c371217d39942c647487391f477fc9cf8",
+      "bhaga": 2,
+      "chapter": 25
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः २६",
+      "revision": 48592,
+      "file": "ws-48592.wiki",
+      "sha256": "8d34d87d0fa170b206fe7a0b654885d3cb3197fce444f42e8f97a117e5984a5a",
+      "bhaga": 2,
+      "chapter": 26
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः २७",
+      "revision": 48594,
+      "file": "ws-48594.wiki",
+      "sha256": "ecf869595ba979089460adb4cfade2430b3fd6794ea39c58e05622e14321c830",
+      "bhaga": 2,
+      "chapter": 27
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः २८",
+      "revision": 48596,
+      "file": "ws-48596.wiki",
+      "sha256": "8bb5e2cc466c93d321a265e308d7aeac94fd3500b8711a007299aa838ca023c5",
+      "bhaga": 2,
+      "chapter": 28
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः २९",
+      "revision": 48597,
+      "file": "ws-48597.wiki",
+      "sha256": "45e58be104edebccb57256c9bcda06f49d0981f5af545c2bccccb96a8e212294",
+      "bhaga": 2,
+      "chapter": 29
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ३०",
+      "revision": 330452,
+      "file": "ws-330452.wiki",
+      "sha256": "34e9b23ad63d3e108c323a8e279482d13f117f465b79d645e64216352ef586d3",
+      "bhaga": 2,
+      "chapter": 30
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ३१",
+      "revision": 48602,
+      "file": "ws-48602.wiki",
+      "sha256": "1e59c52134537e4f456160d7dc1e04cf85a542786180d36dc691f2ee45c20836",
+      "bhaga": 2,
+      "chapter": 31
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ३२",
+      "revision": 48604,
+      "file": "ws-48604.wiki",
+      "sha256": "2e118acef593771a62d225ee61355d3f6e6e529f01ed1f7082972f89de66ceb3",
+      "bhaga": 2,
+      "chapter": 32
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ३३",
+      "revision": 48606,
+      "file": "ws-48606.wiki",
+      "sha256": "4569ee84fef99031295cbc396a9204932fdc027a79290cbd4d3b6b151c3fb986",
+      "bhaga": 2,
+      "chapter": 33
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ३४",
+      "revision": 315738,
+      "file": "ws-315738.wiki",
+      "sha256": "f5b814c1e1c56f8fb7db2ce84476e42ec6a2b866c595a2c4c65a7eeb944f4add",
+      "bhaga": 2,
+      "chapter": 34
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ३५",
+      "revision": 315739,
+      "file": "ws-315739.wiki",
+      "sha256": "a2b5abea398dc647943256e47b2b2e0c1a86daa62d260b7b415f8d7041e41997",
+      "bhaga": 2,
+      "chapter": 35
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ३६",
+      "revision": 48612,
+      "file": "ws-48612.wiki",
+      "sha256": "807e5de54f79968ac3306476e82b9a72613ffcfb49cb1204de43fb08320de406",
+      "bhaga": 2,
+      "chapter": 36
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ३७",
+      "revision": 48614,
+      "file": "ws-48614.wiki",
+      "sha256": "e8e84c275e71c2dbc329d0043ed888f1ed5cfe3a0b5aab633da9167d5cad22de",
+      "bhaga": 2,
+      "chapter": 37
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ३८",
+      "revision": 332933,
+      "file": "ws-332933.wiki",
+      "sha256": "5f1dcc3c026795c21de64cfc5c979dc9a3779e68bcaac405b67a04a19d5acdc6",
+      "bhaga": 2,
+      "chapter": 38
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ३९",
+      "revision": 48618,
+      "file": "ws-48618.wiki",
+      "sha256": "8be49256d9c146255570b77b12164cc4b8d64d1cb11a6cc1a25bc1cf212592a6",
+      "bhaga": 2,
+      "chapter": 39
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ४०",
+      "revision": 325208,
+      "file": "ws-325208.wiki",
+      "sha256": "0d05359a068c9b2137ef0330cf7ae75a78c5f59c45e937fb7eb9627e288cb2a1",
+      "bhaga": 2,
+      "chapter": 40
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ४१",
+      "revision": 305116,
+      "file": "ws-305116.wiki",
+      "sha256": "88c71e736cf8981969fcca6be9e5847d48b3da0ff80e56fe4d67ebbd4c37f02c",
+      "bhaga": 2,
+      "chapter": 41
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ४२",
+      "revision": 270662,
+      "file": "ws-270662.wiki",
+      "sha256": "22195b6df5e9c521610b74d8771ee5990a82cd57c3c9ddfbbf5903146cef55df",
+      "bhaga": 2,
+      "chapter": 42
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ४३",
+      "revision": 48626,
+      "file": "ws-48626.wiki",
+      "sha256": "a750307fcd717eb0ddca14fef22830eac5101c15fd8b7c0024a568da26fd2973",
+      "bhaga": 2,
+      "chapter": 43
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ४४",
+      "revision": 48629,
+      "file": "ws-48629.wiki",
+      "sha256": "ca57a0683cb34b60b2341bdeb6afddea6b797c15654abc5c1390181889f285e4",
+      "bhaga": 2,
+      "chapter": 44
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ४५",
+      "revision": 48630,
+      "file": "ws-48630.wiki",
+      "sha256": "8691c7c111a9ad4c55aedc99e4aad5e5a8fb06e4ccecd67003551a52f7b4a1b6",
+      "bhaga": 2,
+      "chapter": 45
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ४६",
+      "revision": 48633,
+      "file": "ws-48633.wiki",
+      "sha256": "dca155518a0655930103adc1d561b19fe0d89759ef3a9ea97d0697b677df4fdb",
+      "bhaga": 2,
+      "chapter": 46
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ४७",
+      "revision": 327765,
+      "file": "ws-327765.wiki",
+      "sha256": "593378159776f7834cfb7e4ad2109946807bbbc2958e06ad07e42b207ce01d37",
+      "bhaga": 2,
+      "chapter": 47
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ४८",
+      "revision": 48636,
+      "file": "ws-48636.wiki",
+      "sha256": "53083e0639fea30527d73ff2bf43e767eb0daefa1432403dbd3272d64fcf24a4",
+      "bhaga": 2,
+      "chapter": 48
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ४९",
+      "revision": 48637,
+      "file": "ws-48637.wiki",
+      "sha256": "173db6b625f062bff96f16720f41a24e6c13bce6198e2d2f1e172c697b793d3c",
+      "bhaga": 2,
+      "chapter": 49
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ५०",
+      "revision": 48638,
+      "file": "ws-48638.wiki",
+      "sha256": "b3eeb66de5bff2059791fb0bf23aa3fe1104aa9980e28debc8b2f3cf480e2c2b",
+      "bhaga": 2,
+      "chapter": 50
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ५१",
+      "revision": 48639,
+      "file": "ws-48639.wiki",
+      "sha256": "2f5498ab34c59e74f4341177762e170684d14e582d6ce9ffc3283c83d40d9b43",
+      "bhaga": 2,
+      "chapter": 51
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ५२",
+      "revision": 48640,
+      "file": "ws-48640.wiki",
+      "sha256": "455cb4984e4bb6b774eccbdd8d2ca6e74630c8d3ea803a728b0e099fa0c508d9",
+      "bhaga": 2,
+      "chapter": 52
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ५३",
+      "revision": 48641,
+      "file": "ws-48641.wiki",
+      "sha256": "1c6f64c8333f140a291c56ab2889929ac56c58354d45ee6cd918c4c2ebe5421c",
+      "bhaga": 2,
+      "chapter": 53
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ५४",
+      "revision": 48642,
+      "file": "ws-48642.wiki",
+      "sha256": "e58450ac50dd97f8e883e30fc4ea8c7d53edf42b75a56bcff95ca75d9e0e1bff",
+      "bhaga": 2,
+      "chapter": 54
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ५५",
+      "revision": 48643,
+      "file": "ws-48643.wiki",
+      "sha256": "6adcbfa4dd50103f58fab7287c0a6d18bf9542b2d27b94203f15bd73776434ae",
+      "bhaga": 2,
+      "chapter": 55
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ५६",
+      "revision": 48644,
+      "file": "ws-48644.wiki",
+      "sha256": "7d7c615e524b6ab60753168c576a28e5f9ef002b2e82108f8e1737d18ded1aef",
+      "bhaga": 2,
+      "chapter": 56
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ५७",
+      "revision": 48645,
+      "file": "ws-48645.wiki",
+      "sha256": "3d76a20168b36e4a97fed17bc671c1858206a6e36a027d0afeedfb972c6513fe",
+      "bhaga": 2,
+      "chapter": 57
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ५८",
+      "revision": 48646,
+      "file": "ws-48646.wiki",
+      "sha256": "5ab9b2e11b23e8a4d7f9b0dfb54f01aebb9f14b36125a509a3f773a2a68ae1be",
+      "bhaga": 2,
+      "chapter": 58
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ५९",
+      "revision": 363068,
+      "file": "ws-363068.wiki",
+      "sha256": "60f95efce91bd5842b7e69d1cd1f3819fcb6ca7ed3e67df84b2feaf75f44b619",
+      "bhaga": 2,
+      "chapter": 59
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ६०",
+      "revision": 48648,
+      "file": "ws-48648.wiki",
+      "sha256": "8aab6573f66d5aebb9117dc03358490712a7f75a5dfb414eab93aa62a8d7d9d2",
+      "bhaga": 2,
+      "chapter": 60
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ६१",
+      "revision": 336638,
+      "file": "ws-336638.wiki",
+      "sha256": "13f933f3589d95f45eddb337faa5fc6dd6a1ae2a9cc96cdea3be6b7de564f633",
+      "bhaga": 2,
+      "chapter": 61
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ६२",
+      "revision": 48650,
+      "file": "ws-48650.wiki",
+      "sha256": "7f6081c9ab9e740ef3fb666df42991969359362d0cb32557522a068b3516431a",
+      "bhaga": 2,
+      "chapter": 62
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ६३",
+      "revision": 232501,
+      "file": "ws-232501.wiki",
+      "sha256": "b95444bb21750309615d7f31566232c5c25d472aac66726a9e93a7a0a962d1a1",
+      "bhaga": 2,
+      "chapter": 63
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ६४",
+      "revision": 48652,
+      "file": "ws-48652.wiki",
+      "sha256": "cfd84c4fa7c59d0333857426f3de376b12cb89acf792d8ee2f4b789cd2b072cd",
+      "bhaga": 2,
+      "chapter": 64
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ६५",
+      "revision": 364295,
+      "file": "ws-364295.wiki",
+      "sha256": "7f5afdb858544c74ccc1c8d0c5dbc0408837e049eae7edf11068503640f22d96",
+      "bhaga": 2,
+      "chapter": 65
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ६६",
+      "revision": 136787,
+      "file": "ws-136787.wiki",
+      "sha256": "018a8591cde904f002af84584ece3f6e9a93293a2f6f0ce96f42980dffc38162",
+      "bhaga": 2,
+      "chapter": 66
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ६७",
+      "revision": 344589,
+      "file": "ws-344589.wiki",
+      "sha256": "952890709ccaa41c96384e5fb92a558a1de6e1fc8c3dc200e95a8e847b927d26",
+      "bhaga": 2,
+      "chapter": 67
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ६८",
+      "revision": 403356,
+      "file": "ws-403356.wiki",
+      "sha256": "7386e2f80243be8b74092c8b7147014eabc0e053f546be0f74e8d3c84fe69f10",
+      "bhaga": 2,
+      "chapter": 68
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ६९",
+      "revision": 360459,
+      "file": "ws-360459.wiki",
+      "sha256": "3a03a161afb3e5fd49205f5f2a5b333725221390ada4fce0b44c6c68cae2f7ac",
+      "bhaga": 2,
+      "chapter": 69
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ७०",
+      "revision": 353395,
+      "file": "ws-353395.wiki",
+      "sha256": "6a9bbb3758abc2bffc0b923eed2dec4c464fa500e641ee79d6e6892a1f64cf34",
+      "bhaga": 2,
+      "chapter": 70
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ७१",
+      "revision": 402805,
+      "file": "ws-402805.wiki",
+      "sha256": "d2a496c59b6d1ed5daf7b80cb70d5d358438a2c05e6bd3acca9bfdc6dec23ee8",
+      "bhaga": 2,
+      "chapter": 71
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ७२",
+      "revision": 73795,
+      "file": "ws-73795.wiki",
+      "sha256": "10cd1b3cda8006038dd7ae1394260d26b5ccb855ab70c2ebbb1fba8b62637fd4",
+      "bhaga": 2,
+      "chapter": 72
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ७३",
+      "revision": 48661,
+      "file": "ws-48661.wiki",
+      "sha256": "aaf89f37ed53a5837a2be8d1bc12f5196dc5e17cb13eb0299c9bbea375a37c9e",
+      "bhaga": 2,
+      "chapter": 73
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः ७४",
+      "revision": 400189,
+      "file": "ws-400189.wiki",
+      "sha256": "5052e6101e1267afb2c0041e4315ace81c48d736d0bb36ffcb64221bcc7aff6e",
+      "bhaga": 2,
+      "chapter": 74
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः १",
+      "revision": 365923,
+      "file": "ws-365923.wiki",
+      "sha256": "4b5ad01ebbac1f5e44e79cb4379d98b02fb4840a291a2e15915bc9c203fc94b2",
+      "bhaga": 3,
+      "chapter": 1
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः २",
+      "revision": 223608,
+      "file": "ws-223608.wiki",
+      "sha256": "4d24cfdbf275d5f4b30f6b987856cd804cb48731df0f3dfe71cf9f9e4f74e5f9",
+      "bhaga": 3,
+      "chapter": 2
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः ३",
+      "revision": 48541,
+      "file": "ws-48541.wiki",
+      "sha256": "3ad9dc5b616c0d56c57e2eff9a02b100a45253905ab4f77b65698a9bb60cb3aa",
+      "bhaga": 3,
+      "chapter": 3
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः ४",
+      "revision": 48543,
+      "file": "ws-48543.wiki",
+      "sha256": "68b85d347b40fedc76f5d6209815d490cd61254ac12a944c54d7517f76548bcd",
+      "bhaga": 3,
+      "chapter": 4
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः ५",
+      "revision": 365926,
+      "file": "ws-365926.wiki",
+      "sha256": "232502ca851bb6abeac92b3d4691f1cd88190ec54527983ea0775ee009c920ca",
+      "bhaga": 3,
+      "chapter": 5
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः ६",
+      "revision": 365928,
+      "file": "ws-365928.wiki",
+      "sha256": "9158d275c4fa5a2fc5b5d40919ed62b168c94de4159d7629228123f37531b6e3",
+      "bhaga": 3,
+      "chapter": 6
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः ७",
+      "revision": 48549,
+      "file": "ws-48549.wiki",
+      "sha256": "c6e7b89c4df0c47fe21a6cb5938e58755ec9a11e07873b578ee9dbd58b4035ff",
+      "bhaga": 3,
+      "chapter": 7
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः ८",
+      "revision": 218186,
+      "file": "ws-218186.wiki",
+      "sha256": "44dd6114456d60287db1c5499c6d0a8fec584f47277a7c8a8c3a2029265ea440",
+      "bhaga": 3,
+      "chapter": 8
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः ९",
+      "revision": 48552,
+      "file": "ws-48552.wiki",
+      "sha256": "ece09a40e2ade3bd93441447819c6a79411903502d2b15b49100c584c3e012f0",
+      "bhaga": 3,
+      "chapter": 9
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः १०",
+      "revision": 48554,
+      "file": "ws-48554.wiki",
+      "sha256": "e477b9555440d20634ea50718c0f68ed08141974b00c9db34da475c007d0fb07",
+      "bhaga": 3,
+      "chapter": 10
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः ११",
+      "revision": 48557,
+      "file": "ws-48557.wiki",
+      "sha256": "88a31e17a1c1b725528e6403bf7b4574e873b1ac7901835ad24ff867b4bdc60d",
+      "bhaga": 3,
+      "chapter": 11
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः १२",
+      "revision": 226554,
+      "file": "ws-226554.wiki",
+      "sha256": "981a2d641b8867c91910eadf4280a933cc4a60fa20b2c26abb58bebe6fd6f839",
+      "bhaga": 3,
+      "chapter": 12
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः १३",
+      "revision": 209256,
+      "file": "ws-209256.wiki",
+      "sha256": "3862fc6e03e4de9aa798e906a0b7dff2a8f80b2903b4f210a93ec35c77821776",
+      "bhaga": 3,
+      "chapter": 13
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः १४",
+      "revision": 48563,
+      "file": "ws-48563.wiki",
+      "sha256": "215859066cfc4a8f3696b84a59f36aa84466c9cec4a77ed8845b3842520acf24",
+      "bhaga": 3,
+      "chapter": 14
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः १५",
+      "revision": 48567,
+      "file": "ws-48567.wiki",
+      "sha256": "cc1ce24e3a0dc91b93802ac8ccf2407901ba54f88138186f08abfd21565499b4",
+      "bhaga": 3,
+      "chapter": 15
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः १६",
+      "revision": 202000,
+      "file": "ws-202000.wiki",
+      "sha256": "5127cc0d5d1f89b307031369c391744e31eb77b79da033b4c70ec3a2c6ab9879",
+      "bhaga": 3,
+      "chapter": 16
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः १७",
+      "revision": 221863,
+      "file": "ws-221863.wiki",
+      "sha256": "fc949bd27618dfe326eb129360c4ce0a53bfdf254b6a982de78faa5d9858717c",
+      "bhaga": 3,
+      "chapter": 17
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः १८",
+      "revision": 48573,
+      "file": "ws-48573.wiki",
+      "sha256": "e2d1848c2dcfb2cf80bb09e829038e5a13cb1bcc9b6d2586f75e2cee37a6aa7b",
+      "bhaga": 3,
+      "chapter": 18
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः १९",
+      "revision": 309700,
+      "file": "ws-309700.wiki",
+      "sha256": "9c32bcd1e2670aeed6129449042266f1ad17e446b6a40d3029a0785775fa8411",
+      "bhaga": 3,
+      "chapter": 19
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः २०",
+      "revision": 48577,
+      "file": "ws-48577.wiki",
+      "sha256": "c056c8c994261be563519cd6909d23b60a05ac76a343c8cd4cb253a58440af1a",
+      "bhaga": 3,
+      "chapter": 20
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः २१",
+      "revision": 57274,
+      "file": "ws-57274.wiki",
+      "sha256": "6513224774f919c7263184abee39792995e20036062d348a18c32433c15bf740",
+      "bhaga": 3,
+      "chapter": 21
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः २२",
+      "revision": 48582,
+      "file": "ws-48582.wiki",
+      "sha256": "df3a197a9a1722f53fb57734389a1167cf7e98dcf6a7b777674957352574afd2",
+      "bhaga": 3,
+      "chapter": 22
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः २३",
+      "revision": 57211,
+      "file": "ws-57211.wiki",
+      "sha256": "a2580ca4a30522aca1cf5f0e8d8c1fc7a6a8dc4b67aafa518d1007f8a2f91734",
+      "bhaga": 3,
+      "chapter": 23
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः २४",
+      "revision": 333850,
+      "file": "ws-333850.wiki",
+      "sha256": "859cc0d151fde5f84141fec42c21c53a4d10a48e9a3db6806368948dbba48c60",
+      "bhaga": 3,
+      "chapter": 24
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः २५",
+      "revision": 48588,
+      "file": "ws-48588.wiki",
+      "sha256": "21df9498fd4f7f87eb18dd069f39b84f440ee6b9dcd96d7c627611e10fb2cabf",
+      "bhaga": 3,
+      "chapter": 25
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः २६",
+      "revision": 48591,
+      "file": "ws-48591.wiki",
+      "sha256": "b9eb93db30d205891a8c0e00db7738e3eb7bd874159ca7f762a0efa6062ef76a",
+      "bhaga": 3,
+      "chapter": 26
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः २७",
+      "revision": 48593,
+      "file": "ws-48593.wiki",
+      "sha256": "d3b5d1287e0b7cd53c85a4eb1ae6f312437637763a0eabd5597ca5e1fb358be5",
+      "bhaga": 3,
+      "chapter": 27
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः २८",
+      "revision": 57212,
+      "file": "ws-57212.wiki",
+      "sha256": "6aef580585b78c887229182b8f42983de0dbc5ccb199229ba0b5da32877b434a",
+      "bhaga": 3,
+      "chapter": 28
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः २९",
+      "revision": 333497,
+      "file": "ws-333497.wiki",
+      "sha256": "4432d86dd960067904ce40027dabe39dd81bf1f57fee63bbebf55440b0bd4d63",
+      "bhaga": 3,
+      "chapter": 29
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः ३०",
+      "revision": 48601,
+      "file": "ws-48601.wiki",
+      "sha256": "2bfc0c15b5aa6c4b6fd533f365c7eef67193a0f0c1277bb193a3c383a8dd3d30",
+      "bhaga": 3,
+      "chapter": 30
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः ३१",
+      "revision": 48603,
+      "file": "ws-48603.wiki",
+      "sha256": "6d0af580237dacc7031cf9c4fab0eaf25febd8ec5faa553865999109b4eacb7b",
+      "bhaga": 3,
+      "chapter": 31
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः ३२",
+      "revision": 359176,
+      "file": "ws-359176.wiki",
+      "sha256": "81e16aad84372659b872a4b4350fdbf0fcb9fe1dd26d8995a1969fa29f0bf122",
+      "bhaga": 3,
+      "chapter": 32
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः ३३",
+      "revision": 48607,
+      "file": "ws-48607.wiki",
+      "sha256": "af9e610a1309a12483b4405d24e5e170bb4f961048e248899f9d5821214d44ad",
+      "bhaga": 3,
+      "chapter": 33
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः ३४",
+      "revision": 365433,
+      "file": "ws-365433.wiki",
+      "sha256": "2f47503fa827381127a60e46d790924def19d14c73b6f39aebb5d9158f9513a6",
+      "bhaga": 3,
+      "chapter": 34
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः ३५",
+      "revision": 364902,
+      "file": "ws-364902.wiki",
+      "sha256": "f082f5c727f6079df9205b30a79375814c900f84d8a57ea10a4ebf8ea8196420",
+      "bhaga": 3,
+      "chapter": 35
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः ३६",
+      "revision": 48613,
+      "file": "ws-48613.wiki",
+      "sha256": "ab8a1868700d6b8f92af7331d7d7fe81dd7c915a27e5ba0b63eb6fb1933befc2",
+      "bhaga": 3,
+      "chapter": 36
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः ३७",
+      "revision": 396276,
+      "file": "ws-396276.wiki",
+      "sha256": "1ac5782b5ca2e2076769ef470c0424fee09be6bf32339e72ea7b88498ce9efa9",
+      "bhaga": 3,
+      "chapter": 37
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः ३८",
+      "revision": 48617,
+      "file": "ws-48617.wiki",
+      "sha256": "689e0d6e0a45c14231c9bdf8218734de62ca8d3ad1917c3d59b53f18a7998ad6",
+      "bhaga": 3,
+      "chapter": 38
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः ३९",
+      "revision": 48620,
+      "file": "ws-48620.wiki",
+      "sha256": "7464d7cb2ae6985450c54b86b94e1e6ffe781a12f0b724b930e9311a83e66074",
+      "bhaga": 3,
+      "chapter": 39
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः ४०",
+      "revision": 48623,
+      "file": "ws-48623.wiki",
+      "sha256": "e4a1c83ca3b5b1f60b1b85aefdfee5cb611a52ebc55d83819fc8daa3a0504fdb",
+      "bhaga": 3,
+      "chapter": 40
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः ४१",
+      "revision": 48625,
+      "file": "ws-48625.wiki",
+      "sha256": "ced71ca36616bd804c65e1f250c9369f5e72dcf8ae637fa33ed18b7eb9a21bda",
+      "bhaga": 3,
+      "chapter": 41
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः ४२",
+      "revision": 48627,
+      "file": "ws-48627.wiki",
+      "sha256": "d067364fcac48e712a450a8b1426b4c8d110ed58df89310eba8657f359a45a89",
+      "bhaga": 3,
+      "chapter": 42
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः ४३",
+      "revision": 48628,
+      "file": "ws-48628.wiki",
+      "sha256": "a9245b0f1102152b6a39588e7bc807cdee07a5c67a75b25742e318922e545ac9",
+      "bhaga": 3,
+      "chapter": 43
+    },
+    {
+      "title": "ब्रह्माण्डपुराणम्/उत्तरभागः/अध्यायः ४४",
+      "revision": 326514,
+      "file": "ws-326514.wiki",
+      "sha256": "341c3f53116f14f6c5451608d56d7f6f41172b0bae922f615f33d20bd6af3a66",
+      "bhaga": 3,
+      "chapter": 44
+    }
+  ],
+  "adjustments": "SOURCE_ADJUSTMENTS.json",
+  "chapter5_audit": "SOURCE_CHAPTER5_AUDIT.json",
+  "madhya10_audit": "SOURCE_MADHYA10_GAP_AUDIT.json",
+  "speaker_audit": "SOURCE_SPEAKER_CH16_AUDIT.json"
+}

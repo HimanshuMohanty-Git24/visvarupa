@@ -16,6 +16,18 @@ uv run visvarupa fetch; uv run visvarupa stage; uv run visvarupa align; uv run v
 
 Promotion of gated claims into `packs/*/edges/` is Phase 2 (`visvarupa promote`).
 
+## Brahmanda Purana continuation
+
+The **Contribute → Deepen a chapter** page also offers Brahmanda Purana alongside the two epics. Build its
+queue from committed Sanskrit with `uv run visvarupa queue build brahmanda-purana`; no epic staging database
+or source download is required. Batches are grouped by bhāga and chapter, with windows for longer chapters.
+
+Read `packs/brahmanda-purana/EXTRACTION_CHECKPOINT.json` and skip its completed IDs when claiming:
+`uv run visvarupa queue claim brahmanda-purana --ids <open-batch-ids> --agent <you>`.
+The checkpoint records published work; a fresh local queue does not contain earlier agents' outputs.
+Gate each new output normally, and follow the [pack continuation workflow](../packs/brahmanda-purana/README.md#continue-the-extraction)
+to preserve the published graph before promotion. `expand-itihasa` applies only to the epics.
+
 ## Gloss workqueues (study renderings, Phase 11)
 
 `uv run visvarupa gloss build <pack-slug>` batches the verses that have Sanskrit but no English (after the

@@ -1,0 +1,395 @@
+{
+  "contract": "source-adjustment-audit/1",
+  "scripture_included": false,
+  "canonical_files_modified": false,
+  "method": "Visual inspection of fetched CC0 Khemraj1914 page images, with original Wikisource source offsets; no numeric interpolation.",
+  "edition": {
+    "identifier": "Fwtd_brahmand-maha-puran-sanskrit-printed-khemraj-1914-mumukshu-bhawan-collection",
+    "licence": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "ocr_page_map_file": "khemraj-1914-djvu.xml",
+    "ocr_page_map_sha256": "847f4ca3ab2615faf87a85e1e2b21a9d1837fce6dfca43c69138222b276f1f29"
+  },
+  "adjustments": [
+    {
+      "chapter": "3.1",
+      "source": {
+        "file": "ws-365923.wiki",
+        "revision": 365923,
+        "sha256": "4b5ad01ebbac1f5e44e79cb4379d98b02fb4840a291a2e15915bc9c203fc94b2"
+      },
+      "kind": "repeated-printed-number-composite",
+      "locus": "3.1.185",
+      "scan": {
+        "leaf_0based": 406,
+        "page_index_1based": 407,
+        "image_file": "khemraj-scan-0406.jpg",
+        "image_sha256": "2b15035a1eeb5e6445f5c77e2c8f1ab9add9256fa1a99e830786d01e397e1cb2",
+        "image_url": "https://archive.org/download/Fwtd_brahmand-maha-puran-sanskrit-printed-khemraj-1914-mumukshu-bhawan-collection/Brahmand%20Maha%20Puran%20Sanskrit%20Printed%20Khemraj%201914%20-%20Mumukshu%20Bhawan%20Collection_jp2.zip/Brahmand%20Maha%20Puran%20Sanskrit%20Printed%20Khemraj%201914%20-%20Mumukshu%20Bhawan%20Collection_jp2/Brahmand%20Maha%20Puran%20Sanskrit%20Printed%20Khemraj%201914%20-%20Mumukshu%20Bhawan%20Collection_0406.jp2",
+        "image_representation": "Original JP2 decoded to RGB and saved as JPEG quality95 solely for visual inspection; no textual alteration."
+      },
+      "printed_markers": [
+        185,
+        185,
+        186
+      ],
+      "fragments": [
+        {
+          "occurrence": 1,
+          "characters": 94,
+          "composite_character_range": [
+            0,
+            94
+          ],
+          "raw_lines_1based_inclusive": [
+            385,
+            386
+          ],
+          "raw_character_offsets_0based_half_open": [
+            18097,
+            18192
+          ],
+          "raw_utf8_byte_offsets_0based_half_open": [
+            48297,
+            48544
+          ]
+        },
+        {
+          "occurrence": 2,
+          "characters": 43,
+          "composite_character_range": [
+            95,
+            138
+          ],
+          "raw_lines_1based_inclusive": [
+            387,
+            387
+          ],
+          "raw_character_offsets_0based_half_open": [
+            18192,
+            18242
+          ],
+          "raw_utf8_byte_offsets_0based_half_open": [
+            48544,
+            48676
+          ]
+        }
+      ],
+      "join": "single ASCII space, no changed source words",
+      "status": "review",
+      "quote_policy": "Quotes must be wholly within one original fragment; no quote may cross the composite boundary.",
+      "assessment": "The first185 segment is a full two-hemistich stanza; the second185 is a half-stanza, followed by half-stanza186. The scan itself repeats185 at both boundaries. Intentional identity versus typographic error cannot be established. Composite preserves the printed locus without inventing a new verse number."
+    },
+    {
+      "chapter": "3.1",
+      "source": {
+        "file": "ws-365923.wiki",
+        "revision": 365923,
+        "sha256": "4b5ad01ebbac1f5e44e79cb4379d98b02fb4840a291a2e15915bc9c203fc94b2"
+      },
+      "kind": "exclude-prefatory-headings",
+      "ranges": [
+        {
+          "raw_lines_1based_inclusive": [
+            13,
+            14
+          ],
+          "raw_character_offsets_0based_half_open": [
+            291,
+            357
+          ],
+          "raw_utf8_byte_offsets_0based_half_open": [
+            435,
+            615
+          ]
+        }
+      ],
+      "reason": "Two unnumbered prose headings close the preceding pada and announce Uttara bhaga; they precede the first numbered stanza and are not its padas."
+    },
+    {
+      "chapter": "3.2",
+      "source": {
+        "file": "ws-223608.wiki",
+        "revision": 223608,
+        "sha256": "4d24cfdbf275d5f4b30f6b987856cd804cb48731df0f3dfe71cf9f9e4f74e5f9"
+      },
+      "kind": "correct-source-marker-from-print",
+      "source_printed_number": 187,
+      "source_occurrence": 2,
+      "canonical_number": 188,
+      "range": {
+        "raw_lines_1based_inclusive": [
+          391,
+          392
+        ],
+        "raw_character_offsets_0based_half_open": [
+          18254,
+          18346
+        ],
+        "raw_utf8_byte_offsets_0based_half_open": [
+          48740,
+          48986
+        ]
+      },
+      "scan": {
+        "leaf_0based": 416,
+        "page_index_1based": 417,
+        "image_file": "khemraj-scan-0416.jpg",
+        "image_sha256": "a463fa9712ead48b48ad4b92c7e975acd91d7e57116f24fbcee6edf031a24516",
+        "image_url": "https://archive.org/download/Fwtd_brahmand-maha-puran-sanskrit-printed-khemraj-1914-mumukshu-bhawan-collection/Brahmand%20Maha%20Puran%20Sanskrit%20Printed%20Khemraj%201914%20-%20Mumukshu%20Bhawan%20Collection_jp2.zip/Brahmand%20Maha%20Puran%20Sanskrit%20Printed%20Khemraj%201914%20-%20Mumukshu%20Bhawan%20Collection_jp2/Brahmand%20Maha%20Puran%20Sanskrit%20Printed%20Khemraj%201914%20-%20Mumukshu%20Bhawan%20Collection_0416.jp2",
+        "image_representation": "Original JP2 decoded to RGB and saved as JPEG quality95 solely for visual inspection; no textual alteration."
+      },
+      "printed_sequence": [
+        187,
+        188,
+        189
+      ],
+      "reason": "The second source187 segment is visibly printed188 in the1914 edition."
+    },
+    {
+      "chapter": "3.2",
+      "source": {
+        "file": "ws-223608.wiki",
+        "revision": 223608,
+        "sha256": "4d24cfdbf275d5f4b30f6b987856cd804cb48731df0f3dfe71cf9f9e4f74e5f9"
+      },
+      "kind": "exclude-extraneous-duplicate-stanza",
+      "source_printed_number": 188,
+      "range": {
+        "raw_lines_1based_inclusive": [
+          393,
+          394
+        ],
+        "raw_character_offsets_0based_half_open": [
+          18346,
+          18444
+        ],
+        "raw_utf8_byte_offsets_0based_half_open": [
+          48986,
+          49250
+        ]
+      },
+      "retained_source_number": 189,
+      "retained_range": {
+        "raw_lines_1based_inclusive": [
+          395,
+          396
+        ],
+        "raw_character_offsets_0based_half_open": [
+          18444,
+          18542
+        ],
+        "raw_utf8_byte_offsets_0based_half_open": [
+          49250,
+          49514
+        ]
+      },
+      "source_texts_identical": true,
+      "scan": {
+        "leaf_0based": 416,
+        "page_index_1based": 417,
+        "image_file": "khemraj-scan-0416.jpg",
+        "image_sha256": "a463fa9712ead48b48ad4b92c7e975acd91d7e57116f24fbcee6edf031a24516",
+        "image_url": "https://archive.org/download/Fwtd_brahmand-maha-puran-sanskrit-printed-khemraj-1914-mumukshu-bhawan-collection/Brahmand%20Maha%20Puran%20Sanskrit%20Printed%20Khemraj%201914%20-%20Mumukshu%20Bhawan%20Collection_jp2.zip/Brahmand%20Maha%20Puran%20Sanskrit%20Printed%20Khemraj%201914%20-%20Mumukshu%20Bhawan%20Collection_jp2/Brahmand%20Maha%20Puran%20Sanskrit%20Printed%20Khemraj%201914%20-%20Mumukshu%20Bhawan%20Collection_0416.jp2",
+        "image_representation": "Original JP2 decoded to RGB and saved as JPEG quality95 solely for visual inspection; no textual alteration."
+      },
+      "reason": "Wikisource188 and189 contain identical text; the scan prints that stanza once at189, after the distinct stanza188. Retain source189 and exclude the redundant earlier copy."
+    },
+    {
+      "chapter": "2.10",
+      "source": {
+        "file": "ws-330122.wiki",
+        "revision": 330122,
+        "sha256": "ef2894343dc8b055a4e058ccfd1260155f1fd289b4a3abf307c63b8cbc789e4e"
+      },
+      "kind": "correct-source-marker-from-print",
+      "source_printed_number": 1118,
+      "source_occurrence": 1,
+      "canonical_number": 118,
+      "range": {
+        "raw_lines_1based_inclusive": [
+          244,
+          245
+        ],
+        "raw_character_offsets_0based_half_open": [
+          11358,
+          11452
+        ],
+        "raw_utf8_byte_offsets_0based_half_open": [
+          30128,
+          30386
+        ]
+      },
+      "scan": {
+        "leaf_0based": 217,
+        "page_index_1based": 218,
+        "image_file": "khemraj-scan-0217.jpg",
+        "image_sha256": "b0e0f0068e31ebc09c3eae42b31fb2e954b56cb663f1455063820ccf493cdf22",
+        "image_url": "https://archive.org/download/Fwtd_brahmand-maha-puran-sanskrit-printed-khemraj-1914-mumukshu-bhawan-collection/Brahmand%20Maha%20Puran%20Sanskrit%20Printed%20Khemraj%201914%20-%20Mumukshu%20Bhawan%20Collection_jp2.zip/Brahmand%20Maha%20Puran%20Sanskrit%20Printed%20Khemraj%201914%20-%20Mumukshu%20Bhawan%20Collection_jp2/Brahmand%20Maha%20Puran%20Sanskrit%20Printed%20Khemraj%201914%20-%20Mumukshu%20Bhawan%20Collection_0217.jp2",
+        "image_representation": "Original JP2 decoded to RGB and saved as JPEG quality95 solely for visual inspection; no textual alteration."
+      },
+      "printed_sequence": [
+        117,
+        118,
+        119
+      ],
+      "reason": "The target stanza is visibly printed118; the extra leading1 exists only in the electronic source marker."
+    },
+    {
+      "chapter": "2.64",
+      "source": {
+        "file": "ws-48652.wiki",
+        "revision": 48652,
+        "sha256": "cfd84c4fa7c59d0333857426f3de376b12cb89acf792d8ee2f4b789cd2b072cd"
+      },
+      "kind": "exclude-numbered-colophon",
+      "range": {
+        "raw_lines_1based_inclusive": [
+          63,
+          63
+        ],
+        "raw_character_offsets_0based_half_open": [
+          2748,
+          2869
+        ],
+        "raw_utf8_byte_offsets_0based_half_open": [
+          6798,
+          7137
+        ]
+      },
+      "scan": {
+        "leaf_0based": 347,
+        "page_index_1based": 348,
+        "image_file": "khemraj-scan-0347.jpg",
+        "image_sha256": "b0c155e943329dbac98be6d9721991295006d906bf13e39fca35b3424758017b",
+        "image_url": "https://archive.org/download/Fwtd_brahmand-maha-puran-sanskrit-printed-khemraj-1914-mumukshu-bhawan-collection/Brahmand%20Maha%20Puran%20Sanskrit%20Printed%20Khemraj%201914%20-%20Mumukshu%20Bhawan%20Collection_jp2.zip/Brahmand%20Maha%20Puran%20Sanskrit%20Printed%20Khemraj%201914%20-%20Mumukshu%20Bhawan%20Collection_jp2/Brahmand%20Maha%20Puran%20Sanskrit%20Printed%20Khemraj%201914%20-%20Mumukshu%20Bhawan%20Collection_0347.jp2",
+        "image_representation": "Original JP2 decoded to RGB and saved as JPEG quality95 solely for visual inspection; no textual alteration."
+      },
+      "last_verse": 24,
+      "chapter_colophon_number": 64,
+      "reason": "The scan ends the chapter at verse24, followed by the chapter64 colophon and then the next chapter at verse1. Electronic colophon begins with a misspelling that defeats the generic colophon detector. There is no verse64 and no source gap25–63."
+    },
+    {
+      "chapter": "3.44",
+      "source": {
+        "file": "ws-326514.wiki",
+        "revision": 326514,
+        "sha256": "341c3f53116f14f6c5451608d56d7f6f41172b0bae922f615f33d20bd6af3a66"
+      },
+      "kind": "printed-numbering-restarts",
+      "scans": [
+        {
+          "leaf_0based": 567,
+          "page_index_1based": 568,
+          "image_file": "khemraj-scan-0567.jpg",
+          "image_sha256": "e1dba8bae34bbd7c6b65aa17afcb62f5404f503d5a7bcf3678a4bac24ca8f192",
+          "image_url": "https://archive.org/download/Fwtd_brahmand-maha-puran-sanskrit-printed-khemraj-1914-mumukshu-bhawan-collection/Brahmand%20Maha%20Puran%20Sanskrit%20Printed%20Khemraj%201914%20-%20Mumukshu%20Bhawan%20Collection_jp2.zip/Brahmand%20Maha%20Puran%20Sanskrit%20Printed%20Khemraj%201914%20-%20Mumukshu%20Bhawan%20Collection_jp2/Brahmand%20Maha%20Puran%20Sanskrit%20Printed%20Khemraj%201914%20-%20Mumukshu%20Bhawan%20Collection_0567.jp2",
+          "image_representation": "Original JP2 decoded to RGB and saved as JPEG quality95 solely for visual inspection; no textual alteration."
+        },
+        {
+          "leaf_0based": 568,
+          "page_index_1based": 569,
+          "image_file": "khemraj-scan-0568.jpg",
+          "image_sha256": "0aac416fc23188d1b4702452059afd9456440eb0a3a0fe11b3573cdb7f500b60",
+          "image_url": "https://archive.org/download/Fwtd_brahmand-maha-puran-sanskrit-printed-khemraj-1914-mumukshu-bhawan-collection/Brahmand%20Maha%20Puran%20Sanskrit%20Printed%20Khemraj%201914%20-%20Mumukshu%20Bhawan%20Collection_jp2.zip/Brahmand%20Maha%20Puran%20Sanskrit%20Printed%20Khemraj%201914%20-%20Mumukshu%20Bhawan%20Collection_jp2/Brahmand%20Maha%20Puran%20Sanskrit%20Printed%20Khemraj%201914%20-%20Mumukshu%20Bhawan%20Collection_0568.jp2",
+          "image_representation": "Original JP2 decoded to RGB and saved as JPEG quality95 solely for visual inspection; no textual alteration."
+        }
+      ],
+      "second_occurrence_numbers": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "canonical_corrections": [],
+      "reason": "The printed edition also uses shortened11–19,21–29,31–39,41–49 between full anchors110,120,130,140,150,151. It does not explicitly print111–149 for these stanzas. Offset100 would be an editorial expansion, not exact scan-supported numbering. Nonadjacent occurrences must not be combined as one verse.",
+      "resolution": "Preserve all source fragments with an explicit editorial numbering_run axis. Increment the run when the printed counter decreases; keep the final component exactly as printed. No unprinted111–149 labels are assigned and no available stanza is discarded."
+    },
+    {
+      "chapter": "1.5",
+      "source": {
+        "file": "ws-402165.wiki",
+        "revision": 402165,
+        "sha256": "b56b711b0ea247bf7236bff7bbadfe1bf71bc8aad25c8cfc633b5200230d4d1a"
+      },
+      "kind": "exclude-same-line-editorial-note-after-verse-marker",
+      "range": {
+        "raw_character_offsets_0based_half_open": [
+          6531,
+          6655
+        ]
+      },
+      "evidence": "SOURCE_CHAPTER5_AUDIT.json",
+      "reason": "This suffix is editorial comparison material with external references to other Puranas, not a Sanskrit pada. It is absent from the matching GRETIL stanza boundary. Remove only the remainder of this one physical line, never all text until a nonexistent closing parenthesis."
+    },
+    {
+      "chapter": "2.10",
+      "source": {
+        "file": "ws-330122.wiki",
+        "revision": 330122,
+        "sha256": "ef2894343dc8b055a4e058ccfd1260155f1fd289b4a3abf307c63b8cbc789e4e"
+      },
+      "kind": "insert-source-marker-from-print",
+      "canonical_number": 75,
+      "raw_character_offset_0based": 7413,
+      "scan": {
+        "leaf_0based": 215,
+        "page_index_1based": 216,
+        "image_file": "khemraj-scan-0215.jpg",
+        "image_sha256": "05dd70dee3c6a3088c75a0dd306b25a0b825886b8c44de1dafdb01b6a30cb0fd",
+        "image_url": "https://archive.org/download/Fwtd_brahmand-maha-puran-sanskrit-printed-khemraj-1914-mumukshu-bhawan-collection/Brahmand%20Maha%20Puran%20Sanskrit%20Printed%20Khemraj%201914%20-%20Mumukshu%20Bhawan%20Collection_jp2.zip/Brahmand%20Maha%20Puran%20Sanskrit%20Printed%20Khemraj%201914%20-%20Mumukshu%20Bhawan%20Collection_jp2/Brahmand%20Maha%20Puran%20Sanskrit%20Printed%20Khemraj%201914%20-%20Mumukshu%20Bhawan%20Collection_0215.jp2",
+        "licence": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "representation": "Original JP2 decoded to RGB and saved as JPEG quality95 for visual inspection only.",
+        "visually_confirmed_marker_sequence": [
+          74,
+          75,
+          76,
+          77,
+          78
+        ]
+      },
+      "evidence": "SOURCE_MADHYA10_GAP_AUDIT.json",
+      "reason": "Printed75 boundary is attested within existing electronic words. Insert only its marker and a newline;76 remains missing and77 incomplete."
+    }
+  ],
+  "numbering_run_policy": {
+    "levels": [
+      "bhaga",
+      "numbering_run",
+      "adhyaya",
+      "shloka"
+    ],
+    "rule": "The run starts at1 in each chapter and increments only when the printed number decreases. The final shloka component is the printed number, never an inferred offset. Adjacent duplicated185 in Uttara1 is a documented composite, not a reset. This editorial run axis disambiguates nonadjacent repeated markers without assigning unprinted111–149."
+  }
+}

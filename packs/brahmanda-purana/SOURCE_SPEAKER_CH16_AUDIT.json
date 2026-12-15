@@ -1,0 +1,86 @@
+{
+  "chapter": "brahmandap:1.1.16",
+  "status": "audit-only; main agent applies metadata repair",
+  "current_segments": [
+    {
+      "corpus": "brahmandap",
+      "from": "brahmandap:1.1.16.1",
+      "id": "seg:brahmandap:1.1.16.1",
+      "speaker_raw": "sūta uvāca",
+      "to": "brahmandap:1.1.16.1"
+    },
+    {
+      "corpus": "brahmandap",
+      "from": "brahmandap:1.1.16.2",
+      "id": "seg:brahmandap:1.1.16.2",
+      "speaker_raw": "ṛṣiruvāca",
+      "to": "brahmandap:1.1.16.69"
+    }
+  ],
+  "narrator": {
+    "canonical_handle": "new:person/lomaharshana",
+    "label": "Lomaharṣaṇa",
+    "source_name": "Romaharṣaṇa",
+    "support": {
+      "locus": "brahmandap:1.1.16.3",
+      "quote": "etacchrutavacasteṣāmabravīdromaharṣaṇaḥ"
+    }
+  },
+  "observed_boundaries": [
+    {
+      "kind": "question",
+      "from": "brahmandap:1.1.16.2",
+      "to": "brahmandap:1.1.16.3",
+      "verse3_portion": "first half only",
+      "support": {
+        "locus": "brahmandap:1.1.16.3",
+        "quote": "etadveditumicchāmastanno nigada sattmaḥ"
+      }
+    },
+    {
+      "kind": "reported-narrator-transition",
+      "locus": "brahmandap:1.1.16.3",
+      "support": {
+        "locus": "brahmandap:1.1.16.3",
+        "quote": "etacchrutavacasteṣāmabravīdromaharṣaṇaḥ"
+      }
+    },
+    {
+      "kind": "answer",
+      "from": "brahmandap:1.1.16.4",
+      "to": "brahmandap:1.1.16.69",
+      "who": "new:person/lomaharshana",
+      "support": {
+        "locus": "brahmandap:1.1.16.4",
+        "quote": "atra vo varṇayiṣyāmi varṣe'smin bhārate prajāḥ || idaṃ tu madhyamaṃ citraṃ śubhāśubhaphalodayam"
+      }
+    }
+  ],
+  "proposed_metadata_only_repair": [
+    {
+      "existing_segment_id": "seg:brahmandap:1.1.16.2",
+      "from": "brahmandap:1.1.16.2",
+      "to": "brahmandap:1.1.16.2",
+      "speaker_raw": "ṛṣiruvāca",
+      "speaker": null
+    },
+    {
+      "locus": "brahmandap:1.1.16.3",
+      "speaker": null,
+      "reason": "Mixed question and reported narrator transition; do not invent a single full-verse speaker."
+    },
+    {
+      "new_segment_id": "seg:brahmandap:1.1.16.4",
+      "from": "brahmandap:1.1.16.4",
+      "to": "brahmandap:1.1.16.69",
+      "speaker": "new:person/lomaharshana",
+      "speaker_raw": null,
+      "reason": "Attested answer begins after the reported speech clause; do not fabricate an uvāca line."
+    }
+  ],
+  "prohibitions": [
+    "No source-text alteration",
+    "No retyped or inserted speaker scripture",
+    "No new verse addresses"
+  ]
+}

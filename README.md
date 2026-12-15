@@ -421,7 +421,7 @@ shows live coverage of the three layers (verse spine, entities and hubs, deep ca
 studio** with two paths:
 
 - **Add a new scripture**: pick one of the suggested texts (Brahma Sūtras, Bhāgavata Purāṇa, Śiva Purāṇa, Kauṭilya's Arthaśāstra, Tirukkuṟaḷ, Sāraḷā Dāsa's Odia Mahābhārata, Caraka Saṃhitā, Nāṭyaśāstra, Harivaṃśa, Nārada Bhakti Sūtras) or name your own.
-- **Deepen an epic chapter**: claim one Mahābhārata adhyāya or Rāmāyaṇa sarga and have your agent read it closely.
+- **Deepen a chapter**: continue Mahābhārata, Rāmāyaṇa or Brahmanda Purana using the progress tables and copyable batch prompts.
 
 Choose your AI coding tool (Claude Code, Cursor, Codex or OpenCode) and the studio writes the exact prompt and the
 commands to run. Your own agent does the work on your machine: there is no API bill, and the source text never leaves
@@ -449,10 +449,14 @@ The [skill](skills/add-sacred-text/SKILL.md) walks your agent through six steps:
 Nothing in `web/` needs editing for a new text: the shelf, atlas, hero counts, 3D Cosmos galaxy and camera-bar button
 all appear from the data.
 
-### Deepen an epic chapter
+<a id="deepen-an-epic-chapter"></a>
 
-Each batch is one Mahābhārata adhyāya or one Rāmāyaṇa sarga. This needs the source texts locally (see the
-[note in Developer setup](#developer-setup)).
+### Deepen a chapter
+
+Continue the Mahābhārata, Rāmāyaṇa or Brahmanda Purana from **Contribute → Deepen a chapter**. Each offers
+book-level progress and copyable extraction prompts. Batches cover an adhyāya/sarga or a window of a longer chapter.
+The epics need source texts locally (see the [note in Developer setup](#developer-setup)); Brahmanda Purana
+builds its queue directly from the committed Sanskrit passages.
 
 ```bash
 uv run visvarupa queue claim mahabharata --n 1 --agent <you> --priority causal   # 1. claim a batch
@@ -462,6 +466,12 @@ uv run visvarupa promote mahabharata && uv run visvarupa build-bridges          
 ```
 
 Claimable chapters are listed on the [Bounty Board](docs/BOUNTY_BOARD.md).
+
+For Brahmanda Purana, run `uv run visvarupa queue build brahmanda-purana`, then choose batch IDs absent from
+`packs/brahmanda-purana/EXTRACTION_CHECKPOINT.json` and claim them with
+`uv run visvarupa queue claim brahmanda-purana --ids <open-batch-ids> --agent <you>`.
+Follow the [pack's continuation workflow](packs/brahmanda-purana/README.md#continue-the-extraction) to preserve
+earlier contributions. No `expand-itihasa` step is needed for this text pack.
 
 ## Developer setup
 
@@ -711,7 +721,7 @@ work: Claude Code, Cursor, Codex and OpenCode all work. There is no API bill, an
 | Path | Start here |
 | --- | --- |
 | **Add a Sacred Text** | The [Open Renaissance studio](https://visvarupa.pages.dev/renaissance) or the [one-prompt skill](#how-a-scripture-gets-added) |
-| **Deepen an epic chapter** | [Deepen an epic chapter](#deepen-an-epic-chapter) · the [Bounty Board](docs/BOUNTY_BOARD.md) |
+| **Deepen a chapter** | [Deepen a chapter](#deepen-a-chapter) · the [Bounty Board](docs/BOUNTY_BOARD.md) |
 | **Review and repair** | `validate --human` lists review items; each pack's `TODO_REPAIR.json` lists claims waiting for a verse |
 | **Improve the web app** | `cd web && pnpm dev`. Animate only `transform`, `opacity` and `stroke-dashoffset`; never add a force simulation |
 | **Report an error** | [Open an issue](https://github.com/HimanshuMohanty-Git24/visvarupa/issues) with the verse address and what is wrong |
@@ -734,9 +744,9 @@ builds the app. Old `#/…` links redirect to their clean paths before the first
 
 | Layer | Status |
 | --- | --- |
-| 1 · Canonical verse spine | ✅ Complete for all nine texts |
-| 2 · Entities, mentions and cross-text atlas | ✅ Complete: 361 multi-text hubs, 1,197 textual links |
-| 3 · Deep causal reading | 🟡 Every book covered (18 of 18 parvans, 7 of 7 kāṇḍas). 99 of 2,691 epic chapters deep-read so far, and the rest are open to contributors. The Aṣṭāvakra Gītā, Devī Māhātmya and Yoga Sūtras are read completely: every verse is cited. |
+| 1 · Canonical verse spine | ✅ Available source verses indexed for every shipped text; source gaps are documented per pack |
+| 2 · Entities, mentions and cross-text atlas | ✅ Every shipped text joins the atlas; live entity, hub and textual-link counts appear on Open Renaissance |
+| 3 · Deep causal reading | 🟡 Every epic book has initial coverage; Mahābhārata, Rāmāyaṇa and Brahmanda Purana remain open to chapter extraction. Live batch counts and book/bhāga progress appear on Contribute → Deepen a chapter and the [Bounty Board](docs/BOUNTY_BOARD.md). The Aṣṭāvakra Gītā, Devī Māhātmya and Yoga Sūtras are read completely: every verse is cited. |
 
 ## FAQ
 

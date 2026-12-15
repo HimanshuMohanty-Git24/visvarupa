@@ -1,0 +1,1038 @@
+{
+  "count": 172,
+  "items": [
+    {
+      "locus": "brahmandap:1.1.14.39",
+      "node": "brahmandap:concept/ananda",
+      "run": "brahmandap-01-01-014",
+      "why": "Anandam is the name of a Plaksha varsha here, not the metaphysical bliss concept."
+    },
+    {
+      "locus": "brahmandap:1.1.12.17",
+      "node": "brahmandap:concept/atman",
+      "run": "brahmandap-01-01-012",
+      "why": "Atmanam is the reflexive self or divided form of the fire here, not a teaching about metaphysical Atman."
+    },
+    {
+      "locus": "brahmandap:1.1.15.7",
+      "node": "brahmandap:concept/bhava",
+      "run": "brahmandap-01-01-015",
+      "why": "Bhavah means inconceivable things or conditions in the reasoning caution, not a separately taught ontological Bhava doctrine."
+    },
+    {
+      "locus": "brahmandap:1.1.10.69",
+      "node": "brahmandap:concept/bhuta",
+      "run": "brahmandap-01-01-010",
+      "why": "Bhutanam refers to living beings supported by bodily functions, not the material-element concept."
+    },
+    {
+      "locus": "brahmandap:1.1.10.70",
+      "node": "brahmandap:concept/bhuta",
+      "run": "brahmandap-01-01-010",
+      "why": "Bhutanam refers to beings whose food is digested, not the material-element concept."
+    },
+    {
+      "locus": "brahmandap:1.1.5.73",
+      "node": "brahmandap:concept/bhuta",
+      "run": "brahmandap-01-01-005-a",
+      "why": "Bhūtam is the generic being or entity called Vyavasāya, not an elemental category."
+    },
+    {
+      "locus": "brahmandap:1.1.6.5",
+      "node": "brahmandap:concept/bhuta",
+      "run": "brahmandap-01-01-006",
+      "why": "Bhuta qualifies the Kalpa as past, not as an element or being."
+    },
+    {
+      "locus": "brahmandap:1.1.7.177",
+      "node": "brahmandap:concept/bhuta",
+      "run": "brahmandap-01-01-007-c",
+      "why": "Bhuteshu denotes living beings receiving compassion, not the material-element concept."
+    },
+    {
+      "locus": "brahmandap:1.1.8.39",
+      "node": "brahmandap:concept/bhuta",
+      "run": "brahmandap-01-01-008",
+      "why": "Bhūtāḥ denotes flesh-eating ghosts in this creation class, not a generic or elemental principle."
+    },
+    {
+      "locus": "brahmandap:1.1.8.40",
+      "node": "brahmandap:concept/bhuta",
+      "run": "brahmandap-01-01-008",
+      "why": "Bhūtāḥ is expressly an alternate name of the flesh-eating Piśāca spirits, not the generic elemental category."
+    },
+    {
+      "locus": "brahmandap:1.1.1.3",
+      "node": "brahmandap:concept/brahman",
+      "run": "brahmandap-01-01-001-a",
+      "why": "The form is the personal creator Brahma, not impersonal Brahman."
+    },
+    {
+      "locus": "brahmandap:1.1.10.18",
+      "node": "brahmandap:concept/brahman",
+      "run": "brahmandap-01-01-010",
+      "why": "The addressed figure is the personal creator Brahma, not impersonal Brahman."
+    },
+    {
+      "locus": "brahmandap:1.1.12.8",
+      "node": "brahmandap:concept/brahman",
+      "run": "brahmandap-01-01-012",
+      "why": "Brahmo occurs in the corrupted proper-name or paternal formula of the fire genealogy, not a metaphysical Brahman statement."
+    },
+    {
+      "locus": "brahmandap:1.1.3.26",
+      "node": "brahmandap:concept/brahman",
+      "run": "brahmandap-01-01-003",
+      "why": "Brahma-sammitaḥ in this four-faced creator context compares with Brahmā, not a distinct abstract Brahman entity."
+    },
+    {
+      "locus": "brahmandap:1.1.5.3",
+      "node": "brahmandap:concept/brahman",
+      "run": "brahmandap-01-01-005-a",
+      "why": "Brahma is the continuing sleeping creator called Nārāyaṇa, not an independent statement identifying abstract Brahman."
+    },
+    {
+      "locus": "brahmandap:1.1.11.26",
+      "node": "brahmandap:concept/dana",
+      "run": "brahmandap-01-01-011",
+      "why": "Dānā is part of the transmitted personal name Dānāgni, not charitable giving."
+    },
+    {
+      "locus": "brahmandap:1.1.1.60",
+      "node": "brahmandap:concept/dharma",
+      "run": "brahmandap-01-01-001-a",
+      "why": "Dharma is a genealogical progenitor with offspring here, distinct from the ethical concept."
+    },
+    {
+      "locus": "brahmandap:1.1.5.116",
+      "node": "brahmandap:concept/dharma",
+      "run": "brahmandap-01-01-005-b",
+      "why": "Svena dharmena means abiding in intrinsic nature or property here, not moral Dharma; the property sense is represented separately."
+    },
+    {
+      "locus": "brahmandap:1.1.5.72",
+      "node": "brahmandap:concept/dharma",
+      "run": "brahmandap-01-01-005-a",
+      "why": "Dharma is a person created alongside Rudra and Saṅkalpa, not the abstract norm Dharma."
+    },
+    {
+      "locus": "brahmandap:1.1.9.1",
+      "node": "brahmandap:concept/dharma",
+      "run": "brahmandap-01-01-009",
+      "why": "Dharma is the named creator, husband or genealogical father here, not the abstract ethical concept; use the person Dharma (deva)."
+    },
+    {
+      "locus": "brahmandap:1.1.9.20",
+      "node": "brahmandap:concept/dharma",
+      "run": "brahmandap-01-01-009",
+      "why": "Dharma is the named creator, husband or genealogical father here, not the abstract ethical concept; use the person Dharma (deva)."
+    },
+    {
+      "locus": "brahmandap:1.1.9.21",
+      "node": "brahmandap:concept/dharma",
+      "run": "brahmandap-01-01-009",
+      "why": "Dharma is the named creator, husband or genealogical father here, not the abstract ethical concept; use the person Dharma (deva)."
+    },
+    {
+      "locus": "brahmandap:1.1.9.50",
+      "node": "brahmandap:concept/dharma",
+      "run": "brahmandap-01-01-009",
+      "why": "Dharma is the named creator, husband or genealogical father here, not the abstract ethical concept; use the person Dharma (deva)."
+    },
+    {
+      "locus": "brahmandap:1.1.9.63",
+      "node": "brahmandap:concept/dharma",
+      "run": "brahmandap-01-01-009",
+      "why": "Dharma is the named creator, husband or genealogical father here, not the abstract ethical concept; use the person Dharma (deva)."
+    },
+    {
+      "locus": "brahmandap:1.1.9.7",
+      "node": "brahmandap:concept/dharma",
+      "run": "brahmandap-01-01-009",
+      "why": "Dharma is the named creator, husband or genealogical father here, not the abstract ethical concept; use the person Dharma (deva)."
+    },
+    {
+      "locus": "brahmandap:1.1.14.27",
+      "node": "brahmandap:concept/dhriti",
+      "run": "brahmandap-01-01-014",
+      "why": "Dhrti is a named son of Jyotishmat in the royal genealogy, not the virtue of fortitude."
+    },
+    {
+      "locus": "brahmandap:1.1.10.83",
+      "node": "brahmandap:concept/diksha",
+      "run": "brahmandap-01-01-010",
+      "why": "Diksha is the personified wife of the initiated form, not only the initiation concept."
+    },
+    {
+      "locus": "brahmandap:1.1.9.65",
+      "node": "brahmandap:concept/duhkha",
+      "run": "brahmandap-01-01-009",
+      "why": "Duhkha is the named offspring of Vedana and Raurava here, not a direct abstract-suffering discussion."
+    },
+    {
+      "locus": "brahmandap:1.1.1.60",
+      "node": "brahmandap:concept/himsa",
+      "run": "brahmandap-01-01-001-a",
+      "why": "Himsa is the female genealogical personification in whom Adharma's progeny arises."
+    },
+    {
+      "locus": "brahmandap:1.1.9.31",
+      "node": "brahmandap:concept/himsa",
+      "run": "brahmandap-01-01-009",
+      "why": "Himsa is the personified female member or mother in this genealogy, not a direct abstract-violence statement."
+    },
+    {
+      "locus": "brahmandap:1.1.9.63",
+      "node": "brahmandap:concept/himsa",
+      "run": "brahmandap-01-01-009",
+      "why": "Himsa is the personified female member or mother in this genealogy, not a direct abstract-violence statement."
+    },
+    {
+      "locus": "brahmandap:1.1.5.18",
+      "node": "brahmandap:concept/hridaya",
+      "run": "brahmandap-01-01-005-a",
+      "why": "Hṛdaya is the boar’s anatomical heart in a ritual metaphor with dakṣiṇā, not the metaphysical Heart principle."
+    },
+    {
+      "locus": "brahmandap:1.1.11.1",
+      "node": "brahmandap:concept/ishvara",
+      "run": "brahmandap-01-01-011",
+      "why": "Īśvarau is a dual epithet of the two sons Dhātṛ and Vidhātṛ, not the abstract supreme Īśvara principle."
+    },
+    {
+      "locus": "brahmandap:1.1.15.55",
+      "node": "brahmandap:concept/ishvara",
+      "run": "brahmandap-01-01-015",
+      "why": "Ishvara qualifies a divine tree or its associated lord in an uncertain clause, not the independently taught Ishvara concept."
+    },
+    {
+      "locus": "brahmandap:1.1.11.16",
+      "node": "brahmandap:concept/jati",
+      "run": "brahmandap-01-01-011",
+      "why": "Jātau is the verbal participle born, describing the two sons, not a generic category Jāti."
+    },
+    {
+      "locus": "brahmandap:1.1.9.58",
+      "node": "brahmandap:concept/kama",
+      "run": "brahmandap-01-01-009",
+      "why": "Kama is the named son of Shraddha or father of Harsha here, not the abstract desire concept."
+    },
+    {
+      "locus": "brahmandap:1.1.9.62",
+      "node": "brahmandap:concept/kama",
+      "run": "brahmandap-01-01-009",
+      "why": "Kama is the named son of Shraddha or father of Harsha here, not the abstract desire concept."
+    },
+    {
+      "locus": "brahmandap:1.1.13.80",
+      "node": "brahmandap:concept/kirti",
+      "run": "brahmandap-01-01-013-a",
+      "why": "Kirti is a named divine wife of Vishnu, not the abstract fame concept."
+    },
+    {
+      "locus": "brahmandap:1.1.9.62",
+      "node": "brahmandap:concept/kirti",
+      "run": "brahmandap-01-01-009",
+      "why": "Kirti is the named mother of Yashas, not an abstract reputation or fame concept."
+    },
+    {
+      "locus": "brahmandap:1.1.10.26",
+      "node": "brahmandap:concept/krama",
+      "run": "brahmandap-01-01-010",
+      "why": "Kramat means sequential progression through times of day, not an independently taught spiritual method."
+    },
+    {
+      "locus": "brahmandap:1.1.12.20",
+      "node": "brahmandap:concept/krama",
+      "run": "brahmandap-01-01-012",
+      "why": "Krama means the ordinary sequence or order of placing ritual fires, not a distinct doctrinal Krama principle."
+    },
+    {
+      "locus": "brahmandap:1.1.12.21",
+      "node": "brahmandap:concept/krama",
+      "run": "brahmandap-01-01-012",
+      "why": "Krama means the ordinary sequence or order of placing ritual fires, not a distinct doctrinal Krama principle."
+    },
+    {
+      "locus": "brahmandap:1.1.12.28",
+      "node": "brahmandap:concept/krama",
+      "run": "brahmandap-01-01-012",
+      "why": "Krama means the ordinary sequence or order of placing ritual fires, not a distinct doctrinal Krama principle."
+    },
+    {
+      "locus": "brahmandap:1.1.5.124",
+      "node": "brahmandap:concept/krama",
+      "run": "brahmandap-01-01-005-b",
+      "why": "Kramena is the ordinary adverb meaning in sequence or gradually, not a doctrinal Krama principle."
+    },
+    {
+      "locus": "brahmandap:1.1.7.187",
+      "node": "brahmandap:concept/krama",
+      "run": "brahmandap-01-01-007-c",
+      "why": "Kramena means ordinary temporal progression to mid-Treta, not an independently taught spiritual method."
+    },
+    {
+      "locus": "brahmandap:1.1.7.46",
+      "node": "brahmandap:concept/krama",
+      "run": "brahmandap-01-01-007-a",
+      "why": "Krama denotes ordinary gradation or succession in this social description, not a technical gradual-practice principle."
+    },
+    {
+      "locus": "brahmandap:1.1.11.30",
+      "node": "brahmandap:concept/kshama",
+      "run": "brahmandap-01-01-011",
+      "why": "Kṣamā is the mother in a named family, not the ethical quality of forbearance."
+    },
+    {
+      "locus": "brahmandap:1.1.9.52",
+      "node": "brahmandap:concept/kshama",
+      "run": "brahmandap-01-01-009",
+      "why": "Kshama is a named daughter and bride, not the ethical virtue of forgiveness."
+    },
+    {
+      "locus": "brahmandap:1.1.9.55",
+      "node": "brahmandap:concept/kshama",
+      "run": "brahmandap-01-01-009",
+      "why": "Kshama is a named daughter and bride, not the ethical virtue of forgiveness."
+    },
+    {
+      "locus": "brahmandap:1.1.8.37",
+      "node": "brahmandap:concept/laya",
+      "run": "brahmandap-01-01-008",
+      "why": "Laya is the serpents’ settling or hiding in Earth, not metaphysical or cosmic dissolution."
+    },
+    {
+      "locus": "brahmandap:1.1.9.64",
+      "node": "brahmandap:concept/maya",
+      "run": "brahmandap-01-01-009",
+      "why": "Maya is a named female offspring or mother in this genealogy, not the cosmic illusion or power concept."
+    },
+    {
+      "locus": "brahmandap:1.1.9.65",
+      "node": "brahmandap:concept/maya",
+      "run": "brahmandap-01-01-009",
+      "why": "Maya is a named female offspring or mother in this genealogy, not the cosmic illusion or power concept."
+    },
+    {
+      "locus": "brahmandap:1.1.9.64",
+      "node": "brahmandap:concept/naraka",
+      "run": "brahmandap-01-01-009",
+      "why": "Naraka is the named male offspring within a personified genealogy, not the concept or location of hell."
+    },
+    {
+      "locus": "brahmandap:1.1.1.69",
+      "node": "brahmandap:concept/pramana",
+      "run": "brahmandap-01-01-001-a",
+      "why": "Pramana refers to physical measurements in yojanas, not epistemic means of knowledge."
+    },
+    {
+      "locus": "brahmandap:1.1.1.76",
+      "node": "brahmandap:concept/pramana",
+      "run": "brahmandap-01-01-001-a",
+      "why": "Pramana again denotes physical dimensions in yojanas, not epistemic proof."
+    },
+    {
+      "locus": "brahmandap:1.1.15.45",
+      "node": "brahmandap:concept/pramana",
+      "run": "brahmandap-01-01-015",
+      "why": "Pramana denotes physical dimensional measurement, not a means of knowledge."
+    },
+    {
+      "locus": "brahmandap:1.1.15.68",
+      "node": "brahmandap:concept/pramana",
+      "run": "brahmandap-01-01-015",
+      "why": "Pramanam denotes the numerical measure of lifespan, not epistemic proof."
+    },
+    {
+      "locus": "brahmandap:1.1.11.40",
+      "node": "brahmandap:concept/prana",
+      "run": "brahmandap-01-01-011",
+      "why": "Prāṇa is Puṇḍarīkā’s named husband and Dyutimat’s father, not the breath principle."
+    },
+    {
+      "locus": "brahmandap:1.1.11.9",
+      "node": "brahmandap:concept/prana",
+      "run": "brahmandap-01-01-011",
+      "why": "Prāṇa is the named Bhārgava father of Dyutimat, not the vital-breath principle."
+    },
+    {
+      "locus": "brahmandap:1.1.7.141",
+      "node": "brahmandap:concept/prithivi",
+      "run": "brahmandap-01-01-007-b",
+      "why": "Earth acts as a plant-swallowing divine person and milked cow in this episode, not only the Earth element concept."
+    },
+    {
+      "locus": "brahmandap:1.1.7.156",
+      "node": "brahmandap:concept/prithivi",
+      "run": "brahmandap-01-01-007-b",
+      "why": "The locative denotes physical land in an occupational passage, not an exposition of the Earth element."
+    },
+    {
+      "locus": "brahmandap:1.1.1.158",
+      "node": "brahmandap:concept/punya",
+      "run": "brahmandap-01-01-001-b",
+      "why": "Puṇyaḥ qualifies a holy geographical region; no distinct karmic merit substance is asserted."
+    },
+    {
+      "locus": "brahmandap:1.1.1.76",
+      "node": "brahmandap:concept/punya",
+      "run": "brahmandap-01-01-001-a",
+      "why": "Punya is an adjective meaning sacred or auspicious here, not an independently named merit concept."
+    },
+    {
+      "locus": "brahmandap:1.1.1.9",
+      "node": "brahmandap:concept/punya",
+      "run": "brahmandap-01-01-001-a",
+      "why": "Punya describes the sacred Purana here; no distinct merit concept is being named."
+    },
+    {
+      "locus": "brahmandap:1.1.11.38",
+      "node": "brahmandap:concept/punya",
+      "run": "brahmandap-01-01-011",
+      "why": "Puṇyā is the personal name of a sister, not abstract religious merit."
+    },
+    {
+      "locus": "brahmandap:1.1.15.71",
+      "node": "brahmandap:concept/punya",
+      "run": "brahmandap-01-01-015",
+      "why": "Punya is an adjective for the sacred region, not an independently named merit concept."
+    },
+    {
+      "locus": "brahmandap:1.1.2.9",
+      "node": "brahmandap:concept/punya",
+      "run": "brahmandap-01-01-002",
+      "why": "Punya is an adjective qualifying the sacred Gomati, not a separately named merit concept."
+    },
+    {
+      "locus": "brahmandap:1.1.1.52",
+      "node": "brahmandap:concept/purusha",
+      "run": "brahmandap-01-01-001-a",
+      "why": "Purushanam means human beings in the creation catalogue, not the metaphysical Purusha concept."
+    },
+    {
+      "locus": "brahmandap:1.1.1.56",
+      "node": "brahmandap:concept/purusha",
+      "run": "brahmandap-01-01-001-a",
+      "why": "The verse concerns the birth of a primordial male progenitor, not the metaphysical witness concept."
+    },
+    {
+      "locus": "brahmandap:1.1.15.58",
+      "node": "brahmandap:concept/purusha",
+      "run": "brahmandap-01-01-015",
+      "why": "Purushah refers to ordinary male inhabitants of Bhadrasva, not the metaphysical Purusha."
+    },
+    {
+      "locus": "brahmandap:1.1.6.59",
+      "node": "brahmandap:concept/purusha",
+      "run": "brahmandap-01-01-006",
+      "why": "Purusha names the personal creator Brahma here, rather than an abstract witness concept."
+    },
+    {
+      "locus": "brahmandap:1.1.6.61",
+      "node": "brahmandap:concept/purusha",
+      "run": "brahmandap-01-01-006",
+      "why": "The many-limbed cosmic deity addressed as Narayana is being named, rather than an abstract witness concept."
+    },
+    {
+      "locus": "brahmandap:1.1.6.63",
+      "node": "brahmandap:concept/purusha",
+      "run": "brahmandap-01-01-006",
+      "why": "The hymned cosmic progenitor is a personal deity, not the abstract witness concept."
+    },
+    {
+      "locus": "brahmandap:1.1.6.64",
+      "node": "brahmandap:concept/purusha",
+      "run": "brahmandap-01-01-006",
+      "why": "The named Hiranyagarbha cosmic person is being hymned, rather than an abstract witness concept."
+    },
+    {
+      "locus": "brahmandap:1.1.9.36",
+      "node": "brahmandap:concept/purusha",
+      "run": "brahmandap-01-01-009",
+      "why": "Purusha denotes the male husband or progenitor Manu in this passage, not the metaphysical Purusha concept."
+    },
+    {
+      "locus": "brahmandap:1.1.9.37",
+      "node": "brahmandap:concept/purusha",
+      "run": "brahmandap-01-01-009",
+      "why": "Purusha denotes the male husband or progenitor Manu in this passage, not the metaphysical Purusha concept."
+    },
+    {
+      "locus": "brahmandap:1.1.9.40",
+      "node": "brahmandap:concept/purusha",
+      "run": "brahmandap-01-01-009",
+      "why": "Purusha denotes the male husband or progenitor Manu in this passage, not the metaphysical Purusha concept."
+    },
+    {
+      "locus": "brahmandap:1.1.14.70",
+      "node": "brahmandap:concept/rajas",
+      "run": "brahmandap-01-01-014",
+      "why": "Raja/Rajas is a named royal descendant of Virajas here, not the guna Rajas."
+    },
+    {
+      "locus": "brahmandap:1.1.4.2",
+      "node": "brahmandap:concept/samatva",
+      "run": "brahmandap-01-01-004",
+      "why": "Samatvena denotes balance between sattva and tamas here, not the ethical equanimity denoted by the shared Samatva node; use the specifically stated Gunasamya."
+    },
+    {
+      "locus": "brahmandap:1.1.11.4",
+      "node": "brahmandap:concept/samshaya",
+      "run": "brahmandap-01-01-011",
+      "why": "Saṃśaya is the personal name of Unmāda’s son, not philosophical doubt."
+    },
+    {
+      "locus": "brahmandap:1.1.3.38",
+      "node": "brahmandap:concept/samshaya",
+      "run": "brahmandap-01-01-003",
+      "why": "Na saṃśayaḥ is an assurance of the promised result, not a discussion of the philosophical category of doubt."
+    },
+    {
+      "locus": "brahmandap:1.1.1.141",
+      "node": "brahmandap:concept/sattva",
+      "run": "brahmandap-01-01-001-b",
+      "why": "Sattvānām means beings whose transformations are discussed, not the sattva guṇa."
+    },
+    {
+      "locus": "brahmandap:1.1.1.145",
+      "node": "brahmandap:concept/sattva",
+      "run": "brahmandap-01-01-001-b",
+      "why": "Sattvam here denotes being or essence established in Brahman; the passage does not identify the sattva guṇa."
+    },
+    {
+      "locus": "brahmandap:1.1.5.52",
+      "node": "brahmandap:concept/sattva",
+      "run": "brahmandap-01-01-005-a",
+      "why": "Sattvānām means beings in the sixth creation, not the sattva guṇa."
+    },
+    {
+      "locus": "brahmandap:1.1.13.48",
+      "node": "brahmandap:concept/satya",
+      "run": "brahmandap-01-01-013-a",
+      "why": "Satyah is the genitive of the goddess Sati, not the truth concept."
+    },
+    {
+      "locus": "brahmandap:1.1.13.62",
+      "node": "brahmandap:concept/satya",
+      "run": "brahmandap-01-01-013-a",
+      "why": "Satya is the goddess Sati in the death statement, not the truth concept."
+    },
+    {
+      "locus": "brahmandap:1.1.5.110",
+      "node": "brahmandap:concept/satya",
+      "run": "brahmandap-01-01-005-b",
+      "why": "Satyam is a destination identified here with Brahmaloka, not the ethical or doctrinal concept of truth."
+    },
+    {
+      "locus": "brahmandap:1.1.5.120",
+      "node": "brahmandap:concept/satya",
+      "run": "brahmandap-01-01-005-b",
+      "why": "The corrupt cessation/destination passage does not establish the ethical truth concept; satyam cannot safely be merged with that hub."
+    },
+    {
+      "locus": "brahmandap:1.1.6.31",
+      "node": "brahmandap:concept/satya",
+      "run": "brahmandap-01-01-006",
+      "why": "Satya is the destination realm Satyaloka, not the truth concept."
+    },
+    {
+      "locus": "brahmandap:1.1.7.7",
+      "node": "brahmandap:concept/satya",
+      "run": "brahmandap-01-01-007-a",
+      "why": "Satyam qualifies the actual boar form, not the ethical practice of truthfulness."
+    },
+    {
+      "locus": "brahmandap:1.1.1.9",
+      "node": "brahmandap:concept/shakti",
+      "run": "brahmandap-01-01-001-a",
+      "why": "Shakti is Parashara's father, not the abstract power concept."
+    },
+    {
+      "locus": "brahmandap:1.1.2.11",
+      "node": "brahmandap:concept/shakti",
+      "run": "brahmandap-01-01-002",
+      "why": "Shakti is the named sage in the Vasishtha-Kalmashapada account, not abstract power."
+    },
+    {
+      "locus": "brahmandap:1.1.9.50",
+      "node": "brahmandap:concept/shanti",
+      "run": "brahmandap-01-01-009",
+      "why": "Shanti is a named Daksha daughter and mother in the genealogy, not the abstract state of peace."
+    },
+    {
+      "locus": "brahmandap:1.1.9.61",
+      "node": "brahmandap:concept/shanti",
+      "run": "brahmandap-01-01-009",
+      "why": "Shanti is a named Daksha daughter and mother in the genealogy, not the abstract state of peace."
+    },
+    {
+      "locus": "brahmandap:1.1.9.50",
+      "node": "brahmandap:concept/siddhi",
+      "run": "brahmandap-01-01-009",
+      "why": "Siddhi is a named Daksha daughter received as a wife, not an abstract accomplishment."
+    },
+    {
+      "locus": "brahmandap:1.1.11.5",
+      "node": "brahmandap:concept/smriti",
+      "run": "brahmandap-01-01-011",
+      "why": "Smṛte is the adjective remembered or recorded in the two-wife clause, not a teaching of memory as a separate concept."
+    },
+    {
+      "locus": "brahmandap:1.1.12.28",
+      "node": "brahmandap:concept/smriti",
+      "run": "brahmandap-01-01-012",
+      "why": "Smrte is a conventional designation formula in a fire-name catalogue, not the memory faculty."
+    },
+    {
+      "locus": "brahmandap:1.1.4.26",
+      "node": "brahmandap:concept/smriti",
+      "run": "brahmandap-01-01-004",
+      "why": "Smrtih is a traditional-naming formula in this series of divine etymologies, not the cognitive faculty or practice of memory."
+    },
+    {
+      "locus": "brahmandap:1.1.9.46",
+      "node": "brahmandap:concept/smriti",
+      "run": "brahmandap-01-01-009",
+      "why": "Smrtau is a naming or remembrance formula concerning the two hosts, not the cognitive memory faculty."
+    },
+    {
+      "locus": "brahmandap:1.1.9.52",
+      "node": "brahmandap:concept/smriti",
+      "run": "brahmandap-01-01-009",
+      "why": "Smrti is a named daughter and bride in the genealogy, not the memory concept."
+    },
+    {
+      "locus": "brahmandap:1.1.9.61",
+      "node": "brahmandap:concept/sukha",
+      "run": "brahmandap-01-01-009",
+      "why": "Sukha is the named offspring of the daughter Siddhi, not the abstract experience of happiness."
+    },
+    {
+      "locus": "brahmandap:1.1.7.16",
+      "node": "brahmandap:concept/svabhava",
+      "run": "brahmandap-01-01-007-a",
+      "why": "Svabhāvena is the ordinary adverb naturally in a geographic arrangement, not a separate doctrine of intrinsic nature."
+    },
+    {
+      "locus": "brahmandap:1.1.16.30",
+      "node": "brahmandap:concept/tamas",
+      "run": "brahmandap-01-01-016",
+      "why": "Tamasā is the named river, not the guṇa or darkness principle Tamas."
+    },
+    {
+      "locus": "brahmandap:1.1.13.94",
+      "node": "brahmandap:concept/turiya",
+      "run": "brahmandap-01-01-013-b",
+      "why": "Turīya is a named deity in this divine-group list, not the fourth state of consciousness."
+    },
+    {
+      "locus": "brahmandap:1.1.8.39",
+      "node": "brahmandap:concept/varna",
+      "run": "brahmandap-01-01-008",
+      "why": "Varṇa is the spirits’ tawny color, not the social-class system."
+    },
+    {
+      "locus": "brahmandap:1.1.5.111",
+      "node": "brahmandap:concept/vishaya",
+      "run": "brahmandap-01-01-005-b",
+      "why": "Visaya describes the scope or domain of the Brahma-like condition here; a technical sense-object identity is not securely established."
+    },
+    {
+      "locus": "brahmandap:1.1.6.32",
+      "node": "brahmandap:concept/vishaya",
+      "run": "brahmandap-01-01-006",
+      "why": "Vishaya denotes the sphere or domain in which beings equal Brahma, not the specific doctrine of sense-objects."
+    },
+    {
+      "locus": "brahmandap:1.1.14.55",
+      "node": "brahmandap:concept/vritti",
+      "run": "brahmandap-01-01-014",
+      "why": "Vrtte is a verbal occurrence formula meaning when the dissolution has happened, not the cognitive modification concept Vrtti."
+    },
+    {
+      "locus": "brahmandap:1.1.7.54",
+      "node": "brahmandap:concept/vritti",
+      "run": "brahmandap-01-01-007-a",
+      "why": "Vṛtti means spontaneous subsistence or livelihood here, not a modification of mind."
+    },
+    {
+      "locus": "brahmandap:1.1.9.44",
+      "node": "brahmandap:concept/yajna",
+      "run": "brahmandap-01-01-009",
+      "why": "Yajna is a named twin and father of the Yama gods here, not the abstract ritual of sacrifice."
+    },
+    {
+      "locus": "brahmandap:1.1.9.45",
+      "node": "brahmandap:concept/yajna",
+      "run": "brahmandap-01-01-009",
+      "why": "Yajna is a named twin and father of the Yama gods here, not the abstract ritual of sacrifice."
+    },
+    {
+      "locus": "brahmandap:1.1.7.79",
+      "node": "brahmandap:concept/yoga",
+      "run": "brahmandap-01-01-007-a",
+      "why": "Yogena means the reproductive conjunction or connection in this clause, not yogic practice."
+    },
+    {
+      "locus": "brahmandap:1.1.11.19",
+      "node": "brahmandap:person/agni",
+      "run": "brahmandap-01-01-011",
+      "why": "Agni refers to the specifically named Bharatāgni from the preceding genealogy; no identity with an undifferentiated Agni deity is asserted."
+    },
+    {
+      "locus": "brahmandap:1.1.12.33",
+      "node": "brahmandap:person/agni",
+      "run": "brahmandap-01-01-012",
+      "why": "Agnih here refers specifically to the water-born Pavaka/Abja ritual fire, not the primordial Agni who is ancestor of these fire forms."
+    },
+    {
+      "locus": "brahmandap:1.1.10.54",
+      "node": "brahmandap:person/bhima",
+      "run": "brahmandap-01-01-010",
+      "why": "Bhima is the explicitly named Shiva space-form, not the Pandava hero."
+    },
+    {
+      "locus": "brahmandap:1.1.10.72",
+      "node": "brahmandap:person/bhima",
+      "run": "brahmandap-01-01-010",
+      "why": "Bhima is the sky-body of Shiva, not the Pandava hero."
+    },
+    {
+      "locus": "brahmandap:1.1.10.81",
+      "node": "brahmandap:person/bhima",
+      "run": "brahmandap-01-01-010",
+      "why": "Bhima is the sixth, space-bodied divine form, not the epic hero."
+    },
+    {
+      "locus": "brahmandap:1.1.10.87",
+      "node": "brahmandap:person/bhima",
+      "run": "brahmandap-01-01-010",
+      "why": "Bhima refers to the deity whose eight forms have been described, not the Pandava hero."
+    },
+    {
+      "locus": "brahmandap:1.1.9.86",
+      "node": "brahmandap:person/bhima",
+      "run": "brahmandap-01-01-009",
+      "why": "Bhimam means fearsome and qualifies Mahadeva here; it is not the epic hero Bhima."
+    },
+    {
+      "locus": "brahmandap:1.1.14.28",
+      "node": "brahmandap:person/kapila",
+      "run": "brahmandap-01-01-014",
+      "why": "Kapila is the named son of the Kushadvipa ruler Jyotishmat, not the independent sage Kapila."
+    },
+    {
+      "locus": "brahmandap:1.1.14.30",
+      "node": "brahmandap:person/kapila",
+      "run": "brahmandap-01-01-014",
+      "why": "Kapilam is the seventh territorial division named after the local prince Kapila, not the sage Kapila."
+    },
+    {
+      "locus": "brahmandap:1.1.2.37",
+      "node": "brahmandap:person/krishna",
+      "run": "brahmandap-01-01-002",
+      "why": "The printed Vasudeva is followed by wind-specific descriptions; Krishna identity is not securely established and remains unmerged."
+    },
+    {
+      "locus": "brahmandap:1.1.11.8",
+      "node": "brahmandap:person/markandeya",
+      "run": "brahmandap-01-01-011",
+      "why": "Mārkaṇḍeyāḥ denotes the collective descendant sages of Vedaśiras, not the individual Mārkaṇḍeya."
+    },
+    {
+      "locus": "brahmandap:1.1.14.65",
+      "node": "brahmandap:person/parameshthi",
+      "run": "brahmandap-01-01-014",
+      "why": "Parameshthi is a royal descendant of Indradyumna here, not the cosmic creator carrying that epithet."
+    },
+    {
+      "locus": "brahmandap:1.1.16.19",
+      "node": "brahmandap:person/parva",
+      "run": "brahmandap-01-01-016",
+      "why": "Parva is a broken portion of parvatāḥ, mountains, not a person named Parva."
+    },
+    {
+      "locus": "brahmandap:1.1.16.44",
+      "node": "brahmandap:person/rama",
+      "run": "brahmandap-01-01-016",
+      "why": "The city-founder Rāma is not given parentage or distinguishing acts sufficient to equate him securely with the canonical Rāma figure."
+    },
+    {
+      "locus": "brahmandap:1.1.10.84",
+      "node": "brahmandap:person/rohini",
+      "run": "brahmandap-01-01-010",
+      "why": "Rohini is explicitly this Moon-form's consort; the unqualified shared Rohini identity is not established, so she remains qualified."
+    },
+    {
+      "locus": "brahmandap:1.1.2.9",
+      "node": "brahmandap:person/rohini",
+      "run": "brahmandap-01-01-002",
+      "why": "The Rohini-Gomati reading does not establish the shared Rohini figure; its participants remain uncertain."
+    },
+    {
+      "locus": "brahmandap:1.1.10.35",
+      "node": "brahmandap:person/sagara",
+      "run": "brahmandap-01-01-010",
+      "why": "Sagara is the ocean receiving waters, not an epic person named Sagara."
+    },
+    {
+      "locus": "brahmandap:1.1.1.72",
+      "node": "brahmandap:person/samudra",
+      "run": "brahmandap-01-01-001-a",
+      "why": "Samudraih is plural oceans surrounding islands, not a person named Samudra."
+    },
+    {
+      "locus": "brahmandap:1.1.10.35",
+      "node": "brahmandap:person/samudra",
+      "run": "brahmandap-01-01-010",
+      "why": "Samudra is the ocean receiving waters, not a person named Samudra."
+    },
+    {
+      "locus": "brahmandap:1.1.12.24",
+      "node": "brahmandap:person/samudra",
+      "run": "brahmandap-01-01-012",
+      "why": "Samudra is the proper designation of a Brahmasthana fire, not an ocean deity."
+    },
+    {
+      "locus": "brahmandap:1.1.12.36",
+      "node": "brahmandap:person/samudra",
+      "run": "brahmandap-01-01-012",
+      "why": "Samudre denotes the physical ocean inhabited by the submarine fire, not the person Samudra."
+    },
+    {
+      "locus": "brahmandap:1.1.15.13",
+      "node": "brahmandap:person/samudra",
+      "run": "brahmandap-01-01-015",
+      "why": "The salt ocean is a surrounding body of water, not a person."
+    },
+    {
+      "locus": "brahmandap:1.1.15.2",
+      "node": "brahmandap:person/samudra",
+      "run": "brahmandap-01-01-015",
+      "why": "Samudra is plural physical oceans in a geographic question, not a person."
+    },
+    {
+      "locus": "brahmandap:1.1.15.5",
+      "node": "brahmandap:person/samudra",
+      "run": "brahmandap-01-01-015",
+      "why": "Samudranam denotes the numbered oceans, not the ocean personification."
+    },
+    {
+      "locus": "brahmandap:1.1.15.71",
+      "node": "brahmandap:person/samudra",
+      "run": "brahmandap-01-01-015",
+      "why": "Samudra is the physical ocean north of Kuru, not an individual deity."
+    },
+    {
+      "locus": "brahmandap:1.1.2.15",
+      "node": "brahmandap:person/samudra",
+      "run": "brahmandap-01-01-002",
+      "why": "Samudra is the ocean containing islands, not a person named Samudra."
+    },
+    {
+      "locus": "brahmandap:1.1.3.29",
+      "node": "brahmandap:person/samudra",
+      "run": "brahmandap-01-01-003",
+      "why": "Samudraiḥ denotes seven oceans, not a person named Samudra."
+    },
+    {
+      "locus": "brahmandap:1.1.5.24",
+      "node": "brahmandap:person/samudra",
+      "run": "brahmandap-01-01-005-a",
+      "why": "Samudreṣu means the physical oceans, not a divine person named Samudra."
+    },
+    {
+      "locus": "brahmandap:1.1.7.15",
+      "node": "brahmandap:person/samudra",
+      "run": "brahmandap-01-01-007-a",
+      "why": "Samudra refers to physical oceans in terrestrial cosmography, not a divine person."
+    },
+    {
+      "locus": "brahmandap:1.1.7.18",
+      "node": "brahmandap:person/samudra",
+      "run": "brahmandap-01-01-007-a",
+      "why": "Samudra refers to physical oceans in terrestrial cosmography, not a divine person."
+    },
+    {
+      "locus": "brahmandap:1.1.7.8",
+      "node": "brahmandap:person/samudra",
+      "run": "brahmandap-01-01-007-a",
+      "why": "Samudra refers to physical oceans in terrestrial cosmography, not a divine person."
+    },
+    {
+      "locus": "brahmandap:1.1.8.49",
+      "node": "brahmandap:person/sharabha",
+      "run": "brahmandap-01-01-008",
+      "why": "Śarabha is a generic wild-animal kind in a zoological list, not a named person or heroic figure."
+    },
+    {
+      "locus": "brahmandap:1.1.3.20",
+      "node": "brahmandap:person/shesha",
+      "run": "brahmandap-01-01-003",
+      "why": "Śeṣebhyaḥ means the remaining guṇa-principles, not the serpent Śeṣa."
+    },
+    {
+      "locus": "brahmandap:1.1.10.79",
+      "node": "brahmandap:person/shiva",
+      "run": "brahmandap-01-01-010",
+      "why": "Shiva with feminine long a is Ishana's explicitly named wife, distinct from masculine Shiva."
+    },
+    {
+      "locus": "brahmandap:1.1.14.39",
+      "node": "brahmandap:person/shiva",
+      "run": "brahmandap-01-01-014",
+      "why": "Shivam names a Plaksha varsha corresponding to a local prince, not the deity Shiva."
+    },
+    {
+      "locus": "brahmandap:1.1.15.52",
+      "node": "brahmandap:person/shiva",
+      "run": "brahmandap-01-01-015",
+      "why": "Shiva is the feminine adjective auspicious for a landscape, not the male deity Shiva."
+    },
+    {
+      "locus": "brahmandap:1.1.16.32",
+      "node": "brahmandap:person/shiva",
+      "run": "brahmandap-01-01-016",
+      "why": "Śivāḥ is the plural adjective auspicious qualifying the rivers, not the deity Śiva."
+    },
+    {
+      "locus": "brahmandap:1.1.8.65",
+      "node": "brahmandap:person/shiva",
+      "run": "brahmandap-01-01-008",
+      "why": "Maheśvara is an epithet of the continuing creator here; a separate Śiva figure is not established."
+    },
+    {
+      "locus": "brahmandap:1.1.9.83",
+      "node": "brahmandap:person/shiva",
+      "run": "brahmandap-01-01-009",
+      "why": "Rudra is plural here and names the newly created Rudra hosts, not the single creator Shiva."
+    },
+    {
+      "locus": "brahmandap:1.1.13.68",
+      "node": "brahmandap:person/shukra",
+      "run": "brahmandap-01-01-013-a",
+      "why": "Shukra denotes the offered generative substance, not a person named Shukra."
+    },
+    {
+      "locus": "brahmandap:1.1.12.16",
+      "node": "brahmandap:person/sita",
+      "run": "brahmandap-01-01-012",
+      "why": "Sita is one of the sixteen named rivers, not the Ramayana heroine."
+    },
+    {
+      "locus": "brahmandap:1.1.1.44",
+      "node": "brahmandap:person/vayu",
+      "run": "brahmandap-01-01-001-a",
+      "why": "Vayu denotes elemental air in cosmic enclosures, not the speaking wind deity."
+    },
+    {
+      "locus": "brahmandap:1.1.10.72",
+      "node": "brahmandap:person/vayu",
+      "run": "brahmandap-01-01-010",
+      "why": "Vayu denotes physiological air moving in bodily cavities here, not an independently identified wind deity."
+    },
+    {
+      "locus": "brahmandap:1.1.13.61",
+      "node": "brahmandap:person/vayu",
+      "run": "brahmandap-01-01-013-a",
+      "why": "Vayu is the air fanning the yogic fire, not a separately identified wind deity."
+    },
+    {
+      "locus": "brahmandap:1.1.3.31",
+      "node": "brahmandap:person/vayu",
+      "run": "brahmandap-01-01-003",
+      "why": "Vāyu is the elemental wind within the cosmographic egg, not a divine person."
+    },
+    {
+      "locus": "brahmandap:1.1.3.32",
+      "node": "brahmandap:person/vayu",
+      "run": "brahmandap-01-01-003",
+      "why": "Vāyu is the tenfold elemental covering of fire, not a divine person."
+    },
+    {
+      "locus": "brahmandap:1.1.5.26",
+      "node": "brahmandap:person/vayu",
+      "run": "brahmandap-01-01-005-a",
+      "why": "Vāyunā is physical wind gathering deposited mountain material, not the deity Vāyu."
+    },
+    {
+      "locus": "brahmandap:1.1.1.7",
+      "node": "brahmandap:person/vishvakarman",
+      "run": "brahmandap-01-01-001-a",
+      "why": "Universal maker is an epithet of the creator invoked here, not an independently identified Vishvakarman."
+    },
+    {
+      "locus": "brahmandap:1.1.5.27",
+      "node": "brahmandap:person/vishvakarman",
+      "run": "brahmandap-01-01-005-a",
+      "why": "Viśvakarmā here is a world-maker epithet of the continuing creator; no separate architect person is established."
+    },
+    {
+      "locus": "brahmandap:1.1.16.58",
+      "node": "brahmandap:place/dandakaranya",
+      "run": "brahmandap-01-01-016",
+      "why": "Daṇḍakāḥ denotes a people or janapada in this country list; an identity with the forest Daṇḍakāraṇya is not explicitly established."
+    },
+    {
+      "locus": "brahmandap:1.1.1.159",
+      "node": "brahmandap:place/ganga",
+      "run": "brahmandap-01-01-001-b",
+      "why": "Gaṅgā occurs inside a damaged food-description clause; a reference to the river Gaṅgā is not reliably established."
+    },
+    {
+      "locus": "brahmandap:1.1.13.35",
+      "node": "brahmandap:place/ganga",
+      "run": "brahmandap-01-01-013-a",
+      "why": "Ganga is a born daughter and spouse here, requiring the personified river goddess."
+    },
+    {
+      "locus": "brahmandap:1.1.16.39",
+      "node": "brahmandap:place/ganga",
+      "run": "brahmandap-01-01-016",
+      "why": "All rivers are collectively called gaṃgāḥ in praise, not asserted to be the single geographical Gaṅgā river."
+    },
+    {
+      "locus": "brahmandap:1.1.2.17",
+      "node": "brahmandap:place/ganga",
+      "run": "brahmandap-01-01-002",
+      "why": "Ganga is acting as a divine mother here; the place node alone does not express that personification."
+    },
+    {
+      "locus": "brahmandap:1.1.13.33",
+      "node": "brahmandap:place/himavat",
+      "run": "brahmandap-01-01-013-a",
+      "why": "Himavat is the personal recipient of a wife, not only a geographical mountain node."
+    },
+    {
+      "locus": "brahmandap:1.1.13.34",
+      "node": "brahmandap:place/himavat",
+      "run": "brahmandap-01-01-013-a",
+      "why": "Himavat is the father and husband in this genealogy, requiring a personified mountain figure."
+    },
+    {
+      "locus": "brahmandap:1.1.1.108",
+      "node": "brahmandap:place/mahendra",
+      "run": "brahmandap-01-01-001-b",
+      "why": "Mahendrāṇām is plural of the Indras across ages, not the Mahendra mountain."
+    },
+    {
+      "locus": "brahmandap:1.1.13.36",
+      "node": "brahmandap:place/mamdara",
+      "run": "brahmandap-01-01-013-a",
+      "why": "Mandara is the personal son in this genealogy, distinct from a bare place node."
+    },
+    {
+      "locus": "brahmandap:1.1.16.28",
+      "node": "brahmandap:place/namdana",
+      "run": "brahmandap-01-01-016",
+      "why": "Naṃdanā is a river in the river catalogue, not the Naṃdana celestial garden."
+    },
+    {
+      "locus": "brahmandap:1.1.7.169",
+      "node": "brahmandap:place/vanaprastha",
+      "run": "brahmandap-01-01-007-c",
+      "why": "Vanaprastha names a life-order, not a geographical place."
+    }
+  ],
+  "note": "hub tags rejected by an extraction agent (explicit choice in a batch); new-text --refresh and promote honour this list"
+}

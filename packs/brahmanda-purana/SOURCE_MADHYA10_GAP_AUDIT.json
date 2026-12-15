@@ -1,0 +1,169 @@
+{
+  "contract": "source-gap-audit/1",
+  "chapter": "2.1.10",
+  "scripture_included": false,
+  "source": {
+    "file": "ws-330122.wiki",
+    "revision": 330122,
+    "sha256": "ef2894343dc8b055a4e058ccfd1260155f1fd289b4a3abf307c63b8cbc789e4e"
+  },
+  "witness": {
+    "file": "gretil-part-2.html",
+    "sha256": "759c2d5a2807ffdf18a47507d1b5f274c556cb3193d7fe8dc629e6db0f0b9c01",
+    "redistribute": false,
+    "marker_counts": {
+      "74": 1,
+      "75": 0,
+      "76": 0,
+      "77": 1,
+      "78": 1
+    },
+    "finding": "GRETIL reproduces the same missing75/76 markers and combined wording as Wikisource; it cannot independently resolve the gap."
+  },
+  "scan": {
+    "leaf_0based": 215,
+    "page_index_1based": 216,
+    "image_file": "khemraj-scan-0215.jpg",
+    "image_sha256": "05dd70dee3c6a3088c75a0dd306b25a0b825886b8c44de1dafdb01b6a30cb0fd",
+    "image_url": "https://archive.org/download/Fwtd_brahmand-maha-puran-sanskrit-printed-khemraj-1914-mumukshu-bhawan-collection/Brahmand%20Maha%20Puran%20Sanskrit%20Printed%20Khemraj%201914%20-%20Mumukshu%20Bhawan%20Collection_jp2.zip/Brahmand%20Maha%20Puran%20Sanskrit%20Printed%20Khemraj%201914%20-%20Mumukshu%20Bhawan%20Collection_jp2/Brahmand%20Maha%20Puran%20Sanskrit%20Printed%20Khemraj%201914%20-%20Mumukshu%20Bhawan%20Collection_0215.jp2",
+    "licence": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "representation": "Original JP2 decoded to RGB and saved as JPEG quality95 for visual inspection only.",
+    "visually_confirmed_marker_sequence": [
+      74,
+      75,
+      76,
+      77,
+      78
+    ]
+  },
+  "findings": [
+    {
+      "number": 75,
+      "status": "recoverable-existing-text-with-lost-marker",
+      "primary_source_parts": [
+        {
+          "whole_line": 161,
+          "raw_lines_1based_inclusive": [
+            161,
+            161
+          ],
+          "raw_character_range_0based_half_open": [
+            7327,
+            7367
+          ],
+          "raw_utf8_byte_range_0based_half_open": [
+            19317,
+            19421
+          ]
+        },
+        {
+          "source_line": 162,
+          "line_character_range_0based_half_open": [
+            0,
+            46
+          ],
+          "start": {
+            "raw_line_1based": 162,
+            "line_character_offset_0based": 0,
+            "raw_character_offset_0based": 7367,
+            "raw_utf8_byte_offset_0based": 19421
+          },
+          "end": {
+            "raw_line_1based": 162,
+            "line_character_offset_0based": 46,
+            "raw_character_offset_0based": 7413,
+            "raw_utf8_byte_offset_0based": 19553
+          },
+          "word_count": 4
+        }
+      ],
+      "transformation": {
+        "insert_printed_marker": 75,
+        "at": {
+          "raw_line_1based": 162,
+          "line_character_offset_0based": 46,
+          "raw_character_offset_0based": 7413,
+          "raw_utf8_byte_offset_0based": 19553
+        },
+        "then_start_new_line_before_remaining_words": true,
+        "scripture_words_changed": 0
+      },
+      "scan_evidence": "The1914 scan explicitly ends75 after the first4 words of source line162; source line161 is its preceding hemistich. The full stanza is already present in the electronic transcription."
+    },
+    {
+      "number": 76,
+      "status": "genuinely-missing-from-both-electronic-transcriptions",
+      "primary_source_parts": [],
+      "scan_evidence": "The printed scan has a complete two-hemistich stanza76 between75 and77. Those words do not occur between the corresponding source fragments in Wikisource or GRETIL.",
+      "policy": "Do not interpolate the number onto unrelated words or invent the missing text. Preserve a source-gap item for76 unless a separately attributed edition is ingested through an audited source workflow."
+    },
+    {
+      "number": 77,
+      "status": "partially-preserved-stanza-with-missing-initial-pada",
+      "primary_source_parts": [
+        {
+          "source_line": 162,
+          "line_character_range_0based_half_open": [
+            46,
+            66
+          ],
+          "start": {
+            "raw_line_1based": 162,
+            "line_character_offset_0based": 46,
+            "raw_character_offset_0based": 7413,
+            "raw_utf8_byte_offset_0based": 19553
+          },
+          "end": {
+            "raw_line_1based": 162,
+            "line_character_offset_0based": 66,
+            "raw_character_offset_0based": 7433,
+            "raw_utf8_byte_offset_0based": 19607
+          }
+        },
+        {
+          "whole_line": 163,
+          "raw_lines_1based_inclusive": [
+            163,
+            163
+          ],
+          "raw_character_range_0based_half_open": [
+            7434,
+            7484
+          ],
+          "raw_utf8_byte_range_0based_half_open": [
+            19608,
+            19736
+          ]
+        }
+      ],
+      "retained_source_marker": 77,
+      "scan_evidence": "The scan’s first pada of77 is absent from both electronic transcriptions. The end of its first hemistich survives after the recovered75 boundary, and its complete second hemistich survives on source line163.",
+      "policy": "Retain only the surviving words at their attested77 locus, mark the incomplete stanza review, and never retype or silently supply its missing first pada."
+    }
+  ],
+  "verification": {
+    "prepared_stanza_numbers": [
+      75,
+      77
+    ],
+    "prepared_stanza_metadata": [
+      {
+        "number": 75,
+        "iast_characters": 89,
+        "iast_sha256": "da5001a84ecb1f2d3c422614b8ba694fc6dd5d7c259b30f158f6cd77cc4a2e13"
+      },
+      {
+        "number": 77,
+        "iast_characters": 62,
+        "iast_sha256": "0827b220cfbcfbcf9dbd2e383ddc70145144dedaa416ceb058b743945a78314d"
+      }
+    ],
+    "remaining_genuine_missing_numbers": [
+      76
+    ],
+    "partial_stanzas": [
+      77
+    ],
+    "canonical_files_modified": false
+  }
+}

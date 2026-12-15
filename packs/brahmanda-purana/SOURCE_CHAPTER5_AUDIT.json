@@ -1,0 +1,84 @@
+{
+  "contract": "source-chapter-audit/1",
+  "chapter": "1.1.5",
+  "scripture_included": false,
+  "source": {
+    "file": "ws-402165.wiki",
+    "revision": 402165,
+    "sha256": "b56b711b0ea247bf7236bff7bbadfe1bf71bc8aad25c8cfc633b5200230d4d1a"
+  },
+  "witness": {
+    "file": "gretil-part-1.html",
+    "sha256": "4b1e8bab1b5f8330c53007d192a62662a740bcc8456de86587aecccf7d02203a",
+    "redistribute": false,
+    "role": "numbering and segmentation witness only; no witness wording copied"
+  },
+  "finding": "The source explicitly ends stanza61 before an unclosed, same-line parenthetical editorial cross-reference. The next two source lines form separately numbered stanza62. A trailing-marker-only parser absorbs61 and its note into62 because the first marker is followed by the note.",
+  "adjustment": {
+    "kind": "exclude-same-line-editorial-note-after-verse-marker",
+    "source_line_1based": 133,
+    "retain_line_prefix_characters": 52,
+    "excluded_line_character_range_0based_half_open": [
+      52,
+      176
+    ],
+    "excluded_raw_character_offsets_0based_half_open": [
+      6531,
+      6655
+    ],
+    "excluded_raw_utf8_byte_offsets_0based_half_open": [
+      16945,
+      17147
+    ],
+    "preserve_line_ending": true,
+    "number_marker_retained": "1,5.61",
+    "reason": "This suffix is editorial comparison material with external references to other Puranas, not a Sanskrit pada. It is absent from the matching GRETIL stanza boundary. Remove only the remainder of this one physical line, never all text until a nonexistent closing parenthesis."
+  },
+  "stanzas": [
+    {
+      "printed_source_number": "1,5.61",
+      "canonical_locus": "brahmandap:1.1.5.61",
+      "source_lines_1based_inclusive": [
+        132,
+        133
+      ],
+      "raw_character_offsets_0based_half_open": [
+        6431,
+        6656
+      ],
+      "raw_utf8_byte_offsets_0based_half_open": [
+        16675,
+        17148
+      ],
+      "primary_pada_lines": 2,
+      "iast_characters": 94,
+      "iast_sha256": "acde42a8436ba877ef3e26bb2ac2a1f55c47c5d8132201165e40daa4ce0b9085",
+      "witness_marker": "BndP_1,5.61",
+      "exact_normalized_witness_text": false,
+      "text_policy": "Retain Wikisource wording verbatim through deterministic transliteration, including any differences from GRETIL; numbering alone is corroborated by the witness."
+    },
+    {
+      "printed_source_number": "1,5.62",
+      "canonical_locus": "brahmandap:1.1.5.62",
+      "source_lines_1based_inclusive": [
+        134,
+        135
+      ],
+      "raw_character_offsets_0based_half_open": [
+        6656,
+        6759
+      ],
+      "raw_utf8_byte_offsets_0based_half_open": [
+        17148,
+        17425
+      ],
+      "primary_pada_lines": 2,
+      "iast_characters": 92,
+      "iast_sha256": "c31d53695f43e4b7d2545f635849e94b86c0b2736210a5e1c9dac8c698161a61",
+      "witness_marker": "BndP_1,5.62",
+      "exact_normalized_witness_text": true,
+      "text_policy": "Retain Wikisource wording verbatim through deterministic transliteration, including any differences from GRETIL; numbering alone is corroborated by the witness."
+    }
+  ],
+  "canonical_files_modified": false
+}

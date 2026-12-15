@@ -47,7 +47,10 @@ describe("routeMeta", { skip: !HAVE_DATA && "run `uv run visvarupa compile` firs
     for (const path of ["/concepts/maya", "/concepts/canon:concept/maya", "/concepts/canon%3Aconcept%2Fmaya"]) {
       const m = await meta(path);
       assert.match(m.title, /^Māyā across \d+ Sacred Texts · Concept Evolution/, path);
-      assert.match(m.image, /type=concept&hub=maya/);
+      const card = new URL(m.image);
+      assert.equal(card.searchParams.get("type"), "concept");
+      const concept = await (await getCanon()).compareConcept(card.searchParams.get("hub"));
+      assert.equal(concept.hub.id, "canon:concept/maya", "the card retains the concept hub when slugs collide");
     }
     assert.match((await meta("/concepts/sakti")).title, /^Śakti across/);
     assert.match((await meta("/concepts/no-such-concept")).image, /type=page&page=concepts/);

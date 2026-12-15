@@ -1,0 +1,294 @@
+{
+  "chains": [
+    {
+      "books": [
+        "1"
+      ],
+      "explicit_ratio": 1.0,
+      "id": "chain-001",
+      "length": 3,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "brahmandap:event/daksha-shiva-mutual-disregard",
+          "locus": "brahmandap:1.1.13.55",
+          "p": "MOTIVATES",
+          "quote": "tena tvāṃ na vibhūṣāmi pratikūlo hi me bhavaḥ || ityuktavāṃstadā dakṣaḥ saṃpramūḍhena cetasā",
+          "status": "auto",
+          "to": "brahmandap:event/daksha-sati-humiliation"
+        },
+        {
+          "causal": "explicit",
+          "from": "brahmandap:curse/shiva-daksha-human-rebirth",
+          "locus": "brahmandap:1.1.13.66",
+          "p": "TRIGGERED_BY",
+          "quote": "yasmādavamatā dakṣa matkṛte'nāgasā satī || praśastāścetarāḥ sarvāḥ svasutā bhartṛbhiḥ saha",
+          "status": "auto",
+          "to": "brahmandap:event/daksha-sati-humiliation"
+        },
+        {
+          "causal": "explicit",
+          "from": "brahmandap:curse/shiva-daksha-human-rebirth",
+          "locus": "brahmandap:1.1.13.82",
+          "p": "FULFILLED_IN",
+          "quote": "daśabhyastu pracetobhyo māriṣāyāṃ punarnṛpaḥ || jajñe tadābhiśāpena dvitīya iti naḥ śrutam",
+          "status": "auto",
+          "to": "brahmandap:event/daksha-prachetasa-rebirth"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "brahmandap:event/daksha-shiva-mutual-disregard",
+          "kind": "event",
+          "label": "Dakṣa–Śiva disregard",
+          "locus": "brahmandap:1.1.13.54"
+        },
+        {
+          "cast": [],
+          "id": "brahmandap:event/daksha-sati-humiliation",
+          "kind": "event",
+          "label": "Dakṣa humiliation of Satī",
+          "locus": "brahmandap:1.1.13.48"
+        },
+        {
+          "cast": [
+            {
+              "id": "brahmandap:person/shiva",
+              "label": "Śiva",
+              "role": "UTTERED_BY"
+            },
+            {
+              "id": "brahmandap:person/daksha",
+              "label": "Dakṣa",
+              "role": "CURSE_ON"
+            }
+          ],
+          "id": "brahmandap:curse/shiva-daksha-human-rebirth",
+          "kind": "curse",
+          "label": "Śiva's curse on Dakṣa",
+          "locus": "brahmandap:1.1.13.66"
+        },
+        {
+          "cast": [],
+          "id": "brahmandap:event/daksha-prachetasa-rebirth",
+          "kind": "event",
+          "label": "Dakṣa Prācetasa rebirth",
+          "locus": "brahmandap:1.1.13.69"
+        }
+      ],
+      "title": "Dakṣa–Śiva disregard → Dakṣa humiliation of Satī → Śiva's curse on Dakṣa → Dakṣa Prācetasa rebirth"
+    },
+    {
+      "books": [
+        "1"
+      ],
+      "explicit_ratio": 1.0,
+      "id": "chain-002",
+      "length": 3,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "brahmandap:event/daksha-shiva-mutual-disregard",
+          "locus": "brahmandap:1.1.13.55",
+          "p": "MOTIVATES",
+          "quote": "tena tvāṃ na vibhūṣāmi pratikūlo hi me bhavaḥ || ityuktavāṃstadā dakṣaḥ saṃpramūḍhena cetasā",
+          "status": "auto",
+          "to": "brahmandap:event/daksha-sati-humiliation"
+        },
+        {
+          "causal": "explicit",
+          "from": "brahmandap:curse/shiva-daksha-praised-sages-rebirth",
+          "locus": "brahmandap:1.1.13.66",
+          "p": "TRIGGERED_BY",
+          "quote": "yasmādavamatā dakṣa matkṛte'nāgasā satī || praśastāścetarāḥ sarvāḥ svasutā bhartṛbhiḥ saha",
+          "status": "auto",
+          "to": "brahmandap:event/daksha-sati-humiliation"
+        },
+        {
+          "causal": "explicit",
+          "from": "brahmandap:curse/shiva-daksha-praised-sages-rebirth",
+          "locus": "brahmandap:1.1.13.84",
+          "p": "FULFILLED_IN",
+          "quote": "devasya mahato yajñe vāruṇīṃ bibhratastanum || ityeṣo'nuśayo hyāsīttayorjātyaṃtarānugaḥ",
+          "status": "review",
+          "to": "brahmandap:event/bhrigvadi-sages-sacrificial-rebirth"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "brahmandap:event/daksha-shiva-mutual-disregard",
+          "kind": "event",
+          "label": "Dakṣa–Śiva disregard",
+          "locus": "brahmandap:1.1.13.54"
+        },
+        {
+          "cast": [],
+          "id": "brahmandap:event/daksha-sati-humiliation",
+          "kind": "event",
+          "label": "Dakṣa humiliation of Satī",
+          "locus": "brahmandap:1.1.13.48"
+        },
+        {
+          "cast": [
+            {
+              "id": "brahmandap:person/shiva",
+              "label": "Śiva",
+              "role": "UTTERED_BY"
+            },
+            {
+              "id": "brahmandap:group/daksha-praised-sages",
+              "label": "Dakṣa-praśastāḥ maharṣayaḥ",
+              "role": "CURSE_ON"
+            }
+          ],
+          "id": "brahmandap:curse/shiva-daksha-praised-sages-rebirth",
+          "kind": "curse",
+          "label": "Śiva's curse on Dakṣa's praised sages",
+          "locus": "brahmandap:1.1.13.66"
+        },
+        {
+          "cast": [],
+          "id": "brahmandap:event/bhrigvadi-sages-sacrificial-rebirth",
+          "kind": "event",
+          "label": "Bhṛgvādi sages sacrificial rebirth",
+          "locus": "brahmandap:1.1.13.83"
+        }
+      ],
+      "title": "Dakṣa–Śiva disregard → Dakṣa humiliation of Satī → Śiva's curse on Dakṣa's praised sages → Bhṛgvādi sages sacrificial rebirth"
+    },
+    {
+      "books": [
+        "1"
+      ],
+      "explicit_ratio": 1.0,
+      "id": "chain-003",
+      "length": 2,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "brahmandap:vow/rudra-no-mortal-progeny",
+          "locus": "brahmandap:1.1.9.81",
+          "p": "TRIGGERED_BY",
+          "quote": "evasukto'bravīdenaṃ nāhaṃ mṛtyujarānvitāḥ | prajāḥ srakṣyāmi bhadraṃ te sthito'haṃ tvaṃ sṛja prabho",
+          "status": "auto",
+          "to": "brahmandap:event/brahma-rudra-progeny-dialogue"
+        },
+        {
+          "causal": "explicit",
+          "from": "brahmandap:vow/rudra-no-mortal-progeny",
+          "locus": "brahmandap:1.1.9.88",
+          "p": "KEPT_IN",
+          "quote": "tataḥ prabhṛti devaḥ sa na prāsūyata vai prajāḥ | ūrdhvaretāḥ sthitaḥ sthāṇuryāvadābhūtasaṃplavam",
+          "status": "auto",
+          "to": "brahmandap:event/rudra-procreative-cessation"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "brahmandap:event/brahma-rudra-progeny-dialogue",
+          "kind": "event",
+          "label": "Brahmā and Rudra’s dialogue about progeny",
+          "locus": "brahmandap:1.1.9.79"
+        },
+        {
+          "cast": [
+            {
+              "id": "brahmandap:person/shiva",
+              "label": "Śiva",
+              "role": "VOW_OF"
+            },
+            {
+              "id": "brahmandap:person/shiva",
+              "label": "Śiva",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "brahmandap:vow/rudra-no-mortal-progeny",
+          "kind": "vow",
+          "label": "Rudra’s refusal to create mortal progeny",
+          "locus": "brahmandap:1.1.9.81"
+        },
+        {
+          "cast": [],
+          "id": "brahmandap:event/rudra-procreative-cessation",
+          "kind": "event",
+          "label": "Rudra’s cessation of begetting",
+          "locus": "brahmandap:1.1.9.87"
+        }
+      ],
+      "title": "Brahmā and Rudra’s dialogue about progeny → Rudra’s refusal to create mortal progeny → Rudra’s cessation of begetting"
+    },
+    {
+      "books": [
+        "1"
+      ],
+      "explicit_ratio": 1.0,
+      "id": "chain-004",
+      "length": 2,
+      "links": [
+        {
+          "causal": "explicit",
+          "from": "brahmandap:curse/daksha-shiva-sacrificial-exclusion",
+          "locus": "brahmandap:1.1.13.72",
+          "p": "TRIGGERED_BY",
+          "quote": "tadupaśrutya dakṣastu rudraṃ so'bhyaśapatpunaḥ || yasmāttvaṃ matkṛte'niṣṭamṛṣīṇāṃ kṛtavānasi || tasmātsārddhaṃ surairyajñe na tvāṃ yakṣyaṃti vai dvijāḥ",
+          "status": "auto",
+          "to": "brahmandap:event/shiva-rebirth-curses-utterance"
+        },
+        {
+          "causal": "explicit",
+          "from": "brahmandap:curse/daksha-shiva-sacrificial-exclusion",
+          "locus": "brahmandap:1.1.13.74",
+          "p": "FULFILLED_IN",
+          "quote": "tato devaiḥ sa taiḥ sārddhaṃ nejyate pṛthagijyate || tato'bhivyāhṛto dakṣo rudreṇāmitatejasā",
+          "status": "auto",
+          "to": "brahmandap:event/shiva-separate-offering-institution"
+        }
+      ],
+      "steps": [
+        {
+          "cast": [],
+          "id": "brahmandap:event/shiva-rebirth-curses-utterance",
+          "kind": "event",
+          "label": "Śiva rebirth-curses utterance",
+          "locus": "brahmandap:1.1.13.68"
+        },
+        {
+          "cast": [
+            {
+              "id": "brahmandap:person/daksha",
+              "label": "Dakṣa",
+              "role": "UTTERED_BY"
+            },
+            {
+              "id": "brahmandap:person/shiva",
+              "label": "Śiva",
+              "role": "CURSE_ON"
+            },
+            {
+              "id": "brahmandap:person/shiva",
+              "label": "Śiva",
+              "role": "CONSTRAINS"
+            }
+          ],
+          "id": "brahmandap:curse/daksha-shiva-sacrificial-exclusion",
+          "kind": "curse",
+          "label": "Dakṣa's curse on Śiva",
+          "locus": "brahmandap:1.1.13.72"
+        },
+        {
+          "cast": [],
+          "id": "brahmandap:event/shiva-separate-offering-institution",
+          "kind": "event",
+          "label": "Śiva separate-offering institution",
+          "locus": "brahmandap:1.1.13.74"
+        }
+      ],
+      "title": "Śiva rebirth-curses utterance → Dakṣa's curse on Śiva → Śiva separate-offering institution"
+    }
+  ],
+  "count": 4
+}
