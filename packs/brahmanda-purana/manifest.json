@@ -1,0 +1,118 @@
+{
+  "contract": "visvarupa.pack/1",
+  "corpora": [
+    {
+      "edition": "Brahmanda Purana, Sanskrit Wikisource (revision-pinned chapters)",
+      "id": "brahmandap",
+      "levels": [
+        "bhaga",
+        "numbering_run",
+        "adhyaya",
+        "shloka"
+      ],
+      "passages": "corpus/brahmandap",
+      "sources": [
+        "src:brahmanda-purana-text"
+      ],
+      "structure": "corpus/brahmandap.structure.json",
+      "title": "Brahmanda Purana"
+    }
+  ],
+  "coverage": {
+    "layers": [
+      "Available Sanskrit Wikisource spine, Devanagari and deterministic IAST",
+      "Exhaustive graph extraction is in progress through the local text-v1 workqueue; completion is tracked by `coverage.json` after promotion. No claim of finished graph coverage is made until every available verse is covered."
+    ],
+    "pending": "Extraction in progress; source numbering/readings and unaligned Indian public-domain English are documented in TODO_REPAIR.json."
+  },
+  "id": "brahmandap",
+  "licence": {
+    "graph": "CC-BY-4.0",
+    "text": "CC BY-SA 4.0 (Sanskrit Wikisource transcription); underlying Sanskrit public domain"
+  },
+  "maintainers": [],
+  "ontology": "ontology.json",
+  "slug": "brahmanda-purana",
+  "sources": [
+    {
+      "author": "Sanskrit Wikisource contributors",
+      "id": "src:brahmanda-purana-text",
+      "lang": "sa",
+      "licence": "CC BY-SA 4.0 (Sanskrit Wikisource transcription); underlying Sanskrit public domain",
+      "notes": "ingested by visvarupa new-text from brahmanda-numbered.txt. All primary pages, pinned revisions and original SHA256 hashes are recorded in SOURCES.json. Attribution: Sanskrit Wikisource contributors, https://creativecommons.org/licenses/by-sa/4.0/. Adaptations: markup and audited editorial-note removal, deterministic Devanagari/IAST transliteration, scan-evidenced marker corrections and explicit editorial numbering-run addresses. Passage wording is from Wikisource, not the reference witnesses. Sanskrit passages retain CC BY-SA 4.0 separately from CC BY 4.0 graph data. No English translation is shipped.",
+      "redistribute": true,
+      "retrieved": "2026-12-14",
+      "role": "primary-text",
+      "sha256": "42e42db9b02018d295a286001db53b354482d55a55dde271a4e643113046b66c",
+      "title": "Brahmanda Purana, Sanskrit Wikisource (revision-pinned chapters)",
+      "url": "https://sa.wikisource.org/wiki/ब्रह्माण्डपुराणम्"
+    },
+    {
+      "id": "src:brahmanda-gretil-1",
+      "role": "reference",
+      "lang": "sa",
+      "title": "Brahmanda-Purana part 1, SANSKNET/GRETIL; Venkatesvara Steam Press Indian edition or reprint",
+      "author": "SANSKNET project; GRETIL conversion",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/3_purana/brndp1_u.htm",
+      "licence": "THIS GRETIL TEXT FILE IS FOR REFERENCE PURPOSES ONLY! COPYRIGHT AND TERMS OF USAGE AS FOR SOURCE FILE.",
+      "redistribute": false,
+      "sha256": "4b1e8bab1b5f8330c53007d192a62662a740bcc8456de86587aecccf7d02203a",
+      "retrieved": "2026-12-14",
+      "notes": "Local comparison and segmentation reference only. Shared numbering defects mean this is not an independent correction witness. No passage wording from this file is redistributed."
+    },
+    {
+      "id": "src:brahmanda-gretil-2",
+      "role": "reference",
+      "lang": "sa",
+      "title": "Brahmanda-Purana part 2, SANSKNET/GRETIL; Venkatesvara Steam Press Indian edition or reprint",
+      "author": "SANSKNET project; GRETIL conversion",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/3_purana/brndp2_u.htm",
+      "licence": "THIS GRETIL TEXT FILE IS FOR REFERENCE PURPOSES ONLY! COPYRIGHT AND TERMS OF USAGE AS FOR SOURCE FILE.",
+      "redistribute": false,
+      "sha256": "759c2d5a2807ffdf18a47507d1b5f274c556cb3193d7fe8dc629e6db0f0b9c01",
+      "retrieved": "2026-12-14",
+      "notes": "Local comparison and segmentation reference only. Shared numbering defects mean this is not an independent correction witness. No passage wording from this file is redistributed."
+    },
+    {
+      "id": "src:brahmanda-gretil-3",
+      "role": "reference",
+      "lang": "sa",
+      "title": "Brahmanda-Purana part 3, SANSKNET/GRETIL; Venkatesvara Steam Press Indian edition or reprint",
+      "author": "SANSKNET project; GRETIL conversion",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/3_purana/brndp3_u.htm",
+      "licence": "THIS GRETIL TEXT FILE IS FOR REFERENCE PURPOSES ONLY! COPYRIGHT AND TERMS OF USAGE AS FOR SOURCE FILE.",
+      "redistribute": false,
+      "sha256": "7a2c0a906e28fe400fe6cf1a7d7c5a6a6f4d69e9e4ec17b35bd5f64ea55e55fd",
+      "retrieved": "2026-12-14",
+      "notes": "Local comparison and segmentation reference only. Shared numbering defects mean this is not an independent correction witness. No passage wording from this file is redistributed."
+    },
+    {
+      "id": "src:brahmanda-khemraj-1914",
+      "role": "reference",
+      "lang": "sa",
+      "title": "Brahmand Maha Puran Sanskrit Printed Khemraj 1914 Mumukshu Bhawan Collection",
+      "author": "Khemraj; Mumukshu Bhawan Collection / eGangotri digitization",
+      "url": "https://archive.org/details/Fwtd_brahmand-maha-puran-sanskrit-printed-khemraj-1914-mumukshu-bhawan-collection",
+      "licence": "CC0 1.0 Universal",
+      "redistribute": true,
+      "sha256": "3b8032b2a916df5c32cd0bc7fae047115d01193d092d88dfa7b1e10b1002c0de",
+      "retrieved": "2026-12-14",
+      "notes": "Indian 1914 Sanskrit print (year as stated in archive item title), CC0 as stated by archive publisher. Downloaded OCR is a historical reference, not a source of shipped passage wording. Targeted print images were visually checked for numbering/segmentation; leaf indices, URLs and image hashes are in SOURCE_ADJUSTMENTS.json. The large scan PDF is not committed."
+    }
+  ],
+  "thesis": "A verse-grounded graph connects the Purāṇa's cosmology, genealogies, ritual teachings and divine narratives with the shared Sanskrit canon.",
+  "title": {
+    "en": "Brahmanda Purana",
+    "iast": "brahmāṇḍapurāṇam",
+    "sa": "ब्रह्माण्डपुराणम्"
+  },
+  "tradition": "purana",
+  "ui": {
+    "accent": "#BB8B48",
+    "accent_light": "#8A5E2B",
+    "short": "Brahmanda",
+    "order": 12,
+    "default_view": "focus"
+  },
+  "version": "0.1.0"
+}

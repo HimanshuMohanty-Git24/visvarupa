@@ -1,7 +1,7 @@
 // node --test "api/_tests/*.test.js"  (after `uv run visvarupa compile`; reads web/public/data, no network)
 // Drives the real /api/mcp handler with Web Requests: protocol, all six tools, diacritic-free queries, error handling.
 import assert from "node:assert/strict";
-import { existsSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { before, describe, test } from "node:test";
 
@@ -232,9 +232,15 @@ describe("/api/mcp", { skip: !HAVE_DATA && "run `uv run visvarupa compile` first
       assert.ok(isLocus(x.a.locus) && isLocus(x.b.locus) && x.why);
       assert.ok(Object.keys(x.quotes).length >= 1, "a resonance carries its verses' own words");
     }
-    assert.ok(maya.hub.concept_url.endsWith("/concepts/maya"));
+    const conceptRoute = new URL(maya.hub.concept_url);
+    assert.ok(conceptRoute.pathname.startsWith("/concepts/"));
+    const conceptKey = decodeURIComponent(conceptRoute.pathname.slice("/concepts/".length));
+    const reopened = (await call("compare_concept", { concept: conceptKey })).structuredContent;
+    assert.equal(reopened.hub.id, maya.hub.id, "the concept link preserves identity when hub slugs collide");
     const t0 = performance.now();
-    const p = (await call("find_sutra_path", { from: "yoga:concept/ishvara", to: "ram:person/ravana" })).structuredContent;
+    // Test the attested resonance directly: new packs can offer a shorter
+    // shared-hub route between unrelated entity endpoints.
+    const p = (await call("find_sutra_path", { from: "ys:1.2", to: "bg:6.20" })).structuredContent;
     assert.ok(performance.now() - t0 < 200);
     const hop = p.hops.find((h) => h.bridge === "doctrinal-resonance");
     assert.ok(hop, "the path walks a doctrinal resonance");
@@ -272,7 +278,9 @@ describe("/api/mcp", { skip: !HAVE_DATA && "run `uv run visvarupa compile` first
     const d = await g.json();
     assert.equal(d.status, "ok");
     assert.equal(d.tools.length, 6);
-    assert.equal(d.canon.texts, 9);
+    const shelf = JSON.parse(readFileSync(`${process.env.VISVARUPA_DATA_DIR}/index.json`, "utf-8"));
+    assert.ok(shelf.packs.length > 0);
+    assert.equal(d.canon.texts, shelf.packs.length);
     const sse = await handleMcp(new Request("http://localhost/api/mcp", { headers: { accept: "text/event-stream" } }), getCanon);
     assert.equal(sse.status, 405);
     const o = await handleMcp(new Request("http://localhost/api/mcp", { method: "OPTIONS" }), getCanon);

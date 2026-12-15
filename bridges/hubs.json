@@ -24,6 +24,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "trika",
         "yoga"
       ]
@@ -38,6 +39,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "devi",
         "upan"
       ]
@@ -52,6 +54,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "upan"
       ]
     },
@@ -65,6 +68,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "gita",
         "mbh",
         "yoga"
@@ -80,6 +84,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "mbh",
         "ram"
       ]
@@ -120,6 +125,7 @@
       "label": "Adhyātma",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "gita",
         "mbh"
       ]
@@ -134,7 +140,21 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "devi"
+      ]
+    },
+    {
+      "id": "canon:concept/agnishtoma",
+      "keys": [
+        "Agniṣṭoma"
+      ],
+      "kind": "concept",
+      "label": "Agniṣṭoma",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
       ]
     },
     {
@@ -147,6 +167,20 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:concept/ahara",
+      "keys": [
+        "Āhāra"
+      ],
+      "kind": "concept",
+      "label": "Āhāra",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
         "mbh"
       ]
     },
@@ -159,6 +193,7 @@
       "label": "Ahiṃsā",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "gita",
         "mbh",
         "yoga"
@@ -187,6 +222,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "gita",
         "mbh",
         "yoga"
@@ -201,6 +237,7 @@
       "label": "Ākāśa",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "trika",
         "yoga"
       ]
@@ -214,6 +251,7 @@
       "label": "Akṣara",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "devi",
         "gita",
         "mbh",
@@ -234,6 +272,32 @@
       ]
     },
     {
+      "id": "canon:concept/amrita",
+      "keys": [
+        "Amṛta"
+      ],
+      "kind": "concept",
+      "label": "Amṛta",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:concept/amritatva",
+      "keys": [
+        "Amṛtatva"
+      ],
+      "kind": "concept",
+      "label": "Amṛtatva",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "upan"
+      ]
+    },
+    {
       "id": "canon:concept/ananda",
       "keys": [
         "Ānanda"
@@ -243,9 +307,36 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "trika",
         "upan",
         "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/anima",
+      "keys": [
+        "Aṇimā"
+      ],
+      "kind": "concept",
+      "label": "Aṇimā",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/anitya",
+      "keys": [
+        "Anitya"
+      ],
+      "kind": "concept",
+      "label": "Anitya",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "brahmandap"
       ]
     },
     {
@@ -257,6 +348,7 @@
       "label": "Ānṛśaṃsya",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
       ]
@@ -270,6 +362,7 @@
       "label": "Anṛta",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "upan"
       ]
@@ -283,8 +376,35 @@
       "label": "Anugraha",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "gita",
         "trika"
+      ]
+    },
+    {
+      "id": "canon:concept/anumana",
+      "keys": [
+        "Anumāna"
+      ],
+      "kind": "concept",
+      "label": "Anumāna",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/aparigraha",
+      "keys": [
+        "Aparigraha"
+      ],
+      "kind": "concept",
+      "label": "Aparigraha",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "yoga"
       ]
     },
     {
@@ -310,6 +430,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "mbh",
         "ram"
       ]
@@ -324,6 +445,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "mbh"
       ]
     },
@@ -341,6 +463,58 @@
       ]
     },
     {
+      "id": "canon:concept/ashrama",
+      "keys": [
+        "Āśrama"
+      ],
+      "kind": "concept",
+      "label": "Āśrama",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "brahmandap"
+      ]
+    },
+    {
+      "id": "canon:concept/asteya",
+      "keys": [
+        "Asteya"
+      ],
+      "kind": "concept",
+      "label": "Asteya",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/atharvan",
+      "keys": [
+        "Atharvan"
+      ],
+      "kind": "concept",
+      "label": "Atharvan",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:concept/atiratra",
+      "keys": [
+        "Atirātra"
+      ],
+      "kind": "concept",
+      "label": "Atirātra",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
+      ]
+    },
+    {
       "id": "canon:concept/atman",
       "keys": [
         "ātman",
@@ -352,11 +526,38 @@
       "origin": "curated",
       "packs": [
         "ashta",
+        "brahmandap",
         "gita",
         "mbh",
         "ram",
         "upan",
         "veda",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/aushadhi",
+      "keys": [
+        "Auṣadhi"
+      ],
+      "kind": "concept",
+      "label": "Auṣadhi",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/avarana",
+      "keys": [
+        "Āvaraṇa"
+      ],
+      "kind": "concept",
+      "label": "Āvaraṇa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
         "yoga"
       ]
     },
@@ -383,8 +584,22 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "upan",
         "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/avyakta",
+      "keys": [
+        "Avyakta"
+      ],
+      "kind": "concept",
+      "label": "Avyakta",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
       ]
     },
     {
@@ -401,19 +616,6 @@
       ]
     },
     {
-      "id": "canon:concept/ayus",
-      "keys": [
-        "Āyus"
-      ],
-      "kind": "concept",
-      "label": "Āyus",
-      "origin": "auto-cross-text",
-      "packs": [
-        "veda",
-        "yoga"
-      ]
-    },
-    {
       "id": "canon:concept/bandha",
       "keys": [
         "Bandha"
@@ -423,6 +625,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "devi",
         "yoga"
       ]
@@ -436,6 +639,7 @@
       "label": "Bhakti",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "devi",
         "gita",
         "mbh",
@@ -452,6 +656,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "trika"
       ]
     },
@@ -465,6 +670,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "yoga"
       ]
     },
@@ -478,6 +684,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "mbh"
       ]
     },
@@ -491,6 +698,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "yoga"
       ]
     },
@@ -517,7 +725,21 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/bodha",
+      "keys": [
+        "Bodha"
+      ],
+      "kind": "concept",
+      "label": "Bodha",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "brahmandap"
       ]
     },
     {
@@ -529,6 +751,7 @@
       "label": "Brahmacarya",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "yoga"
       ]
@@ -542,6 +765,7 @@
       "label": "Brahmahatyā",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
       ]
@@ -557,6 +781,7 @@
       "origin": "curated",
       "packs": [
         "ashta",
+        "brahmandap",
         "gita",
         "mbh",
         "upan",
@@ -573,6 +798,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "devi",
         "gita",
         "mbh",
@@ -590,6 +816,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "trika"
       ]
     },
@@ -617,6 +844,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "devi",
         "yoga"
       ]
@@ -631,8 +859,22 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "mbh",
         "ram"
+      ]
+    },
+    {
+      "id": "canon:concept/dama",
+      "keys": [
+        "Dama"
+      ],
+      "kind": "concept",
+      "label": "Dama",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
       ]
     },
     {
@@ -644,6 +886,7 @@
       "label": "Dāna",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "gita",
         "mbh",
         "ram",
@@ -660,9 +903,36 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "devi",
         "mbh",
         "ram"
+      ]
+    },
+    {
+      "id": "canon:concept/deha",
+      "keys": [
+        "Deha"
+      ],
+      "kind": "concept",
+      "label": "Deha",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "brahmandap"
+      ]
+    },
+    {
+      "id": "canon:concept/devayana",
+      "keys": [
+        "Devayāna"
+      ],
+      "kind": "concept",
+      "label": "Devayāna",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
       ]
     },
     {
@@ -675,6 +945,7 @@
       "origin": "curated",
       "packs": [
         "ashta",
+        "brahmandap",
         "devi",
         "gita",
         "mbh",
@@ -691,6 +962,7 @@
       "label": "Dhṛti",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "devi",
         "mbh"
       ]
@@ -705,6 +977,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "gita",
         "mbh",
         "upan",
@@ -720,6 +993,7 @@
       "label": "Dīkṣā",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "trika"
       ]
@@ -734,6 +1008,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "yoga"
       ]
     },
@@ -747,6 +1022,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "devi",
         "yoga"
       ]
@@ -761,6 +1037,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "yoga"
       ]
     },
@@ -774,6 +1051,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "yoga"
       ]
     },
@@ -791,6 +1069,32 @@
       ]
     },
     {
+      "id": "canon:concept/griha",
+      "keys": [
+        "Gṛha"
+      ],
+      "kind": "concept",
+      "label": "Gṛha",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:concept/grihastha",
+      "keys": [
+        "Gṛhastha"
+      ],
+      "kind": "concept",
+      "label": "Gṛhastha",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "upan"
+      ]
+    },
+    {
       "id": "canon:concept/guna",
       "keys": [
         "Guṇa"
@@ -800,6 +1104,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "devi",
         "mbh",
         "upan",
@@ -829,8 +1134,22 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "trika",
         "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/havis",
+      "keys": [
+        "Havis"
+      ],
+      "kind": "concept",
+      "label": "Havis",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "veda"
       ]
     },
     {
@@ -843,7 +1162,34 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/hiranya",
+      "keys": [
+        "Hiraṇya"
+      ],
+      "kind": "concept",
+      "label": "Hiraṇya",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:concept/homa",
+      "keys": [
+        "Homa"
+      ],
+      "kind": "concept",
+      "label": "Homa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "devi"
       ]
     },
     {
@@ -856,6 +1202,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "trika"
       ]
     },
@@ -869,6 +1216,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "devi",
         "upan",
         "yoga"
@@ -884,6 +1232,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "devi",
         "gita",
         "trika",
@@ -901,6 +1250,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "trika"
       ]
     },
@@ -914,6 +1264,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "veda"
       ]
     },
@@ -926,6 +1277,7 @@
       "label": "Japa",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "devi",
         "yoga"
       ]
@@ -939,6 +1291,7 @@
       "label": "Jāti",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "devi",
         "yoga"
       ]
@@ -953,6 +1306,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "mbh"
       ]
     },
@@ -979,6 +1333,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "devi",
         "gita",
         "mbh",
@@ -986,6 +1341,32 @@
         "trika",
         "veda",
         "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/jyotis",
+      "keys": [
+        "Jyotis"
+      ],
+      "kind": "concept",
+      "label": "Jyotis",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:concept/jyotishtoma",
+      "keys": [
+        "Jyotiṣṭoma"
+      ],
+      "kind": "concept",
+      "label": "Jyotiṣṭoma",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
       ]
     },
     {
@@ -998,6 +1379,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "yoga"
       ]
     },
@@ -1010,6 +1392,7 @@
       "label": "Kalpa",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "devi",
         "mbh"
       ]
@@ -1024,6 +1407,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "devi",
         "mbh",
         "ram",
@@ -1042,6 +1426,7 @@
       "origin": "curated",
       "packs": [
         "ashta",
+        "brahmandap",
         "devi",
         "gita",
         "mbh",
@@ -1064,6 +1449,19 @@
       ]
     },
     {
+      "id": "canon:concept/kirtana",
+      "keys": [
+        "Kīrtana"
+      ],
+      "kind": "concept",
+      "label": "Kīrtana",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "devi"
+      ]
+    },
+    {
       "id": "canon:concept/kirti",
       "keys": [
         "Kīrti"
@@ -1072,6 +1470,7 @@
       "label": "Kīrti",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
       ]
@@ -1086,6 +1485,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "yoga"
       ]
     },
@@ -1098,8 +1498,22 @@
       "label": "Krama",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "trika",
         "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/krishi",
+      "keys": [
+        "Kṛṣi"
+      ],
+      "kind": "concept",
+      "label": "Kṛṣi",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "veda"
       ]
     },
     {
@@ -1111,6 +1525,7 @@
       "label": "Krodha",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "devi",
         "mbh",
         "ram",
@@ -1127,6 +1542,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "mbh",
         "ram"
       ]
@@ -1140,6 +1556,7 @@
       "label": "Kṣatradharma",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
       ]
@@ -1153,8 +1570,35 @@
       "label": "Kṣetra",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "veda"
+      ]
+    },
+    {
+      "id": "canon:concept/kshetrajna",
+      "keys": [
+        "Kṣetrajña"
+      ],
+      "kind": "concept",
+      "label": "Kṣetrajña",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:concept/kshudha",
+      "keys": [
+        "Kṣudhā"
+      ],
+      "kind": "concept",
+      "label": "Kṣudhā",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "devi"
       ]
     },
     {
@@ -1167,7 +1611,21 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "devi"
+      ]
+    },
+    {
+      "id": "canon:concept/lingamatra",
+      "keys": [
+        "Liṅgamātra"
+      ],
+      "kind": "concept",
+      "label": "Liṅgamātra",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "yoga"
       ]
     },
     {
@@ -1180,10 +1638,37 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "devi",
         "mbh",
         "ram",
         "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/madhu",
+      "keys": [
+        "Madhu"
+      ],
+      "kind": "concept",
+      "label": "Madhu",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:concept/mahabhuta",
+      "keys": [
+        "Mahābhūta"
+      ],
+      "kind": "concept",
+      "label": "Mahābhūta",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "trika"
       ]
     },
     {
@@ -1195,6 +1680,7 @@
       "label": "Maitrī",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "devi",
         "yoga"
       ]
@@ -1213,6 +1699,19 @@
       ]
     },
     {
+      "id": "canon:concept/mana",
+      "keys": [
+        "Māna"
+      ],
+      "kind": "concept",
+      "label": "Māna",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
+      ]
+    },
+    {
       "id": "canon:concept/manas",
       "keys": [
         "Manas"
@@ -1222,12 +1721,39 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "devi",
         "gita",
         "trika",
         "upan",
         "veda",
         "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/manvantara",
+      "keys": [
+        "Manvantara"
+      ],
+      "kind": "concept",
+      "label": "Manvantara",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "devi"
+      ]
+    },
+    {
+      "id": "canon:concept/maryada",
+      "keys": [
+        "Maryādā"
+      ],
+      "kind": "concept",
+      "label": "Maryādā",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
       ]
     },
     {
@@ -1240,6 +1766,7 @@
       "origin": "curated",
       "packs": [
         "ashta",
+        "brahmandap",
         "devi",
         "gita",
         "mbh",
@@ -1259,6 +1786,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "devi",
         "mbh",
         "ram",
@@ -1276,6 +1804,7 @@
       "origin": "curated",
       "packs": [
         "ashta",
+        "brahmandap",
         "devi",
         "gita",
         "mbh",
@@ -1306,6 +1835,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "devi",
         "mbh",
         "ram"
@@ -1320,8 +1850,22 @@
       "label": "Nidrā",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "devi",
         "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/nimesha",
+      "keys": [
+        "Nimeṣa"
+      ],
+      "kind": "concept",
+      "label": "Nimeṣa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "trika"
       ]
     },
     {
@@ -1360,7 +1904,21 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "mbh",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/niyama",
+      "keys": [
+        "Niyama"
+      ],
+      "kind": "concept",
+      "label": "Niyama",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
         "yoga"
       ]
     },
@@ -1374,6 +1932,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "devi",
         "mbh",
         "ram"
@@ -1389,6 +1948,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "gita",
         "mbh"
       ]
@@ -1402,6 +1962,7 @@
       "label": "Pariṇāma",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "devi",
         "yoga"
       ]
@@ -1415,8 +1976,35 @@
       "label": "Paśu",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "trika",
         "veda"
+      ]
+    },
+    {
+      "id": "canon:concept/pradhana",
+      "keys": [
+        "Pradhāna"
+      ],
+      "kind": "concept",
+      "label": "Pradhāna",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/prajna",
+      "keys": [
+        "Prajñā"
+      ],
+      "kind": "concept",
+      "label": "Prajñā",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "yoga"
       ]
     },
     {
@@ -1429,6 +2017,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "trika"
       ]
     },
@@ -1442,6 +2031,7 @@
       "origin": "curated",
       "packs": [
         "ashta",
+        "brahmandap",
         "devi",
         "gita",
         "mbh",
@@ -1459,6 +2049,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "yoga"
       ]
     },
@@ -1471,12 +2062,26 @@
       "label": "Prāṇa",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "devi",
         "gita",
         "mbh",
         "ram",
         "upan",
         "veda",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/pranava",
+      "keys": [
+        "Praṇava"
+      ],
+      "kind": "concept",
+      "label": "Praṇava",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
         "yoga"
       ]
     },
@@ -1489,21 +2094,8 @@
       "label": "Prāṇāyāma",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
-        "yoga"
-      ]
-    },
-    {
-      "id": "canon:concept/prasada",
-      "keys": [
-        "Prasāda"
-      ],
-      "kind": "concept",
-      "label": "Prasāda",
-      "origin": "auto-cross-text",
-      "packs": [
-        "devi",
-        "upan",
         "yoga"
       ]
     },
@@ -1521,6 +2113,32 @@
       ]
     },
     {
+      "id": "canon:concept/pratyahara",
+      "keys": [
+        "Pratyāhāra"
+      ],
+      "kind": "concept",
+      "label": "Pratyāhāra",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/pravargya",
+      "keys": [
+        "Pravargya"
+      ],
+      "kind": "concept",
+      "label": "Pravargya",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
+      ]
+    },
+    {
       "id": "canon:concept/prayashchitta",
       "keys": [
         "Prāyaścitta"
@@ -1529,6 +2147,7 @@
       "label": "Prāyaścitta",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
       ]
@@ -1542,6 +2161,7 @@
       "label": "Pṛthivī",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "devi",
         "trika",
         "veda"
@@ -1561,6 +2181,19 @@
       ]
     },
     {
+      "id": "canon:concept/punarjanman",
+      "keys": [
+        "Punarjanman"
+      ],
+      "kind": "concept",
+      "label": "Punarjanman",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
+      ]
+    },
+    {
       "id": "canon:concept/punya",
       "keys": [
         "Puṇya"
@@ -1570,6 +2203,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "mbh",
         "ram",
         "yoga"
@@ -1585,12 +2219,26 @@
       "origin": "curated",
       "packs": [
         "ashta",
+        "brahmandap",
         "gita",
         "mbh",
         "trika",
         "upan",
         "veda",
         "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/purushakara",
+      "keys": [
+        "Puruṣakāra"
+      ],
+      "kind": "concept",
+      "label": "Puruṣakāra",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
       ]
     },
     {
@@ -1615,6 +2263,7 @@
       "label": "Puruṣottama",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "gita",
         "mbh"
       ]
@@ -1642,10 +2291,24 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "gita",
         "mbh",
         "ram",
         "trika"
+      ]
+    },
+    {
+      "id": "canon:concept/rasa",
+      "keys": [
+        "Rasa"
+      ],
+      "kind": "concept",
+      "label": "Rasa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "ram"
       ]
     },
     {
@@ -1658,6 +2321,20 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:concept/ratri",
+      "keys": [
+        "Rātri"
+      ],
+      "kind": "concept",
+      "label": "Rātri",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
         "veda"
       ]
     },
@@ -1671,6 +2348,7 @@
       "label": "Ṛta",
       "origin": "curated",
       "packs": [
+        "brahmandap",
         "upan",
         "veda"
       ]
@@ -1685,6 +2363,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "trika"
       ]
     },
@@ -1697,8 +2376,22 @@
       "label": "Sakhya",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "ram",
         "veda"
+      ]
+    },
+    {
+      "id": "canon:concept/samadarshin",
+      "keys": [
+        "Samadarśin"
+      ],
+      "kind": "concept",
+      "label": "Samadarśin",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "brahmandap"
       ]
     },
     {
@@ -1711,8 +2404,35 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "gita",
         "upan",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/saman",
+      "keys": [
+        "Sāman"
+      ],
+      "kind": "concept",
+      "label": "Sāman",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:concept/samana",
+      "keys": [
+        "Samāna"
+      ],
+      "kind": "concept",
+      "label": "Samāna",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
         "yoga"
       ]
     },
@@ -1726,6 +2446,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "gita",
         "mbh"
       ]
@@ -1740,21 +2461,9 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "devi",
         "trika"
-      ]
-    },
-    {
-      "id": "canon:concept/samkhya",
-      "keys": [
-        "Sāṃkhya"
-      ],
-      "kind": "concept",
-      "label": "Sāṃkhya",
-      "origin": "auto-cross-text",
-      "packs": [
-        "gita",
-        "mbh"
       ]
     },
     {
@@ -1767,6 +2476,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "gita",
         "mbh"
       ]
@@ -1781,6 +2491,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "devi",
         "gita",
         "mbh"
@@ -1796,6 +2507,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "yoga"
       ]
     },
@@ -1809,6 +2521,33 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/samyama",
+      "keys": [
+        "Saṃyama"
+      ],
+      "kind": "concept",
+      "label": "Saṃyama",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/samyoga",
+      "keys": [
+        "Saṃyoga"
+      ],
+      "kind": "concept",
+      "label": "Saṃyoga",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
         "yoga"
       ]
     },
@@ -1821,8 +2560,22 @@
       "label": "Saṅga",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "devi",
         "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/sankalpa",
+      "keys": [
+        "Saṅkalpa"
+      ],
+      "kind": "concept",
+      "label": "Saṅkalpa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "brahmandap"
       ]
     },
     {
@@ -1839,6 +2592,19 @@
       ]
     },
     {
+      "id": "canon:concept/santosha",
+      "keys": [
+        "Santoṣa"
+      ],
+      "kind": "concept",
+      "label": "Santoṣa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "yoga"
+      ]
+    },
+    {
       "id": "canon:concept/sattva",
       "keys": [
         "Sattva"
@@ -1848,6 +2614,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "gita",
         "mbh",
         "ram",
@@ -1865,6 +2632,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "gita",
         "mbh",
         "ram",
@@ -1882,6 +2650,7 @@
       "label": "Śabda",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "devi",
         "yoga"
       ]
@@ -1895,6 +2664,7 @@
       "label": "Śakti",
       "origin": "curated",
       "packs": [
+        "brahmandap",
         "devi",
         "trika"
       ]
@@ -1909,6 +2679,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "devi",
         "mbh",
         "ram"
@@ -1923,6 +2694,7 @@
       "label": "Śaraṇa",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "devi",
         "mbh"
       ]
@@ -1936,6 +2708,7 @@
       "label": "Śaraṇāgati",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "devi",
         "gita",
         "ram"
@@ -1951,6 +2724,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "devi",
         "mbh"
       ]
@@ -1977,6 +2751,7 @@
       "label": "Śauca",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram",
         "yoga"
@@ -1992,6 +2767,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "devi"
       ]
     },
@@ -2005,6 +2781,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "devi",
         "yoga"
       ]
@@ -2019,6 +2796,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "devi",
         "yoga"
       ]
@@ -2045,6 +2823,7 @@
       "label": "Smṛti",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "devi",
         "yoga"
       ]
@@ -2058,6 +2837,7 @@
       "label": "Sneha",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "devi",
         "mbh"
       ]
@@ -2084,6 +2864,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "devi",
         "trika",
         "upan"
@@ -2112,6 +2893,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "mbh",
         "yoga"
       ]
@@ -2126,6 +2908,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "yoga"
       ]
     },
@@ -2152,6 +2935,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "devi",
         "gita",
         "mbh"
@@ -2179,6 +2963,7 @@
       "label": "Svadharma",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "gita",
         "mbh",
         "ram"
@@ -2208,6 +2993,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "devi",
         "trika",
         "yoga"
@@ -2223,6 +3009,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "devi",
         "mbh",
         "ram"
@@ -2238,6 +3025,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "devi",
         "trika",
         "yoga"
@@ -2253,6 +3041,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "mbh",
         "trika"
       ]
@@ -2267,6 +3056,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "gita",
         "mbh",
         "ram",
@@ -2275,21 +3065,16 @@
       ]
     },
     {
-      "id": "canon:concept/tapas",
+      "id": "canon:concept/tanmatra",
       "keys": [
-        "Tapas"
+        "Tanmātra"
       ],
       "kind": "concept",
-      "label": "Tapas",
+      "label": "Tanmātra",
       "origin": "auto-cross-text",
       "packs": [
-        "devi",
-        "gita",
-        "mbh",
-        "ram",
-        "upan",
-        "veda",
-        "yoga"
+        "brahmandap",
+        "trika"
       ]
     },
     {
@@ -2302,6 +3087,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "devi",
         "mbh",
         "ram",
@@ -2317,6 +3103,7 @@
       "label": "Triguṇa",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "devi",
         "gita"
       ]
@@ -2331,6 +3118,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "devi",
         "yoga"
       ]
@@ -2359,9 +3147,23 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "gita",
         "mbh",
         "upan"
+      ]
+    },
+    {
+      "id": "canon:concept/udana",
+      "keys": [
+        "Udāna"
+      ],
+      "kind": "concept",
+      "label": "Udāna",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "yoga"
       ]
     },
     {
@@ -2387,6 +3189,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "gita",
         "mbh",
         "upan",
@@ -2403,6 +3206,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "gita"
       ]
     },
@@ -2415,6 +3219,7 @@
       "label": "Vārtā",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "devi",
         "yoga"
       ]
@@ -2429,7 +3234,47 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/vastu",
+      "keys": [
+        "Vāstu"
+      ],
+      "kind": "concept",
+      "label": "Vāstu",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/vayu",
+      "keys": [
+        "Vāyu"
+      ],
+      "kind": "concept",
+      "label": "Vāyu",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "trika"
+      ]
+    },
+    {
+      "id": "canon:concept/veda",
+      "keys": [
+        "Veda"
+      ],
+      "kind": "concept",
+      "label": "Veda",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "gita"
       ]
     },
     {
@@ -2456,6 +3301,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "yoga"
       ]
     },
@@ -2469,9 +3315,23 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "devi",
         "trika",
         "upan"
+      ]
+    },
+    {
+      "id": "canon:concept/vidyut",
+      "keys": [
+        "Vidyut"
+      ],
+      "kind": "concept",
+      "label": "Vidyut",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "veda"
       ]
     },
     {
@@ -2484,6 +3344,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "devi",
         "gita"
       ]
@@ -2529,6 +3390,32 @@
       ]
     },
     {
+      "id": "canon:concept/viparyaya",
+      "keys": [
+        "Viparyaya"
+      ],
+      "kind": "concept",
+      "label": "Viparyaya",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/vishada",
+      "keys": [
+        "Viṣāda"
+      ],
+      "kind": "concept",
+      "label": "Viṣāda",
+      "origin": "auto-cross-text",
+      "packs": [
+        "ashta",
+        "brahmandap"
+      ]
+    },
+    {
       "id": "canon:concept/vishaya",
       "keys": [
         "Viṣaya"
@@ -2538,7 +3425,21 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "devi",
+        "yoga"
+      ]
+    },
+    {
+      "id": "canon:concept/vishesha",
+      "keys": [
+        "Viśeṣa"
+      ],
+      "kind": "concept",
+      "label": "Viśeṣa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
         "yoga"
       ]
     },
@@ -2551,6 +3452,7 @@
       "label": "Viśvarūpa",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "gita",
         "mbh"
       ]
@@ -2571,16 +3473,41 @@
       ]
     },
     {
-      "id": "canon:concept/vritti",
+      "id": "canon:concept/vrata",
       "keys": [
-        "Vṛtti"
+        "Vrata"
       ],
       "kind": "concept",
-      "label": "Vṛtti",
+      "label": "Vrata",
       "origin": "auto-cross-text",
       "packs": [
-        "ashta",
-        "devi",
+        "brahmandap",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:concept/vrishti",
+      "keys": [
+        "Vṛṣṭi"
+      ],
+      "kind": "concept",
+      "label": "Vṛṣṭi",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:concept/vyakta",
+      "keys": [
+        "Vyakta"
+      ],
+      "kind": "concept",
+      "label": "Vyakta",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
         "yoga"
       ]
     },
@@ -2593,12 +3520,26 @@
       "label": "Yajña",
       "origin": "curated",
       "packs": [
+        "brahmandap",
         "devi",
         "gita",
         "mbh",
         "ram",
         "upan",
         "veda"
+      ]
+    },
+    {
+      "id": "canon:concept/yama",
+      "keys": [
+        "Yama"
+      ],
+      "kind": "concept",
+      "label": "Yama",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "yoga"
       ]
     },
     {
@@ -2611,6 +3552,7 @@
       "origin": "curated",
       "packs": [
         "ashta",
+        "brahmandap",
         "gita",
         "mbh",
         "ram",
@@ -2640,6 +3582,7 @@
       "label": "Aditi",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram",
         "veda"
@@ -2654,6 +3597,7 @@
       "label": "Agni",
       "origin": "curated",
       "packs": [
+        "brahmandap",
         "devi",
         "mbh",
         "ram",
@@ -2671,6 +3615,19 @@
       "packs": [
         "mbh",
         "ram"
+      ]
+    },
+    {
+      "id": "canon:person/airavata",
+      "keys": [
+        "Airāvata"
+      ],
+      "kind": "person",
+      "label": "Airāvata",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "devi"
       ]
     },
     {
@@ -2693,10 +3650,37 @@
       ],
       "kind": "person",
       "label": "Ambarīṣa",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
+      ]
+    },
+    {
+      "id": "canon:person/anasuya",
+      "keys": [
+        "Anasūyā"
+      ],
+      "kind": "person",
+      "label": "Anasūyā",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:person/andhaka",
+      "keys": [
+        "Andhaka"
+      ],
+      "kind": "person",
+      "label": "Andhaka",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "devi"
       ]
     },
     {
@@ -2721,12 +3705,26 @@
       "label": "Arjuna",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "gita",
         "mbh"
       ],
       "split": {
         "ram:person/arjuna": "the Rāmāyaṇa's Arjuna is Kārtavīrya Arjuna (Uttara), not the Pāṇḍava"
       }
+    },
+    {
+      "id": "canon:person/arumdhati",
+      "keys": [
+        "Aruṃdhatī"
+      ],
+      "kind": "person",
+      "label": "Aruṃdhatī",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
+      ]
     },
     {
       "id": "canon:person/aruna",
@@ -2737,6 +3735,7 @@
       "label": "Aruṇa",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "devi",
         "mbh"
       ]
@@ -2782,33 +3781,31 @@
       ]
     },
     {
+      "id": "canon:person/atharvana",
+      "keys": [
+        "Atharvaṇa"
+      ],
+      "kind": "person",
+      "label": "Atharvaṇa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "veda"
+      ]
+    },
+    {
       "id": "canon:person/bhagiratha",
       "keys": [
         "Bhagīratha"
       ],
       "kind": "person",
       "label": "Bhagīratha",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
       ]
-    },
-    {
-      "id": "canon:person/bhima",
-      "keys": [
-        "Bhīma"
-      ],
-      "kind": "person",
-      "label": "Bhīma",
-      "origin": "auto-cross-text",
-      "packs": [
-        "gita",
-        "mbh"
-      ],
-      "split": {
-        "devi:person/bhima-devi": "Bhīmā is a foretold form of the Devī (Devī Māhātmya 11.48), not the Pāṇḍava Bhīma"
-      }
     },
     {
       "id": "canon:person/bhishma",
@@ -2832,6 +3829,7 @@
       "label": "Bṛhadratha",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram",
         "upan"
@@ -2846,6 +3844,7 @@
       "label": "Dakṣa",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "veda"
       ]
@@ -2859,6 +3858,7 @@
       "label": "Damana",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "veda"
       ]
@@ -2870,10 +3870,24 @@
       ],
       "kind": "person",
       "label": "Daśaratha",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
+      ]
+    },
+    {
+      "id": "canon:person/devaki",
+      "keys": [
+        "Devakī"
+      ],
+      "kind": "person",
+      "label": "Devakī",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
       ]
     },
     {
@@ -2885,8 +3899,35 @@
       "label": "Devala",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "veda"
+      ]
+    },
+    {
+      "id": "canon:person/dharma",
+      "keys": [
+        "Dharma"
+      ],
+      "kind": "person",
+      "label": "Dharma",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:person/dhenuka",
+      "keys": [
+        "Dhenuka"
+      ],
+      "kind": "person",
+      "label": "Dhenuka",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
       ]
     },
     {
@@ -2909,8 +3950,9 @@
       ],
       "kind": "person",
       "label": "Dilīpa",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
       ]
@@ -2922,8 +3964,9 @@
       ],
       "kind": "person",
       "label": "Diti",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
       ]
@@ -2937,7 +3980,21 @@
       "label": "Droṇa",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "gita",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:person/druhyu",
+      "keys": [
+        "Druhyu"
+      ],
+      "kind": "person",
+      "label": "Druhyu",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
         "mbh"
       ]
     },
@@ -2952,6 +4009,19 @@
       "packs": [
         "gita",
         "mbh"
+      ]
+    },
+    {
+      "id": "canon:person/dumdubhi",
+      "keys": [
+        "Duṃdubhi"
+      ],
+      "kind": "person",
+      "label": "Duṃdubhi",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "ram"
       ]
     },
     {
@@ -2976,6 +4046,7 @@
       "label": "Duryodhana",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "gita",
         "mbh"
       ]
@@ -3000,8 +4071,9 @@
       ],
       "kind": "person",
       "label": "Dvivida",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
       ]
@@ -3015,6 +4087,7 @@
       "label": "Gālava",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "veda"
       ]
@@ -3026,8 +4099,9 @@
       ],
       "kind": "person",
       "label": "Gaṃdharvī",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
       ]
@@ -3041,6 +4115,7 @@
       "label": "Garga",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "veda"
       ]
@@ -3054,6 +4129,7 @@
       "label": "Gārgya",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram",
         "veda"
@@ -3068,9 +4144,23 @@
       "label": "Garuḍa",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "devi",
         "mbh",
         "ram"
+      ]
+    },
+    {
+      "id": "canon:person/gauri",
+      "keys": [
+        "Gaurī"
+      ],
+      "kind": "person",
+      "label": "Gaurī",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
       ]
     },
     {
@@ -3082,8 +4172,22 @@
       "label": "Gautama",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "ram",
         "veda"
+      ]
+    },
+    {
+      "id": "canon:person/gaya",
+      "keys": [
+        "Gaya"
+      ],
+      "kind": "person",
+      "label": "Gaya",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
       ]
     },
     {
@@ -3095,6 +4199,7 @@
       "label": "Gṛtsamada",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "veda"
       ]
@@ -3106,10 +4211,24 @@
       ],
       "kind": "person",
       "label": "Guha",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
+      ]
+    },
+    {
+      "id": "canon:person/haihaya",
+      "keys": [
+        "Haihaya"
+      ],
+      "kind": "person",
+      "label": "Haihaya",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
       ]
     },
     {
@@ -3129,6 +4248,19 @@
       ]
     },
     {
+      "id": "canon:person/harita",
+      "keys": [
+        "Hārīta"
+      ],
+      "kind": "person",
+      "label": "Hārīta",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
+      ]
+    },
+    {
       "id": "canon:person/hiranyagarbha",
       "keys": [
         "Hiraṇyagarbha"
@@ -3137,6 +4269,7 @@
       "label": "Hiraṇyagarbha",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "veda"
       ]
@@ -3150,6 +4283,7 @@
       "label": "Ikṣvāku",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "gita",
         "mbh"
       ]
@@ -3163,6 +4297,7 @@
       "label": "Indra",
       "origin": "curated",
       "packs": [
+        "brahmandap",
         "devi",
         "mbh",
         "ram",
@@ -3184,6 +4319,19 @@
       ]
     },
     {
+      "id": "canon:person/jaimini",
+      "keys": [
+        "Jaimini"
+      ],
+      "kind": "person",
+      "label": "Jaimini",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
+      ]
+    },
+    {
       "id": "canon:person/jambavan",
       "keys": [
         "jāmbavat",
@@ -3193,6 +4341,7 @@
       "label": "Jāmbavān",
       "origin": "curated",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
       ]
@@ -3207,6 +4356,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "brahmandap",
         "mbh",
         "ram",
         "upan"
@@ -3252,16 +4402,16 @@
       ]
     },
     {
-      "id": "canon:person/kapila",
+      "id": "canon:person/kamsa",
       "keys": [
-        "Kapila"
+        "Kaṃsa"
       ],
       "kind": "person",
-      "label": "Kapila",
-      "origin": "auto-epics",
+      "label": "Kaṃsa",
+      "origin": "auto-cross-text",
       "packs": [
-        "mbh",
-        "ram"
+        "brahmandap",
+        "mbh"
       ]
     },
     {
@@ -3273,6 +4423,7 @@
       "label": "Karāla",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "devi",
         "mbh"
       ]
@@ -3284,8 +4435,9 @@
       ],
       "kind": "person",
       "label": "Kardama",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
       ]
@@ -3299,6 +4451,7 @@
       "label": "Karṇa",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "gita",
         "mbh"
       ]
@@ -3310,8 +4463,9 @@
       ],
       "kind": "person",
       "label": "Kausalyā",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
       ]
@@ -3325,8 +4479,22 @@
       "label": "Keśin",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "veda"
+      ]
+    },
+    {
+      "id": "canon:person/ketumat",
+      "keys": [
+        "Ketumat"
+      ],
+      "kind": "person",
+      "label": "Ketumat",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
       ]
     },
     {
@@ -3336,8 +4504,9 @@
       ],
       "kind": "person",
       "label": "Khara",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
       ]
@@ -3354,6 +4523,7 @@
       "label": "Kṛṣṇa",
       "origin": "curated",
       "packs": [
+        "brahmandap",
         "gita",
         "mbh"
       ]
@@ -3367,6 +4537,7 @@
       "label": "Kubera",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "devi",
         "mbh",
         "ram"
@@ -3379,8 +4550,9 @@
       ],
       "kind": "person",
       "label": "Kumbhakarṇa",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
       ]
@@ -3392,10 +4564,24 @@
       ],
       "kind": "person",
       "label": "Kumuda",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
+      ]
+    },
+    {
+      "id": "canon:person/kuru",
+      "keys": [
+        "Kuru"
+      ],
+      "kind": "person",
+      "label": "Kuru",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
       ]
     },
     {
@@ -3418,8 +4604,9 @@
       ],
       "kind": "person",
       "label": "Lakṣmaṇa",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
       ]
@@ -3433,7 +4620,21 @@
       "label": "Māheśvarī",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "devi",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:person/mahisha",
+      "keys": [
+        "Mahiṣa"
+      ],
+      "kind": "person",
+      "label": "Mahiṣa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
         "mbh"
       ]
     },
@@ -3444,8 +4645,9 @@
       ],
       "kind": "person",
       "label": "Mahodara",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
       ]
@@ -3457,8 +4659,9 @@
       ],
       "kind": "person",
       "label": "Mandodarī",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
       ]
@@ -3470,8 +4673,9 @@
       ],
       "kind": "person",
       "label": "Maṇibhadra",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
       ]
@@ -3496,21 +4700,9 @@
       ],
       "kind": "person",
       "label": "Mārīca",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
-        "mbh",
-        "ram"
-      ]
-    },
-    {
-      "id": "canon:person/marichi",
-      "keys": [
-        "Marīci"
-      ],
-      "kind": "person",
-      "label": "Marīci",
-      "origin": "auto-epics",
-      "packs": [
+        "brahmandap",
         "mbh",
         "ram"
       ]
@@ -3524,6 +4716,7 @@
       "label": "Mārkaṇḍeya",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "devi",
         "mbh"
       ]
@@ -3542,6 +4735,32 @@
       ]
     },
     {
+      "id": "canon:person/maya",
+      "keys": [
+        "Maya"
+      ],
+      "kind": "person",
+      "label": "Maya",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:person/medha",
+      "keys": [
+        "Medha"
+      ],
+      "kind": "person",
+      "label": "Medha",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "veda"
+      ]
+    },
+    {
       "id": "canon:person/mudgala",
       "keys": [
         "Mudgala"
@@ -3550,6 +4769,7 @@
       "label": "Mudgala",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "veda"
       ]
@@ -3574,8 +4794,9 @@
       ],
       "kind": "person",
       "label": "Nahuṣa",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
       ]
@@ -3587,10 +4808,24 @@
       ],
       "kind": "person",
       "label": "Nalakūbara",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
+      ]
+    },
+    {
+      "id": "canon:person/nara",
+      "keys": [
+        "Nara"
+      ],
+      "kind": "person",
+      "label": "Nara",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
       ]
     },
     {
@@ -3602,6 +4837,7 @@
       "label": "Nārada",
       "origin": "curated",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram",
         "upan"
@@ -3614,8 +4850,9 @@
       ],
       "kind": "person",
       "label": "Nikuṃbha",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
       ]
@@ -3627,23 +4864,11 @@
       ],
       "kind": "person",
       "label": "Niṣāda",
-      "origin": "auto-epics",
-      "packs": [
-        "mbh",
-        "ram"
-      ]
-    },
-    {
-      "id": "canon:person/parameshthi",
-      "keys": [
-        "Parameṣṭhī"
-      ],
-      "kind": "person",
-      "label": "Parameṣṭhī",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
-        "veda"
+        "ram"
       ]
     },
     {
@@ -3655,6 +4880,7 @@
       "label": "Parāśara",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "veda"
       ]
@@ -3669,8 +4895,22 @@
       "label": "Paraśurāma",
       "origin": "curated",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
+      ]
+    },
+    {
+      "id": "canon:person/parjanya",
+      "keys": [
+        "Parjanya"
+      ],
+      "kind": "person",
+      "label": "Parjanya",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "veda"
       ]
     },
     {
@@ -3680,8 +4920,9 @@
       ],
       "kind": "person",
       "label": "Parva",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
       ]
@@ -3695,8 +4936,22 @@
       "label": "Pārvatī",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "devi",
         "mbh"
+      ]
+    },
+    {
+      "id": "canon:person/pavamana",
+      "keys": [
+        "Pavamāna"
+      ],
+      "kind": "person",
+      "label": "Pavamāna",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "veda"
       ]
     },
     {
@@ -3706,8 +4961,9 @@
       ],
       "kind": "person",
       "label": "Pracetā",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
       ]
@@ -3726,6 +4982,19 @@
       ]
     },
     {
+      "id": "canon:person/pramati",
+      "keys": [
+        "Pramati"
+      ],
+      "kind": "person",
+      "label": "Pramati",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
+      ]
+    },
+    {
       "id": "canon:person/pratardana",
       "keys": [
         "Pratardana"
@@ -3734,8 +5003,61 @@
       "label": "Pratardana",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "upan"
+      ]
+    },
+    {
+      "id": "canon:person/prithivi",
+      "keys": [
+        "Pṛthivī"
+      ],
+      "kind": "person",
+      "label": "Pṛthivī",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:person/prithu",
+      "keys": [
+        "Pṛthu"
+      ],
+      "kind": "person",
+      "label": "Pṛthu",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:person/pulaha",
+      "keys": [
+        "Pulaha"
+      ],
+      "kind": "person",
+      "label": "Pulaha",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:person/pulastya",
+      "keys": [
+        "Pulastya"
+      ],
+      "kind": "person",
+      "label": "Pulastya",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
       ]
     },
     {
@@ -3747,6 +5069,7 @@
       "label": "Purūravas",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "veda"
       ]
@@ -3760,6 +5083,7 @@
       "label": "Rākā",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "veda"
       ]
@@ -3774,6 +5098,7 @@
       "label": "Rāma",
       "origin": "curated",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
       ]
@@ -3785,8 +5110,9 @@
       ],
       "kind": "person",
       "label": "Rambhā",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
       ]
@@ -3798,36 +5124,24 @@
       ],
       "kind": "person",
       "label": "Rāvaṇa",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
       ]
     },
     {
-      "id": "canon:person/richika",
+      "id": "canon:person/ruchi",
       "keys": [
-        "Ṛcīka"
+        "Ruci"
       ],
       "kind": "person",
-      "label": "Ṛcīka",
-      "origin": "auto-epics",
+      "label": "Ruci",
+      "origin": "auto-cross-text",
       "packs": [
-        "mbh",
-        "ram"
-      ]
-    },
-    {
-      "id": "canon:person/rohini",
-      "keys": [
-        "Rohiṇī"
-      ],
-      "kind": "person",
-      "label": "Rohiṇī",
-      "origin": "auto-epics",
-      "packs": [
-        "mbh",
-        "ram"
+        "brahmandap",
+        "mbh"
       ]
     },
     {
@@ -3837,8 +5151,9 @@
       ],
       "kind": "person",
       "label": "Sāgara",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
       ]
@@ -3850,8 +5165,9 @@
       ],
       "kind": "person",
       "label": "Sahadeva",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
       ]
@@ -3863,8 +5179,9 @@
       ],
       "kind": "person",
       "label": "Saṃpāti",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
       ]
@@ -3878,6 +5195,7 @@
       "label": "Samudra",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "devi",
         "ram"
       ]
@@ -3891,6 +5209,7 @@
       "label": "Sanatkumāra",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "upan"
       ]
@@ -3909,14 +5228,41 @@
       ]
     },
     {
+      "id": "canon:person/satyavati",
+      "keys": [
+        "Satyavatī"
+      ],
+      "kind": "person",
+      "label": "Satyavatī",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:person/saudasa",
+      "keys": [
+        "Saudāsa"
+      ],
+      "kind": "person",
+      "label": "Saudāsa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
+      ]
+    },
+    {
       "id": "canon:person/shachi",
       "keys": [
         "Śacī"
       ],
       "kind": "person",
       "label": "Śacī",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
       ]
@@ -3928,8 +5274,9 @@
       ],
       "kind": "person",
       "label": "Śaibya",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
       ]
@@ -3941,10 +5288,24 @@
       ],
       "kind": "person",
       "label": "Śaṃbara",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
+      ]
+    },
+    {
+      "id": "canon:person/shanku",
+      "keys": [
+        "Śaṅku"
+      ],
+      "kind": "person",
+      "label": "Śaṅku",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
       ]
     },
     {
@@ -3954,8 +5315,9 @@
       ],
       "kind": "person",
       "label": "Śarabha",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
       ]
@@ -3967,8 +5329,9 @@
       ],
       "kind": "person",
       "label": "Śatrughna",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
       ]
@@ -3982,6 +5345,7 @@
       "label": "Śeṣa",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "devi",
         "mbh"
       ]
@@ -3999,6 +5363,7 @@
       "origin": "curated",
       "packs": [
         "ashta",
+        "brahmandap",
         "devi",
         "mbh",
         "ram",
@@ -4016,8 +5381,22 @@
       "label": "Śukra",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "veda"
+      ]
+    },
+    {
+      "id": "canon:person/shura",
+      "keys": [
+        "Śūra"
+      ],
+      "kind": "person",
+      "label": "Śūra",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
       ]
     },
     {
@@ -4060,14 +5439,28 @@
       ]
     },
     {
+      "id": "canon:person/sinivali",
+      "keys": [
+        "Sinīvālī"
+      ],
+      "kind": "person",
+      "label": "Sinīvālī",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "veda"
+      ]
+    },
+    {
       "id": "canon:person/sita",
       "keys": [
         "Sītā"
       ],
       "kind": "person",
       "label": "Sītā",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
       ],
@@ -4082,24 +5475,11 @@
       ],
       "kind": "person",
       "label": "Skaṃda",
-      "origin": "auto-epics",
-      "packs": [
-        "mbh",
-        "ram"
-      ]
-    },
-    {
-      "id": "canon:person/soma",
-      "keys": [
-        "Soma"
-      ],
-      "kind": "person",
-      "label": "Soma",
       "origin": "auto-cross-text",
       "packs": [
-        "devi",
+        "brahmandap",
         "mbh",
-        "veda"
+        "ram"
       ]
     },
     {
@@ -4109,8 +5489,9 @@
       ],
       "kind": "person",
       "label": "Subāhu",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
       ]
@@ -4122,8 +5503,9 @@
       ],
       "kind": "person",
       "label": "Sugrīva",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
       ],
@@ -4132,14 +5514,41 @@
       }
     },
     {
+      "id": "canon:person/sumantu",
+      "keys": [
+        "Sumantu"
+      ],
+      "kind": "person",
+      "label": "Sumantu",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:person/sumati",
+      "keys": [
+        "Sumati"
+      ],
+      "kind": "person",
+      "label": "Sumati",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "ram"
+      ]
+    },
+    {
       "id": "canon:person/sumda",
       "keys": [
         "Suṃda"
       ],
       "kind": "person",
       "label": "Suṃda",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
       ]
@@ -4158,6 +5567,19 @@
       ]
     },
     {
+      "id": "canon:person/surabhi",
+      "keys": [
+        "Surabhi"
+      ],
+      "kind": "person",
+      "label": "Surabhi",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
+      ]
+    },
+    {
       "id": "canon:person/surya",
       "keys": [
         "Sūrya"
@@ -4166,6 +5588,7 @@
       "label": "Sūrya",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "devi",
         "mbh",
         "ram",
@@ -4180,10 +5603,24 @@
       ],
       "kind": "person",
       "label": "Suṣeṇa",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
+      ]
+    },
+    {
+      "id": "canon:person/svarbhanu",
+      "keys": [
+        "Svarbhānu"
+      ],
+      "kind": "person",
+      "label": "Svarbhānu",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
       ]
     },
     {
@@ -4193,8 +5630,9 @@
       ],
       "kind": "person",
       "label": "Tārā",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
       ]
@@ -4208,6 +5646,7 @@
       "label": "Tārkṣya",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "veda"
       ]
@@ -4239,16 +5678,16 @@
       ]
     },
     {
-      "id": "canon:person/tvashtri",
+      "id": "canon:person/turvasu",
       "keys": [
-        "Tvāṣṭrī"
+        "Turvasu"
       ],
       "kind": "person",
-      "label": "Tvāṣṭrī",
+      "label": "Turvasu",
       "origin": "auto-cross-text",
       "packs": [
-        "mbh",
-        "veda"
+        "brahmandap",
+        "mbh"
       ]
     },
     {
@@ -4278,14 +5717,41 @@
       ]
     },
     {
+      "id": "canon:person/vainya",
+      "keys": [
+        "Vainya"
+      ],
+      "kind": "person",
+      "label": "Vainya",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:person/vaishampayana",
+      "keys": [
+        "Vaiśaṃpāyana"
+      ],
+      "kind": "person",
+      "label": "Vaiśaṃpāyana",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
+      ]
+    },
+    {
       "id": "canon:person/valin",
       "keys": [
         "Vālin"
       ],
       "kind": "person",
       "label": "Vālin",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
       ]
@@ -4297,10 +5763,24 @@
       ],
       "kind": "person",
       "label": "Vālmīki",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
+      ]
+    },
+    {
+      "id": "canon:person/varaha",
+      "keys": [
+        "Varāha"
+      ],
+      "kind": "person",
+      "label": "Varāha",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "devi"
       ]
     },
     {
@@ -4312,6 +5792,7 @@
       "label": "Vasiṣṭha",
       "origin": "curated",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram",
         "veda"
@@ -4326,6 +5807,7 @@
       "label": "Vāyu",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "devi",
         "mbh",
         "ram",
@@ -4339,8 +5821,9 @@
       ],
       "kind": "person",
       "label": "Vibhīṣaṇa",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
       ]
@@ -4352,8 +5835,9 @@
       ],
       "kind": "person",
       "label": "Vinatā",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
       ]
@@ -4367,6 +5851,7 @@
       "label": "Virocana",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "upan"
       ]
@@ -4380,6 +5865,7 @@
       "label": "Virūpākṣa",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "veda"
       ]
@@ -4394,9 +5880,23 @@
       "origin": "curated",
       "packs": [
         "ashta",
+        "brahmandap",
         "devi",
         "mbh",
         "ram",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:person/vishvadeva",
+      "keys": [
+        "Viśvadeva"
+      ],
+      "kind": "person",
+      "label": "Viśvadeva",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
         "veda"
       ]
     },
@@ -4409,6 +5909,7 @@
       "label": "Viśvakarman",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "devi",
         "mbh",
         "veda"
@@ -4423,8 +5924,22 @@
       "label": "Viśvāmitra",
       "origin": "curated",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram",
+        "veda"
+      ]
+    },
+    {
+      "id": "canon:person/vishvarupa",
+      "keys": [
+        "Viśvarūpa"
+      ],
+      "kind": "person",
+      "label": "Viśvarūpa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
         "veda"
       ]
     },
@@ -4437,6 +5952,7 @@
       "label": "Viśvāvasu",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "veda"
       ]
@@ -4450,6 +5966,7 @@
       "label": "Vivasvān",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "gita",
         "veda"
       ]
@@ -4463,6 +5980,7 @@
       "label": "Vṛtra",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "devi",
         "mbh",
         "ram"
@@ -4479,6 +5997,7 @@
       "label": "Vyāsa",
       "origin": "curated",
       "packs": [
+        "brahmandap",
         "gita",
         "mbh"
       ]
@@ -4492,9 +6011,23 @@
       "label": "Yājñavalkya",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "upan",
         "veda"
+      ]
+    },
+    {
+      "id": "canon:person/yashodhara",
+      "keys": [
+        "Yaśodharā"
+      ],
+      "kind": "person",
+      "label": "Yaśodharā",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
       ]
     },
     {
@@ -4511,14 +6044,28 @@
       ]
     },
     {
+      "id": "canon:place/amdhra",
+      "keys": [
+        "Aṃdhra"
+      ],
+      "kind": "place",
+      "label": "Aṃdhra",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
+      ]
+    },
+    {
       "id": "canon:place/anga",
       "keys": [
         "Aṅga"
       ],
       "kind": "place",
       "label": "Aṅga",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
       ]
@@ -4532,8 +6079,35 @@
       "label": "Ayodhyā",
       "origin": "curated",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
+      ]
+    },
+    {
+      "id": "canon:place/bhimarathi",
+      "keys": [
+        "Bhīmarathī"
+      ],
+      "kind": "place",
+      "label": "Bhīmarathī",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:place/charmanvati",
+      "keys": [
+        "Carmaṇvatī"
+      ],
+      "kind": "place",
+      "label": "Carmaṇvatī",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
       ]
     },
     {
@@ -4543,8 +6117,9 @@
       ],
       "kind": "place",
       "label": "Cyavana",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
       ]
@@ -4559,6 +6134,7 @@
       "label": "Daṇḍakāraṇya",
       "origin": "curated",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
       ]
@@ -4572,6 +6148,7 @@
       "label": "Gaṅgā",
       "origin": "curated",
       "packs": [
+        "brahmandap",
         "devi",
         "mbh",
         "ram"
@@ -4584,8 +6161,9 @@
       ],
       "kind": "place",
       "label": "Godāvarī",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
       ]
@@ -4597,10 +6175,24 @@
       ],
       "kind": "place",
       "label": "Gomatī",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
+      ]
+    },
+    {
+      "id": "canon:place/govardhana",
+      "keys": [
+        "Govardhana"
+      ],
+      "kind": "place",
+      "label": "Govardhana",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
       ]
     },
     {
@@ -4613,6 +6205,7 @@
       "label": "Hastināpura",
       "origin": "curated",
       "packs": [
+        "brahmandap",
         "mbh"
       ]
     },
@@ -4625,6 +6218,7 @@
       "label": "Himavat",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "devi",
         "mbh"
       ]
@@ -4636,8 +6230,9 @@
       ],
       "kind": "place",
       "label": "Jaṃbūdvīpa",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
       ]
@@ -4649,8 +6244,9 @@
       ],
       "kind": "place",
       "label": "Janasthāna",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
       ]
@@ -4664,6 +6260,7 @@
       "label": "Kailāsa",
       "origin": "curated",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
       ]
@@ -4678,8 +6275,35 @@
       "label": "Kāśī",
       "origin": "curated",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
+      ]
+    },
+    {
+      "id": "canon:place/kaushiki",
+      "keys": [
+        "Kauśikī"
+      ],
+      "kind": "place",
+      "label": "Kauśikī",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:place/kaveri",
+      "keys": [
+        "Kāverī"
+      ],
+      "kind": "place",
+      "label": "Kāverī",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
       ]
     },
     {
@@ -4696,16 +6320,43 @@
       ]
     },
     {
+      "id": "canon:place/kolahala",
+      "keys": [
+        "Kolāhala"
+      ],
+      "kind": "place",
+      "label": "Kolāhala",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
+      ]
+    },
+    {
       "id": "canon:place/kosala",
       "keys": [
         "Kosala"
       ],
       "kind": "place",
       "label": "Kosala",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
+      ]
+    },
+    {
+      "id": "canon:place/kraumchadvipa",
+      "keys": [
+        "Krauṃcadvīpa"
+      ],
+      "kind": "place",
+      "label": "Krauṃcadvīpa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
       ]
     },
     {
@@ -4717,6 +6368,7 @@
       "label": "Kṣīroda",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "devi",
         "ram"
       ]
@@ -4730,6 +6382,20 @@
       "label": "Kurukṣetra",
       "origin": "curated",
       "packs": [
+        "brahmandap",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:place/kushadvipa",
+      "keys": [
+        "Kuśadvīpa"
+      ],
+      "kind": "place",
+      "label": "Kuśadvīpa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
         "mbh"
       ]
     },
@@ -4742,8 +6408,22 @@
       "label": "Laṅkā",
       "origin": "curated",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
+      ]
+    },
+    {
+      "id": "canon:place/lohita",
+      "keys": [
+        "Lohita"
+      ],
+      "kind": "place",
+      "label": "Lohita",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
       ]
     },
     {
@@ -4753,8 +6433,9 @@
       ],
       "kind": "place",
       "label": "Magadha",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
       ]
@@ -4766,10 +6447,24 @@
       ],
       "kind": "place",
       "label": "Mahendra",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
+      ]
+    },
+    {
+      "id": "canon:place/mainaka",
+      "keys": [
+        "Maināka"
+      ],
+      "kind": "place",
+      "label": "Maināka",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
       ]
     },
     {
@@ -4779,10 +6474,24 @@
       ],
       "kind": "place",
       "label": "Malaya",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
+      ]
+    },
+    {
+      "id": "canon:place/malyavat",
+      "keys": [
+        "Mālyavat"
+      ],
+      "kind": "place",
+      "label": "Mālyavat",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
       ]
     },
     {
@@ -4792,8 +6501,9 @@
       ],
       "kind": "place",
       "label": "Maṃdākinī",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
       ]
@@ -4805,10 +6515,24 @@
       ],
       "kind": "place",
       "label": "Maṃdara",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
+      ]
+    },
+    {
+      "id": "canon:place/manonuga",
+      "keys": [
+        "Manonuga"
+      ],
+      "kind": "place",
+      "label": "Manonuga",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
       ]
     },
     {
@@ -4818,10 +6542,24 @@
       ],
       "kind": "place",
       "label": "Matsya",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
+      ]
+    },
+    {
+      "id": "canon:place/meru",
+      "keys": [
+        "Meru"
+      ],
+      "kind": "place",
+      "label": "Meru",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
       ]
     },
     {
@@ -4833,20 +6571,21 @@
       "label": "Mithilā",
       "origin": "curated",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
       ]
     },
     {
-      "id": "canon:place/namdana",
+      "id": "canon:place/naimisha",
       "keys": [
-        "Naṃdana"
+        "Naimiṣa"
       ],
       "kind": "place",
-      "label": "Naṃdana",
+      "label": "Naimiṣa",
       "origin": "auto-cross-text",
       "packs": [
-        "devi",
+        "brahmandap",
         "mbh"
       ]
     },
@@ -4864,6 +6603,19 @@
       ]
     },
     {
+      "id": "canon:place/narmada",
+      "keys": [
+        "Narmadā"
+      ],
+      "kind": "place",
+      "label": "Narmadā",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
+      ]
+    },
+    {
       "id": "canon:place/pampa",
       "keys": [
         "Pampā"
@@ -4877,6 +6629,19 @@
       ]
     },
     {
+      "id": "canon:place/panchala",
+      "keys": [
+        "Pāñcāla"
+      ],
+      "kind": "place",
+      "label": "Pāñcāla",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
+      ]
+    },
+    {
       "id": "canon:place/patala",
       "keys": [
         "Pātāla"
@@ -4885,7 +6650,21 @@
       "label": "Pātāla",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "devi",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:place/payoshni",
+      "keys": [
+        "Payoṣṇī"
+      ],
+      "kind": "place",
+      "label": "Payoṣṇī",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
         "mbh"
       ]
     },
@@ -4896,10 +6675,24 @@
       ],
       "kind": "place",
       "label": "Prayāga",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
+      ]
+    },
+    {
+      "id": "canon:place/raivataka",
+      "keys": [
+        "Raivataka"
+      ],
+      "kind": "place",
+      "label": "Raivataka",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
       ]
     },
     {
@@ -4913,6 +6706,136 @@
       "packs": [
         "mbh",
         "ram"
+      ]
+    },
+    {
+      "id": "canon:place/sahya",
+      "keys": [
+        "Sahya"
+      ],
+      "kind": "place",
+      "label": "Sahya",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:place/sarasvata",
+      "keys": [
+        "Sārasvata"
+      ],
+      "kind": "place",
+      "label": "Sārasvata",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:place/sarasvati",
+      "keys": [
+        "Sarasvatī"
+      ],
+      "kind": "place",
+      "label": "Sarasvatī",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:place/sarayu",
+      "keys": [
+        "Sarayū"
+      ],
+      "kind": "place",
+      "label": "Sarayū",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:place/shakadvipa",
+      "keys": [
+        "Śākadvīpa"
+      ],
+      "kind": "place",
+      "label": "Śākadvīpa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:place/shatadru",
+      "keys": [
+        "Śatadru"
+      ],
+      "kind": "place",
+      "label": "Śatadru",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:place/shona",
+      "keys": [
+        "Śoṇa"
+      ],
+      "kind": "place",
+      "label": "Śoṇa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:place/shuktimati",
+      "keys": [
+        "Śuktimatī"
+      ],
+      "kind": "place",
+      "label": "Śuktimatī",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:place/sindhu-sauvira",
+      "keys": [
+        "Sindhu-Sauvīra"
+      ],
+      "kind": "place",
+      "label": "Sindhu-Sauvīra",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "ram"
+      ]
+    },
+    {
+      "id": "canon:place/surashtra",
+      "keys": [
+        "Surāṣṭra"
+      ],
+      "kind": "place",
+      "label": "Surāṣṭra",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
       ]
     },
     {
@@ -4930,16 +6853,56 @@
       ]
     },
     {
+      "id": "canon:place/tamasa",
+      "keys": [
+        "Tamasā"
+      ],
+      "kind": "place",
+      "label": "Tamasā",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "ram"
+      ]
+    },
+    {
       "id": "canon:place/tripura",
       "keys": [
         "Tripura"
       ],
       "kind": "place",
       "label": "Tripura",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
+      ]
+    },
+    {
+      "id": "canon:place/ujjayamta",
+      "keys": [
+        "Ujjayaṃta"
+      ],
+      "kind": "place",
+      "label": "Ujjayaṃta",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:place/vaitarani",
+      "keys": [
+        "Vaitaraṇī"
+      ],
+      "kind": "place",
+      "label": "Vaitaraṇī",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
       ]
     },
     {
@@ -4949,10 +6912,24 @@
       ],
       "kind": "place",
       "label": "Vānaprastha",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
+      ]
+    },
+    {
+      "id": "canon:place/vetravati",
+      "keys": [
+        "Vetravatī"
+      ],
+      "kind": "place",
+      "label": "Vetravatī",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
       ]
     },
     {
@@ -4962,10 +6939,24 @@
       ],
       "kind": "place",
       "label": "Videha",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
+      ]
+    },
+    {
+      "id": "canon:place/vidisha",
+      "keys": [
+        "Vidiśā"
+      ],
+      "kind": "place",
+      "label": "Vidiśā",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
       ]
     },
     {
@@ -4977,7 +6968,34 @@
       "label": "Viṃdhya",
       "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "devi",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:place/vipasha",
+      "keys": [
+        "Vipāśā"
+      ],
+      "kind": "place",
+      "label": "Vipāśā",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
+        "mbh"
+      ]
+    },
+    {
+      "id": "canon:place/vitasta",
+      "keys": [
+        "Vitastā"
+      ],
+      "kind": "place",
+      "label": "Vitastā",
+      "origin": "auto-cross-text",
+      "packs": [
+        "brahmandap",
         "mbh"
       ]
     },
@@ -4988,8 +7006,9 @@
       ],
       "kind": "place",
       "label": "Yamunā",
-      "origin": "auto-epics",
+      "origin": "auto-cross-text",
       "packs": [
+        "brahmandap",
         "mbh",
         "ram"
       ]

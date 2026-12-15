@@ -5,7 +5,7 @@ a pull request that passes `visvarupa validate packs bridges` and `pytest`. See 
 
 > The counts below come from `uv run visvarupa queue status <epic>` at the time of writing. Run it for live numbers.
 
-## 1 · The epics, batch by batch (causal extraction)
+## 1 · Continue the texts, batch by batch
 
 **Highest value:** the *causal-priority* batches, where the deterministic tagger found curse / boon / vow / conflict cues.
 Claim them with `--priority causal`. Each finished batch can add a karma chain to the site.
@@ -62,6 +62,22 @@ merge into one chain:
 - Abhimanyu in the cakravyūha.
 - Aśvatthāman's night raid.
 - The Mausala curse fulfilled.
+
+<!-- brahmanda-extraction:start -->
+### Brahmanda Purana (verse-by-verse continuation)
+
+Available alongside the epics in **Contribute → Deepen a chapter**: bhāga progress, open batches, and copyable claim/extract/gate prompts. This is rewardless community work.
+
+| # | Bhāga | Batches | Done | Open | Progress |
+|---|---|---|---|---|---|
+| 1 | Pūrvabhāga | 56 | 22 | 34 | 39.3% |
+| 2 | Madhyabhāga | 93 | 0 | 93 | 0.0% |
+| 3 | Uttarabhāga | 57 | 0 | 57 | 0.0% |
+
+Build from committed Sanskrit with `uv run visvarupa queue build brahmanda-purana`. Choose IDs absent from `packs/brahmanda-purana/EXTRACTION_CHECKPOINT.json`, then claim with `uv run visvarupa queue claim brahmanda-purana --ids <open-batch-ids> --agent <you>`. Use one batch per extractor context, cover every available verse, verify all hub tags, and gate each result with `queue complete brahmanda-purana <id>`.
+
+Follow the [pack continuation workflow](../packs/brahmanda-purana/README.md#continue-the-extraction) to preserve earlier published extraction when promoting from a fresh checkout. The epic-only `expand-itihasa` step does not apply.
+<!-- brahmanda-extraction:end -->
 
 ## 2 · New Sacred Texts (each one a new Tradition Pack)
 

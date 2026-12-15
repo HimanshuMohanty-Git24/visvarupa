@@ -19,7 +19,10 @@ uv run pytest -q                        # no network needed
 uv run visvarupa validate packs         # 0 = clean · 2 = review items only · 1 = errors
 ```
 
-## Path A: extract a batch of the epics (the main flywheel)
+## Path A: continue chapter extraction (the main flywheel)
+
+The website's **Contribute → Deepen a chapter** panel offers Mahābhārata, Rāmāyaṇa and Brahmanda Purana
+with progress per book or bhāga, open batches and copyable prompts. These are rewardless community contributions.
 
 You need the staged corpus locally. Run `uv run visvarupa fetch`, then `stage`, `align`, `tag` and `queue build mahabharata ramayana`. These steps are resumable and write only into git-ignored folders.
 
@@ -35,6 +38,13 @@ uv run visvarupa validate packs bridges && uv run pytest -q
 ```
 
 **Targeted sprints:** `queue claim … --ids mbh-05-186,mbh-05-187` claims exactly those batches, for example the chapters of one famous episode. With Claude Code, spawn one subagent per batch. With Cursor, Codex or OpenCode, work one batch at a time and keep each batch file in its own context.
+
+**Brahmanda Purana:** the Sanskrit is already committed, so use `uv run visvarupa queue build brahmanda-purana`
+without fetching or staging an epic. Choose IDs not listed in its `EXTRACTION_CHECKPOINT.json`, claim them with
+`queue claim brahmanda-purana --ids <open-batch-ids> --agent <you>`, then gate each output with
+`queue complete brahmanda-purana <id>`. Follow the [pack continuation workflow](packs/brahmanda-purana/README.md#continue-the-extraction)
+before promotion: preserve published extraction, speakers, rejected tags, proposals and checkpoint entries.
+Do not run the epic-only `expand-itihasa` command for this pack.
 
 ## Path B: add a new Sacred Text
 

@@ -1,6 +1,6 @@
-// Open Renaissance – the three layers (two complete, the deep causal layer covering every book and open to deepen),
+// Open Renaissance – the three layers, with published book/bhaga extraction coverage open to deepen,
 // then the contributor studio: "Add a new scripture" (clone → pick a text + coding agent → one tailored prompt that
-// drives `visvarupa new-text`) and "Deepen an epic chapter" (the parvan/kāṇḍa ledger with a copyable claim-and-extract
+// drives `visvarupa new-text`) and "Deepen a chapter" (the parvan/kāṇḍa ledger with a copyable claim-and-extract
 // prompt per book, beside the batch-claim card). Below: the Sacred Text packs. Every number is read from
 // coverage.json / index.json / bridges/hubs.json.
 import { useEffect, useMemo, useRef, useState, type KeyboardEvent, type ReactNode, type RefObject } from "react";
@@ -16,11 +16,12 @@ import type { EpicCoverage, EpicCoverageBook, GlobalCoverage, Hub, SiteIndex } f
 import { EditorialBanner } from "./compare/Banner";
 import "./renaissance.css";
 
-const EPICS = [
-  { slug: "mahabharata", label: "Mahābhārata", short: "Mahābhārata", unit: "Parvan", sa: "महाभारतम्" },
-  { slug: "ramayana", label: "Vālmīki Rāmāyaṇa", short: "Rāmāyaṇa", unit: "Kāṇḍa", sa: "रामायणम्" },
+const EXTRACTION_TEXTS = [
+  { slug: "mahabharata", label: "Mahābhārata", short: "Mahābhārata", unit: "Parvan", books: "Books (parvans)", sa: "महाभारतम्", itihasa: true },
+  { slug: "ramayana", label: "Vālmīki Rāmāyaṇa", short: "Rāmāyaṇa", unit: "Kāṇḍa", books: "Books (kāṇḍas)", sa: "रामायणम्", itihasa: true },
+  { slug: "brahmanda-purana", label: "Brahmanda Purana", short: "Brahmanda", unit: "Bhāga", books: "Parts (bhāgas)", sa: "ब्रह्माण्डपुराणम्", itihasa: false },
 ] as const;
-type EpicSlug = (typeof EPICS)[number]["slug"];
+type ExtractionSlug = (typeof EXTRACTION_TEXTS)[number]["slug"];
 const MECH = ["curse", "boon", "vow", "conflict", "prophecy"] as const;
 const LAYER_ORDER = ["structural", "causal", "semantic", "co-cited", "bridge"];
 const layerRank = (k: string) => { const i = LAYER_ORDER.indexOf(k); return i < 0 ? 99 : i; };
@@ -50,7 +51,7 @@ export default function Renaissance() {
   const [cov, setCov] = useState<GlobalCoverage | null>(null);
   const [idx, setIdx] = useState<SiteIndex | null>(null);
   const [err, setErr] = useState<string | null>(null);
-  const [epic, setEpic] = useState<EpicSlug>("mahabharata");
+  const [epic, setEpic] = useState<ExtractionSlug>("mahabharata");
   const [tab, setTab] = useState<StudioTab>("add");
   useEffect(() => {
     let live = true;
@@ -59,7 +60,7 @@ export default function Renaissance() {
     return () => { live = false; };
   }, []);
 
-  const openStudio = (t: StudioTab, e?: EpicSlug) => {
+  const openStudio = (t: StudioTab, e?: ExtractionSlug) => {
     setTab(t);
     if (e) setEpic(e);
     requestAnimationFrame(() => scrollToId("rn-studio"));
@@ -99,7 +100,7 @@ export default function Renaissance() {
           {tab === "add" ? <AddScripture idx={idx} /> : (
             <div className="rn-track">
               <div className="rn-epics">
-                {cov ? EPICS.map((e) => {
+                {cov ? EXTRACTION_TEXTS.map((e) => {
                   const ec = cov.epics[e.slug];
                   return ec ? <EpicPlate key={e.slug} epic={e} ec={ec} on={epic === e.slug} onClaim={() => { setEpic(e.slug); scrollToId("rn-claim"); }} /> : null;
                 }) : !err ? <><Loading h={620} /><Loading h={320} /></> : null}
@@ -155,7 +156,7 @@ function WaysToHelp({ idx, onAdd, onDeepen }: { idx: SiteIndex | null; onAdd: ()
           <span className="rn-way-tag">Needs a coding assistant</span>
           <h3 className="rn-way-t">Add a scripture, or read a chapter in depth</h3>
           <p>With Claude Code, Cursor, Codex or OpenCode you can add a whole new text, or trace the causes and consequences in an
-            epic chapter. We hand you the exact prompt to paste, and the project checks every result.</p>
+            chapter. We hand you the exact prompt to paste, and the project checks every result.</p>
           <div className="rn-way-cta">
             <button type="button" className="btn gilt" onClick={onAdd}>Add a scripture</button>
             <button type="button" className="btn" onClick={onDeepen}>Deepen a chapter</button>
@@ -218,14 +219,14 @@ function ThreeLayers({ idx, cov, onAdd, onDeepen }: { idx: SiteIndex | null; cov
   if (!idx) return <section className="rn-layers" aria-busy="true"><Loading h={260} /></section>;
   const sum = (k: "spine_verses" | "entities" | "edges" | "karma_chains") => idx.packs.reduce((s, p) => s + (p.counts[k] ?? 0), 0);
   const texts = idx.packs.length;
-  const arcs = EPICS.map((e) => {
+  const arcs = EXTRACTION_TEXTS.map((e) => {
     const books = cov?.epics[e.slug]?.books ?? [];
     const best = Math.max(1e-9, ...books.map((b) => b.done / Math.max(1, b.batches)));
     return { e, books, best, lit: books.filter((b) => b.done > 0).length };
   });
   const allLit = arcs.length > 0 && arcs.every((a) => a.books.length > 0 && a.lit === a.books.length);
-  const done = cov ? Object.values(cov.epics).reduce((s, x) => s + x.totals.done, 0) : 0;
-  const batches = cov ? Object.values(cov.epics).reduce((s, x) => s + x.totals.batches, 0) : 0;
+  const done = arcs.reduce((s, a) => s + (cov?.epics[a.e.slug]?.totals.done ?? 0), 0);
+  const batches = arcs.reduce((s, a) => s + (cov?.epics[a.e.slug]?.totals.batches ?? 0), 0);
   const coverage = arcs.map(({ e, books, lit }) => (allLit ? `${books.length} ${e.unit.toLowerCase()}s` : `${lit} of ${books.length} ${e.unit.toLowerCase()}s`));
   return (
     <section className="rn-layers" aria-labelledby="rn-layers-h">
@@ -254,7 +255,7 @@ function ThreeLayers({ idx, cov, onAdd, onDeepen }: { idx: SiteIndex | null; cov
             <span className="num">{fmt(sum("karma_chains"))}</span> karma chains · {allLit ? "all " : ""}{coverage.join(" & ")} covered
           </p>
           <p className="rn-layer-sub">
-            Curses, boons and vows traced from cause to consequence, verse by verse{allLit ? ", in every book" : ""} · {fmt(done)} of {fmt(batches)} chapters
+            Curses, boons and vows traced from cause to consequence, verse by verse{allLit ? ", in every book" : ""} · {fmt(done)} of {fmt(batches)} batches
             read in depth so far. Anyone with a coding assistant can take on another.
           </p>
           <div className="rn-arcs">
@@ -264,7 +265,7 @@ function ThreeLayers({ idx, cov, onAdd, onDeepen }: { idx: SiteIndex | null; cov
                 <span className="rn-arc-row" role="img" aria-label={`${e.short}: causal arcs in ${lit} of ${books.length} ${e.unit.toLowerCase()}s; shade shows how much of each is read`}>
                   {books.map((b) => (
                     <span key={b.n} className={`rn-arc-dot${b.done ? " on" : ""}`} style={b.done ? { opacity: depthOf(b, best) } : undefined}
-                      title={`${b.name}: ${b.done} of ${b.batches} chapters deep-read (${pctLabel(b.done, b.batches)})`} />
+                      title={`${b.name}: ${b.done} of ${b.batches} batches deep-read (${pctLabel(b.done, b.batches)})`} />
                   ))}
                 </span>
               </div>
@@ -284,7 +285,7 @@ function ThreeLayers({ idx, cov, onAdd, onDeepen }: { idx: SiteIndex | null; cov
 type StudioTab = "add" | "deepen";
 const STUDIO_TABS: { key: StudioTab; label: string }[] = [
   { key: "add", label: "Add a new scripture" },
-  { key: "deepen", label: "Deepen an epic chapter" },
+  { key: "deepen", label: "Deepen a chapter" },
 ];
 
 function StudioTabs({ tab, setTab }: { tab: StudioTab; setTab: (t: StudioTab) => void }) {
@@ -447,7 +448,7 @@ function AddScripture({ idx }: { idx: SiteIndex | null }) {
 }
 
 // ── epics ───────────────────────────────────────────────────────────────────────────────────────────────────
-function EpicPlate({ epic, ec, on, onClaim }: { epic: (typeof EPICS)[number]; ec: EpicCoverage; on: boolean; onClaim: () => void }) {
+function EpicPlate({ epic, ec, on, onClaim }: { epic: (typeof EXTRACTION_TEXTS)[number]; ec: EpicCoverage; on: boolean; onClaim: () => void }) {
   const t = ec.totals;
   const max = Math.max(1, ...ec.books.map((b) => b.batches));
   const causalB = ec.books.reduce((s, b) => s + b.causal_batches, 0);
@@ -456,7 +457,7 @@ function EpicPlate({ epic, ec, on, onClaim }: { epic: (typeof EPICS)[number]; ec
     <article className={`rn-epic plate${on ? " on" : ""}`}>
       <header className="rn-epic-hd">
         <div className="stack" style={{ gap: 6 }}>
-          <span className="eyebrow">{epic.unit === "Parvan" ? "Books (parvans)" : "Books (kāṇḍas)"} · updated {fmtDate(ec.updated)}</span>
+          <span className="eyebrow">{epic.books} · updated {fmtDate(ec.updated)}</span>
           <h3 className="display-3 row" style={{ gap: 10 }}>
             <span className="dot" style={{ background: packColor(epic.slug) }} />{epic.label}
             <span className="deva rn-sa" lang="sa">{epic.sa}</span>
@@ -469,14 +470,14 @@ function EpicPlate({ epic, ec, on, onClaim }: { epic: (typeof EPICS)[number]; ec
       </header>
       <div className="rn-totals">
         <div>
-          <span className="eyebrow">chapters read in depth</span>
+          <span className="eyebrow">batches read in depth</span>
           <span><span className="num rn-big">{fmt(t.done)}</span><span className="muted"> / {fmt(t.batches)}</span></span>
           <span className="small muted">{pctLabel(t.done, t.batches)} read</span>
         </div>
         <div>
           <span className="eyebrow">cause &amp; effect links</span>
           <span className="num rn-big" style={{ color: "var(--causal)" }}>{fmt(t.causal_edges)}</span>
-          <span className="small muted">causal-priority {fmt(causalD)} / {fmt(causalB)}</span>
+          <span className="small muted">{causalB ? <>causal-priority {fmt(causalD)} / {fmt(causalB)}</> : "verse-grounded extraction"}</span>
         </div>
         <div>
           <span className="eyebrow">under review</span>
@@ -519,22 +520,27 @@ function EpicPlate({ epic, ec, on, onClaim }: { epic: (typeof EPICS)[number]; ec
 }
 
 /** One copyable brief per book: claim that book's next causal-priority chapters and extract them under the spec. */
-function deepenPrompt(epic: (typeof EPICS)[number], b: EpicCoverageBook): string {
+function deepenPrompt(epic: (typeof EXTRACTION_TEXTS)[number], b: EpicCoverageBook): string {
   return [
     `Read CLAUDE.md and workqueue/EXTRACTION_SPEC.md.`,
+    ...(!epic.itihasa ? [`Read packs/${epic.slug}/README.md and EXTRACTION_CHECKPOINT.json. Build the local queue from the committed Sanskrit, skip every published batch ID in the checkpoint, and choose 2 open batches in book ${b.n}.`] : []),
     `Claim 2 open ${epic.label} batches from ${b.name} (${epic.unit.toLowerCase()} ${b.n}):`,
-    `uv run visvarupa queue claim ${epic.slug} --n 2 --book ${b.n} --priority causal --agent <your-name>.`,
+    epic.itihasa
+      ? `uv run visvarupa queue claim ${epic.slug} --n 2 --book ${b.n} --priority causal --agent <your-name>.`
+      : `uv run visvarupa queue claim ${epic.slug} --ids <chosen-open-batch-ids> --agent <your-name>.`,
     `For each batch, read only its file, write workqueue/${epic.slug}/out/<id>.json under the spec (verbatim quotes, verse loci),`,
     `and gate it with uv run visvarupa queue complete ${epic.slug} <id>; fix anything marked needs-fix.`,
-    `Then run uv run visvarupa promote ${epic.slug}, uv run visvarupa expand-itihasa ${epic.slug}, uv run visvarupa build-bridges,`,
+    ...(!epic.itihasa ? [`Preserve all previously published extraction, speaker resolutions, rejected tags and proposals when promoting from a fresh checkout; never replace them with only your local outputs. Extract a supported claim for every available verse in your chosen batches.`] : []),
+    `Then run uv run visvarupa promote ${epic.slug}, ${epic.itihasa ? `uv run visvarupa expand-itihasa ${epic.slug},` : `uv run python packs/${epic.slug}/repair_speakers.py, uv run python packs/${epic.slug}/merge_mentions.py,`} uv run visvarupa build-bridges,`,
     `uv run visvarupa validate packs bridges, and summarize the new karma chains for a GitHub PR. No external LLM APIs.`,
   ].join(" ");
 }
 
-function BookRow({ b, max, epic }: { b: EpicCoverageBook; max: number; epic: (typeof EPICS)[number] }) {
+function BookRow({ b, max, epic }: { b: EpicCoverageBook; max: number; epic: (typeof EXTRACTION_TEXTS)[number] }) {
   const w = (100 * b.batches) / max;
   const cw = (100 * b.causal_batches) / max;
-  const title = `${b.name}: ${b.done} of ${b.batches} batches done (${pctLabel(b.done, b.batches)}); causal-priority ${b.causal_done} of ${b.causal_batches}`;
+  const title = `${b.name}: ${b.done} of ${b.batches} batches done (${pctLabel(b.done, b.batches)})`
+    + (b.causal_batches ? `; causal-priority ${b.causal_done} of ${b.causal_batches}` : "; verse-grounded extraction");
   return (
     <tr className={b.done ? "live" : ""}>
       <td className="rn-n mono">{pad2(b.n)}</td>
@@ -638,10 +644,10 @@ const AGENTS: { key: AgentKey; label: string; launch: string; where: ReactNode; 
   { key: "codex", label: "Codex", launch: "codex", where: <>at the repository root (it reads <span className="mono">AGENTS.md</span>)</>, subagents: false },
 ];
 
-function ClaimCard({ epic, setEpic, cov }: { epic: EpicSlug; setEpic: (e: EpicSlug) => void; cov: GlobalCoverage | null }) {
+function ClaimCard({ epic, setEpic, cov }: { epic: ExtractionSlug; setEpic: (e: ExtractionSlug) => void; cov: GlobalCoverage | null }) {
   const [agent, setAgent] = useState<AgentKey>("claude");
   const tabs = useRef<(HTMLButtonElement | null)[]>([]);
-  const meta = EPICS.find((e) => e.slug === epic)!;
+  const meta = EXTRACTION_TEXTS.find((e) => e.slug === epic)!;
   const ec = cov?.epics[epic];
   const next = ec?.books.find((b) => b.causal_done < b.causal_batches) ?? ec?.books.find((b) => b.done < b.batches);
   const open = ec ? ec.totals.batches - ec.totals.done : null;
@@ -649,17 +655,20 @@ function ClaimCard({ epic, setEpic, cov }: { epic: EpicSlug; setEpic: (e: EpicSl
 
   const brief = [
     `Read CLAUDE.md (AGENTS.md points to it) and workqueue/EXTRACTION_SPEC.md.`,
-    `Claim 4 causal-priority ${meta.label} batches: uv run visvarupa queue claim ${epic} --n 4 --agent <your-name> --priority causal`,
+    meta.itihasa
+      ? `Claim 4 causal-priority ${meta.label} batches: uv run visvarupa queue claim ${epic} --n 4 --agent <your-name> --priority causal`
+      : `Read packs/${epic}/README.md and EXTRACTION_CHECKPOINT.json. Run uv run visvarupa queue build ${epic}; choose 4 open batch IDs absent from the published checkpoint, then claim them: uv run visvarupa queue claim ${epic} --ids <chosen-open-batch-ids> --agent <your-name>.`,
     a.subagents
       ? `For each claimed batch, spawn one subagent that reads only that batch file and writes workqueue/${epic}/out/<id>.json under the spec;`
       : `Take the claimed batches one at a time: read only that batch file and write workqueue/${epic}/out/<id>.json under the spec;`,
     `then gate it with: uv run visvarupa queue complete ${epic} <id>. Fix any batch marked needs-fix.`,
     `No external LLM APIs; never retype scripture – quotes must be verbatim.`,
+    ...(!meta.itihasa ? [`Cover every available verse in your batches. Preserve all previously published extraction, speaker resolutions, rejected tags, proposals and checkpoint entries when promoting; never overwrite them with only your local outputs.`] : []),
   ].join("\n");
-  const land = `uv run visvarupa promote ${epic}; uv run visvarupa build-bridges; uv run visvarupa validate packs bridges`;
+  const land = `uv run visvarupa promote ${epic}; ${!meta.itihasa ? `uv run python packs/${epic}/repair_speakers.py; uv run python packs/${epic}/merge_mentions.py; ` : ""}uv run visvarupa build-bridges; uv run visvarupa validate packs bridges`;
   const byHand = [
     { k: "status", note: `per-${meta.unit.toLowerCase()} progress`, cmd: `uv run visvarupa queue status ${epic}` },
-    { k: "claim", note: "pilot, then curse/boon/vow cues", cmd: `uv run visvarupa queue claim ${epic} --n 4 --agent <your-name> --priority causal` },
+    { k: "claim", note: meta.itihasa ? "pilot, then curse/boon/vow cues" : "choose open IDs absent from EXTRACTION_CHECKPOINT.json", cmd: meta.itihasa ? `uv run visvarupa queue claim ${epic} --n 4 --agent <your-name> --priority causal` : `uv run visvarupa queue claim ${epic} --ids <chosen-open-batch-ids> --agent <your-name>` },
     { k: "gate", note: "schema, loci, verbatim quotes", cmd: `uv run visvarupa queue complete ${epic} <batch-id>` },
   ];
 
@@ -681,8 +690,8 @@ function ClaimCard({ epic, setEpic, cov }: { epic: EpicSlug; setEpic: (e: EpicSl
           <span className="eyebrow">For coding assistants · no API keys, nothing to pay</span>
           <h2 className="rn-claim-title">Take a batch of chapters</h2>
         </div>
-        <div className="seg" role="group" aria-label="Which epic">
-          {EPICS.map((e) => (
+        <div className="seg" role="group" aria-label="Which text">
+          {EXTRACTION_TEXTS.map((e) => (
             <button key={e.slug} className={epic === e.slug ? "on" : ""} aria-pressed={epic === e.slug} onClick={() => setEpic(e.slug)}>
               <span className="dot" style={{ background: packColor(e.slug), marginRight: 7 }} />{e.short}
             </button>
@@ -693,7 +702,7 @@ function ClaimCard({ epic, setEpic, cov }: { epic: EpicSlug; setEpic: (e: EpicSl
         {ec ? (
           <>
             <b className="num">{fmt(open)}</b> {meta.short} batches open
-            {next ? <> · start with <b>{next.name}</b>, where the most curses, boons and vows wait</> : null}
+            {next ? <> · start with <b>{next.name}</b>{meta.itihasa ? ", where the most curses, boons and vows wait" : " and trace its people, places and teachings verse by verse"}</> : null}
           </>
         ) : <span className="muted">Checking what is left to read…</span>}
       </p>
@@ -728,6 +737,7 @@ function ClaimCard({ epic, setEpic, cov }: { epic: EpicSlug; setEpic: (e: EpicSl
             <div className="rn-cmd-b">
               <span className="rn-cmd-k">Publish the results <span className="muted">· then open a pull request and list anything under review</span></span>
               <CodeLine cmd={land} />
+              {!meta.itihasa ? <p className="small muted">Before promotion, follow the pack README’s continuation workflow to preserve earlier contributors’ work.</p> : null}
             </div>
           </li>
         </ol>
@@ -750,10 +760,10 @@ function ClaimCard({ epic, setEpic, cov }: { epic: EpicSlug; setEpic: (e: EpicSl
         <summary><span>First time on this computer?</span><span className="muted small">a one-time setup</span></summary>
         <div className="rn-cmd-b rn-setup">
           <span className="rn-cmd-k muted">
-            Batches embed staged source text, so the workqueue is gitignored and rebuilt locally
+            Batches embed source text, so the workqueue is gitignored and rebuilt locally
             (see <span className="mono">workqueue/README.md</span>).
           </span>
-          <CodeLine cmd="uv sync; uv run visvarupa fetch; uv run visvarupa stage; uv run visvarupa align; uv run visvarupa tag; uv run visvarupa queue build" />
+          <CodeLine cmd={meta.itihasa ? "uv sync; uv run visvarupa fetch; uv run visvarupa stage; uv run visvarupa align; uv run visvarupa tag; uv run visvarupa queue build" : `uv sync; uv run visvarupa queue build ${epic}`} />
         </div>
       </details>
     </article>

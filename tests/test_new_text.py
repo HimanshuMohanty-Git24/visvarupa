@@ -50,8 +50,12 @@ def test_new_text_validates_bridges_and_compiles(sandbox):
     from visvarupa.webdata import compile_all
 
     lex = hub_lexicon(REPO)  # the real canon's hubs (curated + bridges/hubs.json)
-    a = _verses_with_hub_names("bhagavad-gita", "bg", lex, 6)
-    b = _verses_with_hub_names("upanishads", "up", lex, 6)
+    # Both samples must attest the same hub. A growing lexicon can otherwise
+    # select disjoint early verses (figures in the Gita, ideas in the Upanishads).
+    shared = {token: hit for token, hit in lex.items() if hit[0] == "canon:concept/brahman"}
+    assert shared
+    a = _verses_with_hub_names("bhagavad-gita", "bg", shared, 6)
+    b = _verses_with_hub_names("upanishads", "up", shared, 6)
     assert len(a) == 6 and len(b) == 6
     _write_marked(sandbox / "a.txt", a)
     _write_marked(sandbox / "b.txt", b, chapter=2)
