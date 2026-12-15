@@ -47,7 +47,7 @@ from difflib import SequenceMatcher
 from pathlib import Path
 
 from .newpack import ID_RE, SLUG_RE, new_pack
-from .translit import dev_to_iast, iast_to_dev, iso_to_iast, sa_norm, slugify
+from .translit import dev_to_iast, iast_to_dev, iso_to_iast, match_key, sa_norm, slugify
 from .util import read_json, read_jsonl, repo_root, write_json, write_jsonl
 
 _DEV_DIGITS = str.maketrans("०१२३४५६७८९", "0123456789")
@@ -873,6 +873,15 @@ def new_text(slug: str, title: str, pack_id: str | None = None, corpus: str | No
             new_by_id[e["id"]] = e
     for e in new_by_id.values():  # an entry's kind is its id's kind (repairs any entry an earlier run got wrong)
         e["kind"] = e["id"].split(":", 1)[1].split("/", 1)[0]
+    alias_owners: dict[str, set[str]] = defaultdict(set)
+    for entry in new_by_id.values():
+        alias_owners[match_key(entry["label"])].add(entry["id"])
+        for alias in entry["aliases"]:
+            alias_owners[match_key(alias["a"])].add(entry["id"])
+    for entry in new_by_id.values():
+        for alias in entry["aliases"]:
+            if len(alias_owners[match_key(alias["a"])]) > 1:
+                alias["ambiguous"] = True
     write_json(regp, {"contract": "visvarupa.aliases/1", "entities": sorted(new_by_id.values(), key=lambda e: e["id"])})
     if segs:
         write_jsonl(pack / "segments.jsonl", segs, sort_key="id")

@@ -1,0 +1,2984 @@
+{
+  "count": 206,
+  "items": [
+    {
+      "chapter": [
+        1,
+        1,
+        1
+      ],
+      "numbering_gaps": [
+        1
+      ],
+      "warnings": {
+        "duplicate_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        1,
+        1,
+        3
+      ],
+      "numbering_gaps": [
+        3
+      ],
+      "warnings": {
+        "duplicate_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        1,
+        1,
+        4
+      ],
+      "numbering_gaps": [
+        10
+      ],
+      "warnings": {
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        1,
+        1,
+        5
+      ],
+      "numbering_gaps": [
+        17
+      ],
+      "warnings": {
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        1,
+        1,
+        9
+      ],
+      "numbering_gaps": [
+        12
+      ],
+      "warnings": {
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        1,
+        1,
+        10
+      ],
+      "numbering_gaps": [
+        5
+      ],
+      "warnings": {}
+    },
+    {
+      "chapter": [
+        1,
+        1,
+        11
+      ],
+      "numbering_gaps": [
+        12,
+        42
+      ],
+      "warnings": {
+        "embedded_numeral": 2
+      }
+    },
+    {
+      "chapter": [
+        1,
+        1,
+        13
+      ],
+      "numbering_gaps": [
+        78
+      ],
+      "warnings": {
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        1,
+        1,
+        14
+      ],
+      "numbering_gaps": [
+        39
+      ],
+      "warnings": {
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        1,
+        1,
+        16
+      ],
+      "numbering_gaps": [
+        1,
+        16
+      ],
+      "warnings": {
+        "conflicting_marker": 1,
+        "duplicate_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        1,
+        1,
+        24
+      ],
+      "numbering_gaps": [],
+      "warnings": {
+        "embedded_numeral": 17
+      }
+    },
+    {
+      "chapter": [
+        1,
+        1,
+        25
+      ],
+      "numbering_gaps": [
+        14,
+        44
+      ],
+      "warnings": {
+        "duplicate_marker": 2
+      }
+    },
+    {
+      "chapter": [
+        2,
+        1,
+        4
+      ],
+      "numbering_gaps": [
+        1,
+        10,
+        16,
+        18
+      ],
+      "warnings": {
+        "duplicate_marker": 2
+      }
+    },
+    {
+      "chapter": [
+        2,
+        1,
+        6
+      ],
+      "numbering_gaps": [
+        1,
+        2,
+        5,
+        11,
+        27,
+        45,
+        49,
+        57
+      ],
+      "warnings": {
+        "duplicate_marker": 3,
+        "out_of_sequence_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        1,
+        7
+      ],
+      "numbering_gaps": [
+        1,
+        5,
+        9,
+        11
+      ],
+      "warnings": {
+        "duplicate_marker": 1,
+        "out_of_sequence_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        1,
+        8
+      ],
+      "numbering_gaps": [
+        32,
+        33
+      ],
+      "warnings": {
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        1,
+        12
+      ],
+      "numbering_gaps": [
+        5,
+        9,
+        18,
+        62,
+        63,
+        75
+      ],
+      "warnings": {
+        "embedded_numeral": 1,
+        "out_of_sequence_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        1,
+        13
+      ],
+      "numbering_gaps": [
+        81
+      ],
+      "warnings": {}
+    },
+    {
+      "chapter": [
+        2,
+        1,
+        14
+      ],
+      "numbering_gaps": [
+        13,
+        33
+      ],
+      "warnings": {
+        "out_of_sequence_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        1,
+        17
+      ],
+      "numbering_gaps": [
+        18,
+        19
+      ],
+      "warnings": {
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        1,
+        18
+      ],
+      "numbering_gaps": [
+        35,
+        39
+      ],
+      "warnings": {
+        "out_of_sequence_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        2,
+        1
+      ],
+      "numbering_gaps": [
+        40,
+        41
+      ],
+      "warnings": {
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        2,
+        2
+      ],
+      "numbering_gaps": [
+        2,
+        16,
+        18,
+        21
+      ],
+      "warnings": {
+        "duplicate_marker": 2
+      }
+    },
+    {
+      "chapter": [
+        2,
+        2,
+        4
+      ],
+      "numbering_gaps": [
+        2,
+        3,
+        4
+      ],
+      "warnings": {
+        "duplicate_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        2,
+        5
+      ],
+      "numbering_gaps": [
+        11,
+        13,
+        14,
+        17,
+        18,
+        21,
+        22,
+        23,
+        25,
+        26,
+        29
+      ],
+      "warnings": {
+        "duplicate_marker": 1,
+        "embedded_numeral": 1,
+        "out_of_sequence_marker": 1,
+        "uncertain_segmentation": 2
+      }
+    },
+    {
+      "chapter": [
+        2,
+        2,
+        6
+      ],
+      "numbering_gaps": [
+        11,
+        12,
+        56
+      ],
+      "warnings": {
+        "uncertain_segmentation": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        2,
+        7
+      ],
+      "numbering_gaps": [
+        10
+      ],
+      "warnings": {}
+    },
+    {
+      "chapter": [
+        2,
+        2,
+        14
+      ],
+      "numbering_gaps": [
+        15,
+        16
+      ],
+      "warnings": {
+        "duplicate_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        2,
+        15
+      ],
+      "numbering_gaps": [
+        3,
+        9,
+        10,
+        13
+      ],
+      "warnings": {
+        "duplicate_marker": 2
+      }
+    },
+    {
+      "chapter": [
+        2,
+        2,
+        16
+      ],
+      "numbering_gaps": [
+        1,
+        3,
+        10,
+        11,
+        13
+      ],
+      "warnings": {
+        "duplicate_marker": 2
+      }
+    },
+    {
+      "chapter": [
+        2,
+        2,
+        18
+      ],
+      "numbering_gaps": [
+        3,
+        13,
+        20,
+        23
+      ],
+      "warnings": {
+        "duplicate_marker": 2
+      }
+    },
+    {
+      "chapter": [
+        2,
+        2,
+        19
+      ],
+      "numbering_gaps": [
+        38,
+        39
+      ],
+      "warnings": {
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        2,
+        21
+      ],
+      "numbering_gaps": [
+        3,
+        13
+      ],
+      "warnings": {
+        "duplicate_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        2,
+        26
+      ],
+      "numbering_gaps": [
+        17,
+        18
+      ],
+      "warnings": {
+        "uncertain_segmentation": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        2,
+        32
+      ],
+      "numbering_gaps": [
+        6
+      ],
+      "warnings": {}
+    },
+    {
+      "chapter": [
+        2,
+        2,
+        33
+      ],
+      "numbering_gaps": [
+        5
+      ],
+      "warnings": {}
+    },
+    {
+      "chapter": [
+        2,
+        2,
+        35
+      ],
+      "numbering_gaps": [
+        22,
+        23
+      ],
+      "warnings": {
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        2,
+        37
+      ],
+      "numbering_gaps": [
+        58,
+        59
+      ],
+      "warnings": {
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        2,
+        42
+      ],
+      "numbering_gaps": [
+        36,
+        37
+      ],
+      "warnings": {
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        2,
+        43
+      ],
+      "numbering_gaps": [
+        2
+      ],
+      "warnings": {
+        "duplicate_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        3,
+        3
+      ],
+      "numbering_gaps": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69
+      ],
+      "warnings": {}
+    },
+    {
+      "chapter": [
+        2,
+        3,
+        6
+      ],
+      "numbering_gaps": [
+        38,
+        39
+      ],
+      "warnings": {
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        3,
+        8
+      ],
+      "numbering_gaps": [
+        3,
+        13
+      ],
+      "warnings": {
+        "duplicate_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        3,
+        9
+      ],
+      "numbering_gaps": [
+        15,
+        16
+      ],
+      "warnings": {
+        "duplicate_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        3,
+        10
+      ],
+      "numbering_gaps": [
+        5,
+        6,
+        8,
+        9,
+        26
+      ],
+      "warnings": {
+        "duplicate_marker": 1,
+        "out_of_sequence_marker": 2
+      }
+    },
+    {
+      "chapter": [
+        2,
+        3,
+        11
+      ],
+      "numbering_gaps": [
+        1,
+        6,
+        8,
+        10,
+        11,
+        40
+      ],
+      "warnings": {
+        "duplicate_marker": 2
+      }
+    },
+    {
+      "chapter": [
+        2,
+        3,
+        12
+      ],
+      "numbering_gaps": [
+        13,
+        33
+      ],
+      "warnings": {
+        "out_of_sequence_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        3,
+        13
+      ],
+      "numbering_gaps": [
+        9,
+        10,
+        11
+      ],
+      "warnings": {
+        "uncertain_segmentation": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        3,
+        14
+      ],
+      "numbering_gaps": [
+        1,
+        10,
+        11
+      ],
+      "warnings": {
+        "duplicate_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        3,
+        16
+      ],
+      "numbering_gaps": [
+        1,
+        15,
+        16,
+        41
+      ],
+      "warnings": {
+        "duplicate_marker": 2,
+        "uncertain_segmentation": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        3,
+        18
+      ],
+      "numbering_gaps": [
+        1,
+        11
+      ],
+      "warnings": {
+        "duplicate_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        3,
+        19
+      ],
+      "numbering_gaps": [
+        18,
+        19
+      ],
+      "warnings": {
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        3,
+        23
+      ],
+      "numbering_gaps": [
+        3,
+        13,
+        18,
+        19,
+        23,
+        25,
+        28,
+        33
+      ],
+      "warnings": {
+        "duplicate_marker": 2,
+        "embedded_numeral": 1,
+        "out_of_sequence_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        3,
+        24
+      ],
+      "numbering_gaps": [
+        44,
+        45
+      ],
+      "warnings": {
+        "duplicate_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        3,
+        25
+      ],
+      "numbering_gaps": [
+        9,
+        10,
+        46,
+        48
+      ],
+      "warnings": {
+        "duplicate_marker": 1,
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        3,
+        30
+      ],
+      "numbering_gaps": [
+        3,
+        10,
+        22,
+        25,
+        31
+      ],
+      "warnings": {
+        "duplicate_marker": 2
+      }
+    },
+    {
+      "chapter": [
+        2,
+        3,
+        31
+      ],
+      "numbering_gaps": [
+        8,
+        9
+      ],
+      "warnings": {
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        3,
+        33
+      ],
+      "numbering_gaps": [
+        8,
+        10
+      ],
+      "warnings": {}
+    },
+    {
+      "chapter": [
+        2,
+        3,
+        35
+      ],
+      "numbering_gaps": [
+        5
+      ],
+      "warnings": {
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        3,
+        37
+      ],
+      "numbering_gaps": [
+        1,
+        15,
+        19,
+        31
+      ],
+      "warnings": {
+        "duplicate_marker": 1,
+        "out_of_sequence_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        3,
+        38
+      ],
+      "numbering_gaps": [
+        18,
+        19
+      ],
+      "warnings": {
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        3,
+        42
+      ],
+      "numbering_gaps": [
+        10
+      ],
+      "warnings": {}
+    },
+    {
+      "chapter": [
+        2,
+        3,
+        43
+      ],
+      "numbering_gaps": [
+        1,
+        31,
+        46
+      ],
+      "warnings": {
+        "duplicate_marker": 1,
+        "out_of_sequence_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        3,
+        44
+      ],
+      "numbering_gaps": [
+        22,
+        23,
+        31,
+        32
+      ],
+      "warnings": {
+        "embedded_numeral": 2
+      }
+    },
+    {
+      "chapter": [
+        2,
+        3,
+        49
+      ],
+      "numbering_gaps": [
+        16,
+        18
+      ],
+      "warnings": {
+        "duplicate_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        3,
+        52
+      ],
+      "numbering_gaps": [
+        35,
+        36
+      ],
+      "warnings": {
+        "duplicate_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        3,
+        53
+      ],
+      "numbering_gaps": [
+        25,
+        29
+      ],
+      "warnings": {
+        "out_of_sequence_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        3,
+        55
+      ],
+      "numbering_gaps": [
+        3
+      ],
+      "warnings": {
+        "duplicate_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        4,
+        1
+      ],
+      "numbering_gaps": [
+        24,
+        25
+      ],
+      "warnings": {
+        "uncertain_segmentation": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        4,
+        3
+      ],
+      "numbering_gaps": [
+        25,
+        26
+      ],
+      "warnings": {
+        "duplicate_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        4,
+        4
+      ],
+      "numbering_gaps": [
+        3,
+        4,
+        9,
+        10,
+        27,
+        57
+      ],
+      "warnings": {
+        "duplicate_marker": 1,
+        "embedded_numeral": 1,
+        "uncertain_segmentation": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        4,
+        5
+      ],
+      "numbering_gaps": [
+        64,
+        65
+      ],
+      "warnings": {
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        4,
+        8
+      ],
+      "numbering_gaps": [
+        35,
+        45,
+        46
+      ],
+      "warnings": {
+        "duplicate_marker": 1,
+        "out_of_sequence_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        4,
+        9
+      ],
+      "numbering_gaps": [
+        16,
+        18,
+        35,
+        39
+      ],
+      "warnings": {
+        "duplicate_marker": 1,
+        "out_of_sequence_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        4,
+        11
+      ],
+      "numbering_gaps": [
+        10
+      ],
+      "warnings": {}
+    },
+    {
+      "chapter": [
+        2,
+        4,
+        13
+      ],
+      "numbering_gaps": [
+        22
+      ],
+      "warnings": {
+        "out_of_sequence_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        4,
+        15
+      ],
+      "numbering_gaps": [
+        4,
+        67,
+        68,
+        71
+      ],
+      "warnings": {
+        "duplicate_marker": 1,
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        4,
+        17
+      ],
+      "numbering_gaps": [
+        55
+      ],
+      "warnings": {
+        "out_of_sequence_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        4,
+        19
+      ],
+      "numbering_gaps": [
+        24,
+        25
+      ],
+      "warnings": {
+        "uncertain_segmentation": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        4,
+        20
+      ],
+      "numbering_gaps": [
+        4
+      ],
+      "warnings": {
+        "duplicate_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        5,
+        1
+      ],
+      "numbering_gaps": [
+        25,
+        26,
+        61,
+        62
+      ],
+      "warnings": {
+        "duplicate_marker": 1,
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        5,
+        3
+      ],
+      "numbering_gaps": [
+        17,
+        18
+      ],
+      "warnings": {
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        5,
+        5
+      ],
+      "numbering_gaps": [
+        10,
+        25,
+        29
+      ],
+      "warnings": {
+        "out_of_sequence_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        5,
+        6
+      ],
+      "numbering_gaps": [
+        34,
+        35
+      ],
+      "warnings": {
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        5,
+        8
+      ],
+      "numbering_gaps": [
+        7,
+        9
+      ],
+      "warnings": {
+        "out_of_sequence_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        5,
+        10
+      ],
+      "numbering_gaps": [
+        1
+      ],
+      "warnings": {}
+    },
+    {
+      "chapter": [
+        2,
+        5,
+        12
+      ],
+      "numbering_gaps": [
+        10
+      ],
+      "warnings": {}
+    },
+    {
+      "chapter": [
+        2,
+        5,
+        13
+      ],
+      "numbering_gaps": [
+        6,
+        8
+      ],
+      "warnings": {
+        "duplicate_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        5,
+        17
+      ],
+      "numbering_gaps": [
+        4,
+        8
+      ],
+      "warnings": {
+        "out_of_sequence_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        5,
+        19
+      ],
+      "numbering_gaps": [
+        5,
+        6,
+        16,
+        17
+      ],
+      "warnings": {
+        "duplicate_marker": 1,
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        5,
+        21
+      ],
+      "numbering_gaps": [
+        25
+      ],
+      "warnings": {}
+    },
+    {
+      "chapter": [
+        2,
+        5,
+        23
+      ],
+      "numbering_gaps": [
+        25,
+        26,
+        45,
+        46,
+        47
+      ],
+      "warnings": {
+        "duplicate_marker": 1,
+        "uncertain_segmentation": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        5,
+        24
+      ],
+      "numbering_gaps": [
+        31
+      ],
+      "warnings": {}
+    },
+    {
+      "chapter": [
+        2,
+        5,
+        26
+      ],
+      "numbering_gaps": [
+        52
+      ],
+      "warnings": {}
+    },
+    {
+      "chapter": [
+        2,
+        5,
+        29
+      ],
+      "numbering_gaps": [
+        6,
+        8
+      ],
+      "warnings": {
+        "duplicate_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        5,
+        31
+      ],
+      "numbering_gaps": [
+        16,
+        17
+      ],
+      "warnings": {
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        5,
+        32
+      ],
+      "numbering_gaps": [
+        10,
+        20,
+        21,
+        30
+      ],
+      "warnings": {
+        "conflicting_marker": 2,
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        5,
+        33
+      ],
+      "numbering_gaps": [
+        6,
+        7,
+        31,
+        35
+      ],
+      "warnings": {
+        "duplicate_marker": 1,
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        5,
+        34
+      ],
+      "numbering_gaps": [
+        19
+      ],
+      "warnings": {}
+    },
+    {
+      "chapter": [
+        2,
+        5,
+        42
+      ],
+      "numbering_gaps": [
+        19,
+        20,
+        34,
+        35
+      ],
+      "warnings": {
+        "embedded_numeral": 2
+      }
+    },
+    {
+      "chapter": [
+        2,
+        5,
+        43
+      ],
+      "numbering_gaps": [
+        1,
+        14,
+        38,
+        39
+      ],
+      "warnings": {
+        "duplicate_marker": 1,
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        5,
+        48
+      ],
+      "numbering_gaps": [
+        1,
+        5,
+        9,
+        11
+      ],
+      "warnings": {
+        "duplicate_marker": 1,
+        "out_of_sequence_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        5,
+        49
+      ],
+      "numbering_gaps": [
+        40
+      ],
+      "warnings": {}
+    },
+    {
+      "chapter": [
+        2,
+        5,
+        50
+      ],
+      "numbering_gaps": [
+        1,
+        3,
+        10,
+        13,
+        41,
+        45,
+        49
+      ],
+      "warnings": {
+        "duplicate_marker": 2,
+        "out_of_sequence_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        5,
+        51
+      ],
+      "numbering_gaps": [
+        16,
+        17
+      ],
+      "warnings": {
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        5,
+        54
+      ],
+      "numbering_gaps": [
+        4
+      ],
+      "warnings": {}
+    },
+    {
+      "chapter": [
+        2,
+        5,
+        55
+      ],
+      "numbering_gaps": [
+        3,
+        6
+      ],
+      "warnings": {
+        "out_of_sequence_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        5,
+        56
+      ],
+      "numbering_gaps": [
+        11,
+        12,
+        19,
+        20,
+        21
+      ],
+      "warnings": {
+        "embedded_numeral": 4
+      }
+    },
+    {
+      "chapter": [
+        2,
+        5,
+        57
+      ],
+      "numbering_gaps": [
+        16,
+        35
+      ],
+      "warnings": {
+        "out_of_sequence_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        2,
+        5,
+        59
+      ],
+      "numbering_gaps": [
+        2
+      ],
+      "warnings": {
+        "duplicate_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        3,
+        1,
+        1
+      ],
+      "numbering_gaps": [
+        1,
+        7,
+        8,
+        11,
+        16,
+        21,
+        30,
+        36
+      ],
+      "warnings": {
+        "duplicate_marker": 1,
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        3,
+        1,
+        6
+      ],
+      "numbering_gaps": [
+        47,
+        48
+      ],
+      "warnings": {
+        "duplicate_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        3,
+        1,
+        8
+      ],
+      "numbering_gaps": [
+        41,
+        55
+      ],
+      "warnings": {
+        "out_of_sequence_marker": 2
+      }
+    },
+    {
+      "chapter": [
+        3,
+        1,
+        9
+      ],
+      "numbering_gaps": [
+        55
+      ],
+      "warnings": {
+        "out_of_sequence_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        3,
+        1,
+        10
+      ],
+      "numbering_gaps": [
+        1,
+        11
+      ],
+      "warnings": {
+        "duplicate_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        3,
+        1,
+        12
+      ],
+      "numbering_gaps": [
+        20,
+        21
+      ],
+      "warnings": {
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        3,
+        1,
+        17
+      ],
+      "numbering_gaps": [
+        3,
+        13
+      ],
+      "warnings": {
+        "duplicate_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        3,
+        1,
+        18
+      ],
+      "numbering_gaps": [
+        1,
+        5,
+        11,
+        26
+      ],
+      "warnings": {
+        "duplicate_marker": 2,
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        3,
+        1,
+        19
+      ],
+      "numbering_gaps": [
+        1,
+        11
+      ],
+      "warnings": {
+        "duplicate_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        3,
+        1,
+        20
+      ],
+      "numbering_gaps": [
+        23,
+        24
+      ],
+      "warnings": {
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        3,
+        1,
+        24
+      ],
+      "numbering_gaps": [
+        53
+      ],
+      "warnings": {
+        "out_of_sequence_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        3,
+        1,
+        27
+      ],
+      "numbering_gaps": [
+        37,
+        38
+      ],
+      "warnings": {
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        3,
+        1,
+        30
+      ],
+      "numbering_gaps": [
+        4,
+        5
+      ],
+      "warnings": {
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        3,
+        1,
+        31
+      ],
+      "numbering_gaps": [
+        55,
+        58,
+        59,
+        74,
+        75
+      ],
+      "warnings": {
+        "duplicate_marker": 2,
+        "out_of_sequence_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        3,
+        1,
+        32
+      ],
+      "numbering_gaps": [
+        21,
+        51
+      ],
+      "warnings": {
+        "out_of_sequence_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        3,
+        1,
+        33
+      ],
+      "numbering_gaps": [
+        2,
+        3,
+        21,
+        47,
+        48,
+        52,
+        60
+      ],
+      "warnings": {
+        "duplicate_marker": 1,
+        "out_of_sequence_marker": 1,
+        "uncertain_segmentation": 2
+      }
+    },
+    {
+      "chapter": [
+        3,
+        1,
+        34
+      ],
+      "numbering_gaps": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        12,
+        13,
+        14
+      ],
+      "warnings": {
+        "duplicate_marker": 1,
+        "embedded_numeral": 2,
+        "uncertain_segmentation": 1
+      }
+    },
+    {
+      "chapter": [
+        3,
+        1,
+        38
+      ],
+      "numbering_gaps": [
+        45
+      ],
+      "warnings": {}
+    },
+    {
+      "chapter": [
+        3,
+        1,
+        42
+      ],
+      "numbering_gaps": [
+        16,
+        17
+      ],
+      "warnings": {
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        4,
+        1,
+        2
+      ],
+      "numbering_gaps": [
+        11
+      ],
+      "warnings": {}
+    },
+    {
+      "chapter": [
+        4,
+        1,
+        8
+      ],
+      "numbering_gaps": [
+        2,
+        4,
+        5,
+        13
+      ],
+      "warnings": {
+        "duplicate_marker": 2
+      }
+    },
+    {
+      "chapter": [
+        4,
+        1,
+        10
+      ],
+      "numbering_gaps": [
+        32,
+        45,
+        49
+      ],
+      "warnings": {
+        "out_of_sequence_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        4,
+        1,
+        13
+      ],
+      "numbering_gaps": [
+        57,
+        61,
+        67
+      ],
+      "warnings": {
+        "duplicate_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        4,
+        1,
+        14
+      ],
+      "numbering_gaps": [
+        27
+      ],
+      "warnings": {
+        "out_of_sequence_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        4,
+        1,
+        17
+      ],
+      "numbering_gaps": [
+        22,
+        23
+      ],
+      "warnings": {
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        4,
+        1,
+        18
+      ],
+      "numbering_gaps": [
+        3
+      ],
+      "warnings": {}
+    },
+    {
+      "chapter": [
+        4,
+        1,
+        19
+      ],
+      "numbering_gaps": [
+        5,
+        6
+      ],
+      "warnings": {
+        "uncertain_segmentation": 1
+      }
+    },
+    {
+      "chapter": [
+        4,
+        1,
+        20
+      ],
+      "numbering_gaps": [
+        17,
+        18
+      ],
+      "warnings": {
+        "duplicate_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        4,
+        1,
+        24
+      ],
+      "numbering_gaps": [
+        6,
+        8,
+        18,
+        19
+      ],
+      "warnings": {
+        "duplicate_marker": 1,
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        4,
+        1,
+        26
+      ],
+      "numbering_gaps": [
+        26
+      ],
+      "warnings": {
+        "duplicate_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        4,
+        1,
+        27
+      ],
+      "numbering_gaps": [
+        39,
+        40
+      ],
+      "warnings": {
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        4,
+        1,
+        28
+      ],
+      "numbering_gaps": [
+        6,
+        8,
+        55,
+        56
+      ],
+      "warnings": {
+        "duplicate_marker": 1,
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        4,
+        1,
+        30
+      ],
+      "numbering_gaps": [
+        32
+      ],
+      "warnings": {
+        "out_of_sequence_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        4,
+        1,
+        34
+      ],
+      "numbering_gaps": [
+        19
+      ],
+      "warnings": {
+        "duplicate_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        4,
+        1,
+        35
+      ],
+      "numbering_gaps": [
+        55,
+        95
+      ],
+      "warnings": {
+        "out_of_sequence_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        4,
+        1,
+        37
+      ],
+      "numbering_gaps": [
+        8,
+        9
+      ],
+      "warnings": {
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        4,
+        1,
+        38
+      ],
+      "numbering_gaps": [
+        31
+      ],
+      "warnings": {}
+    },
+    {
+      "chapter": [
+        4,
+        1,
+        40
+      ],
+      "numbering_gaps": [
+        23,
+        25,
+        26,
+        83
+      ],
+      "warnings": {
+        "duplicate_marker": 2
+      }
+    },
+    {
+      "chapter": [
+        4,
+        1,
+        42
+      ],
+      "numbering_gaps": [
+        13
+      ],
+      "warnings": {
+        "out_of_sequence_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        4,
+        1,
+        43
+      ],
+      "numbering_gaps": [
+        4
+      ],
+      "warnings": {
+        "duplicate_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        5,
+        1,
+        2
+      ],
+      "numbering_gaps": [
+        36,
+        38
+      ],
+      "warnings": {
+        "duplicate_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        5,
+        1,
+        3
+      ],
+      "numbering_gaps": [
+        37,
+        38
+      ],
+      "warnings": {
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        5,
+        1,
+        5
+      ],
+      "numbering_gaps": [
+        3
+      ],
+      "warnings": {}
+    },
+    {
+      "chapter": [
+        5,
+        1,
+        6
+      ],
+      "numbering_gaps": [
+        1
+      ],
+      "warnings": {}
+    },
+    {
+      "chapter": [
+        5,
+        1,
+        7
+      ],
+      "numbering_gaps": [
+        15,
+        16,
+        34,
+        44
+      ],
+      "warnings": {
+        "embedded_numeral": 1,
+        "out_of_sequence_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        5,
+        1,
+        8
+      ],
+      "numbering_gaps": [
+        13
+      ],
+      "warnings": {}
+    },
+    {
+      "chapter": [
+        5,
+        1,
+        10
+      ],
+      "numbering_gaps": [
+        6,
+        8
+      ],
+      "warnings": {
+        "duplicate_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        5,
+        1,
+        11
+      ],
+      "numbering_gaps": [
+        4,
+        5,
+        35,
+        36
+      ],
+      "warnings": {
+        "embedded_numeral": 2
+      }
+    },
+    {
+      "chapter": [
+        5,
+        1,
+        20
+      ],
+      "numbering_gaps": [
+        24,
+        25
+      ],
+      "warnings": {
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        5,
+        1,
+        22
+      ],
+      "numbering_gaps": [
+        16,
+        31
+      ],
+      "warnings": {
+        "out_of_sequence_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        5,
+        1,
+        26
+      ],
+      "numbering_gaps": [
+        6,
+        21,
+        23,
+        40,
+        43
+      ],
+      "warnings": {
+        "duplicate_marker": 1,
+        "embedded_numeral": 1,
+        "out_of_sequence_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        5,
+        1,
+        27
+      ],
+      "numbering_gaps": [
+        30
+      ],
+      "warnings": {
+        "embedded_numeral": 1,
+        "out_of_sequence_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        5,
+        1,
+        33
+      ],
+      "numbering_gaps": [
+        15,
+        16
+      ],
+      "warnings": {
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        5,
+        1,
+        34
+      ],
+      "numbering_gaps": [
+        73,
+        74
+      ],
+      "warnings": {
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        5,
+        1,
+        37
+      ],
+      "numbering_gaps": [
+        58
+      ],
+      "warnings": {
+        "out_of_sequence_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        5,
+        1,
+        39
+      ],
+      "numbering_gaps": [
+        14
+      ],
+      "warnings": {
+        "out_of_sequence_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        5,
+        1,
+        42
+      ],
+      "numbering_gaps": [
+        5,
+        8
+      ],
+      "warnings": {
+        "duplicate_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        5,
+        1,
+        44
+      ],
+      "numbering_gaps": [
+        54,
+        94
+      ],
+      "warnings": {
+        "out_of_sequence_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        5,
+        1,
+        45
+      ],
+      "numbering_gaps": [
+        75
+      ],
+      "warnings": {
+        "duplicate_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        5,
+        1,
+        48
+      ],
+      "numbering_gaps": [
+        35,
+        39
+      ],
+      "warnings": {
+        "duplicate_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        5,
+        1,
+        51
+      ],
+      "numbering_gaps": [
+        1,
+        11
+      ],
+      "warnings": {
+        "duplicate_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        6,
+        1,
+        1
+      ],
+      "numbering_gaps": [
+        9
+      ],
+      "warnings": {}
+    },
+    {
+      "chapter": [
+        6,
+        1,
+        2
+      ],
+      "numbering_gaps": [
+        11,
+        21,
+        23
+      ],
+      "warnings": {
+        "out_of_sequence_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        6,
+        1,
+        3
+      ],
+      "numbering_gaps": [
+        25,
+        29
+      ],
+      "warnings": {
+        "out_of_sequence_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        6,
+        1,
+        4
+      ],
+      "numbering_gaps": [
+        25,
+        29
+      ],
+      "warnings": {
+        "out_of_sequence_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        6,
+        1,
+        6
+      ],
+      "numbering_gaps": [
+        75
+      ],
+      "warnings": {}
+    },
+    {
+      "chapter": [
+        6,
+        1,
+        7
+      ],
+      "numbering_gaps": [
+        48,
+        49,
+        51,
+        52,
+        54,
+        55
+      ],
+      "warnings": {
+        "embedded_numeral": 3
+      }
+    },
+    {
+      "chapter": [
+        6,
+        1,
+        13
+      ],
+      "numbering_gaps": [
+        1,
+        6,
+        8
+      ],
+      "warnings": {
+        "duplicate_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        6,
+        1,
+        16
+      ],
+      "numbering_gaps": [
+        13,
+        25,
+        26
+      ],
+      "warnings": {
+        "duplicate_marker": 1,
+        "out_of_sequence_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        6,
+        1,
+        18
+      ],
+      "numbering_gaps": [
+        10,
+        11,
+        23,
+        33
+      ],
+      "warnings": {
+        "duplicate_marker": 1,
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        6,
+        1,
+        19
+      ],
+      "numbering_gaps": [
+        4,
+        47
+      ],
+      "warnings": {
+        "duplicate_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        7,
+        1,
+        1
+      ],
+      "numbering_gaps": [
+        13
+      ],
+      "warnings": {
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        7,
+        1,
+        3
+      ],
+      "numbering_gaps": [
+        8
+      ],
+      "warnings": {
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        7,
+        1,
+        4
+      ],
+      "numbering_gaps": [
+        2
+      ],
+      "warnings": {
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        7,
+        1,
+        5
+      ],
+      "numbering_gaps": [
+        47
+      ],
+      "warnings": {
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        7,
+        1,
+        6
+      ],
+      "numbering_gaps": [
+        13,
+        27
+      ],
+      "warnings": {
+        "embedded_numeral": 2
+      }
+    },
+    {
+      "chapter": [
+        7,
+        1,
+        8
+      ],
+      "numbering_gaps": [
+        26
+      ],
+      "warnings": {}
+    },
+    {
+      "chapter": [
+        7,
+        1,
+        12
+      ],
+      "numbering_gaps": [
+        57
+      ],
+      "warnings": {
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        7,
+        1,
+        17
+      ],
+      "numbering_gaps": [
+        1
+      ],
+      "warnings": {
+        "duplicate_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        7,
+        1,
+        18
+      ],
+      "numbering_gaps": [
+        11
+      ],
+      "warnings": {
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        7,
+        1,
+        19
+      ],
+      "numbering_gaps": [
+        64
+      ],
+      "warnings": {
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        7,
+        1,
+        21
+      ],
+      "numbering_gaps": [
+        7
+      ],
+      "warnings": {
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        7,
+        1,
+        23
+      ],
+      "numbering_gaps": [
+        42,
+        44
+      ],
+      "warnings": {
+        "embedded_numeral": 2
+      }
+    },
+    {
+      "chapter": [
+        7,
+        1,
+        26
+      ],
+      "numbering_gaps": [
+        5,
+        6,
+        21
+      ],
+      "warnings": {
+        "embedded_numeral": 3
+      }
+    },
+    {
+      "chapter": [
+        7,
+        1,
+        33
+      ],
+      "numbering_gaps": [
+        12
+      ],
+      "warnings": {
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        7,
+        1,
+        35
+      ],
+      "numbering_gaps": [
+        17
+      ],
+      "warnings": {
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        7,
+        2,
+        3
+      ],
+      "numbering_gaps": [
+        1
+      ],
+      "warnings": {
+        "duplicate_marker": 1
+      }
+    },
+    {
+      "chapter": [
+        7,
+        2,
+        5
+      ],
+      "numbering_gaps": [],
+      "warnings": {
+        "embedded_numeral": 2
+      }
+    },
+    {
+      "chapter": [
+        7,
+        2,
+        8
+      ],
+      "numbering_gaps": [
+        15,
+        31
+      ],
+      "warnings": {
+        "conflicting_marker": 1,
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        7,
+        2,
+        11
+      ],
+      "numbering_gaps": [
+        28
+      ],
+      "warnings": {
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        7,
+        2,
+        24
+      ],
+      "numbering_gaps": [
+        35
+      ],
+      "warnings": {
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        7,
+        2,
+        25
+      ],
+      "numbering_gaps": [
+        34,
+        38
+      ],
+      "warnings": {
+        "embedded_numeral": 2
+      }
+    },
+    {
+      "chapter": [
+        7,
+        2,
+        31
+      ],
+      "numbering_gaps": [
+        62,
+        155
+      ],
+      "warnings": {
+        "embedded_numeral": 2
+      }
+    },
+    {
+      "chapter": [
+        7,
+        2,
+        32
+      ],
+      "numbering_gaps": [
+        13
+      ],
+      "warnings": {
+        "embedded_numeral": 1
+      }
+    },
+    {
+      "chapter": [
+        7,
+        2,
+        36
+      ],
+      "numbering_gaps": [
+        4,
+        5
+      ],
+      "warnings": {
+        "embedded_numeral": 2
+      }
+    },
+    {
+      "chapter": [
+        7,
+        2,
+        38
+      ],
+      "numbering_gaps": [
+        67,
+        68
+      ],
+      "warnings": {
+        "embedded_numeral": 2
+      }
+    }
+  ],
+  "scope": "Verse-marker gaps and warnings in the pinned Wikisource witness. Collate with the 1906 printed edition before assigning any missing address."
+}

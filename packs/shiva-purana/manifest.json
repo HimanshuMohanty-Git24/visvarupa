@@ -1,0 +1,65 @@
+{
+  "contract": "visvarupa.pack/1",
+  "corpora": [
+    {
+      "edition": "Śivapurāṇam (Sanskrit Wikisource seven-saṃhitā witness)",
+      "id": "shivap",
+      "levels": [
+        "samhita",
+        "khanda",
+        "adhyaya",
+        "shloka"
+      ],
+      "passages": "corpus/shivap",
+      "sources": [
+        "src:shiva-purana-text"
+      ],
+      "structure": "corpus/shivap.structure.json",
+      "title": "Śiva Purāṇa"
+    }
+  ],
+  "coverage": {
+    "layers": [
+      "L1 spine",
+      "L2 hub-linked figures and ideas (new-text lexicon)",
+      "L2 speaker turns (deterministic)"
+    ],
+    "pending": "Print collation, unresolved verse numbering and semantic review beyond the opening chapter"
+  },
+  "id": "shivap",
+  "licence": {
+    "graph": "CC-BY-4.0",
+    "text": "CC BY-SA 4.0 (Sanskrit Wikisource transcription and adaptations)"
+  },
+  "maintainers": [],
+  "ontology": "ontology.json",
+  "slug": "shiva-purana",
+  "sources": [
+    {
+      "author": "Sanskrit Wikisource contributors",
+      "id": "src:shiva-purana-text",
+      "lang": "sa",
+      "licence": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+      "notes": "ingested by visvarupa new-text from wikisource-numbered.txt; Devanāgarī/IAST by deterministic transliteration",
+      "redistribute": true,
+      "retrieved": "2026-12-04",
+      "role": "primary-text",
+      "sha256": "22d2876a3c8b28a1643a6c3bb4018420bb0cd80b13a2495817e3911141f6bcbb",
+      "title": "Śivapurāṇam (Sanskrit Wikisource seven-saṃhitā witness)",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=417930"
+    }
+  ],
+  "thesis": "Trace how the Śiva Purāṇa connects Śiva, his devotees and places of worship through its narrative and teachings across the seven saṃhitās.",
+  "title": {
+    "en": "Śiva Purāṇa",
+    "sa": "शिवपुराणम्"
+  },
+  "tradition": "purana-shaiva",
+  "ui": {
+    "accent": "#c394db",
+    "accent_light": "#724483",
+    "order": 11,
+    "short": "Śiva Purāṇa"
+  },
+  "version": "0.1.0"
+}

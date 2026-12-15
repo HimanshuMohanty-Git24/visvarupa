@@ -205,6 +205,67 @@ HUB_EXTRA_MEMBERS = {
     "canon:person/janaka": {"upan:person/janaka": "the Bṛhadāraṇyaka's Janaka of Videha, Yājñavalkya's royal pupil: "
                                                   "the dynastic name the epics and the Aṣṭāvakra Gītā share"},
 }
+# Explicit identities in the Śiva Purāṇa witness. These attest the new member;
+# the pre-existing epic pair retains its own level of verification.
+SHIVA_VERIFIED = {
+    "person/ahalya": ("shivap:4.1.24.2", "Gautama's wife"),
+    "person/bhagiratha": ("shivap:5.1.39.7", "Dilīpa's son in the solar line"),
+    "person/dasharatha": ("shivap:4.1.37.30", "Aja's son, seeking a son himself"),
+    "person/diti": ("shivap:5.1.33.4", "Kaśyapa's wife grieving her slain sons"),
+    "person/kaikeyi": ("shivap:4.1.37.34", "Daśaratha's queen and Bharata's mother"),
+    "person/kausalya": ("shivap:4.1.37.37", "Rāma's mother"),
+    "person/kumbhakarna": ("shivap:4.1.20.6", "The rākṣasa killed by Rāma"),
+    "person/lakshmana": ("shivap:3.1.20.31", "Rāma's companion revived by Saṃjīvanī"),
+    "person/marichi": ("shivap:2.1.16.4", "The sage born from Brahmā's eyes"),
+    "person/ravana": ("shivap:2.2.24.23", "Sītā's abductor"),
+    "person/shachi": ("shivap:5.1.32.29", "Puloman's daughter"),
+    "person/shatrughna": ("shivap:5.1.1.22", "The king confronted by Lavaṇa"),
+    "person/skamda": ("shivap:2.4.5.27", "The spear-bearer greeting Pārvatī and Śiva"),
+    "person/sumitra": ("shivap:4.1.37.34", "Daśaratha's wife and Lakṣmaṇa's mother"),
+    "person/valin": ("shivap:3.1.20.16", "The vānara king slain by Rāma"),
+    "place/godavari": ("shivap:1.1.12.14", "The sacred river with bathing prescriptions"),
+    "place/jambudvipa": ("shivap:5.1.18.17", "The cosmographic continent containing Bhārata"),
+    "place/mamdara": ("shivap:2.3.36.2", "Mount Mandara, named among the mountains"),
+    "place/prayaga": ("shivap:5.1.51.19", "The pilgrimage site listed with Vārāṇasī and Kurukṣetra"),
+    "place/yamuna": ("shivap:2.3.37.44", "The river named alongside Godāvarī"),
+}
+HUB_VERIFIED.update({f"canon:{key}": why for key, (_, why) in SHIVA_VERIFIED.items()})
+HUB_VERIFIED_PACKS.update({f"canon:{key}": {"shivap"} for key in SHIVA_VERIFIED})
+
+# A split applies only to the named member. Some labels in the automatic
+# registry are lexical matches for an adjective, epithet or different figure.
+for key, why in {
+    "person/ambarisha": "the name occurs in a list of hells (shivap:5.1.8.36)",
+    "person/dushana": "a daitya confronts Vedapriya's sons, and other hits are common nouns (shivap:4.1.16.35)",
+    "person/kumuda": "a leader of Śiva's gaṇas (shivap:2.2.33.26), distinct from the epic vānara",
+    "person/maricha": "Mārīca is a patronymic of Kaśyapa here (shivap:2.5.5.44)",
+    "person/nishada": "generic designation for the hunter in a different story (shivap:4.1.40.3)",
+    "person/richika": "a son of Sāvarṇi and a listed figure in a sequence of Yogācāryas (shivap:5.1.34.44, shivap:7.2.9.8)",
+    "person/tara": "Bṛhaspati's wife and a goddess, distinct from Vālin's wife (shivap:4.1.14.26, shivap:5.1.50.28)",
+    "person/vibhishana": "an adjective describing Śiva's frightening appearance (shivap:2.3.27.13)",
+    "place/chyavana": "the sage Cyavana, husband of Sukanyā (shivap:5.1.36.24)",
+    "place/matsya": "references to fish or the Matsya Purāṇa (shivap:2.2.33.8, shivap:5.1.44.134)",
+}.items():
+    HUB_SPLIT.setdefault(f"canon:{key}", {})[f"shivap:{key}"] = why
+
+# Unsettled identities in the Śiva Purāṇa apply only to its member of the hub.
+SHIVA_HOMONYMS = {
+    "person/kapila": "Kapila is named as a siddha, but the Sagara episode does not identify him here (shivap:2.5.2.53)",
+    "person/kardama": "both the sage and the common noun for mud are tagged (shivap:2.1.16.6, shivap:2.3.27.21)",
+    "person/khara": "attestations include harsh winds and donkeys (shivap:2.2.34.9, shivap:2.5.46.6)",
+    "person/manibhadra": "the gaṇa Maṇibhadra gives a jewel; the relationship to the epic yakṣa is unclear (shivap:4.1.17.4)",
+    "person/nalakubara": "listed with other figures without identifying his parentage (shivap:2.5.36.11)",
+    "person/rambha": "named with Menakā, without an identifying episode (shivap:2.5.51.51)",
+    "person/shambara": "the source calls him a dānava, without identifying him as Daśaratha's opponent (shivap:2.3.19.41)",
+    "person/sugriva": "the node conflates the vānara and a dānava messenger (shivap:3.1.20.14, shivap:5.1.47.43)",
+    "place/anga": "the tag includes the king Aṅga as well as a possible location (shivap:5.1.30.16, shivap:3.1.33.13)",
+    "place/mahendra": "the tag includes Indra as Mahendra (shivap:2.1.2.14)",
+    "place/malaya": "both Mount Malaya and the Malaya wind are tagged (shivap:2.3.37.27, shivap:2.2.21.31)",
+    "place/mamdakini": "a local manifestation of Gaṅgā, with geographic identity unclear (shivap:4.1.4.57)",
+    "place/nandigrama": "the town of Mahānandā, with no link to Bharata's Nandigrāma stated (shivap:3.1.26.2)",
+    "place/pampa": "listed as a river, with identity relative to the epic Pampa unsettled (shivap:1.1.12.17)",
+    "place/tripura": "the three cities destroyed by Śiva; the epic place labels need contextual comparison (shivap:2.5.1.6)",
+}
 TEXT_HUBS = [("text", "gitartha-sangraha", "Gītārthasaṅgraha",
               "Abhinavagupta's commentary on the Bhagavad Gītā (Kashmir recension) – the Trika reading of the Gītā")]
 TEXT_HUB_AUTHORS = {"canon:text/gitartha-sangraha": ["trika:person/abhinavagupta"]}
@@ -357,25 +418,40 @@ def build_bridges() -> dict:
                 per[pid] = [(nid, packs[pid]["nodes"][nid].label)]
         if len(per) < 2:
             continue
-        epics_only = set(per) == {"mbh", "ram"}
+        epic_pair = {"mbh", "ram"}
+        epics_only = set(per) == epic_pair
         origin = "auto-epics" if epics_only and kind != "concept" else "auto-cross-text"
         status = "auto" if kind == "concept" or epics_only else "review"
         why = f"{label}: named in {len(per)} Sacred Texts" + ("" if status == "auto" else
                                                               " (same name; identity not yet verified)")
-        if hid in HUB_VERIFIED:
-            status, why = "approved", f"{label}: identity verified across {len(per)} Sacred Texts ({HUB_VERIFIED[hid]})"
+        covered = HUB_VERIFIED_PACKS.get(hid, ORIGINAL_CANON)
+        verified = hid in HUB_VERIFIED and (covered != {"shivap"} or "shivap" in per)
+        if verified:
+            status, why = "approved", f"{label}: verified identity ({HUB_VERIFIED[hid]})" if covered == {"shivap"} else (
+                f"{label}: identity verified across {len(per)} Sacred Texts ({HUB_VERIFIED[hid]})"
+            )
         elif hid in HUB_HOMONYMS:
             status, why = "review", f"{label}: same name, different figures? ({HUB_HOMONYMS[hid]})"
         hubs[hid] = {"id": hid, "kind": kind, "label": label, "keys": [label], "origin": origin,
                      "packs": sorted(per), **({"split": split} if split else {})}
-        covered = HUB_VERIFIED_PACKS.get(hid, ORIGINAL_CANON)
+        shiva_key = hid.removeprefix("canon:")
+        shiva_reason = SHIVA_HOMONYMS.get(shiva_key)
+        shiva_extension = set(per) - {"shivap"} == epic_pair and "shivap" in per
         for pid in sorted(per):
             nid = per[pid][0][0]
             loc = _anchor_locus(packs[pid]["nodes"][nid], packs[pid])
+            if pid == "shivap" and shiva_key in SHIVA_VERIFIED:
+                loc, _ = SHIVA_VERIFIED[shiva_key]
             if not loc:
                 continue
             st, wy = status, why
-            if hid in HUB_VERIFIED and pid not in covered:
+            if pid == "shivap" and shiva_reason:
+                st, wy = "review", f"{label}: {shiva_reason}"
+            elif shiva_extension and pid in epic_pair and (
+                (not verified and hid not in HUB_HOMONYMS) or covered == {"shivap"}
+            ):
+                st, wy = "auto", f"{label}: named in 2 Sacred Texts"
+            elif verified and pid not in covered:
                 st, wy = "review", f"{label}: verified for {', '.join(sorted(covered & set(per)))}; the {pid} member " \
                                    "is the same name, not yet verified"
             elif nid in HUB_EXTRA_MEMBERS.get(hid, {}):

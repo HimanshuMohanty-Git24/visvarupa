@@ -1,0 +1,112 @@
+{
+  "books": [
+    {
+      "batches": 28,
+      "causal_batches": 0,
+      "causal_done": 0,
+      "causal_edges": 35,
+      "claimed": 0,
+      "done": 1,
+      "n": 1,
+      "name": "Samhita 1",
+      "needs_fix": 0,
+      "pct": 3.6,
+      "review_edges": 0
+    },
+    {
+      "batches": 197,
+      "causal_batches": 0,
+      "causal_done": 0,
+      "causal_edges": 0,
+      "claimed": 0,
+      "done": 0,
+      "n": 2,
+      "name": "Samhita 2",
+      "needs_fix": 0,
+      "pct": 0.0,
+      "review_edges": 0
+    },
+    {
+      "batches": 42,
+      "causal_batches": 0,
+      "causal_done": 0,
+      "causal_edges": 0,
+      "claimed": 0,
+      "done": 0,
+      "n": 3,
+      "name": "Samhita 3",
+      "needs_fix": 0,
+      "pct": 0.0,
+      "review_edges": 0
+    },
+    {
+      "batches": 44,
+      "causal_batches": 0,
+      "causal_done": 0,
+      "causal_edges": 0,
+      "claimed": 0,
+      "done": 0,
+      "n": 4,
+      "name": "Samhita 4",
+      "needs_fix": 0,
+      "pct": 0.0,
+      "review_edges": 0
+    },
+    {
+      "batches": 52,
+      "causal_batches": 0,
+      "causal_done": 0,
+      "causal_edges": 0,
+      "claimed": 0,
+      "done": 0,
+      "n": 5,
+      "name": "Samhita 5",
+      "needs_fix": 0,
+      "pct": 0.0,
+      "review_edges": 0
+    },
+    {
+      "batches": 23,
+      "causal_batches": 0,
+      "causal_done": 0,
+      "causal_edges": 0,
+      "claimed": 0,
+      "done": 0,
+      "n": 6,
+      "name": "Samhita 6",
+      "needs_fix": 0,
+      "pct": 0.0,
+      "review_edges": 0
+    },
+    {
+      "batches": 78,
+      "causal_batches": 0,
+      "causal_done": 0,
+      "causal_edges": 0,
+      "claimed": 0,
+      "done": 0,
+      "n": 7,
+      "name": "Samhita 7",
+      "needs_fix": 0,
+      "pct": 0.0,
+      "review_edges": 0
+    }
+  ],
+  "epic": "shiva-purana",
+  "prompt_version": "text-v1",
+  "totals": {
+    "batches": 464,
+    "causal_edges": 35,
+    "done": 1,
+    "mechanics": {
+      "boon": 0,
+      "conflict": 0,
+      "curse": 0,
+      "prophecy": 0,
+      "vow": 0
+    },
+    "pct": 0.22,
+    "review_edges": 0
+  },
+  "updated": "2026-12-04"
+}
