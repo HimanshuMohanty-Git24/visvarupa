@@ -160,6 +160,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "gita",
+        "kural",
         "mbh",
         "yoga"
       ]
@@ -677,6 +678,7 @@
         "ashta",
         "devi",
         "gita",
+        "kural",
         "mbh",
         "ram",
         "upan"
@@ -1866,6 +1868,7 @@
       "packs": [
         "ashta",
         "gita",
+        "kural",
         "mbh",
         "ram",
         "upan",
@@ -3164,6 +3167,7 @@
       "origin": "curated",
       "packs": [
         "devi",
+        "kural",
         "mbh",
         "ram",
         "upan",

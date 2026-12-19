@@ -425,8 +425,13 @@ export class Canon {
     const shard = await this.packFile(p, `text/${L.corpus}/${L.unit}.json`);
     const rec = shard?.[L.locus] ?? null;
     const corpusSources = p.sources.filter((s) => (s.corpora ?? []).includes(L.corpus) && s.role === "primary-text");
+    const tamil = corpusSources[0]?.lang === "ta";
+    const original = tamil && rec ? {
+      language: "ta", text: rec.dev ?? null, romanized: rec.sa ?? null,
+      source: corpusSources[0].title, licence: corpusSources[0].licence,
+    } : null;
     let sanskrit = null;
-    if (rec && (rec.dev || rec.sa)) {
+    if (!tamil && rec && (rec.dev || rec.sa)) {
       sanskrit = { devanagari: rec.dev ?? null, iast: rec.sa ?? null, source: corpusSources[0]?.title ?? null,
         licence: corpusSources[0]?.licence ?? null, transliteration: rec.quality?.dev === "translit" ? "Devanāgarī transliterated deterministically from the IAST source" : undefined };
     }
@@ -463,8 +468,8 @@ export class Canon {
       locus: L.locus, label: this.verseLabel(L.locus),
       text: { id: p.id, slug: p.slug, title: p.title }, corpus: { id: L.corpus, title: this.corpusTitle.get(L.corpus) },
       chapter: { path: L.unit, name: urow?.[2] ?? null, verses: urow?.[1] ?? null, book: book?.name ?? null }, verse: L.verse,
-      sanskrit,
-      sanskrit_note: sanskrit ? null : restricted
+      sanskrit, ...(tamil ? { original } : {}),
+      sanskrit_note: sanskrit || tamil ? null : restricted
         ? `${restricted.title} is not redistributable (${restricted.licence ?? "licence restricted"}); the verse is cited by address and short quotation only.`
         : "This verse's Sanskrit is not bundled with the pack; it is cited by address.",
       english, english_section: englishSection, speaker, linked_entities: linked, parallels, karma_chains: chains, first_cited_here: firstHere,

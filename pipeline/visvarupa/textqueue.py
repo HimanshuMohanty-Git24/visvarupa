@@ -142,6 +142,7 @@ def build(slug: str) -> dict:
 
 def _render(bid, slug, man, levels, unit, name, wv, nodes, ments, segs, vocab, edition, gl, windowed):
     pid, corpus = man["id"], man["corpora"][0]["id"]
+    tamil = any(s.get("role") == "primary-text" and s.get("lang") == "ta" for s in man.get("sources", []))
     first, last = wv[0]["locus"], wv[-1]["locus"]
     lo, hi = parse_locus(first).sort_key, parse_locus(last).sort_key
     cnt: Counter = Counter()
@@ -191,7 +192,8 @@ def _render(bid, slug, man, levels, unit, name, wv, nodes, ments, segs, vocab, e
                 "→ unresolved"
             L.append(f"- {sg['from'].split(':')[1]}–{sg['to'].split(':')[1]} ‘{sg['speaker_raw']}’ {who}")
     text = sa_norm(" ".join(r.get("sa") or "" for r in wv))
-    hits = sorted({(k, lb, w) for k, lb, w, st in vocab if st and st in text}, key=lambda x: (x[0], x[1]))
+    hits = [] if tamil else sorted({(k, lb, w) for k, lb, w, st in vocab if st and st in text},
+                                  key=lambda x: (x[0], x[1]))
     if hits:
         L.append("\n## Canon vocabulary named in this chapter — for a SHARED idea / figure / place use EXACTLY this "
                  "label (the bridge forms on the label); a different figure of the same name gets a qualified label\n")
@@ -199,7 +201,8 @@ def _render(bid, slug, man, levels, unit, name, wv, nodes, ments, segs, vocab, e
             row = sorted(((lb, w) for kk, lb, w in hits if kk == k), key=lambda x: (not x[1].startswith("hub"), x[0]))
             if row:
                 L.append(f"- {k}: " + " · ".join(f"{lb} ({w})" for lb, w in row[:60]))
-    L.append(f"\n## Sanskrit — {edition} (quote verbatim from here; cite the [locus])\n")
+    language = "Tamil (ISO 15919)" if tamil else "Sanskrit"
+    L.append(f"\n## {language} — {edition} (quote verbatim from here; cite the [locus])\n")
     sa_chars = 0
     cur = None
     for r in wv:

@@ -1,0 +1,60 @@
+{
+  "books": [
+    {
+      "batches": 38,
+      "causal_batches": 0,
+      "causal_done": 0,
+      "causal_edges": 47,
+      "claimed": 0,
+      "done": 4,
+      "n": 1,
+      "name": "Book 1",
+      "needs_fix": 0,
+      "pct": 10.5,
+      "review_edges": 0
+    },
+    {
+      "batches": 70,
+      "causal_batches": 0,
+      "causal_done": 0,
+      "causal_edges": 0,
+      "claimed": 0,
+      "done": 0,
+      "n": 2,
+      "name": "Book 2",
+      "needs_fix": 0,
+      "pct": 0.0,
+      "review_edges": 0
+    },
+    {
+      "batches": 25,
+      "causal_batches": 0,
+      "causal_done": 0,
+      "causal_edges": 0,
+      "claimed": 0,
+      "done": 0,
+      "n": 3,
+      "name": "Book 3",
+      "needs_fix": 0,
+      "pct": 0.0,
+      "review_edges": 0
+    }
+  ],
+  "epic": "tirukkural",
+  "prompt_version": "text-v1",
+  "totals": {
+    "batches": 133,
+    "causal_edges": 47,
+    "done": 4,
+    "mechanics": {
+      "boon": 0,
+      "conflict": 0,
+      "curse": 0,
+      "prophecy": 0,
+      "vow": 0
+    },
+    "pct": 3.01,
+    "review_edges": 0
+  },
+  "updated": "2026-12-11"
+}
